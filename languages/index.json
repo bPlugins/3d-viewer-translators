@@ -1,0 +1,122 @@
+[
+ {
+  "code": "cs_CZ",
+  "name": "Czech",
+  "pct": 100,
+  "size": 94552
+ },
+ {
+  "code": "de_DE",
+  "name": "German",
+  "pct": 100,
+  "size": 92482
+ },
+ {
+  "code": "en_AU",
+  "name": "English (Australia)",
+  "pct": 100,
+  "size": 70530
+ },
+ {
+  "code": "en_GB",
+  "name": "English (UK)",
+  "pct": 100,
+  "size": 70525
+ },
+ {
+  "code": "es_ES",
+  "name": "Spanish (Spain)",
+  "pct": 100,
+  "size": 91043
+ },
+ {
+  "code": "fa_IR",
+  "name": "Persian",
+  "pct": 100,
+  "size": 102507
+ },
+ {
+  "code": "fr_FR",
+  "name": "French (France)",
+  "pct": 100,
+  "size": 93281
+ },
+ {
+  "code": "hu_HU",
+  "name": "Hungarian",
+  "pct": 100,
+  "size": 96234
+ },
+ {
+  "code": "id_ID",
+  "name": "Indonesian",
+  "pct": 100,
+  "size": 87540
+ },
+ {
+  "code": "it_IT",
+  "name": "Italian",
+  "pct": 100,
+  "size": 90524
+ },
+ {
+  "code": "ja",
+  "name": "Japanese",
+  "pct": 100,
+  "size": 97255
+ },
+ {
+  "code": "nl_NL",
+  "name": "Dutch",
+  "pct": 100,
+  "size": 89520
+ },
+ {
+  "code": "pl_PL",
+  "name": "Polish",
+  "pct": 100,
+  "size": 94926
+ },
+ {
+  "code": "pt_BR",
+  "name": "Portuguese (Brazil)",
+  "pct": 100,
+  "size": 90211
+ },
+ {
+  "code": "pt_PT",
+  "name": "Portuguese (Portugal)",
+  "pct": 100,
+  "size": 90616
+ },
+ {
+  "code": "ru_RU",
+  "name": "Russian",
+  "pct": 100,
+  "size": 108114
+ },
+ {
+  "code": "sv_SE",
+  "name": "Swedish",
+  "pct": 100,
+  "size": 89592
+ },
+ {
+  "code": "tr_TR",
+  "name": "Turkish",
+  "pct": 100,
+  "size": 92842
+ },
+ {
+  "code": "vi",
+  "name": "Vietnamese",
+  "pct": 100,
+  "size": 92975
+ },
+ {
+  "code": "zh_CN",
+  "name": "Chinese (China)",
+  "pct": 100,
+  "size": 92943
+ }
+]

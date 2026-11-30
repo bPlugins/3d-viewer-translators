@@ -1,0 +1,4218 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce 2.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/3d-viewer\n"
+"Last-Translator: bPlugins\n"
+"Language-Team: Swedish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-29T08:44:36+00:00\n"
+"PO-Revision-Date: 2026-11-30 03:20+0000\n"
+"Language: sv_SE\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: 3d-viewer\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: 3d-viewer.php
+msgid "3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce"
+msgstr "3D Viewer – 3D-modellvisare och 3D-produktvisare med AR för WooCommerce"
+
+#. Plugin URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com/"
+msgstr "https://bplugins.com/"
+
+#. Description of the plugin
+#: 3d-viewer.php
+msgid "Display interactive 3D models. Upload GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF and STEP (.step, .stp); the Advanced viewer also opens PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD and BIM from a URL."
+msgstr "Visa interaktiva 3D-modeller. Ladda upp GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF och STEP (.step, .stp). Den avancerade visaren öppnar även PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD och BIM från en URL."
+
+#. Author of the plugin
+#: 3d-viewer.php
+msgid "bPlugins"
+msgstr "bPlugins"
+
+#. Author URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com"
+msgstr "https://bplugins.com"
+
+#: inc/Addons/BP3DProductModel.php:32
+msgid "3D Product Model"
+msgstr "3D-produktmodell"
+
+#: inc/Addons/BP3DProductModel.php:90
+#: inc/Addons/ModelViewer.php:99
+msgid "Model Viewer"
+msgstr "Modellvisare"
+
+#: inc/Addons/BP3DProductModel.php:97
+#: inc/Addons/ModelViewer.php:381
+#: inc/Field/Viewer.php:344
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model"
+msgstr "Modell"
+
+#: inc/Addons/BP3DProductModel.php:102
+#: inc/Addons/ModelViewer.php:387
+#: inc/Field/Viewer.php:558
+msgid "Width"
+msgstr "Bredd"
+
+#: inc/Addons/BP3DProductModel.php:117
+#: inc/Addons/ModelViewer.php:404
+#: inc/Field/Viewer.php:570
+msgid "Height"
+msgstr "Höjd"
+
+#: inc/Addons/Controls/b-select-file.php:114
+msgid "No file selected"
+msgstr "Ingen fil vald"
+
+#: inc/Addons/Controls/b-select-file.php:122
+#: inc/Addons/Controls/b-select-file.php:124
+msgid "Choose File"
+msgstr "Välj fil"
+
+#: inc/Addons/Controls/b-select-file.php:123
+#: inc/Integrations/Dokan/ClassicForm.php:225
+#: build/dokan-vendor.js:1
+msgid "Replace"
+msgstr "Ersätt"
+
+#: inc/Addons/Controls/b-select-file.php:129
+#: inc/Addons/Controls/b-select-file.php:130
+msgid "Remove"
+msgstr "Ta bort"
+
+#: inc/Addons/ModelViewer.php:33
+#: inc/Addons/ModelViewer.php:567
+msgid "3D Model Viewer"
+msgstr "3D-modellvisare"
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:110
+#: inc/Field/Viewer.php:194
+#: inc/Woocommerce/ProductMeta.php:102
+#, php-format
+msgid "<strong>Notice:</strong> All 3D file formats are currently disabled for upload. Please enable the formats you need in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "<strong>Obs!</strong> Alla 3D-filformat är för närvarande inaktiverade för uppladdning. Aktivera de format du behöver i <a href=\"%s\" target=\"_blank\">inställningarna för 3D Viewer</a>."
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:117
+#: inc/Field/Viewer.php:223
+#, php-format
+msgid "All supported 3D formats (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) are enabled for upload by default. You can turn any of them off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Alla 3D-format som stöds (GLB, GLTF, OBJ, STL, FBX, HDR osv.) är aktiverade för uppladdning som standard. Du kan stänga av vilket som helst av dem i <a href=\"%s\" target=\"_blank\">inställningarna för 3D Viewer</a>."
+
+#: inc/Addons/ModelViewer.php:131
+#: inc/Base/ViewerListModern.php:154
+#: inc/Field/Viewer.php:236
+#: build/dashboard.js:1
+#: build/fluentcart-admin.js:1
+msgid "Viewer"
+msgstr "Visare"
+
+#: inc/Addons/ModelViewer.php:135
+#: inc/Base/ViewerListModern.php:218
+msgid "Lite"
+msgstr "Lite"
+
+#: inc/Addons/ModelViewer.php:136
+#: inc/Base/ViewerListModern.php:218
+msgid "Advanced"
+msgstr "Avancerad"
+
+#: inc/Addons/ModelViewer.php:142
+msgid "Select Model"
+msgstr "Välj modell"
+
+#: inc/Addons/ModelViewer.php:146
+msgid "Paste Model URL"
+msgstr "Klistra in modell-URL"
+
+#: inc/Addons/ModelViewer.php:150
+#: build/blocks/3d-viewer/index.js:1
+msgid "Use Decoder"
+msgstr "Använd avkodare"
+
+#: inc/Addons/ModelViewer.php:154
+#: inc/Field/Viewer.php:267
+#: inc/Integrations/Dokan/VendorPolicy.php:130
+#: inc/Woocommerce/ProductMeta.php:196
+msgid "None"
+msgstr "Ingen"
+
+#: inc/Addons/ModelViewer.php:155
+#: inc/Field/Viewer.php:268
+msgid "Draco"
+msgstr "Draco"
+
+#: inc/Addons/ModelViewer.php:161
+msgid "Upload bin file"
+msgstr "Ladda upp bin-fil"
+
+#: inc/Addons/ModelViewer.php:164
+msgid "Paste bin file URL"
+msgstr "Klistra in URL för bin-fil"
+
+#: inc/Addons/ModelViewer.php:169
+msgid "Select Poster"
+msgstr "Välj posterbild"
+
+#: inc/Addons/ModelViewer.php:171
+msgid "Paste Poster URL"
+msgstr "Klistra in URL för posterbild"
+
+#: inc/Addons/ModelViewer.php:176
+#: inc/Field/Viewer.php:306
+#: build/blocks/3d-viewer/index.js:1
+msgid "Environment Image"
+msgstr "Miljöbild"
+
+#: inc/Addons/ModelViewer.php:177
+msgid "Improves lighting and reflections on the model."
+msgstr "Förbättrar belysning och reflektioner på modellen."
+
+#: inc/Addons/ModelViewer.php:181
+#: inc/Field/Viewer.php:310
+msgid "Neutral"
+msgstr "Neutral"
+
+#: inc/Addons/ModelViewer.php:182
+#: inc/Field/Viewer.php:311
+msgid "Legacy"
+msgstr "Äldre"
+
+#: inc/Addons/ModelViewer.php:183
+#: inc/Field/Viewer.php:312
+#: build/blocks/3d-viewer/index.js:1
+msgid "Custom"
+msgstr "Anpassad"
+
+#: inc/Addons/ModelViewer.php:189
+#: inc/Field/Viewer.php:322
+#: build/blocks/3d-viewer/index.js:1
+msgid "Custom Environment Image"
+msgstr "Anpassad miljöbild"
+
+#: inc/Addons/ModelViewer.php:191
+msgid "Paste Image URL"
+msgstr "Klistra in bild-URL"
+
+#: inc/Addons/ModelViewer.php:196
+#: inc/Field/Viewer.php:332
+#: build/blocks/3d-viewer/index.js:1
+msgid "HDR Skybox Image"
+msgstr "HDR-skybox-bild"
+
+#: inc/Addons/ModelViewer.php:197
+msgid "Shown as the background and used for environmental lighting. Accepts .hdr as well as JPG and PNG."
+msgstr "Visas som bakgrund och används för miljöbelysning. Godtar .hdr samt JPG och PNG."
+
+#: inc/Addons/ModelViewer.php:199
+msgid "Paste Skybox Image URL"
+msgstr "Klistra in URL för skybox-bild"
+
+#: inc/Addons/ModelViewer.php:210
+msgid "Fullscreen Button"
+msgstr "Fullskärmsknapp"
+
+#: inc/Addons/ModelViewer.php:217
+#: build/blocks/3d-viewer/index.js:1
+msgid "Mouse Control"
+msgstr "Muskontroll"
+
+#: inc/Addons/ModelViewer.php:219
+#: inc/Addons/ModelViewer.php:228
+#: inc/Addons/ModelViewer.php:246
+#: inc/Addons/ModelViewer.php:294
+#: inc/Addons/ModelViewer.php:326
+msgid "Enable"
+msgstr "Aktivera"
+
+#: inc/Addons/ModelViewer.php:220
+#: inc/Addons/ModelViewer.php:229
+#: inc/Addons/ModelViewer.php:247
+#: inc/Addons/ModelViewer.php:295
+#: inc/Addons/ModelViewer.php:327
+msgid "Disable"
+msgstr "Inaktivera"
+
+#: inc/Addons/ModelViewer.php:226
+#: build/blocks/3d-viewer/index.js:1
+msgid "Lazy Load"
+msgstr "Uppskjuten inläsning"
+
+#: inc/Addons/ModelViewer.php:236
+#: build/blocks/3d-viewer/index.js:1
+msgid "Show progress bar"
+msgstr "Visa förloppsindikator"
+
+#: inc/Addons/ModelViewer.php:244
+#: inc/Field/Settings.php:163
+#: inc/Field/Viewer.php:407
+msgid "Enable Zoom"
+msgstr "Aktivera zoom"
+
+#: inc/Addons/ModelViewer.php:254
+#: inc/Field/Viewer.php:432
+#: build/blocks/3d-viewer/index.js:1
+msgid "Zoom In/Out Button"
+msgstr "Knapp för att zooma in/ut"
+
+#: inc/Addons/ModelViewer.php:256
+#: inc/Addons/ModelViewer.php:265
+#: inc/Addons/ModelViewer.php:275
+#: inc/Addons/ModelViewer.php:284
+msgid "Show"
+msgstr "Visa"
+
+#: inc/Addons/ModelViewer.php:257
+#: inc/Addons/ModelViewer.php:266
+#: inc/Addons/ModelViewer.php:276
+#: inc/Addons/ModelViewer.php:285
+msgid "Hide"
+msgstr "Dölj"
+
+#: inc/Addons/ModelViewer.php:263
+#: inc/Field/Viewer.php:444
+#: build/blocks/3d-viewer/index.js:1
+msgid "Capture image"
+msgstr "Ta bild"
+
+#: inc/Addons/ModelViewer.php:273
+#: inc/Field/Viewer.php:457
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D File Download Button"
+msgstr "Knapp för nedladdning av 3D-fil"
+
+#: inc/Addons/ModelViewer.php:282
+#: build/blocks/3d-viewer/index.js:1
+msgid "Show Loading Percentage"
+msgstr "Visa inläsningsprocent"
+
+#: inc/Addons/ModelViewer.php:292
+#: build/blocks/3d-viewer/index.js:1
+msgid "Enable Shadow"
+msgstr "Aktivera skugga"
+
+#: inc/Addons/ModelViewer.php:302
+#: inc/Field/Viewer.php:363
+#: build/blocks/3d-viewer/index.js:1
+msgid "Exposure"
+msgstr "Exponering"
+
+#: inc/Addons/ModelViewer.php:324
+#: inc/Field/Viewer.php:499
+#: inc/Woocommerce/ProductMeta.php:179
+#: build/blocks/3d-viewer/index.js:1
+#: build/dokan-vendor.js:1
+msgid "Enable AR"
+msgstr "Aktivera AR"
+
+#: inc/Addons/ModelViewer.php:334
+#: inc/Field/Viewer.php:510
+msgid "3D Source for iOS (Optional)"
+msgstr "3D-källa för iOS (valfritt)"
+
+#: inc/Addons/ModelViewer.php:336
+msgid "Paste USDZ Model URL"
+msgstr "Klistra in URL för USDZ-modell"
+
+#: inc/Addons/ModelViewer.php:344
+#: inc/Field/Viewer.php:521
+#: build/blocks/3d-viewer/index.js:1
+msgid "AR Placement"
+msgstr "AR-placering"
+
+#: inc/Addons/ModelViewer.php:348
+msgid "Floor"
+msgstr "Golv"
+
+#: inc/Addons/ModelViewer.php:349
+msgid "Wall"
+msgstr "Vägg"
+
+#: inc/Addons/ModelViewer.php:358
+#: inc/Field/Viewer.php:534
+#: build/blocks/3d-viewer/index.js:1
+msgid "AR Mode"
+msgstr "AR-läge"
+
+#: inc/Addons/ModelViewer.php:362
+msgid "WebXR"
+msgstr "WebXR"
+
+#: inc/Addons/ModelViewer.php:363
+msgid "Scene Viewer"
+msgstr "Scene Viewer"
+
+#: inc/Addons/ModelViewer.php:364
+msgid "Quick Look"
+msgstr "Quick Look"
+
+#: inc/Addons/ModelViewer.php:420
+#: inc/Field/Viewer.php:597
+#: build/blocks/3d-viewer/index.js:1
+msgid "Background Color"
+msgstr "Bakgrundsfärg"
+
+#: inc/Addons/ModelViewer.php:570
+msgid "Select a model to preview it here."
+msgstr "Välj en modell för att förhandsgranska den här."
+
+#: inc/admin.php:206
+msgid "Help & Demos - 3D Viewer"
+msgstr "Hjälp och demor – 3D Viewer"
+
+#: inc/admin.php:207
+msgid "Help & Demos"
+msgstr "Hjälp och demor"
+
+#: inc/admin.php:223
+#: inc/admin.php:237
+msgid "Guided Setup - 3D Viewer"
+msgstr "Guidad konfiguration – 3D Viewer"
+
+#: inc/admin.php:224
+#: build/dashboard.js:1
+msgid "Guided Setup"
+msgstr "Guidad konfiguration"
+
+#: inc/Base/AdminUi.php:195
+msgid "Recommended"
+msgstr "Rekommenderas"
+
+#: inc/Base/AdminUi.php:195
+msgid "GLB and glTF"
+msgstr "GLB och glTF"
+
+#: inc/Base/AdminUi.php:195
+#: build/dashboard.js:1
+msgid "Augmented reality"
+msgstr "Förstärkt verklighet"
+
+#: inc/Base/AdminUi.php:196
+msgid "OBJ, STL, FBX, STEP and more"
+msgstr "OBJ, STL, FBX, STEP med flera"
+
+#: inc/Base/AdminUi.php:217
+msgid "You do not have permission to change the admin interface."
+msgstr "Du har inte behörighet att ändra admingränssnittet."
+
+#: inc/Base/AdminUi.php:223
+msgid "Unknown admin interface."
+msgstr "Okänt admingränssnitt."
+
+#: inc/Base/AdminUi.php:243
+msgid "Only changes how the screens look. Settings and viewers stay the same."
+msgstr "Ändrar bara hur vyerna ser ut. Inställningar och visare förblir desamma."
+
+#: inc/Base/AdminUi.php:247
+msgid "The interface is set by the BP3D_ADMIN_UI constant in wp-config.php."
+msgstr "Gränssnittet anges av konstanten BP3D_ADMIN_UI i wp-config.php."
+
+#: inc/Base/AdminUi.php:248
+msgid "The interface is set by the bp3d_admin_ui filter."
+msgstr "Gränssnittet anges av filtret bp3d_admin_ui."
+
+#: inc/Base/AdminUi.php:251
+msgid "The new interface could not be loaded on this site, so the classic one is used."
+msgstr "Det nya gränssnittet kunde inte laddas in på den här webbplatsen, så det klassiska används."
+
+#: inc/Base/AdminUi.php:256
+#: inc/Base/AdminUi.php:317
+#: build/dashboard.js:1
+msgid "New"
+msgstr "Nytt"
+
+#: inc/Base/AdminUi.php:256
+msgid "Switch to the new interface"
+msgstr "Byt till det nya gränssnittet"
+
+#: inc/Base/AdminUi.php:257
+#: inc/Base/AdminUi.php:317
+msgid "Classic (legacy)"
+msgstr "Klassiskt (äldre)"
+
+#: inc/Base/AdminUi.php:257
+#: inc/Base/AdminUi.php:359
+msgid "Switch to the classic interface"
+msgstr "Byt till det klassiska gränssnittet"
+
+#: inc/Base/AdminUi.php:260
+msgid "Classic is the older form, kept as a fallback. It lacks the newer tools: the preview beside the form, the redesigned viewer list and saving without a reload. New features come to New only."
+msgstr "Klassiskt är det äldre formuläret, som finns kvar som reserv. Det saknar de nyare verktygen: förhandsgranskningen bredvid formuläret, den omgjorda listan med visare och sparande utan omladdning. Nya funktioner kommer bara till Nytt."
+
+#: inc/Base/AdminUi.php:277
+#: inc/Base/AdminUi.php:280
+msgid "Admin interface"
+msgstr "Admingränssnitt"
+
+#: inc/Base/AdminUi.php:305
+msgid "Switch to classic"
+msgstr "Byt till klassiskt"
+
+#: inc/Base/AdminUi.php:305
+msgid "Try the new interface"
+msgstr "Prova det nya gränssnittet"
+
+#: inc/Base/AdminUi.php:311
+msgid "No preview beside the form in Classic: use Live Preview or the Preview tab."
+msgstr "Ingen förhandsgranskning bredvid formuläret i Klassiskt: använd Förhandsgranskning live eller fliken Förhandsgranska."
+
+#: inc/Base/AdminUi.php:316
+msgid "3D Viewer interface:"
+msgstr "Gränssnitt för 3D Viewer:"
+
+#: inc/Base/AdminUi.php:352
+msgid "3D Viewer has a new interface."
+msgstr "3D Viewer har ett nytt gränssnitt."
+
+#: inc/Base/AdminUi.php:353
+msgid "Your settings and viewers have not changed. If you prefer the previous screens, you can switch back now or at any time from 3D Viewer → Settings."
+msgstr "Dina inställningar och visare har inte ändrats. Om du föredrar de tidigare vyerna kan du byta tillbaka nu eller när som helst via 3D Viewer → Inställningar."
+
+#: inc/Base/AdminUi.php:355
+msgid "Learn more"
+msgstr "Läs mer"
+
+#: inc/Base/AdminUi.php:357
+msgid "Keep the new interface"
+msgstr "Behåll det nya gränssnittet"
+
+#: inc/Base/AdminUi.php:408
+msgid "The 3D Viewer settings on this page were not saved: the admin interface was switched while the page was open. Make those changes again."
+msgstr "Inställningarna för 3D Viewer på den här sidan sparades inte: admingränssnittet byttes medan sidan var öppen. Gör ändringarna igen."
+
+#: inc/Base/EnqueueAssets.php:112
+#: inc/Base/PostTypeModelViewer.php:300
+msgid "Copy and paste this shortcode into your posts, pages and widget"
+msgstr "Kopiera och klistra in den här kortkoden i dina inlägg, sidor och widgetar"
+
+#. translators: %s: file extension in capitals, e.g. "IGES"
+#: inc/Base/ExtendMimeType.php:71
+#, php-format
+msgid "%s files can be uploaded with 3D Viewer Pro."
+msgstr "%s-filer kan laddas upp med 3D Viewer Pro."
+
+#: inc/Base/ExtendMimeType.php:73
+msgid "In the free plugin, the Advanced viewer can still open one from its URL."
+msgstr "I gratistillägget kan den avancerade visaren ändå öppna en sådan fil från dess URL."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:87
+#, php-format
+msgid "%s uploads are turned off. Tick it under 3D Viewer › Settings › General › Allowed Mime Types, then upload again."
+msgstr "Uppladdning av %s är avstängd. Kryssa i formatet under 3D Viewer › Inställningar › Allmänt › Tillåtna MIME-typer och ladda sedan upp igen."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:91
+#, php-format
+msgid "%s uploads are turned off on this site. Ask a site administrator to allow it in 3D Viewer Settings."
+msgstr "Uppladdning av %s är avstängd på den här webbplatsen. Be en webbplatsadministratör att tillåta det i inställningarna för 3D Viewer."
+
+#: inc/Base/ExtendMimeType.php:107
+msgid "3D models"
+msgstr "3D-modeller"
+
+#. translators: %s: comma-separated list of 3D model file extensions.
+#: inc/Base/ExtendMimeType.php:109
+#, php-format
+msgid "This is not a 3D model file. Upload one of: %s."
+msgstr "Det här är inte en 3D-modellfil. Ladda upp en av: %s."
+
+#: inc/Base/OnboardingNotice.php:75
+msgid "New to 3D Viewer? Take the 1-minute guided setup — it walks you through the file formats you can upload, your viewer defaults, and adding your first 3D model."
+msgstr "Ny på 3D Viewer? Gå igenom den guidade konfigurationen på 1 minut – den visar vilka filformat du kan ladda upp, dina standardinställningar för visaren och hur du lägger till din första 3D-modell."
+
+#: inc/Base/OnboardingNotice.php:77
+msgid "Start Guided Setup"
+msgstr "Starta guidad konfiguration"
+
+#: inc/Base/PostTypeModelViewer.php:148
+msgid "Model Updated"
+msgstr "Modellen har uppdaterats"
+
+#: inc/Base/PostTypeModelViewer.php:160
+msgid "Date"
+msgstr "Datum"
+
+#: inc/Base/PostTypeModelViewer.php:162
+#: build/dashboard.js:1
+#: build/onboarding.js:1
+msgid "Shortcode"
+msgstr "Kortkod"
+
+#. translators: %s: the viewer's shortcode.
+#: inc/Base/PostTypeModelViewer.php:187
+#, php-format
+msgid "Copy shortcode: %s"
+msgstr "Kopiera kortkod: %s"
+
+#: inc/Base/PostTypeModelViewer.php:188
+msgid "Copy To Clipboard"
+msgstr "Kopiera till urklipp"
+
+#: inc/Base/PostTypeModelViewer.php:200
+#: inc/Base/PostTypeModelViewer.php:201
+#: inc/Base/PostTypeModelViewer.php:202
+#: build/blocks/3d-viewer/index.js:1
+#: build/onboarding.js:1
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: inc/Base/PostTypeModelViewer.php:203
+msgid "Add New"
+msgstr "Lägg till ny"
+
+#: inc/Base/PostTypeModelViewer.php:204
+msgid " Add New"
+msgstr " Lägg till ny"
+
+#: inc/Base/PostTypeModelViewer.php:205
+msgid "New 3D Viewer"
+msgstr "Ny 3D-visare"
+
+#: inc/Base/PostTypeModelViewer.php:206
+msgid "Edit 3D Viewer"
+msgstr "Redigera 3D-visare"
+
+#: inc/Base/PostTypeModelViewer.php:207
+msgid "Search Viewers"
+msgstr "Sök visare"
+
+#: inc/Base/PostTypeModelViewer.php:208
+msgid "View 3D Viewer"
+msgstr "Visa 3D-visare"
+
+#: inc/Base/PostTypeModelViewer.php:209
+msgid "All 3D Viewers"
+msgstr "Alla 3D-visare"
+
+#: inc/Base/PostTypeModelViewer.php:210
+msgid "Sorry, we couldn't find the Feed you are looking for."
+msgstr "Tyvärr kunde vi inte hitta flödet du letar efter."
+
+#: inc/Base/PostTypeModelViewer.php:212
+msgid "3D Viewer Options."
+msgstr "Alternativ för 3D Viewer."
+
+#: inc/Base/PostTypeModelViewer.php:336
+#: build/admin-preview.js:1
+msgid "Live Preview"
+msgstr "Förhandsgranskning live"
+
+#: inc/Base/VendorUploadGuard.php:70
+#: inc/Base/VendorUploadGuard.php:291
+msgid "This file type is not allowed for vendors."
+msgstr "Den här filtypen är inte tillåten för säljare."
+
+#: inc/Base/VendorUploadGuard.php:74
+#: inc/Base/VendorUploadGuard.php:79
+#: inc/Base/VendorUploadGuard.php:261
+#: inc/Base/VendorUploadGuard.php:267
+msgid "The uploaded file could not be read."
+msgstr "Den uppladdade filen kunde inte läsas."
+
+#: inc/Base/VendorUploadGuard.php:88
+msgid "This file contains HTML or script content and cannot be uploaded."
+msgstr "Den här filen innehåller HTML eller skript och kan inte laddas upp."
+
+#: inc/Base/VendorUploadGuard.php:95
+msgid "This file is not a valid USDZ model."
+msgstr "Den här filen är inte en giltig USDZ-modell."
+
+#: inc/Base/VendorUploadGuard.php:109
+msgid "This file is not a valid GLB model."
+msgstr "Den här filen är inte en giltig GLB-modell."
+
+#: inc/Base/VendorUploadGuard.php:129
+msgid "The GLB model header is too large to check."
+msgstr "GLB-modellens filhuvud är för stort för att kontrolleras."
+
+#: inc/Base/VendorUploadGuard.php:169
+msgid "This GLB model links to external files. Upload a self-contained GLB instead."
+msgstr "Den här GLB-modellen länkar till externa filer. Ladda upp en fristående GLB i stället."
+
+#. translators: %s: maximum file size in megabytes
+#: inc/Base/VendorUploadGuard.php:304
+#, php-format
+msgid "This file is larger than the %s MB limit for vendor uploads."
+msgstr "Den här filen är större än gränsen på %s MB för säljaruppladdningar."
+
+#: inc/Base/ViewerListModern.php:150
+#: inc/Field/Viewer.php:609
+#: build/dashboard.js:1
+#: build/fluentcart-admin.js:1
+msgid "Preview"
+msgstr "Förhandsgranska"
+
+#: inc/Base/ViewerListModern.php:155
+msgid "Status"
+msgstr "Status"
+
+#: inc/Base/ViewerListModern.php:203
+msgid "No poster"
+msgstr "Ingen posterbild"
+
+#. translators: %s: number of 3D models in the viewer.
+#: inc/Base/ViewerListModern.php:227
+#, php-format
+msgid "%s model"
+msgid_plural "%s models"
+msgstr[0] "%s modell"
+msgstr[1] "%s modeller"
+
+#: inc/Base/ViewerListModern.php:252
+msgid "Password protected"
+msgstr "Lösenordsskyddat"
+
+#: inc/Base/ViewerListModern.php:338
+msgid "List view"
+msgstr "Listvy"
+
+#: inc/Base/ViewerListModern.php:339
+msgid "Grid view"
+msgstr "Rutnätsvy"
+
+#: inc/Base/ViewerListModern.php:342
+msgid "Layout"
+msgstr "Layout"
+
+#: inc/Field/Settings.php:79
+#: inc/Field/Viewer.php:160
+msgid "3D Viewer Settings"
+msgstr "Inställningar för 3D Viewer"
+
+#: inc/Field/Settings.php:93
+msgid "General"
+msgstr "Allmänt"
+
+#: inc/Field/Settings.php:93
+msgid "General Settings"
+msgstr "Allmänna inställningar"
+
+#: inc/Field/Settings.php:100
+msgid "Allowed Mime Types"
+msgstr "Tillåtna MIME-typer"
+
+#: inc/Field/Settings.php:101
+msgid "Select which 3D model and HDR file types can be uploaded to the media library. All supported formats are enabled by default; uncheck any you want to block."
+msgstr "Välj vilka filtyper för 3D-modeller och HDR som får laddas upp till mediabiblioteket. Alla format som stöds är aktiverade som standard. Avmarkera de som du vill blockera."
+
+#: inc/Field/Settings.php:110
+msgid "Delete data on uninstall"
+msgstr "Ta bort data vid avinstallation"
+
+#: inc/Field/Settings.php:112
+msgid "When you delete the plugin from the Plugins screen, this removes all 3D Viewer settings and viewers. Deactivating keeps everything. Nothing is removed while the Pro version is installed."
+msgstr "När du tar bort tillägget från vyn Tillägg tas alla inställningar och visare för 3D Viewer bort. Om du inaktiverar tillägget behålls allt. Ingenting tas bort medan Pro-versionen är installerad."
+
+#: inc/Field/Settings.php:113
+#: inc/Field/Settings.php:155
+#: inc/Field/Settings.php:165
+#: inc/Field/Viewer.php:410
+#: inc/Field/Viewer.php:424
+#: inc/Field/Viewer.php:435
+#: inc/Field/Viewer.php:447
+#: inc/Field/Viewer.php:460
+#: inc/Field/Viewer.php:488
+#: inc/Integrations/Dokan/Settings.php:108
+#: inc/Integrations/Dokan/Settings.php:141
+#: inc/Integrations/FluentCart/Settings.php:40
+msgid "Yes"
+msgstr "Ja"
+
+#: inc/Field/Settings.php:114
+#: inc/Field/Settings.php:156
+#: inc/Field/Settings.php:166
+#: inc/Field/Viewer.php:411
+#: inc/Field/Viewer.php:425
+#: inc/Field/Viewer.php:436
+#: inc/Field/Viewer.php:448
+#: inc/Field/Viewer.php:461
+#: inc/Field/Viewer.php:489
+#: inc/Integrations/Dokan/Settings.php:109
+#: inc/Integrations/Dokan/Settings.php:142
+#: inc/Integrations/FluentCart/Settings.php:41
+msgid "No"
+msgstr "Nej"
+
+#: inc/Field/Settings.php:130
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:130
+msgid "Woocommerce Settings"
+msgstr "WooCommerce-inställningar"
+
+#: inc/Field/Settings.php:137
+msgid "Woocommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:138
+msgid "Adds 3D models to products and shows them on product pages."
+msgstr "Lägger till 3D-modeller i produkter och visar dem på produktsidor."
+
+#: inc/Field/Settings.php:145
+msgid "Theme Compatibility Mode"
+msgstr "Kompatibilitetsläge för tema"
+
+#: inc/Field/Settings.php:146
+msgid "Enable if 3D Viewer is not compatible with this theme"
+msgstr "Aktivera om 3D Viewer inte är kompatibelt med det här temat"
+
+#: inc/Field/Settings.php:153
+#: inc/Field/Viewer.php:395
+msgid "Moving Controls"
+msgstr "Rörelsekontroller"
+
+#: inc/Field/Settings.php:154
+msgid "Lets visitors rotate and pan the model with the mouse or a finger."
+msgstr "Låter besökare rotera och panorera modellen med musen eller ett finger."
+
+#: inc/Field/Settings.php:164
+msgid "Lets visitors zoom with the scroll wheel or a pinch. Needs Moving Controls."
+msgstr "Låter besökare zooma med scrollhjulet eller genom att nypa. Kräver Rörelsekontroller."
+
+#: inc/Field/Settings.php:176
+#: inc/Field/Viewer.php:470
+msgid "Loading Type"
+msgstr "Inläsningstyp"
+
+#: inc/Field/Settings.php:177
+msgid "When the model file starts downloading: Auto lets the browser decide, Lazy waits until the viewer scrolls into view, Eager starts with the page."
+msgstr "När modellfilen börjar laddas ner: Auto låter webbläsaren avgöra, Uppskjuten väntar tills visaren rullas in i bild och Direkt startar samtidigt med sidan."
+
+#: inc/Field/Settings.php:179
+#: inc/Field/Viewer.php:473
+#: 3d-viewer-block/build/index.js:1
+msgid "Auto"
+msgstr "Auto"
+
+#: inc/Field/Settings.php:180
+#: inc/Field/Viewer.php:474
+#: 3d-viewer-block/build/index.js:1
+msgid "Lazy"
+msgstr "Uppskjuten"
+
+#: inc/Field/Settings.php:181
+#: inc/Field/Viewer.php:475
+#: 3d-viewer-block/build/index.js:1
+msgid "Eager"
+msgstr "Direkt"
+
+#: inc/Field/Settings.php:195
+msgid "Woo Selectors"
+msgstr "Woo-väljare"
+
+#: inc/Field/Settings.php:195
+msgid "WooCommerce Selectors"
+msgstr "WooCommerce-väljare"
+
+#: inc/Field/Settings.php:204
+msgid "Gallery Selector"
+msgstr "Väljare för galleri"
+
+#: inc/Field/Settings.php:205
+msgid "Write here the gallery selector"
+msgstr "Skriv in väljaren för galleriet här"
+
+#: inc/Field/Settings.php:213
+msgid "Gallery Item Selector"
+msgstr "Väljare för galleriobjekt"
+
+#: inc/Field/Settings.php:214
+msgid "Write here the gallery item selector"
+msgstr "Skriv in väljaren för galleriobjekt här"
+
+#: inc/Field/Settings.php:222
+msgid "Gallery Item Active Selector"
+msgstr "Väljare för galleriets aktiva objekt"
+
+#: inc/Field/Settings.php:223
+msgid "Write here the gallery item active selector"
+msgstr "Skriv in väljaren för galleriets aktiva objekt här"
+
+#: inc/Field/Settings.php:231
+msgid "Gallery Thumbnail Item Selector"
+msgstr "Väljare för galleriets miniatyrobjekt"
+
+#: inc/Field/Settings.php:232
+msgid "Write here the gallery thumbnail item selector"
+msgstr "Skriv in väljaren för galleriets miniatyrobjekt här"
+
+#: inc/Field/Settings.php:240
+msgid "Gallery Trigger Selector"
+msgstr "Väljare för galleriets utlösare"
+
+#: inc/Field/Settings.php:241
+msgid "Write here the gallery trigger selector"
+msgstr "Skriv in väljaren för galleriets utlösare här"
+
+#: inc/Field/Settings.php:252
+msgid "Shortcode Generator"
+msgstr "Kortkodsgenerator"
+
+#: inc/Field/Settings.php:260
+msgid "Enable Gutenberg"
+msgstr "Aktivera Gutenberg"
+
+#: inc/Field/Settings.php:261
+msgid "New viewers open in the block editor. Off uses the 3D Viewer form. Existing viewers keep the editor they were made with."
+msgstr "Nya visare öppnas i blockredigeraren. Av använder formuläret i 3D Viewer. Befintliga visare behåller den redigerare de skapades med."
+
+#. translators: 1: 3D file extension, 2: URL to the settings page.
+#: inc/Field/Viewer.php:204
+#: inc/Woocommerce/ProductMeta.php:112
+#, php-format
+msgid "<strong>Warning:</strong> The uploaded 3D model format (.%1$s) is currently disabled. Please enable it in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a> to ensure it loads properly."
+msgstr "<strong>Varning:</strong> Formatet för den uppladdade 3D-modellen (.%1$s) är för närvarande inaktiverat. Aktivera det i <a href=\"%2$s\" target=\"_blank\">inställningarna för 3D Viewer</a> så att modellen laddas in korrekt."
+
+#: inc/Field/Viewer.php:237
+msgid "Choose Viewer"
+msgstr "Välj visare"
+
+#: inc/Field/Viewer.php:238
+#: build/blocks/3d-viewer/index.js:1
+msgid "Choose between Lite and Advanced viewer modes. Lite is optimized for GLB and GLTF files with strong performance and essential features. Advanced supports almost all 3D file types but offers a more streamlined feature set."
+msgstr "Välj mellan visarlägena Lite och Avancerad. Lite är optimerat för GLB- och GLTF-filer med hög prestanda och de viktigaste funktionerna. Avancerad stöder nästan alla 3D-filtyper men har en mer begränsad uppsättning funktioner."
+
+#: inc/Field/Viewer.php:251
+msgid "Upload Source"
+msgstr "Ladda upp källfil"
+
+#: inc/Field/Viewer.php:254
+#: inc/Woocommerce/ProductMeta.php:154
+msgid "3D Source"
+msgstr "3D-källa"
+
+#: inc/Field/Viewer.php:255
+msgid "Choose 3D Model"
+msgstr "Välj 3D-modell"
+
+#: inc/Field/Viewer.php:256
+#: build/blocks/3d-viewer/index.js:1
+msgid "Specifies the URL of the 3D model file to be displayed in the viewer."
+msgstr "Anger URL:en till den 3D-modellfil som ska visas i visaren."
+
+#: inc/Field/Viewer.php:263
+msgid "Decoder"
+msgstr "Avkodare"
+
+#: inc/Field/Viewer.php:264
+msgid "Choose Decoder"
+msgstr "Välj avkodare"
+
+#: inc/Field/Viewer.php:265
+msgid "Choose Decoder to decode the 3D model."
+msgstr "Välj avkodare för att avkoda 3D-modellen."
+
+#: inc/Field/Viewer.php:278
+#: inc/Field/Viewer.php:280
+msgid "Upload Decoder File"
+msgstr "Ladda upp avkodarfil"
+
+#: inc/Field/Viewer.php:279
+msgid "Draco File"
+msgstr "Draco-fil"
+
+#: inc/Field/Viewer.php:281
+msgid "Upload Decoder File to decode the 3D model."
+msgstr "Ladda upp en avkodarfil för att avkoda 3D-modellen."
+
+#: inc/Field/Viewer.php:288
+msgid "Upload Poster"
+msgstr "Ladda upp posterbild"
+
+#: inc/Field/Viewer.php:290
+msgid "3D Poster Image"
+msgstr "3D-posterbild"
+
+#: inc/Field/Viewer.php:291
+msgid "Display a poster until loaded"
+msgstr "Visa en posterbild tills modellen har laddats in"
+
+#: inc/Field/Viewer.php:292
+msgid "Upload or Select 3d Poster Image.  if you don't want to use just leave it empty"
+msgstr "Ladda upp eller välj en 3D-posterbild. Lämna tomt om du inte vill använda någon"
+
+#: inc/Field/Viewer.php:298
+msgid "Lighting & Environment"
+msgstr "Belysning och miljö"
+
+#: inc/Field/Viewer.php:307
+msgid "Lighting and reflections"
+msgstr "Belysning och reflektioner"
+
+#: inc/Field/Viewer.php:308
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets an environment image to improve lighting and reflections on the model."
+msgstr "Anger en miljöbild för att förbättra belysning och reflektioner på modellen."
+
+#: inc/Field/Viewer.php:321
+#: inc/Field/Viewer.php:331
+#: 3d-viewer-block/build/index.js:1
+#: build/dokan-vendor.js:1
+msgid "Upload"
+msgstr "Ladda upp"
+
+#: inc/Field/Viewer.php:323
+msgid "Your own image"
+msgstr "Din egen bild"
+
+#: inc/Field/Viewer.php:324
+msgid "Upload or paste the URL of the image to use for lighting and reflections."
+msgstr "Ladda upp eller klistra in URL:en till bilden som ska användas för belysning och reflektioner."
+
+#: inc/Field/Viewer.php:333
+msgid "Background and environmental lighting"
+msgstr "Bakgrund och miljöbelysning"
+
+#: inc/Field/Viewer.php:334
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets a skybox image that appears as the background and provides environmental lighting for the model. Accepts .hdr as well as JPG and PNG."
+msgstr "Anger en skybox-bild som visas som bakgrund och ger modellen miljöbelysning. Godtar .hdr samt JPG och PNG."
+
+#: inc/Field/Viewer.php:364
+msgid "Brightness for Model"
+msgstr "Modellens ljusstyrka"
+
+#: inc/Field/Viewer.php:365
+#: build/blocks/3d-viewer/index.js:1
+msgid "Adjusts the brightness of the model scene. Higher values make the model brighter."
+msgstr "Justerar ljusstyrkan i modellens scen. Högre värden gör modellen ljusare."
+
+#: inc/Field/Viewer.php:373
+msgid "Shadow Intensity"
+msgstr "Skuggintensitet"
+
+#: inc/Field/Viewer.php:374
+msgid "Shadow Intensity for Model"
+msgstr "Modellens skuggintensitet"
+
+#: inc/Field/Viewer.php:375
+msgid "Controls how dark or light the model’s shadow appears. Higher values create darker, more visible shadows."
+msgstr "Styr hur mörk eller ljus modellens skugga är. Högre värden ger mörkare och tydligare skuggor."
+
+#: inc/Field/Settings.php:74
+#: inc/Field/Viewer.php:388
+#: build/blocks/3d-viewer/index.js:1
+#: build/dashboard.js:1
+msgid "Settings"
+msgstr "Inställningar"
+
+#: inc/Field/Viewer.php:396
+#: build/blocks/3d-viewer/index.js:1
+msgid "Allows users to rotate, pan, and interact with the model using a mouse or touch input."
+msgstr "Låter användare rotera, panorera och interagera med modellen med mus eller pekskärm."
+
+#: inc/Field/Viewer.php:408
+msgid "Enable or Disable Zooming Behaviour"
+msgstr "Aktivera eller inaktivera zoomning"
+
+#: inc/Field/Viewer.php:409
+msgid "Enables zooming in and out of the 3D model using mouse scroll or touch gestures."
+msgstr "Gör det möjligt att zooma in och ut i 3D-modellen med mushjulet eller pekgester."
+
+#: inc/Field/Viewer.php:421
+msgid "Full Screen Button"
+msgstr "Fullskärmsknapp"
+
+#: inc/Field/Viewer.php:422
+msgid "Show/Hide Full Screen Button"
+msgstr "Visa/dölj fullskärmsknappen"
+
+#: inc/Field/Viewer.php:423
+msgid "Show/Hide Full Screen Button in the 3D model viewer."
+msgstr "Visa/dölj fullskärmsknappen i 3D-modellvisaren."
+
+#: inc/Field/Viewer.php:433
+msgid "Show/Hide Zoom In/Out Button"
+msgstr "Visa/dölj knappen för att zooma in/ut"
+
+#: inc/Field/Viewer.php:434
+msgid "Show/Hide Zoom In/Out Button in the 3D model viewer."
+msgstr "Visa/dölj knappen för att zooma in/ut i 3D-modellvisaren."
+
+#: inc/Field/Viewer.php:445
+msgid "Show a button that saves an image of the model"
+msgstr "Visa en knapp som sparar en bild av modellen"
+
+#: inc/Field/Viewer.php:446
+msgid "Show/Hide Camera Button in the 3D model viewer."
+msgstr "Visa/dölj kameraknappen i 3D-modellvisaren."
+
+#: inc/Field/Viewer.php:458
+msgid "Show/Hide 3D File Download Button"
+msgstr "Visa/dölj knappen för nedladdning av 3D-fil"
+
+#: inc/Field/Viewer.php:459
+msgid "Show/Hide 3D File Download Button in the 3D model viewer."
+msgstr "Visa/dölj knappen för nedladdning av 3D-fil i 3D-modellvisaren."
+
+#: inc/Field/Viewer.php:471
+msgid "Choose Loading type, default:  'Auto' "
+msgstr "Välj inläsningstyp, standard: ”Auto” "
+
+#: inc/Field/Viewer.php:485
+msgid "Progress bar"
+msgstr "Förloppsindikator"
+
+#: inc/Field/Viewer.php:486
+msgid "Show or hide the progress bar"
+msgstr "Visa eller dölj förloppsindikatorn"
+
+#: inc/Field/Viewer.php:487
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a progress bar during model loading to indicate loading status."
+msgstr "Visar en förloppsindikator medan modellen laddas in för att visa inläsningsstatus."
+
+#: inc/Field/Viewer.php:500
+msgid "Enables AR (Augmented Reality) so visitors can view the 3D model in their real environment on supported devices."
+msgstr "Aktiverar AR (förstärkt verklighet) så att besökare kan se 3D-modellen i sin verkliga miljö på enheter som stöds."
+
+#: inc/Field/Viewer.php:511
+#: inc/Woocommerce/ProductMeta.php:155
+msgid "Upload Model Or Input Valid Model url"
+msgstr "Ladda upp en modell eller ange en giltig modell-URL"
+
+#: inc/Field/Viewer.php:512
+msgid "Specifies the iOS-specific model file (.usdz) used for viewing the 3D model in AR on Apple devices."
+msgstr "Anger den iOS-specifika modellfilen (.usdz) som används för att visa 3D-modellen i AR på Apple-enheter."
+
+#: inc/Field/Viewer.php:513
+#: inc/Woocommerce/ProductMeta.php:157
+msgid "Paste a URL or upload a file"
+msgstr "Klistra in en URL eller ladda upp en fil"
+
+#: inc/Field/Viewer.php:522
+msgid "Defines how the model is placed in AR. Choose 'floor' to place the model on the ground or 'wall' to attach it to a vertical surface."
+msgstr "Anger hur modellen placeras i AR. Välj ”Golv” för att placera modellen på marken eller ”Vägg” för att fästa den på en lodrät yta."
+
+#: inc/Field/Viewer.php:535
+msgid "Selects the AR viewing mode. 'Quick Look' is used for iOS devices, while other modes enable AR on supported Android devices."
+msgstr "Väljer AR-visningsläge. ”Quick Look” används för iOS-enheter, medan de andra lägena aktiverar AR på Android-enheter som stöds."
+
+#: inc/Field/Viewer.php:551
+#: build/blocks/3d-viewer/index.js:1
+msgid "Style"
+msgstr "Stil"
+
+#: inc/Field/Viewer.php:559
+msgid "Sets the width of the 3D viewer. Use % for a width that follows its container, or a fixed unit such as px. Note: Width does not apply to the right-side live preview"
+msgstr "Anger 3D-visarens bredd. Använd % för en bredd som följer behållaren, eller en fast enhet som px. Obs! Bredden gäller inte förhandsgranskningen live till höger"
+
+#: inc/Field/Viewer.php:571
+msgid "Sets the height of the 3D viewer. Adjust this to control how much vertical space the model occupies."
+msgstr "Anger 3D-visarens höjd. Justera detta för att styra hur mycket lodrätt utrymme modellen tar upp."
+
+#: inc/Field/Viewer.php:583
+msgid "Align"
+msgstr "Justering"
+
+#: inc/Field/Viewer.php:584
+msgid "Controls the alignment of the 3D viewer within its container, such as left, center, or right."
+msgstr "Styr 3D-visarens justering i sin behållare, till exempel vänster, centrerat eller höger."
+
+#: inc/Field/Viewer.php:598
+msgid "Set Background Color For 3d Model.If You don't need just leave blank. Default : 'transparent color'"
+msgstr "Ange bakgrundsfärg för 3D-modellen. Lämna tomt om du inte behöver någon. Standard: ”transparent färg”"
+
+#: inc/Field/Viewer.php:599
+msgid "Sets the background color of the 3D viewer. Use transparent or any valid CSS color value."
+msgstr "Anger 3D-visarens bakgrundsfärg. Använd transparent eller valfritt giltigt CSS-färgvärde."
+
+#. translators: 1: comma-separated file extensions, 2: URL to the settings page.
+#: inc/Helper/Utils.php:291
+#, php-format
+msgid "Enabled for upload: %1$s. You can change this in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Aktiverat för uppladdning: %1$s. Du kan ändra detta i <a href=\"%2$s\" target=\"_blank\">inställningarna för 3D Viewer</a>."
+
+#: inc/Integrations/Dokan/ClassicForm.php:54
+#: inc/Integrations/Dokan/ProductEditor.php:84
+#: inc/Integrations/Dokan/VendorModel.php:633
+#: inc/Integrations/FluentCart/AdminPage.php:52
+#: build/fluentcart-admin.js:1
+msgid "3D Model"
+msgstr "3D-modell"
+
+#: inc/Integrations/Dokan/ClassicForm.php:55
+#: inc/Integrations/Dokan/ProductEditor.php:85
+msgid "Show an interactive 3D model on the product page."
+msgstr "Visa en interaktiv 3D-modell på produktsidan."
+
+#: inc/Integrations/Dokan/ClassicForm.php:79
+msgid "Enable AR (view in your space)"
+msgstr "Aktivera AR (visa i ditt rum)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:166
+msgid "3D model (GLB)"
+msgstr "3D-modell (GLB)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:167
+msgid "Upload / select GLB"
+msgstr "Ladda upp/välj GLB"
+
+#: inc/Integrations/Dokan/ClassicForm.php:168
+msgid "A .glb file. It is shown in an interactive viewer on the product page."
+msgstr "En .glb-fil. Den visas i en interaktiv visare på produktsidan."
+
+#: inc/Integrations/Dokan/ClassicForm.php:174
+#: inc/Integrations/Dokan/Settings.php:211
+#: inc/Integrations/Dokan/VendorModel.php:630
+#: build/dokan-vendor.js:1
+#: build/fluentcart-admin.js:1
+msgid "Poster image"
+msgstr "Posterbild"
+
+#: inc/Integrations/Dokan/ClassicForm.php:175
+msgid "Upload / select image"
+msgstr "Ladda upp/välj bild"
+
+#: inc/Integrations/Dokan/ClassicForm.php:176
+msgid "Shown while the 3D model loads."
+msgstr "Visas medan 3D-modellen laddas in."
+
+#: inc/Integrations/Dokan/ClassicForm.php:182
+#: inc/Woocommerce/ProductMeta.php:187
+#: build/dokan-vendor.js:1
+msgid "USDZ model (iOS AR)"
+msgstr "USDZ-modell (AR i iOS)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:183
+msgid "Upload / select USDZ"
+msgstr "Ladda upp/välj USDZ"
+
+#: inc/Integrations/Dokan/ClassicForm.php:184
+#: build/dokan-vendor.js:1
+msgid "Optional. Used for AR on iPhone and iPad."
+msgstr "Valfritt. Används för AR på iPhone och iPad."
+
+#. translators: %s: maximum file size in MB.
+#: inc/Integrations/Dokan/ClassicForm.php:207
+#, php-format
+msgid "(max %s MB)"
+msgstr "(max %s MB)"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:224
+#: build/dokan-vendor.js:1
+#, php-format,js-format
+msgid "Replace %s"
+msgstr "Ersätt %s"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:228
+#: build/dokan-vendor.js:1
+#, php-format,js-format
+msgid "Remove %s"
+msgstr "Ta bort %s"
+
+#: inc/Integrations/Dokan/ClassicForm.php:248
+#: inc/Integrations/Dokan/Settings.php:214
+#: build/dokan-vendor.js:1
+msgid "Viewer position"
+msgstr "Visarens position"
+
+#: inc/Integrations/Dokan/ClassicForm.php:250
+#: inc/Integrations/Dokan/ClassicForm.php:275
+#: build/dokan-vendor.js:1
+msgid "Set by the marketplace admin"
+msgstr "Anges av marknadsplatsens administratör"
+
+#: inc/Integrations/Dokan/ClassicForm.php:273
+#: inc/Integrations/Dokan/Settings.php:215
+#: inc/Woocommerce/ProductMeta.php:229
+#: build/dokan-vendor.js:1
+#: build/fluentcart-admin.js:1
+msgid "Background"
+msgstr "Bakgrund"
+
+#: inc/Integrations/Dokan/ClassicForm.php:281
+#: build/dokan-vendor.js:1
+msgid "Transparent"
+msgstr "Transparent"
+
+#: inc/Integrations/Dokan/ClassicForm.php:284
+#: build/dokan-vendor.js:1
+msgid "Shown behind the 3D model."
+msgstr "Visas bakom 3D-modellen."
+
+#: inc/Integrations/Dokan/ProductEditor.php:94
+msgid "3D viewer"
+msgstr "3D-visare"
+
+#: inc/Integrations/Dokan/Settings.php:54
+msgid "Marketplace (Dokan)"
+msgstr "Marknadsplats (Dokan)"
+
+#: inc/Integrations/Dokan/Settings.php:61
+msgid "3D Viewer for Dokan marketplaces"
+msgstr "3D Viewer för Dokan-marknadsplatser"
+
+#: inc/Integrations/Dokan/Settings.php:72
+msgid "Vendors"
+msgstr "Säljare"
+
+#: inc/Integrations/Dokan/Settings.php:105
+msgid "Allow vendors to add 3D models"
+msgstr "Tillåt säljare att lägga till 3D-modeller"
+
+#: inc/Integrations/Dokan/Settings.php:107
+msgid "Vendors can add a GLB model, a poster image, an optional USDZ file for iOS AR, a viewer position and a background color to their own products in the Dokan dashboard. Off by default."
+msgstr "Säljare kan lägga till en GLB-modell, en posterbild, en valfri USDZ-fil för AR i iOS, en visarposition och en bakgrundsfärg i sina egna produkter i Dokans adminpanel. Avstängt som standard."
+
+#: inc/Integrations/Dokan/Settings.php:114
+msgid "GLB and USDZ files only."
+msgstr "Endast GLB- och USDZ-filer."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:116
+#, php-format
+msgid "Maximum file size: %s MB."
+msgstr "Största filstorlek: %s MB."
+
+#: inc/Integrations/Dokan/Settings.php:117
+msgid "Vendors can only use files they uploaded themselves."
+msgstr "Säljare kan bara använda filer som de själva har laddat upp."
+
+#: inc/Integrations/Dokan/Settings.php:118
+msgid "One 3D model per product."
+msgstr "En 3D-modell per produkt."
+
+#: inc/Integrations/Dokan/Settings.php:119
+msgid "Products with advanced 3D settings stay read-only for vendors."
+msgstr "Produkter med avancerade 3D-inställningar förblir skrivskyddade för säljare."
+
+#: inc/Integrations/Dokan/Settings.php:124
+msgid "Safety limits"
+msgstr "Säkerhetsgränser"
+
+#: inc/Integrations/Dokan/Settings.php:132
+msgid "Saved restrictions"
+msgstr "Sparade begränsningar"
+
+#: inc/Integrations/Dokan/Settings.php:133
+msgid "These vendor restrictions were saved earlier and still apply:"
+msgstr "De här säljarbegränsningarna sparades tidigare och gäller fortfarande:"
+
+#: inc/Integrations/Dokan/Settings.php:139
+msgid "Use free defaults"
+msgstr "Använd gratisversionens standardvärden"
+
+#: inc/Integrations/Dokan/Settings.php:140
+msgid "Ignore the saved restrictions above and use the free defaults for every enabled vendor. This deletes nothing."
+msgstr "Ignorera de sparade begränsningarna ovan och använd gratisversionens standardvärden för alla aktiverade säljare. Ingenting tas bort."
+
+#: inc/Integrations/Dokan/Settings.php:149
+msgid "More vendor controls are available in 3D Viewer Pro."
+msgstr "Fler säljarinställningar finns i 3D Viewer Pro."
+
+#. translators: %s: file types, e.g. "GLB, USDZ".
+#: inc/Integrations/Dokan/Settings.php:171
+#, php-format
+msgid "%s uploads are turned off in 3D Viewer Settings (Allowed Mime Types), so vendors cannot upload them."
+msgstr "Uppladdning av %s är avstängd i inställningarna för 3D Viewer (Tillåtna MIME-typer), så säljare kan inte ladda upp sådana filer."
+
+#. translators: %s: Dokan version number.
+#: inc/Integrations/Dokan/Settings.php:184
+#, php-format
+msgid "The 3D Model field needs Dokan %s or newer in the new product editor. Vendors can still use it in the classic editor."
+msgstr "Fältet 3D-modell kräver Dokan %s eller senare i den nya produktredigeraren. Säljare kan fortfarande använda det i den klassiska redigeraren."
+
+#: inc/Integrations/Dokan/Settings.php:195
+msgid "Dokan did not show the 3D Model field in its new product editor recently. Vendors can still use the classic editor. Updating 3D Viewer and Dokan usually fixes this."
+msgstr "Dokan visade nyligen inte fältet 3D-modell i sin nya produktredigerare. Säljare kan fortfarande använda den klassiska redigeraren. Att uppdatera 3D Viewer och Dokan brukar lösa detta."
+
+#: inc/Integrations/Dokan/Settings.php:210
+#: inc/Integrations/Dokan/VendorModel.php:629
+#: build/dokan-vendor.js:1
+msgid "3D model"
+msgstr "3D-modell"
+
+#: inc/Integrations/Dokan/Settings.php:212
+#: inc/Integrations/Dokan/VendorModel.php:631
+msgid "USDZ model"
+msgstr "USDZ-modell"
+
+#: inc/Integrations/Dokan/Settings.php:213
+msgid "AR"
+msgstr "AR"
+
+#. translators: %d: number of vendors.
+#: inc/Integrations/Dokan/Settings.php:222
+#, php-format
+msgid "Only %d selected vendor may add 3D models."
+msgid_plural "Only %d selected vendors may add 3D models."
+msgstr[0] "Endast %d vald säljare får lägga till 3D-modeller."
+msgstr[1] "Endast %d valda säljare får lägga till 3D-modeller."
+
+#: inc/Integrations/Dokan/Settings.php:224
+msgid "Vendor access uses a rule this version cannot apply, so no vendor can add 3D models."
+msgstr "Säljaråtkomsten använder en regel som den här versionen inte kan tillämpa, så ingen säljare kan lägga till 3D-modeller."
+
+#. translators: %s: comma-separated field names.
+#: inc/Integrations/Dokan/Settings.php:234
+#, php-format
+msgid "Vendors may edit only: %s."
+msgstr "Säljare får endast redigera: %s."
+
+#: inc/Integrations/Dokan/Settings.php:235
+msgid "Vendors may not edit any 3D field."
+msgstr "Säljare får inte redigera några 3D-fält."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:241
+#, php-format
+msgid "Lower maximum file size: %s MB."
+msgstr "Lägre maximal filstorlek: %s MB."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:246
+#, php-format
+msgid "Storage limit per vendor: %s MB."
+msgstr "Lagringsgräns per säljare: %s MB."
+
+#: inc/Integrations/Dokan/Settings.php:250
+msgid "Published products are read-only for vendors."
+msgstr "Publicerade produkter är skrivskyddade för säljare."
+
+#. translators: %s: viewer position name.
+#: inc/Integrations/Dokan/Settings.php:261
+#, php-format
+msgid "Default viewer position for a first model: %s."
+msgstr "Standardposition för visaren för en första modell: %s."
+
+#: inc/Integrations/Dokan/Settings.php:265
+msgid "Free defaults are on, so these restrictions are currently ignored."
+msgstr "Gratisversionens standardvärden är aktiverade, så de här begränsningarna ignoreras för närvarande."
+
+#: inc/Integrations/Dokan/VendorModel.php:271
+msgid "3D Model: this viewer position is not available."
+msgstr "3D-modell: den här visarpositionen är inte tillgänglig."
+
+#: inc/Integrations/Dokan/VendorModel.php:280
+msgid "3D Model: please choose a valid background color."
+msgstr "3D-modell: välj en giltig bakgrundsfärg."
+
+#: inc/Integrations/Dokan/VendorModel.php:496
+msgid "3D Model: these 3D settings are too large to save."
+msgstr "3D-modell: de här 3D-inställningarna är för stora för att sparas."
+
+#: inc/Integrations/Dokan/VendorModel.php:601
+msgid "An earlier change is awaiting review."
+msgstr "En tidigare ändring inväntar granskning."
+
+#: inc/Integrations/Dokan/VendorModel.php:603
+msgid "The 3D settings of published products are managed by the marketplace admin."
+msgstr "3D-inställningarna för publicerade produkter hanteras av marknadsplatsens administratör."
+
+#: inc/Integrations/Dokan/VendorModel.php:605
+msgid "This product's 3D settings are managed by the marketplace admin."
+msgstr "3D-inställningarna för den här produkten hanteras av marknadsplatsens administratör."
+
+#. translators: 1: field name, e.g. "3D model", 2: reason.
+#: inc/Integrations/Dokan/VendorModel.php:636
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/Integrations/Dokan/VendorModel.php:640
+msgid "this file is not one of your uploads."
+msgstr "den här filen är inte en av dina uppladdningar."
+
+#: inc/Integrations/Dokan/VendorModel.php:645
+#: inc/Integrations/Dokan/VendorModel.php:683
+msgid "the file could not be found."
+msgstr "filen kunde inte hittas."
+
+#: inc/Integrations/Dokan/VendorModel.php:652
+msgid "please choose a JPG, PNG, WebP or GIF image."
+msgstr "välj en JPG-, PNG-, WebP- eller GIF-bild."
+
+#. translators: %s: file extension, e.g. GLB.
+#: inc/Integrations/Dokan/VendorModel.php:657
+#, php-format
+msgid "please choose a .%s file."
+msgstr "välj en .%s-fil."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/VendorModel.php:672
+#, php-format
+msgid "the file is larger than %s MB."
+msgstr "filen är större än %s MB."
+
+#: inc/Integrations/Dokan/VendorModel.php:677
+msgid "your storage space for 3D files is full."
+msgstr "ditt lagringsutrymme för 3D-filer är fullt."
+
+#: inc/Integrations/Dokan/VendorModel.php:832
+msgid "This 3D model has extra settings from the marketplace admin, so only the admin can remove it."
+msgstr "Den här 3D-modellen har extra inställningar från marknadsplatsens administratör, så endast administratören kan ta bort den."
+
+#: inc/Integrations/Dokan/VendorPolicy.php:131
+#: inc/Woocommerce/ProductMeta.php:197
+msgid "Top of the product image"
+msgstr "Ovanför produktbilden"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:132
+#: inc/Woocommerce/ProductMeta.php:198
+msgid "Bottom of the product image"
+msgstr "Under produktbilden"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:133
+msgid "Replace the product image with 3D"
+msgstr "Ersätt produktbilden med 3D"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:134
+msgid "Show 3D on the first gallery image"
+msgstr "Visa 3D på den första galleribilden"
+
+#: inc/Integrations/FluentCart/ProductModel.php:102
+msgid "In the gallery, as a thumbnail (recommended)"
+msgstr "I galleriet, som miniatyr (rekommenderas)"
+
+#: inc/Integrations/FluentCart/ProductModel.php:103
+msgid "Above the gallery"
+msgstr "Ovanför galleriet"
+
+#: inc/Integrations/FluentCart/ProductModel.php:104
+msgid "Below the gallery"
+msgstr "Under galleriet"
+
+#: inc/Integrations/FluentCart/ProductModel.php:105
+msgid "Instead of the gallery"
+msgstr "I stället för galleriet"
+
+#: inc/Integrations/FluentCart/ProductModel.php:106
+msgid "Nowhere (shortcode only)"
+msgstr "Ingenstans (endast kortkod)"
+
+#: inc/Integrations/FluentCart/Rest.php:48
+msgid "That is not a FluentCart product."
+msgstr "Det är inte en FluentCart-produkt."
+
+#: inc/Integrations/FluentCart/Rest.php:51
+msgid "You are not allowed to edit this product."
+msgstr "Du har inte behörighet att redigera den här produkten."
+
+#: inc/Integrations/FluentCart/Rest.php:76
+msgid "Choose a 3D model file, for example a .glb."
+msgstr "Välj en 3D-modellfil, till exempel en .glb."
+
+#: inc/Integrations/FluentCart/Settings.php:32
+#: inc/Integrations/FluentCart/Settings.php:39
+msgid "FluentCart"
+msgstr "FluentCart"
+
+#: inc/Integrations/FluentCart/Settings.php:42
+msgid "Show 3D models on FluentCart product pages."
+msgstr "Visa 3D-modeller på produktsidor i FluentCart."
+
+#: inc/Integrations/FluentCart/Settings.php:43
+msgid "Each product picks its model under 3D Model in the FluentCart product editor. Default is Enable."
+msgstr "Varje produkt väljer sin modell under 3D-modell i FluentCarts produktredigerare. Standard är Aktivera."
+
+#: inc/Integrations/FluentCart/Storefront.php:182
+msgid "View the 3D model"
+msgstr "Visa 3D-modellen"
+
+#: inc/Promo.php:130
+msgid "Upgrade to Pro & Save 45% This Black Friday!"
+msgstr "Uppgradera till Pro och spara 45 % på Black Friday!"
+
+#: inc/Promo.php:417
+msgid "FLAT 45% OFF!"
+msgstr "HELA 45 % RABATT!"
+
+#. translators: %s: discount badge, e.g. "FLAT 45% OFF!"
+#: inc/Promo.php:435
+#, php-format
+msgid "3D Viewer's Biggest Black Friday Sale is Live – %s"
+msgstr "3D Viewers största Black Friday-rea pågår nu – %s"
+
+#: inc/Promo.php:438
+msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to 3D Viewer Premium at an exclusive price."
+msgstr "Årets största erbjudande har kommit tidigt! Det här är din enda chans på hela året att uppgradera till 3D Viewer Premium till ett exklusivt pris."
+
+#: inc/Promo.php:441
+msgid "Hotspots & Annotations"
+msgstr "Hotspots och annoteringar"
+
+#: inc/Promo.php:442
+msgid "Real-Time 3D Product Configuration"
+msgstr "3D-produktkonfiguration i realtid"
+
+#: inc/Promo.php:443
+msgid "WooCommerce 3D Gallery"
+msgstr "3D-galleri för WooCommerce"
+
+#: inc/Promo.php:444
+msgid "More 3D Formats"
+msgstr "Fler 3D-format"
+
+#: inc/Promo.php:445
+msgid "AR on Product Pages"
+msgstr "AR på produktsidor"
+
+#: inc/Promo.php:451
+msgid "Unlock PRO Features →"
+msgstr "Lås upp PRO-funktioner →"
+
+#: inc/Promo.php:456
+#: build/dashboard.js:1
+msgid "Dismiss"
+msgstr "Avfärda"
+
+#: inc/Shortcode/Shortcode.php:44
+msgid "This 3D viewer has no model yet."
+msgstr "Den här 3D-visaren har ingen modell ännu."
+
+#: inc/Woocommerce/ProductMeta.php:46
+msgid "3D Product Settings"
+msgstr "3D-produktinställningar"
+
+#. translators: %s: URL to the settings page.
+#: inc/Woocommerce/ProductMeta.php:131
+#, php-format
+msgid "Uploading 3D files (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) is allowed by default. You can turn any format off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Uppladdning av 3D-filer (GLB, GLTF, OBJ, STL, FBX, HDR osv.) är tillåten som standard. Du kan stänga av valfritt format i <a href=\"%s\" target=\"_blank\">inställningarna för 3D Viewer</a>."
+
+#: inc/Woocommerce/ProductMeta.php:143
+msgid "Support"
+msgstr "Support"
+
+#: inc/Woocommerce/ProductMeta.php:144
+msgid "Please leave a message if you encounter any issues on the product page."
+msgstr "Lämna ett meddelande om du stöter på problem på produktsidan."
+
+#: inc/Woocommerce/ProductMeta.php:145
+msgid "Support Center"
+msgstr "Supportcenter"
+
+#: inc/Woocommerce/ProductMeta.php:146
+msgid "The free product viewer displays GLB and GLTF models. Premium adds OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY and WRL."
+msgstr "Den kostnadsfria produktvisaren visar GLB- och GLTF-modeller. Premium lägger till OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY och WRL."
+
+#: inc/Woocommerce/ProductMeta.php:156
+msgid "Upload or paste a model URL. GLB and GLTF are supported; other formats need Premium."
+msgstr "Ladda upp eller klistra in en modell-URL. GLB och GLTF stöds. Andra format kräver Premium."
+
+#: inc/Woocommerce/ProductMeta.php:164
+msgid "3D Poster"
+msgstr "3D-posterbild"
+
+#: inc/Woocommerce/ProductMeta.php:165
+msgid "Upload Poster Or Input Valid poster/image url"
+msgstr "Ladda upp en posterbild eller ange en giltig URL till en poster/bild"
+
+#: inc/Woocommerce/ProductMeta.php:166
+msgid "Paste a URL or upload an image"
+msgstr "Klistra in en URL eller ladda upp en bild"
+
+#: inc/Woocommerce/ProductMeta.php:167
+msgid "This image will display until the model is either loaded or fails to load."
+msgstr "Den här bilden visas tills modellen antingen har laddats in eller inte kunde laddas in."
+
+#: inc/Woocommerce/ProductMeta.php:180
+msgid "Let visitors view the model in their own space on supported devices."
+msgstr "Låt besökare se modellen i sin egen miljö på enheter som stöds."
+
+#: inc/Woocommerce/ProductMeta.php:188
+msgid "Optional .usdz file used for AR on iPhone and iPad."
+msgstr "Valfri .usdz-fil som används för AR på iPhone och iPad."
+
+#: inc/Woocommerce/ProductMeta.php:199
+msgid "Replace Product Image with 3D"
+msgstr "Ersätt produktbilden med 3D"
+
+#: inc/Woocommerce/ProductMeta.php:200
+msgid "Show 3D on First Image of Woocommerce Gallery"
+msgstr "Visa 3D på den första bilden i WooCommerce-galleriet"
+
+#. translators: %s: stored viewer position key.
+#: inc/Woocommerce/ProductMeta.php:207
+#, php-format
+msgid "%s (Premium)"
+msgstr "%s (Premium)"
+
+#: inc/Woocommerce/ProductMeta.php:216
+msgid "3D Viewer Position"
+msgstr "3D-visarens position"
+
+#: inc/Woocommerce/ProductMeta.php:217
+msgid "Select the position of the viewer"
+msgstr "Välj visarens position"
+
+#: inc/Woocommerce/ProductMeta.php:230
+msgid "Set Background color"
+msgstr "Ange bakgrundsfärg"
+
+#: inc/Woocommerce/SingleProduct.php:183
+msgid "Awaiting product image"
+msgstr "Väntar på produktbild"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Link"
+msgstr "Länk"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model Settings"
+msgstr "Inställningar för 3D-modell"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Model Source (.glb or .gltf)"
+msgstr "Modellkälla (.glb eller .gltf)"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enter Model URL"
+msgstr "Ange modell-URL"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Width:"
+msgstr "Bredd:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep width 0, to auto width."
+msgstr "Lämna bredden på 0 för automatisk bredd."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Height:"
+msgstr "Höjd:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep height 0, to 350px height."
+msgstr "Lämna höjden på 0 för en höjd på 350 px."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Controls via mouse/touch"
+msgstr "Kontroller via mus/pekskärm"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Zoom"
+msgstr "Zooma"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enable 'Controls via mouse/touch' to work Zoom!"
+msgstr "Aktivera ”Kontroller via mus/pekskärm” för att zoom ska fungera!"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Loading Type:"
+msgstr "Inläsningstyp:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Edit 3D Model:"
+msgstr "Redigera 3D-modell:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in left"
+msgstr "3D-modell till vänster"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in center"
+msgstr "3D-modell i mitten"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in right"
+msgstr "3D-modell till höger"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Please, upload Model or enter Model Link first!"
+msgstr "Ladda upp en modell eller ange en modellänk först!"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "View in 3D"
+msgstr "Visa i 3D"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "View image"
+msgstr "Visa bild"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "The 3D model could not be loaded."
+msgstr "3D-modellen kunde inte laddas in."
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "View in AR"
+msgstr "Visa i AR"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Close QR code"
+msgstr "Stäng QR-kod"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Point your phone camera at the code"
+msgstr "Rikta telefonens kamera mot koden"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "QR code to view in AR"
+msgstr "QR-kod för att visa i AR"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Exit fullscreen"
+msgstr "Avsluta fullskärmsläge"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Zoom in"
+msgstr "Zooma in"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Zoom out"
+msgstr "Zooma ut"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Enter fullscreen"
+msgstr "Starta fullskärmsläge"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Take screenshot"
+msgstr "Ta skärmbild"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Download 3D model"
+msgstr "Ladda ner 3D-modell"
+
+#: build/admin-preview.js:1
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "The Lite viewer opens only .glb and .gltf files, not %s."
+msgstr "Lite-visaren öppnar bara .glb- och .gltf-filer, inte %s."
+
+#: build/admin-preview.js:1
+#: build/fluentcart-admin.js:1
+msgid "Switch the 3D Viewer to Advanced."
+msgstr "Byt 3D-visaren till Avancerad."
+
+#: build/admin-preview.js:1
+msgid "No model selected"
+msgstr "Ingen modell vald"
+
+#: build/admin-preview.js:1
+msgid "Loading your 3D model…"
+msgstr "Laddar in din 3D-modell …"
+
+#: build/admin-preview.js:1
+msgid "Your 3D model is ready to preview. Make sure all settings are configured correctly for the best experience."
+msgstr "Din 3D-modell är redo att förhandsgranskas. Se till att alla inställningar är korrekt konfigurerade för bästa upplevelse."
+
+#: build/admin-preview.js:1
+msgid "The 3D model could not be loaded. Check its file or URL on the Model tab."
+msgstr "3D-modellen kunde inte laddas in. Kontrollera filen eller URL:en på fliken Modell."
+
+#: build/admin-preview.js:1
+msgid "The browser stopped drawing 3D (WebGL context lost). Reload the page to restore the preview."
+msgstr "Webbläsaren slutade rita 3D (WebGL-kontexten förlorades). Ladda om sidan för att återställa förhandsgranskningen."
+
+#: build/admin-preview.js:1
+msgid "Live"
+msgstr "Live"
+
+#: build/admin-preview.js:1
+msgid "Refresh Preview"
+msgstr "Uppdatera förhandsgranskning"
+
+#: build/admin-preview.js:1
+msgid "Expand Preview"
+msgstr "Expandera förhandsgranskning"
+
+#: build/admin-preview.js:1
+msgid "Collapse Preview"
+msgstr "Minimera förhandsgranskning"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see a live preview here."
+msgstr "Ladda upp en 3D-modell på fliken Modell för att se en förhandsgranskning live här."
+
+#: build/admin-preview.js:1
+msgid "Desktop"
+msgstr "Stationär dator"
+
+#: build/admin-preview.js:1
+msgid "Tablet"
+msgstr "Surfplatta"
+
+#: build/admin-preview.js:1
+msgid "Mobile"
+msgstr "Mobil"
+
+#: build/admin-preview.js:1
+msgid "Preview device"
+msgstr "Enhet för förhandsgranskning"
+
+#: build/admin-preview.js:1
+msgid "Close preview"
+msgstr "Stäng förhandsgranskning"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see the preview."
+msgstr "Ladda upp en 3D-modell på fliken Modell för att se förhandsgranskningen."
+
+#: build/admin-preview.js:1
+msgid "Model Live Preview"
+msgstr "Förhandsgranskning live av modellen"
+
+#: build/admin-preview.js:1
+msgid "Copy shortcode"
+msgstr "Kopiera kortkod"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+msgid "Copied"
+msgstr "Kopierad"
+
+#: build/admin-preview.js:1
+msgid "Open a larger preview"
+msgstr "Öppna en större förhandsgranskning"
+
+#: build/admin-preview.js:1
+msgid "Add a 3D model on the Model tab to preview it here."
+msgstr "Lägg till en 3D-modell på fliken Modell för att förhandsgranska den här."
+
+#: build/admin-preview.js:1
+msgid "Reset view"
+msgstr "Återställ vy"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+msgid "Fullscreen"
+msgstr "Fullskärm"
+
+#: build/admin-preview.js:1
+msgid "Model preview failed to load. See the browser console for details."
+msgstr "Förhandsgranskningen av modellen kunde inte laddas in. Se webbläsarens konsol för detaljer."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "GLB and glTF, every feature"
+msgstr "GLB och glTF, alla funktioner"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "OBJ, STL, FBX, STEP and 14 more, fewer features"
+msgstr "OBJ, STL, FBX, STEP och 14 till, färre funktioner"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets a placeholder image that is shown before the 3D model finishes loading."
+msgstr "Anger en platshållarbild som visas innan 3D-modellen har laddats in."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Selects which decoder to use for loading the model. Choose Draco if your model is compressed, or None for standard models."
+msgstr "Väljer vilken avkodare som ska användas för att läsa in modellen. Välj Draco om din modell är komprimerad, eller Ingen för vanliga modeller."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays zoom in and zoom out buttons on the viewer interface."
+msgstr "Visar knappar för att zooma in och ut i visarens gränssnitt."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows a fullscreen button so users can view the model in fullscreen mode."
+msgstr "Visar en fullskärmsknapp så att användare kan visa modellen i fullskärmsläge."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a camera button that lets users capture the current view of the model."
+msgstr "Visar en kameraknapp som låter användare ta en bild av modellens aktuella vy."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a download button that allows users to download the 3D model file."
+msgstr "Visar en nedladdningsknapp som låter användare ladda ner 3D-modellfilen."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows the loading percentage while the 3D model is being loaded."
+msgstr "Visar inläsningsprocenten medan 3D-modellen laddas in."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Delays loading the 3D model until it becomes visible on the screen, improving performance."
+msgstr "Skjuter upp inläsningen av 3D-modellen tills den syns på skärmen, vilket förbättrar prestandan."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All 3D file formats are currently disabled for upload. Please enable them in settings."
+msgstr "Alla 3D-filformat är för närvarande inaktiverade för uppladdning. Aktivera dem i inställningarna."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Notice: "
+msgstr "Notera: "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Enable in settings"
+msgstr "Aktivera i inställningarna"
+
+#: build/blocks/3d-viewer/index.js:1
+#, js-format
+msgid "Enabled for upload: %s. You can change this in "
+msgstr "Aktiverat för uppladdning: %s. Du kan ändra detta i "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All supported 3D formats are enabled for upload by default. You can turn any of them off in "
+msgstr "Alla 3D-format som stöds är aktiverade för uppladdning som standard. Du kan stänga av vilket som helst av dem i "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model URL"
+msgstr "Modell-URL"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model Poster"
+msgstr "Modellens posterbild"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Environment Image URL"
+msgstr "URL för miljöbild"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "HDR Image URL"
+msgstr "URL för HDR-bild"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Bin File"
+msgstr "Bin-fil"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model for iOS (Optional)"
+msgstr "3D-modell för iOS (valfritt)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model (iOS)"
+msgstr "3D-modell (iOS)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Premium Features"
+msgstr "Premiumfunktioner"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Multiple models, tone mapping and applying textures are available in the premium version"
+msgstr "Flera modeller, tonmappning och applicering av texturer finns i premiumversionen"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Width "
+msgstr "Bredd "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Height "
+msgstr "Höjd "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Options"
+msgstr "Alternativ"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "autoplay, variant selector, animation selector, lock left-right, up-down rotation, auto rotate, zoom, set initial zoom available in premium version"
+msgstr "automatisk uppspelning, variantväljare, animationsväljare, låsning av rotation vänster–höger och upp–ner, automatisk rotation, zoom och inställning av startzoom finns i premiumversionen"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Mouse control does not work in Editor (Backend)."
+msgstr "Muskontroll fungerar inte i redigeraren (back-end)."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Copy Shortcode"
+msgstr "Kopiera kortkod"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D file is not valid"
+msgstr "3D-filen är inte giltig"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Add Your 3D Model"
+msgstr "Lägg till din 3D-modell"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Paste a model URL or upload a file to get started."
+msgstr "Klistra in en modell-URL eller ladda upp en fil för att komma igång."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Upload 3D model"
+msgstr "Ladda upp 3D-modell"
+
+#: build/dashboard.js:1
+msgid "Page width"
+msgstr "Sidbredd"
+
+#: build/dashboard.js:1
+msgid "Drag to resize · double-click to reset"
+msgstr "Dra för att ändra storlek · dubbelklicka för att återställa"
+
+#: build/dashboard.js:1
+#: build/onboarding.js:1
+msgid "Welcome"
+msgstr "Välkommen"
+
+#: build/dashboard.js:1
+msgid "Demos"
+msgstr "Demor"
+
+#: build/dashboard.js:1
+msgid "Pricing"
+msgstr "Priser"
+
+#: build/dashboard.js:1
+msgid "Feature Comparison"
+msgstr "Jämförelse av funktioner"
+
+#: build/dashboard.js:1
+msgid "Our Plugins"
+msgstr "Våra tillägg"
+
+#: build/dashboard.js:1
+msgid "Extensions"
+msgstr "Utökningar"
+
+#: build/dashboard.js:1
+msgid "3D Viewer dashboard"
+msgstr "3D Viewer-panel"
+
+#: build/dashboard.js:1
+msgid "NEW"
+msgstr "NYTT"
+
+#: build/dashboard.js:1
+msgid "Upgrade"
+msgstr "Uppgradera"
+
+#: build/dashboard.js:1
+msgid "Plugin Active"
+msgstr "Tillägget är aktivt"
+
+#: build/dashboard.js:1
+msgid "Pro Plan"
+msgstr "Pro-paket"
+
+#: build/dashboard.js:1
+msgid "Free Plan"
+msgstr "Gratispaket"
+
+#: build/dashboard.js:1
+msgid "Analytics"
+msgstr "Analys"
+
+#: build/dashboard.js:1
+msgid "Plugin"
+msgstr "Tillägg"
+
+#: build/dashboard.js:1
+msgid "Hotspots"
+msgstr "Hotspots"
+
+#: build/dashboard.js:1
+msgid "Welcome to 3D Viewer 👋"
+msgstr "Välkommen till 3D Viewer 👋"
+
+#: build/dashboard.js:1
+msgid "Display interactive 3D models on your website with beautiful controls and smooth performance."
+msgstr "Visa interaktiva 3D-modeller på din webbplats med snygga kontroller och smidig prestanda."
+
+#: build/dashboard.js:1
+msgid "Create 3D Viewer"
+msgstr "Skapa 3D-visare"
+
+#: build/dashboard.js:1
+msgid "View Demos"
+msgstr "Visa demor"
+
+#: build/dashboard.js:1
+msgid "Easy to use"
+msgstr "Lätt att använda"
+
+#: build/dashboard.js:1
+msgid "No coding required"
+msgstr "Ingen kodning krävs"
+
+#: build/dashboard.js:1
+msgid "Works with any theme"
+msgstr "Fungerar med alla teman"
+
+#: build/dashboard.js:1
+msgid "Build a new 3D viewer for your product or model."
+msgstr "Bygg en ny 3D-visare för din produkt eller modell."
+
+#: build/dashboard.js:1
+msgid "Explore ready-made demos and templates."
+msgstr "Utforska färdiga demor och mallar."
+
+#: build/dashboard.js:1
+msgid "Shortcodes"
+msgstr "Kortkoder"
+
+#: build/dashboard.js:1
+msgid "Copy any viewer's shortcode from the 3D Viewer list."
+msgstr "Kopiera kortkoden för valfri visare från listan i 3D Viewer."
+
+#: build/dashboard.js:1
+msgid "Configure general settings and preferences."
+msgstr "Konfigurera allmänna inställningar och alternativ."
+
+#: build/dashboard.js:1
+msgid "Help & Documentation"
+msgstr "Hjälp och dokumentation"
+
+#: build/dashboard.js:1
+msgid "Get support and find helpful guides."
+msgstr "Få support och hitta användbara guider."
+
+#: build/dashboard.js:1
+msgid "Explore more features with premium extensions."
+msgstr "Utforska fler funktioner med premiumutökningar."
+
+#: build/dashboard.js:1
+msgid "Quick Access"
+msgstr "Snabbåtkomst"
+
+#: build/dashboard.js:1
+msgid "Jump into the most used features and start creating your 3D viewer."
+msgstr "Hoppa direkt till de mest använda funktionerna och börja skapa din 3D-visare."
+
+#: build/dashboard.js:1
+msgid "Latest Updates & Changelog"
+msgstr "Senaste uppdateringar och ändringslogg"
+
+#: build/dashboard.js:1
+msgid "View All Updates →"
+msgstr "Visa alla uppdateringar →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Version %s"
+msgstr "Version %s"
+
+#: build/dashboard.js:1
+msgid "Getting Started"
+msgstr "Komma igång"
+
+#: build/dashboard.js:1
+msgid "Follow these simple setup steps."
+msgstr "Följ de här enkla konfigurationsstegen."
+
+#: build/dashboard.js:1
+msgid "Editor"
+msgstr "Redigerare"
+
+#: build/dashboard.js:1
+msgid "Read the Full Documentation"
+msgstr "Läs hela dokumentationen"
+
+#: build/dashboard.js:1
+msgid "Browse through our guides, settings reference, and examples for every single feature."
+msgstr "Bläddra bland våra guider, vår inställningsreferens och exempel för varenda funktion."
+
+#: build/dashboard.js:1
+msgid "Open Documentation →"
+msgstr "Öppna dokumentationen →"
+
+#: build/dashboard.js:1
+msgid "Go 3D Viewer Pro!"
+msgstr "Skaffa 3D Viewer Pro!"
+
+#: build/dashboard.js:1
+msgid "Unlock advanced rendering & custom features."
+msgstr "Lås upp avancerad rendering och anpassade funktioner."
+
+#: build/dashboard.js:1
+msgid "View Pricing Plan →"
+msgstr "Visa prispaket →"
+
+#: build/dashboard.js:1
+msgid "Need Any Assistance?"
+msgstr "Behöver du hjälp?"
+
+#: build/dashboard.js:1
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr "Vårt expertteam för support finns alltid redo att hjälpa dig snabbt."
+
+#: build/dashboard.js:1
+msgid "Contact Support"
+msgstr "Kontakta supporten"
+
+#: build/dashboard.js:1
+msgid "Join Our Community"
+msgstr "Gå med i vår community"
+
+#: build/dashboard.js:1
+msgid "Get tutorials, plugin updates, and share thoughts with other creators."
+msgstr "Få guider, tilläggsuppdateringar och dela tankar med andra kreatörer."
+
+#: build/dashboard.js:1
+msgid "Join Community"
+msgstr "Gå med i communityn"
+
+#: build/dashboard.js:1
+msgid "Request a Feature"
+msgstr "Föreslå en funktion"
+
+#: build/dashboard.js:1
+msgid "Have an idea that would make this plugin better? Let us know!"
+msgstr "Har du en idé som skulle göra det här tillägget bättre? Berätta för oss!"
+
+#: build/dashboard.js:1
+msgid "Submit Idea"
+msgstr "Skicka idé"
+
+#: build/dashboard.js:1
+msgid "Loving This Plugin?"
+msgstr "Gillar du det här tillägget?"
+
+#: build/dashboard.js:1
+msgid "We're a small team pouring our heart and soul into this plugin."
+msgstr "Vi är ett litet team som lägger hela vårt hjärta och själ i det här tillägget."
+
+#: build/dashboard.js:1
+msgid "Leave a Review"
+msgstr "Lämna en recension"
+
+#: build/dashboard.js:1
+msgid "All"
+msgstr "Alla"
+
+#: build/dashboard.js:1
+msgid "Camera & Controls"
+msgstr "Kamera och kontroller"
+
+#: build/dashboard.js:1
+msgid "Lighting"
+msgstr "Belysning"
+
+#: build/dashboard.js:1
+msgid "Variants & Textures"
+msgstr "Varianter och texturer"
+
+#: build/dashboard.js:1
+msgid "Performance & Mobile"
+msgstr "Prestanda och mobil"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See the %s in action"
+msgstr "Se %s i praktiken"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Demo Example"
+msgid_plural "%d Demo Examples"
+msgstr[0] "%d demoexempel"
+msgstr[1] "%d demoexempel"
+
+#: build/dashboard.js:1
+msgid "Browse ready-made demos - click any card to open a live, interactive preview."
+msgstr "Bläddra bland färdiga demor – klicka på ett kort för att öppna en interaktiv förhandsgranskning live."
+
+#: build/dashboard.js:1
+msgid "Fully Interactive"
+msgstr "Helt interaktiv"
+
+#: build/dashboard.js:1
+msgid "Works with Any Theme"
+msgstr "Fungerar med alla teman"
+
+#: build/dashboard.js:1
+#: build/onboarding.js:1
+msgid "Pro"
+msgstr "Pro"
+
+#: build/dashboard.js:1
+msgid "Need Help?"
+msgstr "Behöver du hjälp?"
+
+#: build/dashboard.js:1
+msgid "Check our documentation or get support from our team."
+msgstr "Läs vår dokumentation eller få support från vårt team."
+
+#: build/dashboard.js:1
+msgid "View Docs"
+msgstr "Visa dokumentation"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%1$d of %2$d"
+msgstr "%1$d av %2$d"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s demo"
+msgstr "Demo: %s"
+
+#: build/dashboard.js:1
+msgid "Open in new tab"
+msgstr "Öppna i ny flik"
+
+#: build/dashboard.js:1
+msgid "Close demo"
+msgstr "Stäng demo"
+
+#: build/dashboard.js:1
+msgid "Loading demo…"
+msgstr "Laddar in demo …"
+
+#: build/dashboard.js:1
+msgid "Previous demo"
+msgstr "Föregående demo"
+
+#: build/dashboard.js:1
+msgid "Next demo"
+msgstr "Nästa demo"
+
+#: build/dashboard.js:1
+msgid "Search demos..."
+msgstr "Sök demor …"
+
+#: build/dashboard.js:1
+msgid "Search demos"
+msgstr "Sök demor"
+
+#: build/dashboard.js:1
+msgid "Filter demos"
+msgstr "Filtrera demor"
+
+#: build/dashboard.js:1
+msgid "More Filters"
+msgstr "Fler filter"
+
+#: build/dashboard.js:1
+msgid "No demos match your search."
+msgstr "Inga demor matchar din sökning."
+
+#: build/dashboard.js:1
+msgid "Gutenberg Block"
+msgstr "Gutenberg-block"
+
+#: build/dashboard.js:1
+msgid "Add the 3D viewer using Gutenberg block."
+msgstr "Lägg till 3D-visaren med Gutenberg-blocket."
+
+#: build/dashboard.js:1
+msgid "Supports Popular 3D Formats (GLB, GLTF, OBJ, STL, and more)"
+msgstr "Stöder populära 3D-format (GLB, GLTF, OBJ, STL med flera)"
+
+#: build/dashboard.js:1
+msgid "Works with all major 3D model formats."
+msgstr "Fungerar med alla stora 3D-modellformat."
+
+#: build/dashboard.js:1
+msgid "Support for external model URLs"
+msgstr "Stöd för externa modell-URL:er"
+
+#: build/dashboard.js:1
+msgid "Load models from any external source."
+msgstr "Läs in modeller från valfri extern källa."
+
+#: build/dashboard.js:1
+msgid "Show 3D product on your WooCommerce product pages"
+msgstr "Visa 3D-produkter på dina produktsidor i WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Display 3D models on product pages."
+msgstr "Visa 3D-modeller på produktsidor."
+
+#: build/dashboard.js:1
+msgid "Touch, Pan, Zoom & Rotate controls"
+msgstr "Kontroller för pekskärm, panorering, zoom och rotation"
+
+#: build/dashboard.js:1
+msgid "Interactive 3D viewing controls."
+msgstr "Interaktiva kontroller för 3D-visning."
+
+#: build/dashboard.js:1
+msgid "Lazy Loading for Performance"
+msgstr "Uppskjuten inläsning för bättre prestanda"
+
+#: build/dashboard.js:1
+msgid "Load models only when needed."
+msgstr "Läs in modeller bara när de behövs."
+
+#: build/dashboard.js:1
+msgid "Add a poster image to show while the model is loading (Lite View)"
+msgstr "Lägg till en posterbild som visas medan modellen laddas in (Lite-visning)"
+
+#: build/dashboard.js:1
+msgid "Show a preview image before the 3D model loads."
+msgstr "Visa en förhandsbild innan 3D-modellen laddas in."
+
+#: build/dashboard.js:1
+msgid "Display a progress bar until the 3D file is fully loaded"
+msgstr "Visa en förloppsindikator tills 3D-filen har laddats in helt"
+
+#: build/dashboard.js:1
+msgid "Keep users informed during loading."
+msgstr "Håll användarna informerade under inläsningen."
+
+#: build/dashboard.js:1
+msgid "Display loading progress as a percentage"
+msgstr "Visa inläsningsförloppet i procent"
+
+#: build/dashboard.js:1
+msgid "Show exact loading percentage."
+msgstr "Visa exakt inläsningsprocent."
+
+#: build/dashboard.js:1
+msgid "Enable/Disable moving control"
+msgstr "Aktivera/inaktivera rörelsekontroll"
+
+#: build/dashboard.js:1
+msgid "Turn on or off model movement."
+msgstr "Slå på eller av rörelse av modellen."
+
+#: build/dashboard.js:1
+msgid "Elementor Widget/Addons"
+msgstr "Elementor-widget/utökningar"
+
+#: build/dashboard.js:1
+msgid "Use with Elementor and more add-ons."
+msgstr "Använd med Elementor och fler utökningar."
+
+#: build/dashboard.js:1
+msgid "Show/Hide Fullscreen Button on the Viewer"
+msgstr "Visa/dölj knappen för fullskärm i visaren"
+
+#: build/dashboard.js:1
+msgid "Toggle fullscreen button visibility."
+msgstr "Slå på/av knappen för fullskärm."
+
+#: build/dashboard.js:1
+msgid "Preset to save your preferred viewer configurations"
+msgstr "Förinställningar för att spara dina favoritkonfigurationer av visaren"
+
+#: build/dashboard.js:1
+msgid "Save and reuse your settings."
+msgstr "Spara och återanvänd dina inställningar."
+
+#: build/dashboard.js:1
+msgid "Auto-Rotation to view in 360° without interaction"
+msgstr "Automatisk rotation för 360°-visning utan interaktion"
+
+#: build/dashboard.js:1
+msgid "Enable automatic rotation."
+msgstr "Aktivera automatisk rotation."
+
+#: build/dashboard.js:1
+msgid "Full viewer settings on Elementor widget/addons"
+msgstr "Alla visarinställningar i Elementor-widgeten/utökningarna"
+
+#: build/dashboard.js:1
+msgid "Advanced viewer settings in Elementor."
+msgstr "Avancerade visarinställningar i Elementor."
+
+#: build/dashboard.js:1
+msgid "Add multiple 3D models into a single viewer gallery"
+msgstr "Lägg till flera 3D-modeller i ett och samma visargalleri"
+
+#: build/dashboard.js:1
+msgid "Create galleries with multiple models."
+msgstr "Skapa gallerier med flera modeller."
+
+#: build/dashboard.js:1
+msgid "Add 3D models for each variant for the WooCommerce product"
+msgstr "Lägg till 3D-modeller för varje variant av WooCommerce-produkten"
+
+#: build/dashboard.js:1
+msgid "Show different models for each variant."
+msgstr "Visa olika modeller för varje variant."
+
+#: build/dashboard.js:1
+msgid "Adjust lighting, shadow intensity, and exposure"
+msgstr "Justera belysning, skuggintensitet och exponering"
+
+#: build/dashboard.js:1
+msgid "Control lighting and visual effects."
+msgstr "Styr belysning och visuella effekter."
+
+#: build/dashboard.js:1
+msgid "Enable or disable auto-rotate, and autoplay"
+msgstr "Aktivera eller inaktivera automatisk rotation och automatisk uppspelning"
+
+#: build/dashboard.js:1
+msgid "More control over viewer behavior."
+msgstr "Mer kontroll över hur visaren beter sig."
+
+#: build/dashboard.js:1
+msgid "Set a custom camera angle for the perfect first impression"
+msgstr "Ange en anpassad kameravinkel för ett perfekt första intryck"
+
+#: build/dashboard.js:1
+msgid "Create the best initial view for your audience."
+msgstr "Skapa den bästa första vyn för din publik."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions"
+msgstr "Innehåller alla premiumutökningar"
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WooCommerce"
+msgstr "3D Product Configurator for WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Cloud storage extension"
+msgstr "Utökning för molnlagring"
+
+#: build/dashboard.js:1
+msgid "Hotspots and annotations"
+msgstr "Hotspots och annoteringar"
+
+#: build/dashboard.js:1
+msgid "Point out product details."
+msgstr "Peka ut produktdetaljer."
+
+#: build/dashboard.js:1
+msgid "Several 3D models in one viewer gallery"
+msgstr "Flera 3D-modeller i ett och samma visargalleri"
+
+#: build/dashboard.js:1
+msgid "A different 3D model for each WooCommerce variation"
+msgstr "En egen 3D-modell för varje WooCommerce-variant"
+
+#: build/dashboard.js:1
+msgid "Auto-rotate and autoplay"
+msgstr "Automatisk rotation och automatisk uppspelning"
+
+#: build/dashboard.js:1
+msgid "A custom camera angle for the first view"
+msgstr "En anpassad kameravinkel för den första vyn"
+
+#: build/dashboard.js:1
+msgid "Full viewer settings in the Elementor widget"
+msgstr "Alla visarinställningar i Elementor-widgeten"
+
+#: build/dashboard.js:1
+msgid "Tone mapping and textures"
+msgstr "Tonmappning och texturer"
+
+#: build/dashboard.js:1
+msgid "Saved viewer presets"
+msgstr "Sparade förinställningar för visaren"
+
+#: build/dashboard.js:1
+msgid "Visitors on supported phones place the model in their own room, and desktop visitors scan a QR code to open it on their phone."
+msgstr "Besökare med telefoner som stöds placerar modellen i sitt eget rum, och besökare på datorn skannar en QR-kod för att öppna den i telefonen."
+
+#: build/dashboard.js:1
+msgid "3D models on WooCommerce product pages"
+msgstr "3D-modeller på produktsidor i WooCommerce"
+
+#: build/dashboard.js:1
+msgid "3D models on FluentCart product pages"
+msgstr "3D-modeller på produktsidor i FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan marketplaces"
+msgstr "Dokan-marknadsplatser"
+
+#: build/dashboard.js:1
+msgid "Vendors add 3D models to their own products."
+msgstr "Säljare lägger till 3D-modeller i sina egna produkter."
+
+#: build/dashboard.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX and more"
+msgstr "GLB, GLTF, OBJ, STL, FBX med flera"
+
+#: build/dashboard.js:1
+msgid "Gutenberg block, shortcode and Elementor widget"
+msgstr "Gutenberg-block, kortkod och Elementor-widget"
+
+#: build/dashboard.js:1
+msgid "Rotate, pan and zoom by mouse or touch"
+msgstr "Rotera, panorera och zooma med mus eller pekskärm"
+
+#: build/dashboard.js:1
+msgid "Lighting, shadow intensity and exposure controls"
+msgstr "Inställningar för belysning, skuggintensitet och exponering"
+
+#: build/dashboard.js:1
+msgid "Lazy loading"
+msgstr "Uppskjuten inläsning"
+
+#: build/dashboard.js:1
+msgid "Models load only when they scroll into view."
+msgstr "Modeller läses in först när de rullas in i bild."
+
+#: build/dashboard.js:1
+msgid "Load models from an external URL"
+msgstr "Läs in modeller från en extern URL"
+
+#: build/dashboard.js:1
+msgid "A poster image while the model loads"
+msgstr "En posterbild medan modellen laddas in"
+
+#: build/dashboard.js:1
+msgid "Loading progress as a percentage"
+msgstr "Inläsningsförlopp i procent"
+
+#: build/dashboard.js:1
+msgid "In the Gutenberg block and Elementor widget."
+msgstr "I Gutenberg-blocket och Elementor-widgeten."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %d%%"
+msgstr "Spara %d %%"
+
+#: build/dashboard.js:1
+msgid "Billing period"
+msgstr "Faktureringsperiod"
+
+#: build/dashboard.js:1
+msgid "Monthly"
+msgstr "Månadsvis"
+
+#: build/dashboard.js:1
+msgid "Yearly"
+msgstr "Årsvis"
+
+#: build/dashboard.js:1
+msgid "Lifetime"
+msgstr "Livstid"
+
+#: build/dashboard.js:1
+msgid "/ mo"
+msgstr "/ mån"
+
+#: build/dashboard.js:1
+msgid "/ yr"
+msgstr "/ år"
+
+#: build/dashboard.js:1
+msgid "one-time"
+msgstr "engångsbetalning"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %s"
+msgstr "Spara %s"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Billed yearly • %s/mo"
+msgstr "Faktureras årsvis • %s/mån"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "≈ %s per site"
+msgstr "≈ %s per webbplats"
+
+#: build/dashboard.js:1
+msgid "Billed monthly, cancel anytime."
+msgstr "Faktureras månadsvis, avsluta när som helst."
+
+#: build/dashboard.js:1
+msgid "One-time payment, pay once forever."
+msgstr "Engångsbetalning, betala en gång för alltid."
+
+#: build/dashboard.js:1
+msgid "Most Popular"
+msgstr "Mest populär"
+
+#: build/dashboard.js:1
+msgid "Includes some awesome premium features."
+msgstr "Innehåller några fantastiska premiumfunktioner."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions."
+msgstr "Innehåller alla premiumutökningar."
+
+#: build/dashboard.js:1
+msgid "Number of sites"
+msgstr "Antal webbplatser"
+
+#: build/dashboard.js:1
+msgid "Single Site"
+msgstr "En webbplats"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] "%d webbplats"
+msgstr[1] "%d webbplatser"
+
+#: build/dashboard.js:1
+msgid "Unlimited Sites"
+msgstr "Obegränsat antal webbplatser"
+
+#: build/dashboard.js:1
+msgid "if paid monthly"
+msgstr "vid månadsbetalning"
+
+#: build/dashboard.js:1
+msgid "Buy Now"
+msgstr "Köp nu"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Absolutely. Every plan is backed by a %d days no-questions-asked money-back guarantee."
+msgstr "Absolut. Alla paket har %d dagars pengarna-tillbaka-garanti, inga frågor ställs."
+
+#: build/dashboard.js:1
+msgid "Can I upgrade my plan later?"
+msgstr "Kan jag uppgradera mitt paket senare?"
+
+#: build/dashboard.js:1
+msgid "Yes — you can upgrade any time from your account. We prorate the difference automatically."
+msgstr "Ja – du kan uppgradera när som helst från ditt konto. Vi räknar automatiskt ut mellanskillnaden proportionellt."
+
+#: build/dashboard.js:1
+msgid "What happens after my license expires?"
+msgstr "Vad händer när min licens har löpt ut?"
+
+#: build/dashboard.js:1
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
+msgstr "Tillägget fortsätter att fungera för alltid. Du förlorar bara åtkomsten till premiumfunktioner, uppdateringar och premiumsupport om du inte förnyar."
+
+#: build/dashboard.js:1
+msgid "Do you offer refunds?"
+msgstr "Erbjuder ni återbetalning?"
+
+#: build/dashboard.js:1
+msgid "Frequently asked questions"
+msgstr "Vanliga frågor"
+
+#: build/dashboard.js:1
+msgid "Find quick answers to common questions about our pricing and plans."
+msgstr "Hitta snabba svar på vanliga frågor om våra priser och paket."
+
+#: build/dashboard.js:1
+msgid "Loading the latest pricing…"
+msgstr "Laddar in de senaste priserna …"
+
+#: build/dashboard.js:1
+msgid "Pricing could not be loaded. Check your connection and reload this page."
+msgstr "Priserna kunde inte laddas in. Kontrollera din anslutning och ladda om sidan."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d days money back"
+msgstr "%d dagars pengarna-tillbaka-garanti"
+
+#: build/dashboard.js:1
+msgid "Risk-free purchase"
+msgstr "Riskfritt köp"
+
+#: build/dashboard.js:1
+msgid "Plugin updates"
+msgstr "Tilläggsuppdateringar"
+
+#: build/dashboard.js:1
+msgid "On every plan"
+msgstr "I alla paket"
+
+#: build/dashboard.js:1
+msgid "Priority support"
+msgstr "Prioriterad support"
+
+#: build/dashboard.js:1
+msgid "Get help when you need it"
+msgstr "Få hjälp när du behöver det"
+
+#: build/dashboard.js:1
+msgid "Secure checkout"
+msgstr "Säker kassa"
+
+#: build/dashboard.js:1
+msgid "Powered by Freemius"
+msgstr "Drivs av Freemius"
+
+#: build/dashboard.js:1
+msgid "Pick the plan that fits your project"
+msgstr "Välj det paket som passar ditt projekt"
+
+#: build/dashboard.js:1
+msgid "Unlock more features, get better control and take your 3D viewer experience to the next level. Choose a plan that works for you."
+msgstr "Lås upp fler funktioner, få bättre kontroll och ta din 3D-visarupplevelse till nästa nivå. Välj ett paket som passar dig."
+
+#: build/dashboard.js:1
+#: build/onboarding.js:1
+msgid "Included"
+msgstr "Ingår"
+
+#: build/dashboard.js:1
+msgid "Not included"
+msgstr "Ingår inte"
+
+#: build/dashboard.js:1
+msgid "Free"
+msgstr "Gratis"
+
+#: build/dashboard.js:1
+msgid "Essential features to get you started."
+msgstr "Viktiga funktioner för att komma igång."
+
+#: build/dashboard.js:1
+msgid "/ forever"
+msgstr "/ för alltid"
+
+#: build/dashboard.js:1
+msgid "Includes core 3D viewer mechanics"
+msgstr "Innehåller grundläggande funktioner för 3D-visaren"
+
+#: build/dashboard.js:1
+msgid "You Already Have It"
+msgstr "Du har det redan"
+
+#: build/dashboard.js:1
+msgid "Advanced features and priority support for professionals."
+msgstr "Avancerade funktioner och prioriterad support för proffs."
+
+#: build/dashboard.js:1
+msgid "Unlocks all Pro features instantly"
+msgstr "Låser upp alla Pro-funktioner direkt"
+
+#: build/dashboard.js:1
+msgid "Get Pro Now →"
+msgstr "Skaffa Pro nu →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See exactly what unlocks when you upgrade. %d feature is exclusive to Pro."
+msgid_plural "See exactly what unlocks when you upgrade. %d features are exclusive to Pro."
+msgstr[0] "Se exakt vad som låses upp när du uppgraderar. %d funktion finns bara i Pro."
+msgstr[1] "Se exakt vad som låses upp när du uppgraderar. %d funktioner finns bara i Pro."
+
+#: build/dashboard.js:1
+msgid "Free vs Pro at a glance"
+msgstr "Gratis och Pro i överblick"
+
+#: build/dashboard.js:1
+msgid "See exactly what unlocks when you upgrade."
+msgstr "Se exakt vad som låses upp när du uppgraderar."
+
+#: build/dashboard.js:1
+msgid "Feature Breakdown"
+msgstr "Funktioner i detalj"
+
+#: build/dashboard.js:1
+msgid "Compare what's included in Free and Pro plans."
+msgstr "Jämför vad som ingår i paketen Gratis och Pro."
+
+#: build/dashboard.js:1
+msgid "Search features..."
+msgstr "Sök funktioner …"
+
+#: build/dashboard.js:1
+msgid "Search features"
+msgstr "Sök funktioner"
+
+#: build/dashboard.js:1
+msgid "Free vs Pro features"
+msgstr "Funktioner i Gratis och Pro"
+
+#: build/dashboard.js:1
+msgid "FEATURE"
+msgstr "FUNKTION"
+
+#: build/dashboard.js:1
+msgid "FREE"
+msgstr "GRATIS"
+
+#: build/dashboard.js:1
+msgid "PRO"
+msgstr "PRO"
+
+#: build/dashboard.js:1
+msgid "Pro only"
+msgstr "Endast Pro"
+
+#: build/dashboard.js:1
+msgid "No features match your search."
+msgstr "Inga funktioner matchar din sökning."
+
+#: build/dashboard.js:1
+msgid "Activated"
+msgstr "Aktiverat"
+
+#: build/dashboard.js:1
+msgid "Activate"
+msgstr "Aktivera"
+
+#: build/dashboard.js:1
+msgid "Activating…"
+msgstr "Aktiverar …"
+
+#: build/dashboard.js:1
+msgid "Installing…"
+msgstr "Installerar …"
+
+#: build/dashboard.js:1
+msgid "Failed"
+msgstr "Misslyckades"
+
+#: build/dashboard.js:1
+msgid "Install & Activate"
+msgstr "Installera och aktivera"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Rated %s out of 5"
+msgstr "Betygsatt %s av 5"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s downloads"
+msgstr "%s nedladdningar"
+
+#: build/dashboard.js:1
+msgid "Active"
+msgstr "Aktiv"
+
+#: build/dashboard.js:1
+msgid "Learn More"
+msgstr "Lär dig mer"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d free plugin"
+msgid_plural "%d free plugins"
+msgstr[0] "%d gratis tillägg"
+msgstr[1] "%d gratis tillägg"
+
+#: build/dashboard.js:1
+msgid "Inactive"
+msgstr "Inaktiv"
+
+#: build/dashboard.js:1
+msgid "Available"
+msgstr "Tillgänglig"
+
+#: build/dashboard.js:1
+msgid "Popular"
+msgstr "Populär"
+
+#: build/dashboard.js:1
+msgid "Top Rated"
+msgstr "Med högst betyg"
+
+#: build/dashboard.js:1
+msgid "A–Z"
+msgstr "A–Ö"
+
+#: build/dashboard.js:1
+msgid "Made by bPlugins"
+msgstr "Skapat av bPlugins"
+
+#: build/dashboard.js:1
+msgid "Discover more plugins from our team"
+msgstr "Upptäck fler tillägg från vårt team"
+
+#: build/dashboard.js:1
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Install any of them with a single click."
+msgstr "Handgjorda WordPress-tillägg byggda med samma omsorg och kvalitet. Installera vilket som helst av dem med ett enda klick."
+
+#: build/dashboard.js:1
+msgid "One-Click Install"
+msgstr "Installation med ett klick"
+
+#: build/dashboard.js:1
+msgid "On WordPress.org"
+msgstr "På WordPress.org"
+
+#: build/dashboard.js:1
+msgid "Sort plugins"
+msgstr "Sortera tillägg"
+
+#: build/dashboard.js:1
+msgid "Search plugins..."
+msgstr "Sök efter tillägg …"
+
+#: build/dashboard.js:1
+msgid "Search plugins"
+msgstr "Sök efter tillägg"
+
+#: build/dashboard.js:1
+msgid "Filter plugins"
+msgstr "Filtrera tillägg"
+
+#: build/dashboard.js:1
+msgid "Fetching plugins from the WordPress directory…"
+msgstr "Hämtar tillägg från WordPress-katalogen …"
+
+#: build/dashboard.js:1
+msgid "No plugins match. Try a different keyword."
+msgstr "Inga tillägg matchar. Prova ett annat nyckelord."
+
+#: build/dashboard.js:1
+msgid "Looking for 3D Viewer extensions?"
+msgstr "Letar du efter utökningar för 3D Viewer?"
+
+#: build/dashboard.js:1
+msgid "Premium add-ons for 3D Viewer, each with its own license."
+msgstr "Premiumutökningar för 3D Viewer, var och en med sin egen licens."
+
+#: build/dashboard.js:1
+msgid "Read the documentation"
+msgstr "Läs dokumentationen"
+
+#: build/dashboard.js:1
+msgid "Open Extensions"
+msgstr "Öppna utökningar"
+
+#: build/dashboard.js:1
+msgid "Uploading…"
+msgstr "Laddar upp …"
+
+#: build/dashboard.js:1
+msgid "Upload Module"
+msgstr "Ladda upp modul"
+
+#: build/dashboard.js:1
+msgid "Install a module from a .zip file."
+msgstr "Installera en modul från en .zip-fil."
+
+#: build/dashboard.js:1
+msgid "Reload required"
+msgstr "Omladdning krävs"
+
+#: build/dashboard.js:1
+msgid "Later"
+msgstr "Senare"
+
+#: build/dashboard.js:1
+msgid "Reload now"
+msgstr "Ladda om nu"
+
+#: build/dashboard.js:1
+msgid "Incompatible"
+msgstr "Inkompatibel"
+
+#: build/dashboard.js:1
+msgid "Missing dependency"
+msgstr "Beroende saknas"
+
+#: build/dashboard.js:1
+msgid "Unlicensed"
+msgstr "Olicensierad"
+
+#: build/dashboard.js:1
+msgid "Error"
+msgstr "Fel"
+
+#: build/dashboard.js:1
+msgid "Installed"
+msgstr "Installerad"
+
+#: build/dashboard.js:1
+msgid "Premium"
+msgstr "Premium"
+
+#: build/dashboard.js:1
+msgid "Requires a Pro license."
+msgstr "Kräver en Pro-licens."
+
+#: build/dashboard.js:1
+msgid "Premium add-on."
+msgstr "Premiumutökning."
+
+#: build/dashboard.js:1
+msgid "Free add-on."
+msgstr "Gratis utökning."
+
+#: build/dashboard.js:1
+msgid "Manage in Plugins"
+msgstr "Hantera i tillägg"
+
+#: build/dashboard.js:1
+msgid "Processing…"
+msgstr "Bearbetar …"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Buy Now · %s"
+msgstr "Köp nu · %s"
+
+#: build/dashboard.js:1
+msgid "Install"
+msgstr "Installera"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "by %s"
+msgstr "av %s"
+
+#: build/dashboard.js:1
+msgid "Requires:"
+msgstr "Kräver:"
+
+#: build/dashboard.js:1
+msgid "Available with a 3D Viewer Pro license."
+msgstr "Tillgängligt med en licens för 3D Viewer Pro."
+
+#: build/dashboard.js:1
+msgid "Enabled"
+msgstr "Aktiverad"
+
+#: build/dashboard.js:1
+msgid "Disabled"
+msgstr "Inaktiverad"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Enable %s"
+msgstr "Aktivera %s"
+
+#: build/dashboard.js:1
+msgid "Deactivate license"
+msgstr "Inaktivera licens"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "License key for %s"
+msgstr "Licensnyckel för %s"
+
+#: build/dashboard.js:1
+msgid "Enter license key"
+msgstr "Ange licensnyckel"
+
+#: build/dashboard.js:1
+msgid "Buy license"
+msgstr "Köp licens"
+
+#: build/dashboard.js:1
+msgid "Bundled with the plugin, so it cannot be deleted."
+msgstr "Medföljer tillägget och kan därför inte tas bort."
+
+#: build/dashboard.js:1
+msgid "Bundled"
+msgstr "Medföljer"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Delete %s?"
+msgstr "Ta bort %s?"
+
+#: build/dashboard.js:1
+msgid "Deleting…"
+msgstr "Tar bort …"
+
+#: build/dashboard.js:1
+msgid "Delete"
+msgstr "Ta bort"
+
+#: build/dashboard.js:1
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: build/dashboard.js:1
+msgid "Included in your Max plan."
+msgstr "Ingår i ditt Max-paket."
+
+#: build/dashboard.js:1
+msgid "Could not load the extensions list."
+msgstr "Det gick inte att ladda in listan med utökningar."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s enabled. Reload the page for this to take effect."
+msgstr "%s har aktiverats. Ladda om sidan för att ändringen ska träda i kraft."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s disabled. Reload the page for this to take effect."
+msgstr "%s har inaktiverats. Ladda om sidan för att ändringen ska träda i kraft."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed and active."
+msgstr "%s är installerad och aktiv."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Enable it to use it."
+msgstr "%s är installerad. Aktivera den för att använda den."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Activate it to use it."
+msgstr "%s är installerad. Aktivera den för att använda den."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be installed."
+msgstr "%s kunde inte installeras."
+
+#: build/dashboard.js:1
+msgid "The license request failed."
+msgstr "Licensbegäran misslyckades."
+
+#: build/dashboard.js:1
+msgid "License deactivated."
+msgstr "Licensen har inaktiverats."
+
+#: build/dashboard.js:1
+msgid "License activated."
+msgstr "Licensen har aktiverats."
+
+#: build/dashboard.js:1
+msgid "This license has expired. Renew it to activate the extension."
+msgstr "Den här licensen har löpt ut. Förnya den för att aktivera utökningen."
+
+#: build/dashboard.js:1
+msgid "That key could not be activated. Check it and try again."
+msgstr "Den nyckeln kunde inte aktiveras. Kontrollera den och försök igen."
+
+#: build/dashboard.js:1
+msgid "The license is not active yet. Reload if it does not appear."
+msgstr "Licensen är inte aktiv ännu. Ladda om om den inte visas."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Module"
+msgid_plural "%d Modules"
+msgstr[0] "%d modul"
+msgstr[1] "%d moduler"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Extension"
+msgid_plural "%d Extensions"
+msgstr[0] "%d utökning"
+msgstr[1] "%d utökningar"
+
+#: build/dashboard.js:1
+msgid "Modules"
+msgstr "Moduler"
+
+#: build/dashboard.js:1
+msgid "Supercharge Your 3D Viewer"
+msgstr "Ge din 3D Viewer extra kraft"
+
+#: build/dashboard.js:1
+msgid "Add features to 3D Viewer without installing another plugin. Modules use your 3D Viewer license."
+msgstr "Lägg till funktioner i 3D Viewer utan att installera ett annat tillägg. Moduler använder din licens för 3D Viewer."
+
+#: build/dashboard.js:1
+msgid "Extend 3D Viewer with powerful add-ons. Each extension manages its own license independently."
+msgstr "Utöka 3D Viewer med kraftfulla utökningar. Varje utökning hanterar sin egen licens separat."
+
+#: build/dashboard.js:1
+msgid "Included in Max"
+msgstr "Ingår i Max"
+
+#: build/dashboard.js:1
+msgid "Plugin License"
+msgstr "Licens för tillägget"
+
+#: build/dashboard.js:1
+msgid "Own License Each"
+msgstr "Egen licens för varje"
+
+#: build/dashboard.js:1
+msgid "Extensions and modules"
+msgstr "Utökningar och moduler"
+
+#: build/dashboard.js:1
+msgid "Refresh"
+msgstr "Uppdatera"
+
+#: build/dashboard.js:1
+msgid "Search modules..."
+msgstr "Sök moduler …"
+
+#: build/dashboard.js:1
+msgid "Search extensions..."
+msgstr "Sök utökningar …"
+
+#: build/dashboard.js:1
+msgid "Search modules"
+msgstr "Sök moduler"
+
+#: build/dashboard.js:1
+msgid "Search extensions"
+msgstr "Sök utökningar"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is uploaded."
+msgstr "%s har laddats upp."
+
+#: build/dashboard.js:1
+msgid "Module uploaded."
+msgstr "Modulen har laddats upp."
+
+#: build/dashboard.js:1
+msgid "The module could not be uploaded."
+msgstr "Modulen kunde inte laddas upp."
+
+#: build/dashboard.js:1
+msgid "Filter modules"
+msgstr "Filtrera moduler"
+
+#: build/dashboard.js:1
+msgid "Filter extensions"
+msgstr "Filtrera utökningar"
+
+#: build/dashboard.js:1
+msgid "No modules match. Try a different filter or keyword."
+msgstr "Inga moduler matchar. Prova ett annat filter eller nyckelord."
+
+#: build/dashboard.js:1
+msgid "No modules are available yet."
+msgstr "Inga moduler finns tillgängliga ännu."
+
+#: build/dashboard.js:1
+msgid "No extensions match. Try a different filter or keyword."
+msgstr "Inga utökningar matchar. Prova ett annat filter eller nyckelord."
+
+#: build/dashboard.js:1
+msgid "No extensions are available yet."
+msgstr "Inga utökningar finns tillgängliga ännu."
+
+#: build/dashboard.js:1
+msgid "The change could not be saved."
+msgstr "Det gick inte att spara ändringen."
+
+#: build/dashboard.js:1
+msgid "Checkout is unavailable."
+msgstr "Kassan är inte tillgänglig."
+
+#: build/dashboard.js:1
+msgid "Checkout failed to open."
+msgstr "Kassan kunde inte öppnas."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is deleted."
+msgstr "%s har tagits bort."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be deleted."
+msgstr "%s kunde inte tas bort."
+
+#: build/dashboard.js:1
+msgid "Need help with extensions?"
+msgstr "Behöver du hjälp med utökningar?"
+
+#: build/dashboard.js:1
+msgid "Check out our <a>documentation</a> or contact our support team for assistance."
+msgstr "Läs vår <a>dokumentation</a> eller kontakta vårt supportteam för att få hjälp."
+
+#: build/dashboard.js:1
+msgid "Add a 3D Model Viewer to WordPress with One Block"
+msgstr "Lägg till en 3D-modellvisare i WordPress med ett enda block"
+
+#: build/dashboard.js:1
+msgid "Add one block, pick one model file, and visitors can spin it right away."
+msgstr "Lägg till ett block, välj en modellfil, så kan besökarna snurra på den direkt."
+
+#: build/dashboard.js:1
+msgid "Getting started"
+msgstr "Komma igång"
+
+#: build/dashboard.js:1
+msgid "Camera Controls: Starting View, Reset and Lock"
+msgstr "Kamerakontroller: startvy, återställning och låsning"
+
+#: build/dashboard.js:1
+msgid "Choose the angle a model opens on and stop visitors flipping it upside down."
+msgstr "Välj vinkeln som en modell öppnas i och hindra besökare från att vända den upp och ner."
+
+#: build/dashboard.js:1
+msgid "Camera & controls"
+msgstr "Kamera och kontroller"
+
+#: build/dashboard.js:1
+msgid "Customise Your 3D Viewer Control Layout"
+msgstr "Anpassa kontrollayouten i din 3D-visare"
+
+#: build/dashboard.js:1
+msgid "Rename, resize, reorder and move all seven viewer buttons."
+msgstr "Byt namn på, ändra storlek på, ändra ordning på och flytta alla sju visarknapparna."
+
+#: build/dashboard.js:1
+msgid "HDR Lighting for 3D Models: Compare Four Setups"
+msgstr "HDR-belysning för 3D-modeller: jämför fyra ljussättningar"
+
+#: build/dashboard.js:1
+msgid "See one toy car under four lighting setups, from default light to studio HDR."
+msgstr "Se en leksaksbil i fyra ljussättningar, från standardljus till studio-HDR."
+
+#: build/dashboard.js:1
+msgid "Choose a Style for Your 3D Model Hotspots"
+msgstr "Välj en stil för hotspots på din 3D-modell"
+
+#: build/dashboard.js:1
+msgid "Compare four hotspot styles on the same chair, from plain text tags to hover cards."
+msgstr "Jämför fyra hotspot-stilar på samma stol, från enkla textetiketter till kort som visas vid hovring."
+
+#: build/dashboard.js:1
+msgid "Show Image and Video Hotspots on a 3D Model"
+msgstr "Visa hotspots med bild och videoklipp på en 3D-modell"
+
+#: build/dashboard.js:1
+msgid "Click pins on a watch to open a close-up photo, play a video or follow a link."
+msgstr "Klicka på nålar på en klocka för att öppna en närbild, spela upp ett videoklipp eller följa en länk."
+
+#: build/dashboard.js:1
+msgid "Create an Interactive 3D Product Tour in WordPress"
+msgstr "Skapa en interaktiv 3D-rundtur av en produkt i WordPress"
+
+#: build/dashboard.js:1
+msgid "Click numbered stops and the camera glides to each close-up in the order you set."
+msgstr "Klicka på numrerade stopp så glider kameran till varje närbild i den ordning du har angett."
+
+#: build/dashboard.js:1
+msgid "AR Product Viewer for WordPress: See It in Your Room"
+msgstr "AR-produktvisare för WordPress: se den i ditt rum"
+
+#: build/dashboard.js:1
+msgid "Check the sofa’s size with a ruler, then place it true to size on your floor."
+msgstr "Kontrollera soffans storlek med en linjal och placera den sedan i verklig storlek på ditt golv."
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WordPress With 5 Colourways"
+msgstr "3D-produktkonfigurator för WordPress med 5 färgsättningar"
+
+#: build/dashboard.js:1
+msgid "Switch a sofa between five colourways with no page reloads, all from one 3.1 MB file."
+msgstr "Byt en soffa mellan fem färgsättningar utan att sidan laddas om, allt från en och samma fil på 3,1 MB."
+
+#: build/dashboard.js:1
+msgid "Variants & textures"
+msgstr "Varianter och texturer"
+
+#: build/dashboard.js:1
+msgid "Play Animated 3D Models With Clickable Pins"
+msgstr "Spela upp animerade 3D-modeller med klickbara nålar"
+
+#: build/dashboard.js:1
+msgid "Watch a bee animate, switch its animations from a dropdown, or click a pin to play one."
+msgstr "Se ett bi animeras, byt dess animationer i en rullgardinsmeny eller klicka på en nål för att spela upp en."
+
+#: build/dashboard.js:1
+msgid "Change 3D Model Colours Without Re-exporting the File"
+msgstr "Ändra 3D-modellers färger utan att exportera filen på nytt"
+
+#: build/dashboard.js:1
+msgid "Give one model three different colours from inside WordPress, with no Blender needed."
+msgstr "Ge en modell tre olika färger direkt i WordPress, utan att behöva Blender."
+
+#: build/dashboard.js:1
+msgid "3D Model Gallery for WordPress: Many Models, One Viewer"
+msgstr "3D-modellgalleri för WordPress: många modeller, en visare"
+
+#: build/dashboard.js:1
+msgid "Browse a lamp, a chair and a sofa in one viewer using thumbnails or arrows."
+msgstr "Bläddra mellan en lampa, en stol och en soffa i en och samma visare med miniatyrer eller pilar."
+
+#: build/dashboard.js:1
+msgid "Galleries"
+msgstr "Gallerier"
+
+#: build/dashboard.js:1
+msgid "Fast-Loading 3D Models on Mobile With a Poster Image"
+msgstr "Snabbladdade 3D-modeller på mobilen med en posterbild"
+
+#: build/dashboard.js:1
+msgid "Phones get a light 322 KB poster image instead of a 9.6 MB 3D model."
+msgstr "Telefoner får en lätt posterbild på 322 KB i stället för en 3D-modell på 9,6 MB."
+
+#: build/dashboard.js:1
+msgid "Performance & mobile"
+msgstr "Prestanda och mobil"
+
+#: build/dashboard.js:1
+msgid "Show Real-World 3D Model Dimensions in WordPress"
+msgstr "Visa 3D-modellers verkliga mått i WordPress"
+
+#: build/dashboard.js:1
+msgid "See width, height and depth measured live, and how to fix a file made off-scale."
+msgstr "Se bredd, höjd och djup mätas live, och hur du åtgärdar en fil som är gjord i fel skala."
+
+#: build/dashboard.js:1
+msgid "A WordPress STL Viewer for CAD and 3D Printing Files"
+msgstr "En STL-visare för WordPress för CAD- och 3D-utskriftsfiler"
+
+#: build/dashboard.js:1
+msgid "Show STL, STEP, OBJ and FBX files for free, with no conversion, in the Advanced viewer."
+msgstr "Visa STL-, STEP-, OBJ- och FBX-filer gratis, utan konvertering, i den avancerade visaren."
+
+#: build/dashboard.js:1
+msgid "Formats"
+msgstr "Format"
+
+#: build/dashboard.js:1
+msgid "Build a Full-Width 3D Hero Section for WordPress"
+msgstr "Bygg en hero-sektion i 3D med full bredd för WordPress"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Fill the top of a page at %1$s of the screen height, or sit at %2$s beside text."
+msgstr "Fyll sidans övre del till %1$s av skärmhöjden, eller placera visaren %2$s bred bredvid text."
+
+#: build/dashboard.js:1
+msgid "Styling & embedding"
+msgstr "Stil och inbäddning"
+
+#: build/dashboard.js:1
+msgid "Environment & Skybox Images for 3D Models in WordPress"
+msgstr "Miljö- och skybox-bilder för 3D-modeller i WordPress"
+
+#: build/dashboard.js:1
+msgid "Light a model with an HDR photo, then show it as the background. Both settings are in the free plugin."
+msgstr "Belys en modell med ett HDR-foto och visa det sedan som bakgrund. Båda inställningarna finns i gratistillägget."
+
+#: build/dashboard.js:1
+msgid "Add the Block"
+msgstr "Lägg till blocket"
+
+#: build/dashboard.js:1
+msgid "In the block editor, click <strong>+</strong> or type <strong>/3D Model Viewer</strong> to insert the block."
+msgstr "Klicka på <strong>+</strong> i blockredigeraren eller skriv <strong>/3D-modellvisare</strong> för att infoga blocket."
+
+#: build/dashboard.js:1
+msgid "Open Editor"
+msgstr "Öppna redigeraren"
+
+#: build/dashboard.js:1
+msgid "Upload & Configure"
+msgstr "Ladda upp och konfigurera"
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, auto-rotate, and lighting right in the block sidebar."
+msgstr "Lägg till din 3D-fil (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> med flera) och justera storlek, kamerakontroller, automatisk rotation och belysning direkt i blockets sidopanel."
+
+#: build/dashboard.js:1
+#: build/onboarding.js:1
+msgid "Publish"
+msgstr "Publicera"
+
+#: build/dashboard.js:1
+msgid "Preview the interactive model, then publish your post or page."
+msgstr "Förhandsgranska den interaktiva modellen och publicera sedan ditt inlägg eller din sida."
+
+#: build/dashboard.js:1
+msgid "Add the Widget"
+msgstr "Lägg till widgeten"
+
+#: build/dashboard.js:1
+msgid "Edit any page with Elementor, search the widget panel for <strong>Model Viewer</strong>, and drag it onto your layout."
+msgstr "Redigera valfri sida med Elementor, sök efter <strong>Modellvisare</strong> i widgetpanelen och dra in den i din layout."
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, and auto-rotate in the widget settings."
+msgstr "Lägg till din 3D-fil (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> med flera) och justera storlek, kamerakontroller och automatisk rotation i widgetens inställningar."
+
+#: build/dashboard.js:1
+msgid "Fine-tune the layout, then click <strong>Publish</strong>."
+msgstr "Finjustera layouten och klicka sedan på <strong>Publicera</strong>."
+
+#: build/dashboard.js:1
+msgid "Create a 3D Model"
+msgstr "Skapa en 3D-modell"
+
+#: build/dashboard.js:1
+msgid "Go to <strong>3D Viewer &rsaquo; Add New</strong>, upload your file, and publish the model."
+msgstr "Gå till <strong>3D Viewer &rsaquo; Lägg till ny</strong>, ladda upp din fil och publicera modellen."
+
+#: build/dashboard.js:1
+msgid "Add New Model"
+msgstr "Lägg till ny modell"
+
+#: build/dashboard.js:1
+msgid "Copy the Shortcode"
+msgstr "Kopiera kortkoden"
+
+#: build/dashboard.js:1
+msgid "Use the <strong>Copy Shortcode</strong> button on the model edit screen (or the <strong>ShortCode</strong> column in the models list) to grab its <code>[3d_viewer id=\"…\"]</code> code."
+msgstr "Använd knappen <strong>Kopiera kortkod</strong> på modellens redigeringsvy (eller kolumnen <strong>Kortkod</strong> i modellistan) för att hämta dess <code>[3d_viewer id=\"…\"]</code>-kod."
+
+#: build/dashboard.js:1
+msgid "Paste & Publish"
+msgstr "Klistra in och publicera"
+
+#: build/dashboard.js:1
+msgid "Paste the shortcode into any post, page, or widget, then update to view your interactive 3D model."
+msgstr "Klistra in kortkoden i valfritt inlägg, sida eller widget och uppdatera sedan för att se din interaktiva 3D-modell."
+
+#: build/dashboard.js:1
+msgid "Round viewer buttons with outline icons and a larger touch area"
+msgstr "Runda visarknappar med konturikoner och större tryckyta"
+
+#: build/dashboard.js:1
+msgid "Larger AR QR code card, titled View in AR"
+msgstr "Större kort med QR-kod för AR, med rubriken Visa i AR"
+
+#: build/dashboard.js:1
+msgid "FluentCart integration: show 3D models on FluentCart product pages"
+msgstr "FluentCart-integration: visa 3D-modeller på produktsidor i FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan integration: vendors can add 3D models to their own products"
+msgstr "Dokan-integration: säljare kan lägga till 3D-modeller i sina egna produkter"
+
+#: build/dashboard.js:1
+msgid "New admin interface, with a switch back to Classic in Settings"
+msgstr "Nytt admingränssnitt, med möjlighet att byta tillbaka till Klassiskt i Inställningar"
+
+#: build/dashboard.js:1
+msgid "Redesigned Help & Demos dashboard"
+msgstr "Omgjord panel för Hjälp och demor"
+
+#: build/dashboard.js:1
+msgid "Interactive hotspots and annotations"
+msgstr "Interaktiva hotspots och annoteringar"
+
+#: build/dashboard.js:1
+msgid "Multiple models in one viewer gallery"
+msgstr "Flera modeller i ett och samma visargalleri"
+
+#: build/dashboard.js:1
+msgid "A 3D model for each WooCommerce variation"
+msgstr "En 3D-modell för varje WooCommerce-variant"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "%1$s is larger than %2$s MB, the maximum size for 3D files."
+msgstr "%1$s är större än %2$s MB, som är maxstorleken för 3D-filer."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Maximum upload file size: %s MB."
+msgstr "Största filstorlek för uppladdning: %s MB."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Only %s files can be used here."
+msgstr "Endast %s-filer kan användas här."
+
+#: build/dokan-vendor.js:1
+msgid "Select a 3D model (GLB)"
+msgstr "Välj en 3D-modell (GLB)"
+
+#: build/dokan-vendor.js:1
+msgid "Select a poster image"
+msgstr "Välj en posterbild"
+
+#: build/dokan-vendor.js:1
+msgid "Select a USDZ model for iOS AR"
+msgstr "Välj en USDZ-modell för AR i iOS"
+
+#: build/dokan-vendor.js:1
+#: build/fluentcart-admin.js:1
+msgid "Use this file"
+msgstr "Använd den här filen"
+
+#: build/dokan-vendor.js:1
+msgid "The media library is not available on this page. Please reload and try again."
+msgstr "Mediabiblioteket är inte tillgängligt på den här sidan. Ladda om sidan och försök igen."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Please choose a %s file."
+msgstr "Välj en %s-fil."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "This file is %1$s MB. The maximum size is %2$s MB."
+msgstr "Den här filen är %1$s MB. Maxstorleken är %2$s MB."
+
+#: build/dokan-vendor.js:1
+msgid "The 3D settings of this product are managed by the marketplace admin."
+msgstr "3D-inställningarna för den här produkten hanteras av marknadsplatsens administratör."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Upload %s"
+msgstr "Ladda upp %s"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "GLB file, up to %s MB."
+msgstr "GLB-fil, högst %s MB."
+
+#: build/dokan-vendor.js:1
+msgid "GLB file."
+msgstr "GLB-fil."
+
+#: build/dokan-vendor.js:1
+msgid "Add a 3D model first."
+msgstr "Lägg till en 3D-modell först."
+
+#: build/dokan-vendor.js:1
+msgid "Shown while the model loads."
+msgstr "Visas medan modellen laddas in."
+
+#: build/dokan-vendor.js:1
+msgid "Let shoppers view the model in their space."
+msgstr "Låt kunderna se modellen i sitt eget rum."
+
+#: build/fluentcart-admin.js:1
+msgid "Loading the 3D settings…"
+msgstr "Laddar in 3D-inställningarna …"
+
+#: build/fluentcart-admin.js:1
+msgid "Unsaved Changes"
+msgstr "Osparade ändringar"
+
+#: build/fluentcart-admin.js:1
+msgid "Discard"
+msgstr "Kasta bort"
+
+#: build/fluentcart-admin.js:1
+msgid "Updating…"
+msgstr "Uppdaterar …"
+
+#: build/fluentcart-admin.js:1
+msgid "Update"
+msgstr "Uppdatera"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a 3D model"
+msgstr "Välj en 3D-modell"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a poster image"
+msgstr "Välj en posterbild"
+
+#: build/fluentcart-admin.js:1
+msgid "The Advanced viewer has no preview here. Save, then open the product page."
+msgstr "Den avancerade visaren har ingen förhandsgranskning här. Spara och öppna sedan produktsidan."
+
+#: build/fluentcart-admin.js:1
+msgid "Pick a model file to see it here."
+msgstr "Välj en modellfil för att se den här."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "Request failed (HTTP %d)."
+msgstr "Begäran misslyckades (HTTP %d)."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "This does not look like a 3D model file. Accepted: %s."
+msgstr "Det här ser inte ut som en 3D-modellfil. Tillåtna: %s."
+
+#: build/fluentcart-admin.js:1
+msgid "Saved."
+msgstr "Sparat."
+
+#: build/fluentcart-admin.js:1
+msgid "Lite viewer (GLB, glTF)"
+msgstr "Lite-visare (GLB, glTF)"
+
+#: build/fluentcart-admin.js:1
+msgid "Advanced viewer (OBJ, STL, FBX and more)"
+msgstr "Avancerad visare (OBJ, STL, FBX med flera)"
+
+#: build/fluentcart-admin.js:1
+msgid "Model file"
+msgstr "Modellfil"
+
+#: build/fluentcart-admin.js:1
+msgid "A link to the file, or pick one from the Media Library."
+msgstr "En länk till filen, eller välj en från mediabiblioteket."
+
+#: build/fluentcart-admin.js:1
+msgid "Media Library"
+msgstr "Mediabibliotek"
+
+#: build/fluentcart-admin.js:1
+msgid "Shown while the model loads, and as the gallery thumbnail."
+msgstr "Visas medan modellen laddas in och som miniatyr i galleriet."
+
+#: build/fluentcart-admin.js:1
+msgid "Shown as the gallery thumbnail."
+msgstr "Visas som miniatyr i galleriet."
+
+#: build/fluentcart-admin.js:1
+msgid "Position"
+msgstr "Position"
+
+#: build/fluentcart-admin.js:1
+msgid "Where the viewer sits on the product page."
+msgstr "Var visaren placeras på produktsidan."
+
+#: build/fluentcart-admin.js:1
+msgid "Open on the 3D model"
+msgstr "Öppna på 3D-modellen"
+
+#: build/fluentcart-admin.js:1
+msgid "The model shows first; the product photos stay one thumbnail away."
+msgstr "Modellen visas först. Produktbilderna nås med ett klick på en miniatyr."
+
+#: build/fluentcart-admin.js:1
+msgid "transparent, a hex colour such as #f4f4f4, or rgb()."
+msgstr "transparent, en hexfärg som #f4f4f4 eller rgb()."
+
+#: build/fluentcart-admin.js:1
+msgid "Height (px)"
+msgstr "Höjd (px)"
+
+#: build/fluentcart-admin.js:1
+msgid "Above, below or instead of the gallery. The thumbnail slot fills the gallery box."
+msgstr "Ovanför, under eller i stället för galleriet. På miniatyrplatsen fyller visaren hela galleriets ruta."
+
+#: build/fluentcart-admin.js:1
+msgid "Changes save with the Update bar that appears after an edit (or Ctrl+S / ⌘S)."
+msgstr "Ändringar sparas med fältet Uppdatera som visas efter en redigering (eller Ctrl+S / ⌘S)."
+
+#: build/fluentcart-admin.js:1
+msgid "You have unsaved changes. Leave anyway?"
+msgstr "Du har osparade ändringar. Vill du lämna ändå?"
+
+#: build/onboarding.js:1
+msgid "What's included"
+msgstr "Vad som ingår"
+
+#: build/onboarding.js:1
+msgid "How you'll add models"
+msgstr "Hur du lägger till modeller"
+
+#: build/onboarding.js:1
+msgid "Setup progress"
+msgstr "Konfigurationsförlopp"
+
+#: build/onboarding.js:1
+msgid "Exit Setup"
+msgstr "Avsluta konfigurationen"
+
+#: build/onboarding.js:1
+msgid "Easy Setup"
+msgstr "Enkel konfiguration"
+
+#: build/onboarding.js:1
+msgid "Upload your 3D model and configure in minutes."
+msgstr "Ladda upp din 3D-modell och konfigurera den på några minuter."
+
+#: build/onboarding.js:1
+msgid "Interactive Experience"
+msgstr "Interaktiv upplevelse"
+
+#: build/onboarding.js:1
+msgid "Let your visitors rotate, zoom and explore."
+msgstr "Låt dina besökare rotera, zooma och utforska."
+
+#: build/onboarding.js:1
+msgid "Works Everywhere"
+msgstr "Fungerar överallt"
+
+#: build/onboarding.js:1
+msgid "Built for WordPress, works on all devices."
+msgstr "Byggt för WordPress, fungerar på alla enheter."
+
+#: build/onboarding.js:1
+msgid "3D Viewer tutorial video"
+msgstr "Introduktionsvideo för 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Close video"
+msgstr "Stäng videoklipp"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Hello %s 👋"
+msgstr "Hej %s 👋"
+
+#: build/onboarding.js:1
+msgid "Welcome to 3D Viewer"
+msgstr "Välkommen till 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Bring your products to life with interactive 3D models. Let's set up your first model and get started in just a few steps."
+msgstr "Väck dina produkter till liv med interaktiva 3D-modeller. Låt oss konfigurera din första modell och komma igång på bara några steg."
+
+#: build/onboarding.js:1
+msgid "A 3D model of a lounge chair with rotate, zoom, pan and AR view controls"
+msgstr "En 3D-modell av en loungestol med kontroller för rotation, zoom, panorering och AR-visning"
+
+#: build/onboarding.js:1
+msgid "Need help?"
+msgstr "Behöver du hjälp?"
+
+#: build/onboarding.js:1
+msgid "Watch the 2-minute tutorial"
+msgstr "Se den 2 minuter långa introduktionsvideon"
+
+#: build/onboarding.js:1
+msgid "Let's Get Started"
+msgstr "Låt oss komma igång"
+
+#: build/onboarding.js:1
+msgid "2nd step"
+msgstr "Steg 2"
+
+#: build/onboarding.js:1
+msgid "What's included with 3D Viewer?"
+msgstr "Vad ingår i 3D Viewer?"
+
+#: build/onboarding.js:1
+msgid "Everything you need to create interactive 3D experiences on your WordPress site. Your licence is active, so every feature below is unlocked."
+msgstr "Allt du behöver för att skapa interaktiva 3D-upplevelser på din WordPress-webbplats. Din licens är aktiv, så alla funktioner nedan är upplåsta."
+
+#: build/onboarding.js:1
+msgid "Everything marked Included works right now on the free version. Pro unlocks the rest whenever you need it."
+msgstr "Allt som är märkt Ingår fungerar redan nu i gratisversionen. Pro låser upp resten när du behöver det."
+
+#: build/onboarding.js:1
+msgid "Wide Format Support"
+msgstr "Stöd för många format"
+
+#: build/onboarding.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS, and more — upload the file you already have."
+msgstr "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS med flera – ladda upp filen du redan har."
+
+#: build/onboarding.js:1
+msgid "Gutenberg & Elementor"
+msgstr "Gutenberg och Elementor"
+
+#: build/onboarding.js:1
+msgid "Place a model with a block, the Elementor widget, or a shortcode anywhere."
+msgstr "Placera en modell var som helst med ett block, Elementor-widgeten eller en kortkod."
+
+#: build/onboarding.js:1
+msgid "WooCommerce Viewers"
+msgstr "WooCommerce-visare"
+
+#: build/onboarding.js:1
+msgid "Show a rotatable 3D model above, below, or instead of the product gallery."
+msgstr "Visa en roterbar 3D-modell ovanför, under eller i stället för produktgalleriet."
+
+#: build/onboarding.js:1
+msgid "Responsive & Mobile Ready"
+msgstr "Responsiv och mobilanpassad"
+
+#: build/onboarding.js:1
+msgid "Adapts to any screen, with touch controls and a poster image while loading."
+msgstr "Anpassar sig till alla skärmar, med pekkontroller och en posterbild under inläsningen."
+
+#: build/onboarding.js:1
+msgid "Augmented Reality"
+msgstr "Förstärkt verklighet"
+
+#: build/onboarding.js:1
+msgid "View models in the room with WebXR, Scene Viewer, and iOS Quick Look."
+msgstr "Visa modeller i rummet med WebXR, Scene Viewer och iOS Quick Look."
+
+#: build/onboarding.js:1
+msgid "Hotspots & Initial View"
+msgstr "Hotspots och startvy"
+
+#: build/onboarding.js:1
+msgid "Annotate parts of the model and choose the exact camera angle it opens on."
+msgstr "Lägg till annoteringar på delar av modellen och välj exakt vilken kameravinkel den öppnas i."
+
+#: build/onboarding.js:1
+msgid "And much more"
+msgstr "Och mycket mer"
+
+#: build/onboarding.js:1
+msgid "Lighting, shadow and exposure control, axis locking, auto-rotate and fullscreen options."
+msgstr "Kontroll av belysning, skugga och exponering, axellåsning, automatisk rotation och fullskärmsalternativ."
+
+#: build/onboarding.js:1
+msgid "Axis locking, auto-rotate, custom camera angle and hotspot annotations."
+msgstr "Axellåsning, automatisk rotation, anpassad kameravinkel och hotspot-annoteringar."
+
+#: build/onboarding.js:1
+msgid "Back"
+msgstr "Tillbaka"
+
+#: build/onboarding.js:1
+msgid "Upgrade to Pro"
+msgstr "Uppgradera till Pro"
+
+#: build/onboarding.js:1
+msgid "Next"
+msgstr "Nästa"
+
+#: build/onboarding.js:1
+msgid "Paste [3d_viewer id=\"…\"] into any post or widget"
+msgstr "Klistra in [3d_viewer id=\"…\"] i valfritt inlägg eller widget"
+
+#: build/onboarding.js:1
+msgid "Gutenberg"
+msgstr "Gutenberg"
+
+#: build/onboarding.js:1
+msgid "Insert the 3D Model Viewer block in the editor"
+msgstr "Infoga blocket 3D-modellvisare i redigeraren"
+
+#: build/onboarding.js:1
+msgid "Elementor"
+msgstr "Elementor"
+
+#: build/onboarding.js:1
+msgid "Drag the Model Viewer widget into a section"
+msgstr "Dra widgeten Modellvisare till en sektion"
+
+#: build/onboarding.js:1
+msgid "Last step"
+msgstr "Sista steget"
+
+#: build/onboarding.js:1
+msgid "How will you add models?"
+msgstr "Hur kommer du att lägga till modeller?"
+
+#: build/onboarding.js:1
+msgid "Pick how you usually build pages and the steps below will match. You can still use any of the other methods later."
+msgstr "Välj hur du brukar bygga sidor så anpassas stegen nedan efter det. Du kan fortfarande använda någon av de andra metoderna senare."
+
+#: build/onboarding.js:1
+msgid "Preferred method"
+msgstr "Föredragen metod"
+
+#: build/onboarding.js:1
+msgid "Three ways to add a model — pick one above for step-by-step instructions:"
+msgstr "Tre sätt att lägga till en modell – välj ett ovan för steg-för-steg-instruktioner:"
+
+#: build/onboarding.js:1
+msgid "Edit with Elementor"
+msgstr "Redigera med Elementor"
+
+#: build/onboarding.js:1
+msgid "Open any page in the editor."
+msgstr "Öppna valfri sida i redigeraren."
+
+#: build/onboarding.js:1
+msgid "Drag the widget"
+msgstr "Dra widgeten"
+
+#: build/onboarding.js:1
+msgid "Find Model Viewer in the widget panel."
+msgstr "Hitta Modellvisare i widgetpanelen."
+
+#: build/onboarding.js:1
+msgid "Set the model file"
+msgstr "Ange modellfilen"
+
+#: build/onboarding.js:1
+msgid "Pick a model and publish."
+msgstr "Välj en modell och publicera."
+
+#: build/onboarding.js:1
+msgid "Add a 3D model"
+msgstr "Lägg till en 3D-modell"
+
+#: build/onboarding.js:1
+msgid "3D Viewer → Add New, then save."
+msgstr "3D Viewer → Lägg till ny, och spara sedan."
+
+#: build/onboarding.js:1
+msgid "Copy the shortcode"
+msgstr "Kopiera kortkoden"
+
+#: build/onboarding.js:1
+msgid "Shown after saving the model."
+msgstr "Visas när modellen har sparats."
+
+#: build/onboarding.js:1
+msgid "Paste it anywhere"
+msgstr "Klistra in den var som helst"
+
+#: build/onboarding.js:1
+msgid "Any post, page, widget or builder."
+msgstr "Valfritt inlägg, sida, widget eller sidbyggare."
+
+#: build/onboarding.js:1
+msgid "Add the block"
+msgstr "Lägg till blocket"
+
+#: build/onboarding.js:1
+msgid "Search for \"3D Model Viewer\" in the editor."
+msgstr "Sök efter ”3D-modellvisare” i redigeraren."
+
+#: build/onboarding.js:1
+msgid "Paste the model URL"
+msgstr "Klistra in modellens URL"
+
+#: build/onboarding.js:1
+msgid "Or upload a file from the Media Library."
+msgstr "Eller ladda upp en fil från mediabiblioteket."
+
+#: build/onboarding.js:1
+msgid "The viewer renders on the page."
+msgstr "Visaren renderas på sidan."
+
+#: build/onboarding.js:1
+msgid "Go to Dashboard"
+msgstr "Gå till panelen"
+
+#: build/onboarding.js:1
+msgid "Add Your First 3D Model"
+msgstr "Lägg till din första 3D-modell"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "Steg %1$d av %2$d: %3$s"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block title"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block description"
+msgid "Display interactive 3D models on the web."
+msgstr "Visa interaktiva 3D-modeller på webben."
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr "3d"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d model"
+msgstr "3d-modell"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d viewer"
+msgstr "3d-visare"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block title"
+msgid "3D Model Viewer"
+msgstr "3D-modellvisare"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block description"
+msgid "Easily embed 3D models in your WordPress site with this intuitive block."
+msgstr "Bädda enkelt in 3D-modeller på din WordPress-webbplats med det här intuitiva blocket."
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Viewer"
+msgstr "3d viewer"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Embedder"
+msgstr "3d-inbäddning"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Model Viewer"
+msgstr "3d-modellvisare"

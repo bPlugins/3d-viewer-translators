@@ -1,0 +1,4218 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce 2.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/3d-viewer\n"
+"Last-Translator: bPlugins\n"
+"Language-Team: Persian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-29T08:44:36+00:00\n"
+"PO-Revision-Date: 2026-11-30 03:20+0000\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Domain: 3d-viewer\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: 3d-viewer.php
+msgid "3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce"
+msgstr "3D Viewer - نمایشگر مدل سه‌بعدی و نمایشگر محصول سه‌بعدی با واقعیت افزوده برای WooCommerce"
+
+#. Plugin URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com/"
+msgstr "https://bplugins.com/"
+
+#. Description of the plugin
+#: 3d-viewer.php
+msgid "Display interactive 3D models. Upload GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF and STEP (.step, .stp); the Advanced viewer also opens PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD and BIM from a URL."
+msgstr "نمایش مدل‌های سه‌بعدی تعاملی. پرونده‌های GLB، glTF، OBJ، 3DS، STL، FBX، DAE، WRL، 3MF و STEP (.step، .stp) را بارگذاری کنید؛ نمایشگر پیشرفته همچنین PLY، OFF، 3DM، AMF، IFC، BREP، IGES، FCSTD و BIM را از یک نشانی باز می‌کند."
+
+#. Author of the plugin
+#: 3d-viewer.php
+msgid "bPlugins"
+msgstr "bPlugins"
+
+#. Author URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com"
+msgstr "https://bplugins.com"
+
+#: inc/Addons/BP3DProductModel.php:32
+msgid "3D Product Model"
+msgstr "مدل سه‌بعدی محصول"
+
+#: inc/Addons/BP3DProductModel.php:90
+#: inc/Addons/ModelViewer.php:99
+msgid "Model Viewer"
+msgstr "نمایشگر مدل"
+
+#: inc/Addons/BP3DProductModel.php:97
+#: inc/Addons/ModelViewer.php:381
+#: inc/Field/Viewer.php:344
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model"
+msgstr "مدل"
+
+#: inc/Addons/BP3DProductModel.php:102
+#: inc/Addons/ModelViewer.php:387
+#: inc/Field/Viewer.php:558
+msgid "Width"
+msgstr "عرض"
+
+#: inc/Addons/BP3DProductModel.php:117
+#: inc/Addons/ModelViewer.php:404
+#: inc/Field/Viewer.php:570
+msgid "Height"
+msgstr "ارتفاع"
+
+#: inc/Addons/Controls/b-select-file.php:114
+msgid "No file selected"
+msgstr "پرونده‌ای انتخاب نشده است"
+
+#: inc/Addons/Controls/b-select-file.php:122
+#: inc/Addons/Controls/b-select-file.php:124
+msgid "Choose File"
+msgstr "انتخاب پرونده"
+
+#: inc/Addons/Controls/b-select-file.php:123
+#: inc/Integrations/Dokan/ClassicForm.php:225
+#: build/dokan-vendor.js:1
+msgid "Replace"
+msgstr "جایگزینی"
+
+#: inc/Addons/Controls/b-select-file.php:129
+#: inc/Addons/Controls/b-select-file.php:130
+msgid "Remove"
+msgstr "حذف"
+
+#: inc/Addons/ModelViewer.php:33
+#: inc/Addons/ModelViewer.php:567
+msgid "3D Model Viewer"
+msgstr "نمایشگر مدل سه‌بعدی"
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:110
+#: inc/Field/Viewer.php:194
+#: inc/Woocommerce/ProductMeta.php:102
+#, php-format
+msgid "<strong>Notice:</strong> All 3D file formats are currently disabled for upload. Please enable the formats you need in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "<strong>توجه:</strong> بارگذاری همه فرمت‌های پرونده سه‌بعدی در حال حاضر غیرفعال است. لطفاً فرمت‌های مورد نیاز خود را در <a href=\"%s\" target=\"_blank\">تنظیمات 3D Viewer</a> فعال کنید."
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:117
+#: inc/Field/Viewer.php:223
+#, php-format
+msgid "All supported 3D formats (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) are enabled for upload by default. You can turn any of them off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "همه فرمت‌های سه‌بعدی پشتیبانی‌شده (GLB، GLTF، OBJ، STL، FBX، HDR و غیره) به‌طور پیش‌فرض برای بارگذاری فعال هستند. می‌توانید هر کدام را در <a href=\"%s\" target=\"_blank\">تنظیمات 3D Viewer</a> خاموش کنید."
+
+#: inc/Addons/ModelViewer.php:131
+#: inc/Base/ViewerListModern.php:154
+#: inc/Field/Viewer.php:236
+#: build/dashboard.js:1
+#: build/fluentcart-admin.js:1
+msgid "Viewer"
+msgstr "نمایشگر"
+
+#: inc/Addons/ModelViewer.php:135
+#: inc/Base/ViewerListModern.php:218
+msgid "Lite"
+msgstr "Lite"
+
+#: inc/Addons/ModelViewer.php:136
+#: inc/Base/ViewerListModern.php:218
+msgid "Advanced"
+msgstr "پیشرفته"
+
+#: inc/Addons/ModelViewer.php:142
+msgid "Select Model"
+msgstr "انتخاب مدل"
+
+#: inc/Addons/ModelViewer.php:146
+msgid "Paste Model URL"
+msgstr "نشانی مدل را جای‌گذاری کنید"
+
+#: inc/Addons/ModelViewer.php:150
+#: build/blocks/3d-viewer/index.js:1
+msgid "Use Decoder"
+msgstr "استفاده از رمزگشا"
+
+#: inc/Addons/ModelViewer.php:154
+#: inc/Field/Viewer.php:267
+#: inc/Integrations/Dokan/VendorPolicy.php:130
+#: inc/Woocommerce/ProductMeta.php:196
+msgid "None"
+msgstr "هیچ‌کدام"
+
+#: inc/Addons/ModelViewer.php:155
+#: inc/Field/Viewer.php:268
+msgid "Draco"
+msgstr "Draco"
+
+#: inc/Addons/ModelViewer.php:161
+msgid "Upload bin file"
+msgstr "بارگذاری پرونده bin"
+
+#: inc/Addons/ModelViewer.php:164
+msgid "Paste bin file URL"
+msgstr "نشانی پرونده bin را جای‌گذاری کنید"
+
+#: inc/Addons/ModelViewer.php:169
+msgid "Select Poster"
+msgstr "انتخاب پوستر"
+
+#: inc/Addons/ModelViewer.php:171
+msgid "Paste Poster URL"
+msgstr "نشانی پوستر را جای‌گذاری کنید"
+
+#: inc/Addons/ModelViewer.php:176
+#: inc/Field/Viewer.php:306
+#: build/blocks/3d-viewer/index.js:1
+msgid "Environment Image"
+msgstr "تصویر محیط"
+
+#: inc/Addons/ModelViewer.php:177
+msgid "Improves lighting and reflections on the model."
+msgstr "نورپردازی و بازتاب‌های مدل را بهبود می‌دهد."
+
+#: inc/Addons/ModelViewer.php:181
+#: inc/Field/Viewer.php:310
+msgid "Neutral"
+msgstr "خنثی"
+
+#: inc/Addons/ModelViewer.php:182
+#: inc/Field/Viewer.php:311
+msgid "Legacy"
+msgstr "قدیمی (Legacy)"
+
+#: inc/Addons/ModelViewer.php:183
+#: inc/Field/Viewer.php:312
+#: build/blocks/3d-viewer/index.js:1
+msgid "Custom"
+msgstr "سفارشی"
+
+#: inc/Addons/ModelViewer.php:189
+#: inc/Field/Viewer.php:322
+#: build/blocks/3d-viewer/index.js:1
+msgid "Custom Environment Image"
+msgstr "تصویر محیط سفارشی"
+
+#: inc/Addons/ModelViewer.php:191
+msgid "Paste Image URL"
+msgstr "نشانی تصویر را جای‌گذاری کنید"
+
+#: inc/Addons/ModelViewer.php:196
+#: inc/Field/Viewer.php:332
+#: build/blocks/3d-viewer/index.js:1
+msgid "HDR Skybox Image"
+msgstr "تصویر اسکای‌باکس HDR"
+
+#: inc/Addons/ModelViewer.php:197
+msgid "Shown as the background and used for environmental lighting. Accepts .hdr as well as JPG and PNG."
+msgstr "به‌عنوان پس‌زمینه نمایش داده می‌شود و برای نورپردازی محیطی استفاده می‌شود. علاوه بر JPG و PNG، پرونده .hdr را هم می‌پذیرد."
+
+#: inc/Addons/ModelViewer.php:199
+msgid "Paste Skybox Image URL"
+msgstr "نشانی تصویر اسکای‌باکس را جای‌گذاری کنید"
+
+#: inc/Addons/ModelViewer.php:210
+msgid "Fullscreen Button"
+msgstr "دکمه تمام‌صفحه"
+
+#: inc/Addons/ModelViewer.php:217
+#: build/blocks/3d-viewer/index.js:1
+msgid "Mouse Control"
+msgstr "کنترل با ماوس"
+
+#: inc/Addons/ModelViewer.php:219
+#: inc/Addons/ModelViewer.php:228
+#: inc/Addons/ModelViewer.php:246
+#: inc/Addons/ModelViewer.php:294
+#: inc/Addons/ModelViewer.php:326
+msgid "Enable"
+msgstr "فعال"
+
+#: inc/Addons/ModelViewer.php:220
+#: inc/Addons/ModelViewer.php:229
+#: inc/Addons/ModelViewer.php:247
+#: inc/Addons/ModelViewer.php:295
+#: inc/Addons/ModelViewer.php:327
+msgid "Disable"
+msgstr "غیرفعال"
+
+#: inc/Addons/ModelViewer.php:226
+#: build/blocks/3d-viewer/index.js:1
+msgid "Lazy Load"
+msgstr "بارگذاری تنبل"
+
+#: inc/Addons/ModelViewer.php:236
+#: build/blocks/3d-viewer/index.js:1
+msgid "Show progress bar"
+msgstr "نمایش نوار پیشرفت"
+
+#: inc/Addons/ModelViewer.php:244
+#: inc/Field/Settings.php:163
+#: inc/Field/Viewer.php:407
+msgid "Enable Zoom"
+msgstr "فعال‌سازی بزرگ‌نمایی"
+
+#: inc/Addons/ModelViewer.php:254
+#: inc/Field/Viewer.php:432
+#: build/blocks/3d-viewer/index.js:1
+msgid "Zoom In/Out Button"
+msgstr "دکمه بزرگ‌نمایی/کوچک‌نمایی"
+
+#: inc/Addons/ModelViewer.php:256
+#: inc/Addons/ModelViewer.php:265
+#: inc/Addons/ModelViewer.php:275
+#: inc/Addons/ModelViewer.php:284
+msgid "Show"
+msgstr "نمایش"
+
+#: inc/Addons/ModelViewer.php:257
+#: inc/Addons/ModelViewer.php:266
+#: inc/Addons/ModelViewer.php:276
+#: inc/Addons/ModelViewer.php:285
+msgid "Hide"
+msgstr "پنهان‌سازی"
+
+#: inc/Addons/ModelViewer.php:263
+#: inc/Field/Viewer.php:444
+#: build/blocks/3d-viewer/index.js:1
+msgid "Capture image"
+msgstr "گرفتن تصویر"
+
+#: inc/Addons/ModelViewer.php:273
+#: inc/Field/Viewer.php:457
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D File Download Button"
+msgstr "دکمه دانلود پرونده سه‌بعدی"
+
+#: inc/Addons/ModelViewer.php:282
+#: build/blocks/3d-viewer/index.js:1
+msgid "Show Loading Percentage"
+msgstr "نمایش درصد بارگذاری"
+
+#: inc/Addons/ModelViewer.php:292
+#: build/blocks/3d-viewer/index.js:1
+msgid "Enable Shadow"
+msgstr "فعال‌سازی سایه"
+
+#: inc/Addons/ModelViewer.php:302
+#: inc/Field/Viewer.php:363
+#: build/blocks/3d-viewer/index.js:1
+msgid "Exposure"
+msgstr "نوردهی"
+
+#: inc/Addons/ModelViewer.php:324
+#: inc/Field/Viewer.php:499
+#: inc/Woocommerce/ProductMeta.php:179
+#: build/blocks/3d-viewer/index.js:1
+#: build/dokan-vendor.js:1
+msgid "Enable AR"
+msgstr "فعال‌سازی واقعیت افزوده"
+
+#: inc/Addons/ModelViewer.php:334
+#: inc/Field/Viewer.php:510
+msgid "3D Source for iOS (Optional)"
+msgstr "منبع سه‌بعدی برای iOS (اختیاری)"
+
+#: inc/Addons/ModelViewer.php:336
+msgid "Paste USDZ Model URL"
+msgstr "نشانی مدل USDZ را جای‌گذاری کنید"
+
+#: inc/Addons/ModelViewer.php:344
+#: inc/Field/Viewer.php:521
+#: build/blocks/3d-viewer/index.js:1
+msgid "AR Placement"
+msgstr "جای‌گذاری در واقعیت افزوده"
+
+#: inc/Addons/ModelViewer.php:348
+msgid "Floor"
+msgstr "کف"
+
+#: inc/Addons/ModelViewer.php:349
+msgid "Wall"
+msgstr "دیوار"
+
+#: inc/Addons/ModelViewer.php:358
+#: inc/Field/Viewer.php:534
+#: build/blocks/3d-viewer/index.js:1
+msgid "AR Mode"
+msgstr "حالت واقعیت افزوده"
+
+#: inc/Addons/ModelViewer.php:362
+msgid "WebXR"
+msgstr "WebXR"
+
+#: inc/Addons/ModelViewer.php:363
+msgid "Scene Viewer"
+msgstr "Scene Viewer"
+
+#: inc/Addons/ModelViewer.php:364
+msgid "Quick Look"
+msgstr "Quick Look"
+
+#: inc/Addons/ModelViewer.php:420
+#: inc/Field/Viewer.php:597
+#: build/blocks/3d-viewer/index.js:1
+msgid "Background Color"
+msgstr "رنگ پس‌زمینه"
+
+#: inc/Addons/ModelViewer.php:570
+msgid "Select a model to preview it here."
+msgstr "برای پیش‌نمایش در اینجا، یک مدل انتخاب کنید."
+
+#: inc/admin.php:206
+msgid "Help & Demos - 3D Viewer"
+msgstr "راهنما و دموها - 3D Viewer"
+
+#: inc/admin.php:207
+msgid "Help & Demos"
+msgstr "راهنما و دموها"
+
+#: inc/admin.php:223
+#: inc/admin.php:237
+msgid "Guided Setup - 3D Viewer"
+msgstr "راه‌اندازی هدایت‌شده - 3D Viewer"
+
+#: inc/admin.php:224
+#: build/dashboard.js:1
+msgid "Guided Setup"
+msgstr "راه‌اندازی هدایت‌شده"
+
+#: inc/Base/AdminUi.php:195
+msgid "Recommended"
+msgstr "توصیه شده"
+
+#: inc/Base/AdminUi.php:195
+msgid "GLB and glTF"
+msgstr "GLB و glTF"
+
+#: inc/Base/AdminUi.php:195
+#: build/dashboard.js:1
+msgid "Augmented reality"
+msgstr "واقعیت افزوده"
+
+#: inc/Base/AdminUi.php:196
+msgid "OBJ, STL, FBX, STEP and more"
+msgstr "OBJ، STL، FBX، STEP و بیشتر"
+
+#: inc/Base/AdminUi.php:217
+msgid "You do not have permission to change the admin interface."
+msgstr "شما اجازه تغییر رابط مدیریت را ندارید."
+
+#: inc/Base/AdminUi.php:223
+msgid "Unknown admin interface."
+msgstr "رابط مدیریت ناشناخته."
+
+#: inc/Base/AdminUi.php:243
+msgid "Only changes how the screens look. Settings and viewers stay the same."
+msgstr "فقط ظاهر صفحه‌ها را تغییر می‌دهد. تنظیمات و نمایشگرها همان می‌مانند."
+
+#: inc/Base/AdminUi.php:247
+msgid "The interface is set by the BP3D_ADMIN_UI constant in wp-config.php."
+msgstr "رابط توسط ثابت BP3D_ADMIN_UI در wp-config.php تعیین شده است."
+
+#: inc/Base/AdminUi.php:248
+msgid "The interface is set by the bp3d_admin_ui filter."
+msgstr "رابط توسط فیلتر bp3d_admin_ui تعیین شده است."
+
+#: inc/Base/AdminUi.php:251
+msgid "The new interface could not be loaded on this site, so the classic one is used."
+msgstr "رابط جدید در این سایت بارگذاری نشد، بنابراین از رابط کلاسیک استفاده می‌شود."
+
+#: inc/Base/AdminUi.php:256
+#: inc/Base/AdminUi.php:317
+#: build/dashboard.js:1
+msgid "New"
+msgstr "جدید"
+
+#: inc/Base/AdminUi.php:256
+msgid "Switch to the new interface"
+msgstr "تغییر به رابط جدید"
+
+#: inc/Base/AdminUi.php:257
+#: inc/Base/AdminUi.php:317
+msgid "Classic (legacy)"
+msgstr "کلاسیک (قدیمی)"
+
+#: inc/Base/AdminUi.php:257
+#: inc/Base/AdminUi.php:359
+msgid "Switch to the classic interface"
+msgstr "تغییر به رابط کلاسیک"
+
+#: inc/Base/AdminUi.php:260
+msgid "Classic is the older form, kept as a fallback. It lacks the newer tools: the preview beside the form, the redesigned viewer list and saving without a reload. New features come to New only."
+msgstr "«کلاسیک» فرم قدیمی‌تر است که به‌عنوان جایگزین نگه داشته شده است. ابزارهای جدیدتر را ندارد: پیش‌نمایش کنار فرم، فهرست بازطراحی‌شده نمایشگرها و ذخیره بدون بارگذاری مجدد. ویژگی‌های جدید فقط به «جدید» اضافه می‌شوند."
+
+#: inc/Base/AdminUi.php:277
+#: inc/Base/AdminUi.php:280
+msgid "Admin interface"
+msgstr "رابط مدیریت"
+
+#: inc/Base/AdminUi.php:305
+msgid "Switch to classic"
+msgstr "تغییر به کلاسیک"
+
+#: inc/Base/AdminUi.php:305
+msgid "Try the new interface"
+msgstr "امتحان رابط جدید"
+
+#: inc/Base/AdminUi.php:311
+msgid "No preview beside the form in Classic: use Live Preview or the Preview tab."
+msgstr "در رابط «کلاسیک» پیش‌نمایشی کنار فرم وجود ندارد: از «پیش‌نمایش زنده» یا زبانه «پیش‌نمایش» استفاده کنید."
+
+#: inc/Base/AdminUi.php:316
+msgid "3D Viewer interface:"
+msgstr "رابط 3D Viewer:"
+
+#: inc/Base/AdminUi.php:352
+msgid "3D Viewer has a new interface."
+msgstr "3D Viewer رابط جدیدی دارد."
+
+#: inc/Base/AdminUi.php:353
+msgid "Your settings and viewers have not changed. If you prefer the previous screens, you can switch back now or at any time from 3D Viewer → Settings."
+msgstr "تنظیمات و نمایشگرهای شما تغییری نکرده‌اند. اگر صفحه‌های قبلی را ترجیح می‌دهید، می‌توانید هم‌اکنون یا هر زمان دیگری از 3D Viewer ← تنظیمات به آن‌ها برگردید."
+
+#: inc/Base/AdminUi.php:355
+msgid "Learn more"
+msgstr "بیشتر بدانید"
+
+#: inc/Base/AdminUi.php:357
+msgid "Keep the new interface"
+msgstr "حفظ رابط جدید"
+
+#: inc/Base/AdminUi.php:408
+msgid "The 3D Viewer settings on this page were not saved: the admin interface was switched while the page was open. Make those changes again."
+msgstr "تنظیمات 3D Viewer در این برگه ذخیره نشدند: رابط مدیریت هنگامی که برگه باز بود تغییر کرد. آن تغییرات را دوباره انجام دهید."
+
+#: inc/Base/EnqueueAssets.php:112
+#: inc/Base/PostTypeModelViewer.php:300
+msgid "Copy and paste this shortcode into your posts, pages and widget"
+msgstr "این کدکوتاه را کپی کنید و در نوشته‌ها، برگه‌ها و ابزارک‌های خود جای‌گذاری کنید"
+
+#. translators: %s: file extension in capitals, e.g. "IGES"
+#: inc/Base/ExtendMimeType.php:71
+#, php-format
+msgid "%s files can be uploaded with 3D Viewer Pro."
+msgstr "پرونده‌های %s را می‌توان با 3D Viewer Pro بارگذاری کرد."
+
+#: inc/Base/ExtendMimeType.php:73
+msgid "In the free plugin, the Advanced viewer can still open one from its URL."
+msgstr "در افزونه رایگان، نمایشگر پیشرفته همچنان می‌تواند چنین پرونده‌ای را از نشانی آن باز کند."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:87
+#, php-format
+msgid "%s uploads are turned off. Tick it under 3D Viewer › Settings › General › Allowed Mime Types, then upload again."
+msgstr "بارگذاری %s خاموش است. آن را در 3D Viewer ‹ تنظیمات ‹ عمومی ‹ انواع MIME مجاز تیک بزنید، سپس دوباره بارگذاری کنید."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:91
+#, php-format
+msgid "%s uploads are turned off on this site. Ask a site administrator to allow it in 3D Viewer Settings."
+msgstr "بارگذاری %s در این سایت خاموش است. از مدیر سایت بخواهید آن را در تنظیمات 3D Viewer مجاز کند."
+
+#: inc/Base/ExtendMimeType.php:107
+msgid "3D models"
+msgstr "مدل‌های سه‌بعدی"
+
+#. translators: %s: comma-separated list of 3D model file extensions.
+#: inc/Base/ExtendMimeType.php:109
+#, php-format
+msgid "This is not a 3D model file. Upload one of: %s."
+msgstr "این یک پرونده مدل سه‌بعدی نیست. یکی از این‌ها را بارگذاری کنید: %s."
+
+#: inc/Base/OnboardingNotice.php:75
+msgid "New to 3D Viewer? Take the 1-minute guided setup — it walks you through the file formats you can upload, your viewer defaults, and adding your first 3D model."
+msgstr "با 3D Viewer تازه آشنا شده‌اید؟ راه‌اندازی هدایت‌شده ۱ دقیقه‌ای را انجام دهید — شما را با فرمت‌های پرونده‌ای که می‌توانید بارگذاری کنید، پیش‌فرض‌های نمایشگر و افزودن نخستین مدل سه‌بعدی‌تان آشنا می‌کند."
+
+#: inc/Base/OnboardingNotice.php:77
+msgid "Start Guided Setup"
+msgstr "شروع راه‌اندازی هدایت‌شده"
+
+#: inc/Base/PostTypeModelViewer.php:148
+msgid "Model Updated"
+msgstr "مدل به‌روزرسانی شد"
+
+#: inc/Base/PostTypeModelViewer.php:160
+msgid "Date"
+msgstr "تاریخ"
+
+#: inc/Base/PostTypeModelViewer.php:162
+#: build/dashboard.js:1
+#: build/onboarding.js:1
+msgid "Shortcode"
+msgstr "کدکوتاه"
+
+#. translators: %s: the viewer's shortcode.
+#: inc/Base/PostTypeModelViewer.php:187
+#, php-format
+msgid "Copy shortcode: %s"
+msgstr "کپی کدکوتاه: %s"
+
+#: inc/Base/PostTypeModelViewer.php:188
+msgid "Copy To Clipboard"
+msgstr "کپی در کلیپ‌بورد"
+
+#: inc/Base/PostTypeModelViewer.php:200
+#: inc/Base/PostTypeModelViewer.php:201
+#: inc/Base/PostTypeModelViewer.php:202
+#: build/blocks/3d-viewer/index.js:1
+#: build/onboarding.js:1
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: inc/Base/PostTypeModelViewer.php:203
+msgid "Add New"
+msgstr "افزودن جدید"
+
+#: inc/Base/PostTypeModelViewer.php:204
+msgid " Add New"
+msgstr " افزودن جدید"
+
+#: inc/Base/PostTypeModelViewer.php:205
+msgid "New 3D Viewer"
+msgstr "نمایشگر سه‌بعدی جدید"
+
+#: inc/Base/PostTypeModelViewer.php:206
+msgid "Edit 3D Viewer"
+msgstr "ویرایش نمایشگر سه‌بعدی"
+
+#: inc/Base/PostTypeModelViewer.php:207
+msgid "Search Viewers"
+msgstr "جستجوی نمایشگرها"
+
+#: inc/Base/PostTypeModelViewer.php:208
+msgid "View 3D Viewer"
+msgstr "مشاهده نمایشگر سه‌بعدی"
+
+#: inc/Base/PostTypeModelViewer.php:209
+msgid "All 3D Viewers"
+msgstr "همه نمایشگرهای سه‌بعدی"
+
+#: inc/Base/PostTypeModelViewer.php:210
+msgid "Sorry, we couldn't find the Feed you are looking for."
+msgstr "متأسفیم، خوراکی که به دنبال آن هستید پیدا نشد."
+
+#: inc/Base/PostTypeModelViewer.php:212
+msgid "3D Viewer Options."
+msgstr "گزینه‌های 3D Viewer."
+
+#: inc/Base/PostTypeModelViewer.php:336
+#: build/admin-preview.js:1
+msgid "Live Preview"
+msgstr "پیش‌نمایش زنده"
+
+#: inc/Base/VendorUploadGuard.php:70
+#: inc/Base/VendorUploadGuard.php:291
+msgid "This file type is not allowed for vendors."
+msgstr "این نوع پرونده برای فروشندگان مجاز نیست."
+
+#: inc/Base/VendorUploadGuard.php:74
+#: inc/Base/VendorUploadGuard.php:79
+#: inc/Base/VendorUploadGuard.php:261
+#: inc/Base/VendorUploadGuard.php:267
+msgid "The uploaded file could not be read."
+msgstr "پرونده بارگذاری‌شده خوانده نشد."
+
+#: inc/Base/VendorUploadGuard.php:88
+msgid "This file contains HTML or script content and cannot be uploaded."
+msgstr "این پرونده حاوی HTML یا اسکریپت است و نمی‌توان آن را بارگذاری کرد."
+
+#: inc/Base/VendorUploadGuard.php:95
+msgid "This file is not a valid USDZ model."
+msgstr "این پرونده یک مدل USDZ معتبر نیست."
+
+#: inc/Base/VendorUploadGuard.php:109
+msgid "This file is not a valid GLB model."
+msgstr "این پرونده یک مدل GLB معتبر نیست."
+
+#: inc/Base/VendorUploadGuard.php:129
+msgid "The GLB model header is too large to check."
+msgstr "سرآیند مدل GLB برای بررسی بیش از حد بزرگ است."
+
+#: inc/Base/VendorUploadGuard.php:169
+msgid "This GLB model links to external files. Upload a self-contained GLB instead."
+msgstr "این مدل GLB به پرونده‌های خارجی پیوند دارد. به‌جای آن یک GLB خودبسنده (با همه منابع داخلی) بارگذاری کنید."
+
+#. translators: %s: maximum file size in megabytes
+#: inc/Base/VendorUploadGuard.php:304
+#, php-format
+msgid "This file is larger than the %s MB limit for vendor uploads."
+msgstr "حجم این پرونده بیشتر از محدودیت %s مگابایتی بارگذاری‌های فروشندگان است."
+
+#: inc/Base/ViewerListModern.php:150
+#: inc/Field/Viewer.php:609
+#: build/dashboard.js:1
+#: build/fluentcart-admin.js:1
+msgid "Preview"
+msgstr "پیش‌نمایش"
+
+#: inc/Base/ViewerListModern.php:155
+msgid "Status"
+msgstr "وضعیت"
+
+#: inc/Base/ViewerListModern.php:203
+msgid "No poster"
+msgstr "بدون پوستر"
+
+#. translators: %s: number of 3D models in the viewer.
+#: inc/Base/ViewerListModern.php:227
+#, php-format
+msgid "%s model"
+msgid_plural "%s models"
+msgstr[0] "%s مدل"
+msgstr[1] "%s مدل"
+
+#: inc/Base/ViewerListModern.php:252
+msgid "Password protected"
+msgstr "محافظت‌شده با رمز عبور"
+
+#: inc/Base/ViewerListModern.php:338
+msgid "List view"
+msgstr "نمای فهرستی"
+
+#: inc/Base/ViewerListModern.php:339
+msgid "Grid view"
+msgstr "نمای شبکه‌ای"
+
+#: inc/Base/ViewerListModern.php:342
+msgid "Layout"
+msgstr "چیدمان"
+
+#: inc/Field/Settings.php:79
+#: inc/Field/Viewer.php:160
+msgid "3D Viewer Settings"
+msgstr "تنظیمات 3D Viewer"
+
+#: inc/Field/Settings.php:93
+msgid "General"
+msgstr "عمومی"
+
+#: inc/Field/Settings.php:93
+msgid "General Settings"
+msgstr "تنظیمات عمومی"
+
+#: inc/Field/Settings.php:100
+msgid "Allowed Mime Types"
+msgstr "انواع MIME مجاز"
+
+#: inc/Field/Settings.php:101
+msgid "Select which 3D model and HDR file types can be uploaded to the media library. All supported formats are enabled by default; uncheck any you want to block."
+msgstr "انتخاب کنید کدام انواع پرونده مدل سه‌بعدی و HDR را می‌توان در کتابخانه رسانه بارگذاری کرد. همه فرمت‌های پشتیبانی‌شده به‌طور پیش‌فرض فعال هستند؛ تیک هر کدام را که می‌خواهید مسدود شود بردارید."
+
+#: inc/Field/Settings.php:110
+msgid "Delete data on uninstall"
+msgstr "حذف داده‌ها هنگام حذف نصب"
+
+#: inc/Field/Settings.php:112
+msgid "When you delete the plugin from the Plugins screen, this removes all 3D Viewer settings and viewers. Deactivating keeps everything. Nothing is removed while the Pro version is installed."
+msgstr "وقتی افزونه را از صفحه افزونه‌ها حذف می‌کنید، همه تنظیمات و نمایشگرهای 3D Viewer پاک می‌شوند. غیرفعال کردن، همه چیز را نگه می‌دارد. تا زمانی که نسخه Pro نصب باشد، چیزی پاک نمی‌شود."
+
+#: inc/Field/Settings.php:113
+#: inc/Field/Settings.php:155
+#: inc/Field/Settings.php:165
+#: inc/Field/Viewer.php:410
+#: inc/Field/Viewer.php:424
+#: inc/Field/Viewer.php:435
+#: inc/Field/Viewer.php:447
+#: inc/Field/Viewer.php:460
+#: inc/Field/Viewer.php:488
+#: inc/Integrations/Dokan/Settings.php:108
+#: inc/Integrations/Dokan/Settings.php:141
+#: inc/Integrations/FluentCart/Settings.php:40
+msgid "Yes"
+msgstr "بله"
+
+#: inc/Field/Settings.php:114
+#: inc/Field/Settings.php:156
+#: inc/Field/Settings.php:166
+#: inc/Field/Viewer.php:411
+#: inc/Field/Viewer.php:425
+#: inc/Field/Viewer.php:436
+#: inc/Field/Viewer.php:448
+#: inc/Field/Viewer.php:461
+#: inc/Field/Viewer.php:489
+#: inc/Integrations/Dokan/Settings.php:109
+#: inc/Integrations/Dokan/Settings.php:142
+#: inc/Integrations/FluentCart/Settings.php:41
+msgid "No"
+msgstr "خیر"
+
+#: inc/Field/Settings.php:130
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:130
+msgid "Woocommerce Settings"
+msgstr "تنظیمات WooCommerce"
+
+#: inc/Field/Settings.php:137
+msgid "Woocommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:138
+msgid "Adds 3D models to products and shows them on product pages."
+msgstr "مدل‌های سه‌بعدی را به محصولات اضافه می‌کند و آن‌ها را در برگه‌های محصول نمایش می‌دهد."
+
+#: inc/Field/Settings.php:145
+msgid "Theme Compatibility Mode"
+msgstr "حالت سازگاری با پوسته"
+
+#: inc/Field/Settings.php:146
+msgid "Enable if 3D Viewer is not compatible with this theme"
+msgstr "اگر 3D Viewer با این پوسته سازگار نیست، فعال کنید"
+
+#: inc/Field/Settings.php:153
+#: inc/Field/Viewer.php:395
+msgid "Moving Controls"
+msgstr "کنترل‌های حرکت"
+
+#: inc/Field/Settings.php:154
+msgid "Lets visitors rotate and pan the model with the mouse or a finger."
+msgstr "به بازدیدکنندگان اجازه می‌دهد مدل را با ماوس یا انگشت بچرخانند و جابه‌جا کنند."
+
+#: inc/Field/Settings.php:164
+msgid "Lets visitors zoom with the scroll wheel or a pinch. Needs Moving Controls."
+msgstr "به بازدیدکنندگان اجازه می‌دهد با چرخ ماوس یا حرکت دو انگشتی بزرگ‌نمایی کنند. به «کنترل‌های حرکت» نیاز دارد."
+
+#: inc/Field/Settings.php:176
+#: inc/Field/Viewer.php:470
+msgid "Loading Type"
+msgstr "نوع بارگذاری"
+
+#: inc/Field/Settings.php:177
+msgid "When the model file starts downloading: Auto lets the browser decide, Lazy waits until the viewer scrolls into view, Eager starts with the page."
+msgstr "زمان شروع دانلود پرونده مدل: «خودکار» تصمیم را به مرورگر می‌سپارد، «تنبل» صبر می‌کند تا نمایشگر با پیمایش در دید قرار بگیرد، و «فوری» همراه با بارگذاری برگه شروع می‌شود."
+
+#: inc/Field/Settings.php:179
+#: inc/Field/Viewer.php:473
+#: 3d-viewer-block/build/index.js:1
+msgid "Auto"
+msgstr "خودکار"
+
+#: inc/Field/Settings.php:180
+#: inc/Field/Viewer.php:474
+#: 3d-viewer-block/build/index.js:1
+msgid "Lazy"
+msgstr "تنبل"
+
+#: inc/Field/Settings.php:181
+#: inc/Field/Viewer.php:475
+#: 3d-viewer-block/build/index.js:1
+msgid "Eager"
+msgstr "فوری"
+
+#: inc/Field/Settings.php:195
+msgid "Woo Selectors"
+msgstr "انتخابگرهای Woo"
+
+#: inc/Field/Settings.php:195
+msgid "WooCommerce Selectors"
+msgstr "انتخابگرهای WooCommerce"
+
+#: inc/Field/Settings.php:204
+msgid "Gallery Selector"
+msgstr "انتخابگر گالری"
+
+#: inc/Field/Settings.php:205
+msgid "Write here the gallery selector"
+msgstr "انتخابگر گالری را اینجا بنویسید"
+
+#: inc/Field/Settings.php:213
+msgid "Gallery Item Selector"
+msgstr "انتخابگر مورد گالری"
+
+#: inc/Field/Settings.php:214
+msgid "Write here the gallery item selector"
+msgstr "انتخابگر مورد گالری را اینجا بنویسید"
+
+#: inc/Field/Settings.php:222
+msgid "Gallery Item Active Selector"
+msgstr "انتخابگر مورد فعال گالری"
+
+#: inc/Field/Settings.php:223
+msgid "Write here the gallery item active selector"
+msgstr "انتخابگر مورد فعال گالری را اینجا بنویسید"
+
+#: inc/Field/Settings.php:231
+msgid "Gallery Thumbnail Item Selector"
+msgstr "انتخابگر مورد تصویر بندانگشتی گالری"
+
+#: inc/Field/Settings.php:232
+msgid "Write here the gallery thumbnail item selector"
+msgstr "انتخابگر مورد تصویر بندانگشتی گالری را اینجا بنویسید"
+
+#: inc/Field/Settings.php:240
+msgid "Gallery Trigger Selector"
+msgstr "انتخابگر راه‌انداز گالری"
+
+#: inc/Field/Settings.php:241
+msgid "Write here the gallery trigger selector"
+msgstr "انتخابگر راه‌انداز گالری را اینجا بنویسید"
+
+#: inc/Field/Settings.php:252
+msgid "Shortcode Generator"
+msgstr "سازنده کدکوتاه"
+
+#: inc/Field/Settings.php:260
+msgid "Enable Gutenberg"
+msgstr "فعال‌سازی گوتنبرگ"
+
+#: inc/Field/Settings.php:261
+msgid "New viewers open in the block editor. Off uses the 3D Viewer form. Existing viewers keep the editor they were made with."
+msgstr "نمایشگرهای جدید در ویرایشگر بلوک باز می‌شوند. در حالت خاموش، از فرم 3D Viewer استفاده می‌شود. نمایشگرهای موجود همان ویرایشگری را که با آن ساخته شده‌اند حفظ می‌کنند."
+
+#. translators: 1: 3D file extension, 2: URL to the settings page.
+#: inc/Field/Viewer.php:204
+#: inc/Woocommerce/ProductMeta.php:112
+#, php-format
+msgid "<strong>Warning:</strong> The uploaded 3D model format (.%1$s) is currently disabled. Please enable it in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a> to ensure it loads properly."
+msgstr "<strong>هشدار:</strong> فرمت مدل سه‌بعدی بارگذاری‌شده (.%1$s) در حال حاضر غیرفعال است. لطفاً آن را در <a href=\"%2$s\" target=\"_blank\">تنظیمات 3D Viewer</a> فعال کنید تا به‌درستی بارگذاری شود."
+
+#: inc/Field/Viewer.php:237
+msgid "Choose Viewer"
+msgstr "انتخاب نمایشگر"
+
+#: inc/Field/Viewer.php:238
+#: build/blocks/3d-viewer/index.js:1
+msgid "Choose between Lite and Advanced viewer modes. Lite is optimized for GLB and GLTF files with strong performance and essential features. Advanced supports almost all 3D file types but offers a more streamlined feature set."
+msgstr "بین حالت‌های نمایشگر Lite و پیشرفته انتخاب کنید. Lite برای پرونده‌های GLB و GLTF با کارایی بالا و ویژگی‌های ضروری بهینه شده است. پیشرفته تقریباً از همه انواع پرونده سه‌بعدی پشتیبانی می‌کند، اما مجموعه ویژگی‌های محدودتری دارد."
+
+#: inc/Field/Viewer.php:251
+msgid "Upload Source"
+msgstr "بارگذاری منبع"
+
+#: inc/Field/Viewer.php:254
+#: inc/Woocommerce/ProductMeta.php:154
+msgid "3D Source"
+msgstr "منبع سه‌بعدی"
+
+#: inc/Field/Viewer.php:255
+msgid "Choose 3D Model"
+msgstr "انتخاب مدل سه‌بعدی"
+
+#: inc/Field/Viewer.php:256
+#: build/blocks/3d-viewer/index.js:1
+msgid "Specifies the URL of the 3D model file to be displayed in the viewer."
+msgstr "نشانی پرونده مدل سه‌بعدی را که در نمایشگر نمایش داده می‌شود مشخص می‌کند."
+
+#: inc/Field/Viewer.php:263
+msgid "Decoder"
+msgstr "رمزگشا"
+
+#: inc/Field/Viewer.php:264
+msgid "Choose Decoder"
+msgstr "انتخاب رمزگشا"
+
+#: inc/Field/Viewer.php:265
+msgid "Choose Decoder to decode the 3D model."
+msgstr "رمزگشا را برای رمزگشایی مدل سه‌بعدی انتخاب کنید."
+
+#: inc/Field/Viewer.php:278
+#: inc/Field/Viewer.php:280
+msgid "Upload Decoder File"
+msgstr "بارگذاری پرونده رمزگشا"
+
+#: inc/Field/Viewer.php:279
+msgid "Draco File"
+msgstr "پرونده Draco"
+
+#: inc/Field/Viewer.php:281
+msgid "Upload Decoder File to decode the 3D model."
+msgstr "پرونده رمزگشا را برای رمزگشایی مدل سه‌بعدی بارگذاری کنید."
+
+#: inc/Field/Viewer.php:288
+msgid "Upload Poster"
+msgstr "بارگذاری پوستر"
+
+#: inc/Field/Viewer.php:290
+msgid "3D Poster Image"
+msgstr "تصویر پوستر سه‌بعدی"
+
+#: inc/Field/Viewer.php:291
+msgid "Display a poster until loaded"
+msgstr "نمایش پوستر تا پایان بارگذاری"
+
+#: inc/Field/Viewer.php:292
+msgid "Upload or Select 3d Poster Image.  if you don't want to use just leave it empty"
+msgstr "تصویر پوستر سه‌بعدی را بارگذاری یا انتخاب کنید. اگر نمی‌خواهید از آن استفاده کنید، خالی بگذارید"
+
+#: inc/Field/Viewer.php:298
+msgid "Lighting & Environment"
+msgstr "نورپردازی و محیط"
+
+#: inc/Field/Viewer.php:307
+msgid "Lighting and reflections"
+msgstr "نورپردازی و بازتاب‌ها"
+
+#: inc/Field/Viewer.php:308
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets an environment image to improve lighting and reflections on the model."
+msgstr "یک تصویر محیط برای بهبود نورپردازی و بازتاب‌های مدل تنظیم می‌کند."
+
+#: inc/Field/Viewer.php:321
+#: inc/Field/Viewer.php:331
+#: 3d-viewer-block/build/index.js:1
+#: build/dokan-vendor.js:1
+msgid "Upload"
+msgstr "بارگذاری"
+
+#: inc/Field/Viewer.php:323
+msgid "Your own image"
+msgstr "تصویر خودتان"
+
+#: inc/Field/Viewer.php:324
+msgid "Upload or paste the URL of the image to use for lighting and reflections."
+msgstr "نشانی تصویری را که برای نورپردازی و بازتاب‌ها استفاده می‌شود بارگذاری یا جای‌گذاری کنید."
+
+#: inc/Field/Viewer.php:333
+msgid "Background and environmental lighting"
+msgstr "پس‌زمینه و نورپردازی محیطی"
+
+#: inc/Field/Viewer.php:334
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets a skybox image that appears as the background and provides environmental lighting for the model. Accepts .hdr as well as JPG and PNG."
+msgstr "یک تصویر اسکای‌باکس تنظیم می‌کند که به‌عنوان پس‌زمینه نمایش داده می‌شود و نورپردازی محیطی مدل را فراهم می‌کند. علاوه بر JPG و PNG، پرونده .hdr را هم می‌پذیرد."
+
+#: inc/Field/Viewer.php:364
+msgid "Brightness for Model"
+msgstr "روشنایی مدل"
+
+#: inc/Field/Viewer.php:365
+#: build/blocks/3d-viewer/index.js:1
+msgid "Adjusts the brightness of the model scene. Higher values make the model brighter."
+msgstr "روشنایی صحنه مدل را تنظیم می‌کند. مقادیر بالاتر مدل را روشن‌تر می‌کنند."
+
+#: inc/Field/Viewer.php:373
+msgid "Shadow Intensity"
+msgstr "شدت سایه"
+
+#: inc/Field/Viewer.php:374
+msgid "Shadow Intensity for Model"
+msgstr "شدت سایه مدل"
+
+#: inc/Field/Viewer.php:375
+msgid "Controls how dark or light the model’s shadow appears. Higher values create darker, more visible shadows."
+msgstr "میزان تیرگی یا روشنی سایه مدل را کنترل می‌کند. مقادیر بالاتر سایه‌های تیره‌تر و نمایان‌تری ایجاد می‌کنند."
+
+#: inc/Field/Settings.php:74
+#: inc/Field/Viewer.php:388
+#: build/blocks/3d-viewer/index.js:1
+#: build/dashboard.js:1
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: inc/Field/Viewer.php:396
+#: build/blocks/3d-viewer/index.js:1
+msgid "Allows users to rotate, pan, and interact with the model using a mouse or touch input."
+msgstr "به کاربران اجازه می‌دهد با ماوس یا لمس، مدل را بچرخانند، جابه‌جا کنند و با آن تعامل داشته باشند."
+
+#: inc/Field/Viewer.php:408
+msgid "Enable or Disable Zooming Behaviour"
+msgstr "فعال یا غیرفعال کردن بزرگ‌نمایی"
+
+#: inc/Field/Viewer.php:409
+msgid "Enables zooming in and out of the 3D model using mouse scroll or touch gestures."
+msgstr "بزرگ‌نمایی و کوچک‌نمایی مدل سه‌بعدی را با چرخ ماوس یا حرکات لمسی ممکن می‌کند."
+
+#: inc/Field/Viewer.php:421
+msgid "Full Screen Button"
+msgstr "دکمه تمام‌صفحه"
+
+#: inc/Field/Viewer.php:422
+msgid "Show/Hide Full Screen Button"
+msgstr "نمایش/پنهان کردن دکمه تمام‌صفحه"
+
+#: inc/Field/Viewer.php:423
+msgid "Show/Hide Full Screen Button in the 3D model viewer."
+msgstr "نمایش/پنهان کردن دکمه تمام‌صفحه در نمایشگر مدل سه‌بعدی."
+
+#: inc/Field/Viewer.php:433
+msgid "Show/Hide Zoom In/Out Button"
+msgstr "نمایش/پنهان کردن دکمه بزرگ‌نمایی/کوچک‌نمایی"
+
+#: inc/Field/Viewer.php:434
+msgid "Show/Hide Zoom In/Out Button in the 3D model viewer."
+msgstr "نمایش/پنهان کردن دکمه بزرگ‌نمایی/کوچک‌نمایی در نمایشگر مدل سه‌بعدی."
+
+#: inc/Field/Viewer.php:445
+msgid "Show a button that saves an image of the model"
+msgstr "نمایش دکمه‌ای که از مدل یک تصویر ذخیره می‌کند"
+
+#: inc/Field/Viewer.php:446
+msgid "Show/Hide Camera Button in the 3D model viewer."
+msgstr "نمایش/پنهان کردن دکمه دوربین در نمایشگر مدل سه‌بعدی."
+
+#: inc/Field/Viewer.php:458
+msgid "Show/Hide 3D File Download Button"
+msgstr "نمایش/پنهان کردن دکمه دانلود پرونده سه‌بعدی"
+
+#: inc/Field/Viewer.php:459
+msgid "Show/Hide 3D File Download Button in the 3D model viewer."
+msgstr "نمایش/پنهان کردن دکمه دانلود پرونده سه‌بعدی در نمایشگر مدل سه‌بعدی."
+
+#: inc/Field/Viewer.php:471
+msgid "Choose Loading type, default:  'Auto' "
+msgstr "نوع بارگذاری را انتخاب کنید، پیش‌فرض: «خودکار» "
+
+#: inc/Field/Viewer.php:485
+msgid "Progress bar"
+msgstr "نوار پیشرفت"
+
+#: inc/Field/Viewer.php:486
+msgid "Show or hide the progress bar"
+msgstr "نمایش یا پنهان کردن نوار پیشرفت"
+
+#: inc/Field/Viewer.php:487
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a progress bar during model loading to indicate loading status."
+msgstr "هنگام بارگذاری مدل، یک نوار پیشرفت برای نشان دادن وضعیت بارگذاری نمایش می‌دهد."
+
+#: inc/Field/Viewer.php:500
+msgid "Enables AR (Augmented Reality) so visitors can view the 3D model in their real environment on supported devices."
+msgstr "واقعیت افزوده (AR) را فعال می‌کند تا بازدیدکنندگان بتوانند مدل سه‌بعدی را در دستگاه‌های سازگار، در محیط واقعی خود ببینند."
+
+#: inc/Field/Viewer.php:511
+#: inc/Woocommerce/ProductMeta.php:155
+msgid "Upload Model Or Input Valid Model url"
+msgstr "مدل را بارگذاری کنید یا نشانی معتبر مدل را وارد کنید"
+
+#: inc/Field/Viewer.php:512
+msgid "Specifies the iOS-specific model file (.usdz) used for viewing the 3D model in AR on Apple devices."
+msgstr "پرونده مدل مخصوص iOS (.usdz) را که برای مشاهده مدل سه‌بعدی در واقعیت افزوده روی دستگاه‌های Apple استفاده می‌شود، مشخص می‌کند."
+
+#: inc/Field/Viewer.php:513
+#: inc/Woocommerce/ProductMeta.php:157
+msgid "Paste a URL or upload a file"
+msgstr "یک نشانی را جای‌گذاری کنید یا پرونده‌ای بارگذاری کنید"
+
+#: inc/Field/Viewer.php:522
+msgid "Defines how the model is placed in AR. Choose 'floor' to place the model on the ground or 'wall' to attach it to a vertical surface."
+msgstr "تعیین می‌کند مدل در واقعیت افزوده چگونه قرار بگیرد. «کف» را برای قرار دادن مدل روی زمین یا «دیوار» را برای چسباندن آن به یک سطح عمودی انتخاب کنید."
+
+#: inc/Field/Viewer.php:535
+msgid "Selects the AR viewing mode. 'Quick Look' is used for iOS devices, while other modes enable AR on supported Android devices."
+msgstr "حالت مشاهده واقعیت افزوده را انتخاب می‌کند. «Quick Look» برای دستگاه‌های iOS استفاده می‌شود، در حالی که حالت‌های دیگر واقعیت افزوده را در دستگاه‌های Android سازگار فعال می‌کنند."
+
+#: inc/Field/Viewer.php:551
+#: build/blocks/3d-viewer/index.js:1
+msgid "Style"
+msgstr "استایل"
+
+#: inc/Field/Viewer.php:559
+msgid "Sets the width of the 3D viewer. Use % for a width that follows its container, or a fixed unit such as px. Note: Width does not apply to the right-side live preview"
+msgstr "عرض نمایشگر سه‌بعدی را تنظیم می‌کند. برای عرضی که از نگهدارنده خود پیروی کند از % استفاده کنید، یا از یک واحد ثابت مانند px. توجه: عرض روی پیش‌نمایش زنده کناری اعمال نمی‌شود"
+
+#: inc/Field/Viewer.php:571
+msgid "Sets the height of the 3D viewer. Adjust this to control how much vertical space the model occupies."
+msgstr "ارتفاع نمایشگر سه‌بعدی را تنظیم می‌کند. با تغییر آن، میزان فضای عمودی‌ای را که مدل اشغال می‌کند کنترل کنید."
+
+#: inc/Field/Viewer.php:583
+msgid "Align"
+msgstr "چینش"
+
+#: inc/Field/Viewer.php:584
+msgid "Controls the alignment of the 3D viewer within its container, such as left, center, or right."
+msgstr "چینش نمایشگر سه‌بعدی را درون نگهدارنده آن کنترل می‌کند، مانند چپ، وسط یا راست."
+
+#: inc/Field/Viewer.php:598
+msgid "Set Background Color For 3d Model.If You don't need just leave blank. Default : 'transparent color'"
+msgstr "رنگ پس‌زمینه مدل سه‌بعدی را تنظیم کنید. اگر نیازی ندارید، خالی بگذارید. پیش‌فرض: «رنگ شفاف»"
+
+#: inc/Field/Viewer.php:599
+msgid "Sets the background color of the 3D viewer. Use transparent or any valid CSS color value."
+msgstr "رنگ پس‌زمینه نمایشگر سه‌بعدی را تنظیم می‌کند. از transparent یا هر مقدار رنگ معتبر CSS استفاده کنید."
+
+#. translators: 1: comma-separated file extensions, 2: URL to the settings page.
+#: inc/Helper/Utils.php:291
+#, php-format
+msgid "Enabled for upload: %1$s. You can change this in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "فعال برای بارگذاری: %1$s. می‌توانید این را در <a href=\"%2$s\" target=\"_blank\">تنظیمات 3D Viewer</a> تغییر دهید."
+
+#: inc/Integrations/Dokan/ClassicForm.php:54
+#: inc/Integrations/Dokan/ProductEditor.php:84
+#: inc/Integrations/Dokan/VendorModel.php:633
+#: inc/Integrations/FluentCart/AdminPage.php:52
+#: build/fluentcart-admin.js:1
+msgid "3D Model"
+msgstr "مدل سه‌بعدی"
+
+#: inc/Integrations/Dokan/ClassicForm.php:55
+#: inc/Integrations/Dokan/ProductEditor.php:85
+msgid "Show an interactive 3D model on the product page."
+msgstr "نمایش یک مدل سه‌بعدی تعاملی در برگه محصول."
+
+#: inc/Integrations/Dokan/ClassicForm.php:79
+msgid "Enable AR (view in your space)"
+msgstr "فعال‌سازی واقعیت افزوده (مشاهده در فضای شما)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:166
+msgid "3D model (GLB)"
+msgstr "مدل سه‌بعدی (GLB)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:167
+msgid "Upload / select GLB"
+msgstr "بارگذاری / انتخاب GLB"
+
+#: inc/Integrations/Dokan/ClassicForm.php:168
+msgid "A .glb file. It is shown in an interactive viewer on the product page."
+msgstr "یک پرونده .glb. در یک نمایشگر تعاملی در برگه محصول نمایش داده می‌شود."
+
+#: inc/Integrations/Dokan/ClassicForm.php:174
+#: inc/Integrations/Dokan/Settings.php:211
+#: inc/Integrations/Dokan/VendorModel.php:630
+#: build/dokan-vendor.js:1
+#: build/fluentcart-admin.js:1
+msgid "Poster image"
+msgstr "تصویر پوستر"
+
+#: inc/Integrations/Dokan/ClassicForm.php:175
+msgid "Upload / select image"
+msgstr "بارگذاری / انتخاب تصویر"
+
+#: inc/Integrations/Dokan/ClassicForm.php:176
+msgid "Shown while the 3D model loads."
+msgstr "هنگام بارگذاری مدل سه‌بعدی نمایش داده می‌شود."
+
+#: inc/Integrations/Dokan/ClassicForm.php:182
+#: inc/Woocommerce/ProductMeta.php:187
+#: build/dokan-vendor.js:1
+msgid "USDZ model (iOS AR)"
+msgstr "مدل USDZ (واقعیت افزوده iOS)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:183
+msgid "Upload / select USDZ"
+msgstr "بارگذاری / انتخاب USDZ"
+
+#: inc/Integrations/Dokan/ClassicForm.php:184
+#: build/dokan-vendor.js:1
+msgid "Optional. Used for AR on iPhone and iPad."
+msgstr "اختیاری. برای واقعیت افزوده در iPhone و iPad استفاده می‌شود."
+
+#. translators: %s: maximum file size in MB.
+#: inc/Integrations/Dokan/ClassicForm.php:207
+#, php-format
+msgid "(max %s MB)"
+msgstr "(حداکثر %s مگابایت)"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:224
+#: build/dokan-vendor.js:1
+#, php-format,js-format
+msgid "Replace %s"
+msgstr "جایگزینی %s"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:228
+#: build/dokan-vendor.js:1
+#, php-format,js-format
+msgid "Remove %s"
+msgstr "حذف %s"
+
+#: inc/Integrations/Dokan/ClassicForm.php:248
+#: inc/Integrations/Dokan/Settings.php:214
+#: build/dokan-vendor.js:1
+msgid "Viewer position"
+msgstr "موقعیت نمایشگر"
+
+#: inc/Integrations/Dokan/ClassicForm.php:250
+#: inc/Integrations/Dokan/ClassicForm.php:275
+#: build/dokan-vendor.js:1
+msgid "Set by the marketplace admin"
+msgstr "تنظیم‌شده توسط مدیر بازار"
+
+#: inc/Integrations/Dokan/ClassicForm.php:273
+#: inc/Integrations/Dokan/Settings.php:215
+#: inc/Woocommerce/ProductMeta.php:229
+#: build/dokan-vendor.js:1
+#: build/fluentcart-admin.js:1
+msgid "Background"
+msgstr "پس‌زمینه"
+
+#: inc/Integrations/Dokan/ClassicForm.php:281
+#: build/dokan-vendor.js:1
+msgid "Transparent"
+msgstr "شفاف"
+
+#: inc/Integrations/Dokan/ClassicForm.php:284
+#: build/dokan-vendor.js:1
+msgid "Shown behind the 3D model."
+msgstr "پشت مدل سه‌بعدی نمایش داده می‌شود."
+
+#: inc/Integrations/Dokan/ProductEditor.php:94
+msgid "3D viewer"
+msgstr "نمایشگر سه‌بعدی"
+
+#: inc/Integrations/Dokan/Settings.php:54
+msgid "Marketplace (Dokan)"
+msgstr "بازار (Dokan)"
+
+#: inc/Integrations/Dokan/Settings.php:61
+msgid "3D Viewer for Dokan marketplaces"
+msgstr "3D Viewer برای بازارهای Dokan"
+
+#: inc/Integrations/Dokan/Settings.php:72
+msgid "Vendors"
+msgstr "فروشنده‌ها"
+
+#: inc/Integrations/Dokan/Settings.php:105
+msgid "Allow vendors to add 3D models"
+msgstr "اجازه افزودن مدل سه‌بعدی به فروشندگان"
+
+#: inc/Integrations/Dokan/Settings.php:107
+msgid "Vendors can add a GLB model, a poster image, an optional USDZ file for iOS AR, a viewer position and a background color to their own products in the Dokan dashboard. Off by default."
+msgstr "فروشندگان می‌توانند در پیشخوان Dokan یک مدل GLB، یک تصویر پوستر، یک پرونده USDZ اختیاری برای واقعیت افزوده iOS، یک موقعیت نمایشگر و یک رنگ پس‌زمینه به محصولات خود اضافه کنند. به‌طور پیش‌فرض خاموش است."
+
+#: inc/Integrations/Dokan/Settings.php:114
+msgid "GLB and USDZ files only."
+msgstr "فقط پرونده‌های GLB و USDZ."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:116
+#, php-format
+msgid "Maximum file size: %s MB."
+msgstr "حداکثر اندازه پرونده: %s مگابایت."
+
+#: inc/Integrations/Dokan/Settings.php:117
+msgid "Vendors can only use files they uploaded themselves."
+msgstr "فروشندگان فقط می‌توانند از پرونده‌هایی استفاده کنند که خودشان بارگذاری کرده‌اند."
+
+#: inc/Integrations/Dokan/Settings.php:118
+msgid "One 3D model per product."
+msgstr "یک مدل سه‌بعدی برای هر محصول."
+
+#: inc/Integrations/Dokan/Settings.php:119
+msgid "Products with advanced 3D settings stay read-only for vendors."
+msgstr "محصولاتی که تنظیمات سه‌بعدی پیشرفته دارند، برای فروشندگان فقط‌خواندنی می‌مانند."
+
+#: inc/Integrations/Dokan/Settings.php:124
+msgid "Safety limits"
+msgstr "محدودیت‌های ایمنی"
+
+#: inc/Integrations/Dokan/Settings.php:132
+msgid "Saved restrictions"
+msgstr "محدودیت‌های ذخیره‌شده"
+
+#: inc/Integrations/Dokan/Settings.php:133
+msgid "These vendor restrictions were saved earlier and still apply:"
+msgstr "این محدودیت‌های فروشندگان پیش‌تر ذخیره شده‌اند و همچنان اعمال می‌شوند:"
+
+#: inc/Integrations/Dokan/Settings.php:139
+msgid "Use free defaults"
+msgstr "استفاده از پیش‌فرض‌های نسخه رایگان"
+
+#: inc/Integrations/Dokan/Settings.php:140
+msgid "Ignore the saved restrictions above and use the free defaults for every enabled vendor. This deletes nothing."
+msgstr "محدودیت‌های ذخیره‌شده بالا را نادیده بگیرید و برای همه فروشندگان فعال‌شده از پیش‌فرض‌های نسخه رایگان استفاده کنید. با این کار چیزی حذف نمی‌شود."
+
+#: inc/Integrations/Dokan/Settings.php:149
+msgid "More vendor controls are available in 3D Viewer Pro."
+msgstr "کنترل‌های بیشتری برای فروشندگان در 3D Viewer Pro در دسترس است."
+
+#. translators: %s: file types, e.g. "GLB, USDZ".
+#: inc/Integrations/Dokan/Settings.php:171
+#, php-format
+msgid "%s uploads are turned off in 3D Viewer Settings (Allowed Mime Types), so vendors cannot upload them."
+msgstr "بارگذاری %s در تنظیمات 3D Viewer (انواع MIME مجاز) خاموش است، بنابراین فروشندگان نمی‌توانند آن‌ها را بارگذاری کنند."
+
+#. translators: %s: Dokan version number.
+#: inc/Integrations/Dokan/Settings.php:184
+#, php-format
+msgid "The 3D Model field needs Dokan %s or newer in the new product editor. Vendors can still use it in the classic editor."
+msgstr "فیلد «مدل سه‌بعدی» در ویرایشگر جدید محصول به Dokan نسخه %s یا جدیدتر نیاز دارد. فروشندگان همچنان می‌توانند در ویرایشگر کلاسیک از آن استفاده کنند."
+
+#: inc/Integrations/Dokan/Settings.php:195
+msgid "Dokan did not show the 3D Model field in its new product editor recently. Vendors can still use the classic editor. Updating 3D Viewer and Dokan usually fixes this."
+msgstr "Dokan اخیراً فیلد «مدل سه‌بعدی» را در ویرایشگر جدید محصول خود نمایش نمی‌داد. فروشندگان همچنان می‌توانند از ویرایشگر کلاسیک استفاده کنند. به‌روزرسانی 3D Viewer و Dokan معمولاً این مشکل را برطرف می‌کند."
+
+#: inc/Integrations/Dokan/Settings.php:210
+#: inc/Integrations/Dokan/VendorModel.php:629
+#: build/dokan-vendor.js:1
+msgid "3D model"
+msgstr "مدل سه‌بعدی"
+
+#: inc/Integrations/Dokan/Settings.php:212
+#: inc/Integrations/Dokan/VendorModel.php:631
+msgid "USDZ model"
+msgstr "مدل USDZ"
+
+#: inc/Integrations/Dokan/Settings.php:213
+msgid "AR"
+msgstr "واقعیت افزوده"
+
+#. translators: %d: number of vendors.
+#: inc/Integrations/Dokan/Settings.php:222
+#, php-format
+msgid "Only %d selected vendor may add 3D models."
+msgid_plural "Only %d selected vendors may add 3D models."
+msgstr[0] "فقط %d فروشنده انتخاب‌شده می‌تواند مدل سه‌بعدی اضافه کند."
+msgstr[1] "فقط %d فروشنده انتخاب‌شده می‌توانند مدل سه‌بعدی اضافه کنند."
+
+#: inc/Integrations/Dokan/Settings.php:224
+msgid "Vendor access uses a rule this version cannot apply, so no vendor can add 3D models."
+msgstr "دسترسی فروشندگان از قاعده‌ای استفاده می‌کند که این نسخه نمی‌تواند اعمال کند، بنابراین هیچ فروشنده‌ای نمی‌تواند مدل سه‌بعدی اضافه کند."
+
+#. translators: %s: comma-separated field names.
+#: inc/Integrations/Dokan/Settings.php:234
+#, php-format
+msgid "Vendors may edit only: %s."
+msgstr "فروشندگان فقط این موارد را می‌توانند ویرایش کنند: %s."
+
+#: inc/Integrations/Dokan/Settings.php:235
+msgid "Vendors may not edit any 3D field."
+msgstr "فروشندگان نمی‌توانند هیچ فیلد سه‌بعدی‌ای را ویرایش کنند."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:241
+#, php-format
+msgid "Lower maximum file size: %s MB."
+msgstr "حداکثر اندازه پرونده کاهش‌یافته: %s مگابایت."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:246
+#, php-format
+msgid "Storage limit per vendor: %s MB."
+msgstr "محدودیت فضای ذخیره‌سازی برای هر فروشنده: %s مگابایت."
+
+#: inc/Integrations/Dokan/Settings.php:250
+msgid "Published products are read-only for vendors."
+msgstr "محصولات منتشرشده برای فروشندگان فقط‌خواندنی هستند."
+
+#. translators: %s: viewer position name.
+#: inc/Integrations/Dokan/Settings.php:261
+#, php-format
+msgid "Default viewer position for a first model: %s."
+msgstr "موقعیت پیش‌فرض نمایشگر برای نخستین مدل: %s."
+
+#: inc/Integrations/Dokan/Settings.php:265
+msgid "Free defaults are on, so these restrictions are currently ignored."
+msgstr "پیش‌فرض‌های نسخه رایگان فعال هستند، بنابراین این محدودیت‌ها در حال حاضر نادیده گرفته می‌شوند."
+
+#: inc/Integrations/Dokan/VendorModel.php:271
+msgid "3D Model: this viewer position is not available."
+msgstr "مدل سه‌بعدی: این موقعیت نمایشگر در دسترس نیست."
+
+#: inc/Integrations/Dokan/VendorModel.php:280
+msgid "3D Model: please choose a valid background color."
+msgstr "مدل سه‌بعدی: لطفاً یک رنگ پس‌زمینه معتبر انتخاب کنید."
+
+#: inc/Integrations/Dokan/VendorModel.php:496
+msgid "3D Model: these 3D settings are too large to save."
+msgstr "مدل سه‌بعدی: این تنظیمات سه‌بعدی برای ذخیره‌سازی بیش از حد بزرگ است."
+
+#: inc/Integrations/Dokan/VendorModel.php:601
+msgid "An earlier change is awaiting review."
+msgstr "یک تغییر قبلی در انتظار بررسی است."
+
+#: inc/Integrations/Dokan/VendorModel.php:603
+msgid "The 3D settings of published products are managed by the marketplace admin."
+msgstr "تنظیمات سه‌بعدی محصولات منتشرشده توسط مدیر بازار مدیریت می‌شود."
+
+#: inc/Integrations/Dokan/VendorModel.php:605
+msgid "This product's 3D settings are managed by the marketplace admin."
+msgstr "تنظیمات سه‌بعدی این محصول توسط مدیر بازار مدیریت می‌شود."
+
+#. translators: 1: field name, e.g. "3D model", 2: reason.
+#: inc/Integrations/Dokan/VendorModel.php:636
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/Integrations/Dokan/VendorModel.php:640
+msgid "this file is not one of your uploads."
+msgstr "این پرونده جزو پرونده‌هایی نیست که شما بارگذاری کرده‌اید."
+
+#: inc/Integrations/Dokan/VendorModel.php:645
+#: inc/Integrations/Dokan/VendorModel.php:683
+msgid "the file could not be found."
+msgstr "پرونده پیدا نشد."
+
+#: inc/Integrations/Dokan/VendorModel.php:652
+msgid "please choose a JPG, PNG, WebP or GIF image."
+msgstr "لطفاً یک تصویر JPG، PNG، WebP یا GIF انتخاب کنید."
+
+#. translators: %s: file extension, e.g. GLB.
+#: inc/Integrations/Dokan/VendorModel.php:657
+#, php-format
+msgid "please choose a .%s file."
+msgstr "لطفاً یک پرونده .%s انتخاب کنید."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/VendorModel.php:672
+#, php-format
+msgid "the file is larger than %s MB."
+msgstr "حجم پرونده بیشتر از %s مگابایت است."
+
+#: inc/Integrations/Dokan/VendorModel.php:677
+msgid "your storage space for 3D files is full."
+msgstr "فضای ذخیره‌سازی شما برای پرونده‌های سه‌بعدی پر شده است."
+
+#: inc/Integrations/Dokan/VendorModel.php:832
+msgid "This 3D model has extra settings from the marketplace admin, so only the admin can remove it."
+msgstr "این مدل سه‌بعدی تنظیمات اضافه‌ای از سوی مدیر بازار دارد، بنابراین فقط مدیر می‌تواند آن را حذف کند."
+
+#: inc/Integrations/Dokan/VendorPolicy.php:131
+#: inc/Woocommerce/ProductMeta.php:197
+msgid "Top of the product image"
+msgstr "بالای تصویر محصول"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:132
+#: inc/Woocommerce/ProductMeta.php:198
+msgid "Bottom of the product image"
+msgstr "پایین تصویر محصول"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:133
+msgid "Replace the product image with 3D"
+msgstr "جایگزینی تصویر محصول با سه‌بعدی"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:134
+msgid "Show 3D on the first gallery image"
+msgstr "نمایش سه‌بعدی روی اولین تصویر گالری"
+
+#: inc/Integrations/FluentCart/ProductModel.php:102
+msgid "In the gallery, as a thumbnail (recommended)"
+msgstr "در گالری، به‌عنوان تصویر بندانگشتی (توصیه‌شده)"
+
+#: inc/Integrations/FluentCart/ProductModel.php:103
+msgid "Above the gallery"
+msgstr "بالای گالری"
+
+#: inc/Integrations/FluentCart/ProductModel.php:104
+msgid "Below the gallery"
+msgstr "پایین گالری"
+
+#: inc/Integrations/FluentCart/ProductModel.php:105
+msgid "Instead of the gallery"
+msgstr "به‌جای گالری"
+
+#: inc/Integrations/FluentCart/ProductModel.php:106
+msgid "Nowhere (shortcode only)"
+msgstr "هیچ‌جا (فقط کدکوتاه)"
+
+#: inc/Integrations/FluentCart/Rest.php:48
+msgid "That is not a FluentCart product."
+msgstr "این یک محصول FluentCart نیست."
+
+#: inc/Integrations/FluentCart/Rest.php:51
+msgid "You are not allowed to edit this product."
+msgstr "شما اجازه ویرایش این محصول را ندارید."
+
+#: inc/Integrations/FluentCart/Rest.php:76
+msgid "Choose a 3D model file, for example a .glb."
+msgstr "یک پرونده مدل سه‌بعدی انتخاب کنید، برای نمونه یک پرونده .glb."
+
+#: inc/Integrations/FluentCart/Settings.php:32
+#: inc/Integrations/FluentCart/Settings.php:39
+msgid "FluentCart"
+msgstr "FluentCart"
+
+#: inc/Integrations/FluentCart/Settings.php:42
+msgid "Show 3D models on FluentCart product pages."
+msgstr "نمایش مدل‌های سه‌بعدی در برگه‌های محصول FluentCart."
+
+#: inc/Integrations/FluentCart/Settings.php:43
+msgid "Each product picks its model under 3D Model in the FluentCart product editor. Default is Enable."
+msgstr "هر محصول مدل خود را در بخش «مدل سه‌بعدی» ویرایشگر محصول FluentCart انتخاب می‌کند. پیش‌فرض «فعال» است."
+
+#: inc/Integrations/FluentCart/Storefront.php:182
+msgid "View the 3D model"
+msgstr "مشاهده مدل سه‌بعدی"
+
+#: inc/Promo.php:130
+msgid "Upgrade to Pro & Save 45% This Black Friday!"
+msgstr "در این Black Friday به Pro ارتقا دهید و ۴۵٪ صرفه‌جویی کنید!"
+
+#: inc/Promo.php:417
+msgid "FLAT 45% OFF!"
+msgstr "۴۵٪ تخفیف ثابت!"
+
+#. translators: %s: discount badge, e.g. "FLAT 45% OFF!"
+#: inc/Promo.php:435
+#, php-format
+msgid "3D Viewer's Biggest Black Friday Sale is Live – %s"
+msgstr "بزرگ‌ترین حراج Black Friday برای 3D Viewer آغاز شد – %s"
+
+#: inc/Promo.php:438
+msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to 3D Viewer Premium at an exclusive price."
+msgstr "بزرگ‌ترین تخفیف سال زودتر از موعد رسید! این فرصت سالانه شما برای ارتقا به 3D Viewer Premium با قیمتی استثنایی است."
+
+#: inc/Promo.php:441
+msgid "Hotspots & Annotations"
+msgstr "هات‌اسپات‌ها و یادداشت‌ها"
+
+#: inc/Promo.php:442
+msgid "Real-Time 3D Product Configuration"
+msgstr "پیکربندی بلادرنگ محصول سه‌بعدی"
+
+#: inc/Promo.php:443
+msgid "WooCommerce 3D Gallery"
+msgstr "گالری سه‌بعدی WooCommerce"
+
+#: inc/Promo.php:444
+msgid "More 3D Formats"
+msgstr "فرمت‌های سه‌بعدی بیشتر"
+
+#: inc/Promo.php:445
+msgid "AR on Product Pages"
+msgstr "واقعیت افزوده در برگه‌های محصول"
+
+#: inc/Promo.php:451
+msgid "Unlock PRO Features →"
+msgstr "باز کردن قفل ویژگی‌های PRO ←"
+
+#: inc/Promo.php:456
+#: build/dashboard.js:1
+msgid "Dismiss"
+msgstr "رد کردن"
+
+#: inc/Shortcode/Shortcode.php:44
+msgid "This 3D viewer has no model yet."
+msgstr "این نمایشگر سه‌بعدی هنوز مدلی ندارد."
+
+#: inc/Woocommerce/ProductMeta.php:46
+msgid "3D Product Settings"
+msgstr "تنظیمات سه‌بعدی محصول"
+
+#. translators: %s: URL to the settings page.
+#: inc/Woocommerce/ProductMeta.php:131
+#, php-format
+msgid "Uploading 3D files (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) is allowed by default. You can turn any format off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "بارگذاری پرونده‌های سه‌بعدی (GLB، GLTF، OBJ، STL، FBX، HDR و غیره) به‌طور پیش‌فرض مجاز است. می‌توانید هر فرمتی را در <a href=\"%s\" target=\"_blank\">تنظیمات 3D Viewer</a> خاموش کنید."
+
+#: inc/Woocommerce/ProductMeta.php:143
+msgid "Support"
+msgstr "پشتیبانی"
+
+#: inc/Woocommerce/ProductMeta.php:144
+msgid "Please leave a message if you encounter any issues on the product page."
+msgstr "اگر با مشکلی مواجه شدید، لطفاً در برگه محصول پیامی بگذارید."
+
+#: inc/Woocommerce/ProductMeta.php:145
+msgid "Support Center"
+msgstr "مرکز پشتیبانی"
+
+#: inc/Woocommerce/ProductMeta.php:146
+msgid "The free product viewer displays GLB and GLTF models. Premium adds OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY and WRL."
+msgstr "نمایشگر محصول رایگان، مدل‌های GLB و GLTF را نمایش می‌دهد. Premium فرمت‌های OBJ، STL، 3DM، 3DS، 3MF، AMF، BIM، BREP، DAE، FBX، FCSTD، IFC، IGES، STEP، OFF، PLY و WRL را اضافه می‌کند."
+
+#: inc/Woocommerce/ProductMeta.php:156
+msgid "Upload or paste a model URL. GLB and GLTF are supported; other formats need Premium."
+msgstr "نشانی یک مدل را بارگذاری یا جای‌گذاری کنید. GLB و GLTF پشتیبانی می‌شوند؛ فرمت‌های دیگر به Premium نیاز دارند."
+
+#: inc/Woocommerce/ProductMeta.php:164
+msgid "3D Poster"
+msgstr "پوستر سه‌بعدی"
+
+#: inc/Woocommerce/ProductMeta.php:165
+msgid "Upload Poster Or Input Valid poster/image url"
+msgstr "پوستر را بارگذاری کنید یا نشانی معتبر پوستر/تصویر را وارد کنید"
+
+#: inc/Woocommerce/ProductMeta.php:166
+msgid "Paste a URL or upload an image"
+msgstr "یک نشانی را جای‌گذاری کنید یا تصویری بارگذاری کنید"
+
+#: inc/Woocommerce/ProductMeta.php:167
+msgid "This image will display until the model is either loaded or fails to load."
+msgstr "این تصویر تا زمانی که مدل بارگذاری شود یا بارگذاری آن ناموفق باشد نمایش داده می‌شود."
+
+#: inc/Woocommerce/ProductMeta.php:180
+msgid "Let visitors view the model in their own space on supported devices."
+msgstr "به بازدیدکنندگان اجازه دهید در دستگاه‌های سازگار، مدل را در فضای خودشان ببینند."
+
+#: inc/Woocommerce/ProductMeta.php:188
+msgid "Optional .usdz file used for AR on iPhone and iPad."
+msgstr "پرونده .usdz اختیاری که برای واقعیت افزوده در iPhone و iPad استفاده می‌شود."
+
+#: inc/Woocommerce/ProductMeta.php:199
+msgid "Replace Product Image with 3D"
+msgstr "جایگزینی تصویر محصول با سه‌بعدی"
+
+#: inc/Woocommerce/ProductMeta.php:200
+msgid "Show 3D on First Image of Woocommerce Gallery"
+msgstr "نمایش سه‌بعدی روی اولین تصویر گالری WooCommerce"
+
+#. translators: %s: stored viewer position key.
+#: inc/Woocommerce/ProductMeta.php:207
+#, php-format
+msgid "%s (Premium)"
+msgstr "%s (Premium)"
+
+#: inc/Woocommerce/ProductMeta.php:216
+msgid "3D Viewer Position"
+msgstr "موقعیت 3D Viewer"
+
+#: inc/Woocommerce/ProductMeta.php:217
+msgid "Select the position of the viewer"
+msgstr "موقعیت نمایشگر را انتخاب کنید"
+
+#: inc/Woocommerce/ProductMeta.php:230
+msgid "Set Background color"
+msgstr "تنظیم رنگ پس‌زمینه"
+
+#: inc/Woocommerce/SingleProduct.php:183
+msgid "Awaiting product image"
+msgstr "در انتظار تصویر محصول"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Link"
+msgstr "پیوند"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model Settings"
+msgstr "تنظیمات مدل سه‌بعدی"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Model Source (.glb or .gltf)"
+msgstr "منبع مدل (.glb یا .gltf)"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enter Model URL"
+msgstr "نشانی مدل را وارد کنید"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Width:"
+msgstr "عرض:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep width 0, to auto width."
+msgstr "برای عرض خودکار، عرض را 0 بگذارید."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Height:"
+msgstr "ارتفاع:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep height 0, to 350px height."
+msgstr "برای ارتفاع 350px، ارتفاع را 0 بگذارید."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Controls via mouse/touch"
+msgstr "کنترل با ماوس/لمس"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Zoom"
+msgstr "بزرگ‌نمایی"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enable 'Controls via mouse/touch' to work Zoom!"
+msgstr "برای کار کردن بزرگ‌نمایی، «کنترل با ماوس/لمس» را فعال کنید!"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Loading Type:"
+msgstr "نوع بارگذاری:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Edit 3D Model:"
+msgstr "ویرایش مدل سه‌بعدی:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in left"
+msgstr "مدل سه‌بعدی در چپ"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in center"
+msgstr "مدل سه‌بعدی در وسط"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in right"
+msgstr "مدل سه‌بعدی در راست"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Please, upload Model or enter Model Link first!"
+msgstr "لطفاً ابتدا مدل را بارگذاری کنید یا پیوند مدل را وارد کنید!"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "View in 3D"
+msgstr "مشاهده سه‌بعدی"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "View image"
+msgstr "مشاهده تصویر"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "The 3D model could not be loaded."
+msgstr "مدل سه‌بعدی بارگذاری نشد."
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "View in AR"
+msgstr "مشاهده در واقعیت افزوده"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Close QR code"
+msgstr "بستن کد QR"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Point your phone camera at the code"
+msgstr "دوربین گوشی خود را به سمت کد بگیرید"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "QR code to view in AR"
+msgstr "کد QR برای مشاهده در واقعیت افزوده"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Exit fullscreen"
+msgstr "خروج از نمایش تمام‌صفحه"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Zoom in"
+msgstr "بزرگ‌نمایی"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Zoom out"
+msgstr "کوچک‌نمایی"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Enter fullscreen"
+msgstr "ورود به حالت تمام‌صفحه"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Take screenshot"
+msgstr "گرفتن اسکرین‌شات"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+#: build/blocks/3d-viewer/view.js:1
+#: build/frontend.js:1
+msgid "Download 3D model"
+msgstr "دانلود مدل سه‌بعدی"
+
+#: build/admin-preview.js:1
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "The Lite viewer opens only .glb and .gltf files, not %s."
+msgstr "نمایشگر Lite فقط پرونده‌های .glb و .gltf را باز می‌کند، نه %s را."
+
+#: build/admin-preview.js:1
+#: build/fluentcart-admin.js:1
+msgid "Switch the 3D Viewer to Advanced."
+msgstr "نمایشگر سه‌بعدی را به «پیشرفته» تغییر دهید."
+
+#: build/admin-preview.js:1
+msgid "No model selected"
+msgstr "هیچ مدلی انتخاب نشده است"
+
+#: build/admin-preview.js:1
+msgid "Loading your 3D model…"
+msgstr "در حال بارگذاری مدل سه‌بعدی شما…"
+
+#: build/admin-preview.js:1
+msgid "Your 3D model is ready to preview. Make sure all settings are configured correctly for the best experience."
+msgstr "مدل سه‌بعدی شما برای پیش‌نمایش آماده است. برای بهترین تجربه، مطمئن شوید همه تنظیمات درست پیکربندی شده‌اند."
+
+#: build/admin-preview.js:1
+msgid "The 3D model could not be loaded. Check its file or URL on the Model tab."
+msgstr "مدل سه‌بعدی بارگذاری نشد. پرونده یا نشانی آن را در زبانه «مدل» بررسی کنید."
+
+#: build/admin-preview.js:1
+msgid "The browser stopped drawing 3D (WebGL context lost). Reload the page to restore the preview."
+msgstr "مرورگر ترسیم سه‌بعدی را متوقف کرد (WebGL context از دست رفت). برای بازگرداندن پیش‌نمایش، برگه را دوباره بارگذاری کنید."
+
+#: build/admin-preview.js:1
+msgid "Live"
+msgstr "زنده"
+
+#: build/admin-preview.js:1
+msgid "Refresh Preview"
+msgstr "تازه‌سازی پیش‌نمایش"
+
+#: build/admin-preview.js:1
+msgid "Expand Preview"
+msgstr "باز کردن کامل پیش‌نمایش"
+
+#: build/admin-preview.js:1
+msgid "Collapse Preview"
+msgstr "جمع کردن پیش‌نمایش"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see a live preview here."
+msgstr "برای دیدن پیش‌نمایش زنده در اینجا، در زبانه «مدل» یک مدل سه‌بعدی بارگذاری کنید."
+
+#: build/admin-preview.js:1
+msgid "Desktop"
+msgstr "دسکتاپ"
+
+#: build/admin-preview.js:1
+msgid "Tablet"
+msgstr "تبلت"
+
+#: build/admin-preview.js:1
+msgid "Mobile"
+msgstr "موبایل"
+
+#: build/admin-preview.js:1
+msgid "Preview device"
+msgstr "دستگاه پیش‌نمایش"
+
+#: build/admin-preview.js:1
+msgid "Close preview"
+msgstr "بستن پیش‌نمایش"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see the preview."
+msgstr "برای دیدن پیش‌نمایش، در زبانه «مدل» یک مدل سه‌بعدی بارگذاری کنید."
+
+#: build/admin-preview.js:1
+msgid "Model Live Preview"
+msgstr "پیش‌نمایش زنده مدل"
+
+#: build/admin-preview.js:1
+msgid "Copy shortcode"
+msgstr "کپی کدکوتاه"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+msgid "Copied"
+msgstr "کپی شد"
+
+#: build/admin-preview.js:1
+msgid "Open a larger preview"
+msgstr "باز کردن پیش‌نمایش بزرگ‌تر"
+
+#: build/admin-preview.js:1
+msgid "Add a 3D model on the Model tab to preview it here."
+msgstr "برای پیش‌نمایش در اینجا، در زبانه «مدل» یک مدل سه‌بعدی اضافه کنید."
+
+#: build/admin-preview.js:1
+msgid "Reset view"
+msgstr "بازنشانی نما"
+
+#: build/admin-preview.js:1
+#: build/blocks/3d-viewer/index.js:1
+msgid "Fullscreen"
+msgstr "تمام‌صفحه"
+
+#: build/admin-preview.js:1
+msgid "Model preview failed to load. See the browser console for details."
+msgstr "پیش‌نمایش مدل بارگذاری نشد. برای جزئیات، کنسول مرورگر را ببینید."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "GLB and glTF, every feature"
+msgstr "GLB و glTF، با همه ویژگی‌ها"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "OBJ, STL, FBX, STEP and 14 more, fewer features"
+msgstr "OBJ، STL، FBX، STEP و ۱۴ فرمت دیگر، با ویژگی‌های کمتر"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets a placeholder image that is shown before the 3D model finishes loading."
+msgstr "تصویر جایگزینی تنظیم می‌کند که پیش از پایان بارگذاری مدل سه‌بعدی نمایش داده می‌شود."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Selects which decoder to use for loading the model. Choose Draco if your model is compressed, or None for standard models."
+msgstr "تعیین می‌کند برای بارگذاری مدل از کدام رمزگشا استفاده شود. اگر مدل شما فشرده شده است Draco را انتخاب کنید، یا برای مدل‌های استاندارد «هیچ‌کدام» را."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays zoom in and zoom out buttons on the viewer interface."
+msgstr "دکمه‌های بزرگ‌نمایی و کوچک‌نمایی را در رابط نمایشگر نمایش می‌دهد."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows a fullscreen button so users can view the model in fullscreen mode."
+msgstr "دکمه تمام‌صفحه‌ای نمایش می‌دهد تا کاربران بتوانند مدل را در حالت تمام‌صفحه ببینند."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a camera button that lets users capture the current view of the model."
+msgstr "دکمه دوربینی نمایش می‌دهد که به کاربران امکان می‌دهد از نمای فعلی مدل تصویر بگیرند."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a download button that allows users to download the 3D model file."
+msgstr "دکمه دانلودی نمایش می‌دهد که به کاربران امکان دانلود پرونده مدل سه‌بعدی را می‌دهد."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows the loading percentage while the 3D model is being loaded."
+msgstr "هنگام بارگذاری مدل سه‌بعدی، درصد بارگذاری را نمایش می‌دهد."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Delays loading the 3D model until it becomes visible on the screen, improving performance."
+msgstr "بارگذاری مدل سه‌بعدی را تا زمانی که روی صفحه قابل مشاهده شود به تأخیر می‌اندازد و کارایی را بهبود می‌دهد."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All 3D file formats are currently disabled for upload. Please enable them in settings."
+msgstr "بارگذاری همه فرمت‌های پرونده سه‌بعدی در حال حاضر غیرفعال است. لطفاً آن‌ها را در تنظیمات فعال کنید."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Notice: "
+msgstr "توجه: "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Enable in settings"
+msgstr "فعال‌سازی در تنظیمات"
+
+#: build/blocks/3d-viewer/index.js:1
+#, js-format
+msgid "Enabled for upload: %s. You can change this in "
+msgstr "فعال برای بارگذاری: %s. این مورد قابل تغییر است در "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All supported 3D formats are enabled for upload by default. You can turn any of them off in "
+msgstr "همه فرمت‌های سه‌بعدی پشتیبانی‌شده به‌طور پیش‌فرض برای بارگذاری فعال هستند. هر کدام را می‌توانید خاموش کنید در "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model URL"
+msgstr "نشانی مدل"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model Poster"
+msgstr "پوستر مدل"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Environment Image URL"
+msgstr "نشانی تصویر محیط"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "HDR Image URL"
+msgstr "نشانی تصویر HDR"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Bin File"
+msgstr "پرونده bin"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model for iOS (Optional)"
+msgstr "مدل سه‌بعدی برای iOS (اختیاری)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model (iOS)"
+msgstr "مدل سه‌بعدی (iOS)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Premium Features"
+msgstr "ویژگی‌های Premium"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Multiple models, tone mapping and applying textures are available in the premium version"
+msgstr "چند مدل، نگاشت تن و اعمال بافت‌ها در نسخه Premium در دسترس هستند"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Width "
+msgstr "عرض "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Height "
+msgstr "ارتفاع "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Options"
+msgstr "گزینه‌ها"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "autoplay, variant selector, animation selector, lock left-right, up-down rotation, auto rotate, zoom, set initial zoom available in premium version"
+msgstr "پخش خودکار، انتخابگر گونه، انتخابگر انیمیشن، قفل چرخش چپ-راست و بالا-پایین، چرخش خودکار، بزرگ‌نمایی و تنظیم بزرگ‌نمایی اولیه در نسخه Premium در دسترس هستند"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Mouse control does not work in Editor (Backend)."
+msgstr "کنترل با ماوس در ویرایشگر (پیشخوان مدیریت) کار نمی‌کند."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Copy Shortcode"
+msgstr "کپی کدکوتاه"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D file is not valid"
+msgstr "پرونده سه‌بعدی معتبر نیست"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Add Your 3D Model"
+msgstr "مدل سه‌بعدی خود را اضافه کنید"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Paste a model URL or upload a file to get started."
+msgstr "برای شروع، نشانی یک مدل را جای‌گذاری کنید یا پرونده‌ای بارگذاری کنید."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Upload 3D model"
+msgstr "بارگذاری مدل سه‌بعدی"
+
+#: build/dashboard.js:1
+msgid "Page width"
+msgstr "عرض برگه"
+
+#: build/dashboard.js:1
+msgid "Drag to resize · double-click to reset"
+msgstr "برای تغییر اندازه بکشید · برای بازنشانی دوبار کلیک کنید"
+
+#: build/dashboard.js:1
+#: build/onboarding.js:1
+msgid "Welcome"
+msgstr "خوش آمدید"
+
+#: build/dashboard.js:1
+msgid "Demos"
+msgstr "دموها"
+
+#: build/dashboard.js:1
+msgid "Pricing"
+msgstr "قیمت‌گذاری"
+
+#: build/dashboard.js:1
+msgid "Feature Comparison"
+msgstr "مقایسه ویژگی‌ها"
+
+#: build/dashboard.js:1
+msgid "Our Plugins"
+msgstr "افزونه‌های ما"
+
+#: build/dashboard.js:1
+msgid "Extensions"
+msgstr "افزودنی‌ها"
+
+#: build/dashboard.js:1
+msgid "3D Viewer dashboard"
+msgstr "پیشخوان 3D Viewer"
+
+#: build/dashboard.js:1
+msgid "NEW"
+msgstr "جدید"
+
+#: build/dashboard.js:1
+msgid "Upgrade"
+msgstr "ارتقا"
+
+#: build/dashboard.js:1
+msgid "Plugin Active"
+msgstr "افزونه فعال است"
+
+#: build/dashboard.js:1
+msgid "Pro Plan"
+msgstr "پلن Pro"
+
+#: build/dashboard.js:1
+msgid "Free Plan"
+msgstr "پلن رایگان"
+
+#: build/dashboard.js:1
+msgid "Analytics"
+msgstr "تجزیه و تحلیل"
+
+#: build/dashboard.js:1
+msgid "Plugin"
+msgstr "افزونه"
+
+#: build/dashboard.js:1
+msgid "Hotspots"
+msgstr "هات‌اسپات‌ها"
+
+#: build/dashboard.js:1
+msgid "Welcome to 3D Viewer 👋"
+msgstr "به 3D Viewer خوش آمدید 👋"
+
+#: build/dashboard.js:1
+msgid "Display interactive 3D models on your website with beautiful controls and smooth performance."
+msgstr "مدل‌های سه‌بعدی تعاملی را با کنترل‌های زیبا و عملکرد روان در وب‌سایت خود نمایش دهید."
+
+#: build/dashboard.js:1
+msgid "Create 3D Viewer"
+msgstr "ساخت نمایشگر سه‌بعدی"
+
+#: build/dashboard.js:1
+msgid "View Demos"
+msgstr "مشاهده دموها"
+
+#: build/dashboard.js:1
+msgid "Easy to use"
+msgstr "کار با آن آسان است"
+
+#: build/dashboard.js:1
+msgid "No coding required"
+msgstr "بدون نیاز به کدنویسی"
+
+#: build/dashboard.js:1
+msgid "Works with any theme"
+msgstr "سازگار با هر پوسته‌ای"
+
+#: build/dashboard.js:1
+msgid "Build a new 3D viewer for your product or model."
+msgstr "یک نمایشگر سه‌بعدی جدید برای محصول یا مدل خود بسازید."
+
+#: build/dashboard.js:1
+msgid "Explore ready-made demos and templates."
+msgstr "دموها و قالب‌های آماده را کاوش کنید."
+
+#: build/dashboard.js:1
+msgid "Shortcodes"
+msgstr "کدهای کوتاه"
+
+#: build/dashboard.js:1
+msgid "Copy any viewer's shortcode from the 3D Viewer list."
+msgstr "کدکوتاه هر نمایشگری را از فهرست 3D Viewer کپی کنید."
+
+#: build/dashboard.js:1
+msgid "Configure general settings and preferences."
+msgstr "تنظیمات عمومی و ترجیحات را پیکربندی کنید."
+
+#: build/dashboard.js:1
+msgid "Help & Documentation"
+msgstr "راهنما و مستندات"
+
+#: build/dashboard.js:1
+msgid "Get support and find helpful guides."
+msgstr "پشتیبانی بگیرید و راهنماهای مفید پیدا کنید."
+
+#: build/dashboard.js:1
+msgid "Explore more features with premium extensions."
+msgstr "ویژگی‌های بیشتری را با افزودنی‌های Premium کاوش کنید."
+
+#: build/dashboard.js:1
+msgid "Quick Access"
+msgstr "دسترسی سریع"
+
+#: build/dashboard.js:1
+msgid "Jump into the most used features and start creating your 3D viewer."
+msgstr "به پرکاربردترین ویژگی‌ها دسترسی پیدا کنید و ساخت نمایشگر سه‌بعدی خود را شروع کنید."
+
+#: build/dashboard.js:1
+msgid "Latest Updates & Changelog"
+msgstr "آخرین به‌روزرسانی‌ها و ثبت تغییرات"
+
+#: build/dashboard.js:1
+msgid "View All Updates →"
+msgstr "مشاهده همه به‌روزرسانی‌ها ←"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Version %s"
+msgstr "نسخه %s"
+
+#: build/dashboard.js:1
+msgid "Getting Started"
+msgstr "شروع به کار"
+
+#: build/dashboard.js:1
+msgid "Follow these simple setup steps."
+msgstr "این مراحل ساده راه‌اندازی را دنبال کنید."
+
+#: build/dashboard.js:1
+msgid "Editor"
+msgstr "ویرایشگر"
+
+#: build/dashboard.js:1
+msgid "Read the Full Documentation"
+msgstr "خواندن مستندات کامل"
+
+#: build/dashboard.js:1
+msgid "Browse through our guides, settings reference, and examples for every single feature."
+msgstr "راهنماها، مرجع تنظیمات و نمونه‌های هر ویژگی را مرور کنید."
+
+#: build/dashboard.js:1
+msgid "Open Documentation →"
+msgstr "باز کردن مستندات ←"
+
+#: build/dashboard.js:1
+msgid "Go 3D Viewer Pro!"
+msgstr "به 3D Viewer Pro ارتقا دهید!"
+
+#: build/dashboard.js:1
+msgid "Unlock advanced rendering & custom features."
+msgstr "رندرینگ پیشرفته و ویژگی‌های سفارشی را باز کنید."
+
+#: build/dashboard.js:1
+msgid "View Pricing Plan →"
+msgstr "مشاهده پلن‌های قیمت ←"
+
+#: build/dashboard.js:1
+msgid "Need Any Assistance?"
+msgstr "به کمک نیاز دارید؟"
+
+#: build/dashboard.js:1
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr "تیم پشتیبانی متخصص ما همیشه آماده است تا به‌سرعت به شما کمک کند."
+
+#: build/dashboard.js:1
+msgid "Contact Support"
+msgstr "تماس با پشتیبانی"
+
+#: build/dashboard.js:1
+msgid "Join Our Community"
+msgstr "به انجمن ما بپیوندید"
+
+#: build/dashboard.js:1
+msgid "Get tutorials, plugin updates, and share thoughts with other creators."
+msgstr "آموزش‌ها و به‌روزرسانی‌های افزونه را دریافت کنید و دیدگاه‌های خود را با سازندگان دیگر به اشتراک بگذارید."
+
+#: build/dashboard.js:1
+msgid "Join Community"
+msgstr "پیوستن به انجمن"
+
+#: build/dashboard.js:1
+msgid "Request a Feature"
+msgstr "درخواست یک ویژگی"
+
+#: build/dashboard.js:1
+msgid "Have an idea that would make this plugin better? Let us know!"
+msgstr "ایده‌ای دارید که این افزونه را بهتر کند؟ به ما بگویید!"
+
+#: build/dashboard.js:1
+msgid "Submit Idea"
+msgstr "ارسال ایده"
+
+#: build/dashboard.js:1
+msgid "Loving This Plugin?"
+msgstr "این افزونه را دوست دارید؟"
+
+#: build/dashboard.js:1
+msgid "We're a small team pouring our heart and soul into this plugin."
+msgstr "ما یک تیم کوچک هستیم که با تمام وجود روی این افزونه کار می‌کنیم."
+
+#: build/dashboard.js:1
+msgid "Leave a Review"
+msgstr "ثبت نقد و بررسی"
+
+#: build/dashboard.js:1
+msgid "All"
+msgstr "همه"
+
+#: build/dashboard.js:1
+msgid "Camera & Controls"
+msgstr "دوربین و کنترل‌ها"
+
+#: build/dashboard.js:1
+msgid "Lighting"
+msgstr "نورپردازی"
+
+#: build/dashboard.js:1
+msgid "Variants & Textures"
+msgstr "گونه‌ها و بافت‌ها"
+
+#: build/dashboard.js:1
+msgid "Performance & Mobile"
+msgstr "کارایی و موبایل"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See the %s in action"
+msgstr "%s را در عمل ببینید"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Demo Example"
+msgid_plural "%d Demo Examples"
+msgstr[0] "%d نمونه دمو"
+msgstr[1] "%d نمونه دمو"
+
+#: build/dashboard.js:1
+msgid "Browse ready-made demos - click any card to open a live, interactive preview."
+msgstr "دموهای آماده را مرور کنید - روی هر کارتی کلیک کنید تا پیش‌نمایش زنده و تعاملی آن باز شود."
+
+#: build/dashboard.js:1
+msgid "Fully Interactive"
+msgstr "کاملاً تعاملی"
+
+#: build/dashboard.js:1
+msgid "Works with Any Theme"
+msgstr "سازگار با هر پوسته‌ای"
+
+#: build/dashboard.js:1
+#: build/onboarding.js:1
+msgid "Pro"
+msgstr "Pro"
+
+#: build/dashboard.js:1
+msgid "Need Help?"
+msgstr "به کمک نیاز دارید؟"
+
+#: build/dashboard.js:1
+msgid "Check our documentation or get support from our team."
+msgstr "مستندات ما را ببینید یا از تیم ما پشتیبانی بگیرید."
+
+#: build/dashboard.js:1
+msgid "View Docs"
+msgstr "مشاهده مستندات"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%1$d of %2$d"
+msgstr "%1$d از %2$d"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s demo"
+msgstr "دموی %s"
+
+#: build/dashboard.js:1
+msgid "Open in new tab"
+msgstr "باز کردن در زبانهٔ جدید"
+
+#: build/dashboard.js:1
+msgid "Close demo"
+msgstr "بستن دمو"
+
+#: build/dashboard.js:1
+msgid "Loading demo…"
+msgstr "در حال بارگذاری دمو…"
+
+#: build/dashboard.js:1
+msgid "Previous demo"
+msgstr "دموی قبلی"
+
+#: build/dashboard.js:1
+msgid "Next demo"
+msgstr "دموی بعدی"
+
+#: build/dashboard.js:1
+msgid "Search demos..."
+msgstr "جستجوی دموها..."
+
+#: build/dashboard.js:1
+msgid "Search demos"
+msgstr "جستجوی دموها"
+
+#: build/dashboard.js:1
+msgid "Filter demos"
+msgstr "فیلتر دموها"
+
+#: build/dashboard.js:1
+msgid "More Filters"
+msgstr "فیلترهای بیشتر"
+
+#: build/dashboard.js:1
+msgid "No demos match your search."
+msgstr "هیچ دمویی با جستجوی شما مطابقت ندارد."
+
+#: build/dashboard.js:1
+msgid "Gutenberg Block"
+msgstr "بلوک گوتنبرگ"
+
+#: build/dashboard.js:1
+msgid "Add the 3D viewer using Gutenberg block."
+msgstr "نمایشگر سه‌بعدی را با بلوک گوتنبرگ اضافه کنید."
+
+#: build/dashboard.js:1
+msgid "Supports Popular 3D Formats (GLB, GLTF, OBJ, STL, and more)"
+msgstr "پشتیبانی از فرمت‌های سه‌بعدی محبوب (GLB، GLTF، OBJ، STL و بیشتر)"
+
+#: build/dashboard.js:1
+msgid "Works with all major 3D model formats."
+msgstr "با همه فرمت‌های اصلی مدل سه‌بعدی کار می‌کند."
+
+#: build/dashboard.js:1
+msgid "Support for external model URLs"
+msgstr "پشتیبانی از نشانی‌های خارجی مدل"
+
+#: build/dashboard.js:1
+msgid "Load models from any external source."
+msgstr "بارگذاری مدل‌ها از هر منبع خارجی."
+
+#: build/dashboard.js:1
+msgid "Show 3D product on your WooCommerce product pages"
+msgstr "نمایش محصول سه‌بعدی در برگه‌های محصول WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Display 3D models on product pages."
+msgstr "نمایش مدل‌های سه‌بعدی در برگه‌های محصول."
+
+#: build/dashboard.js:1
+msgid "Touch, Pan, Zoom & Rotate controls"
+msgstr "کنترل‌های لمس، پیمایش، بزرگ‌نمایی و چرخش"
+
+#: build/dashboard.js:1
+msgid "Interactive 3D viewing controls."
+msgstr "کنترل‌های تعاملی مشاهده سه‌بعدی."
+
+#: build/dashboard.js:1
+msgid "Lazy Loading for Performance"
+msgstr "بارگذاری تنبل برای کارایی بهتر"
+
+#: build/dashboard.js:1
+msgid "Load models only when needed."
+msgstr "بارگذاری مدل‌ها فقط در صورت نیاز."
+
+#: build/dashboard.js:1
+msgid "Add a poster image to show while the model is loading (Lite View)"
+msgstr "افزودن تصویر پوستر برای نمایش هنگام بارگذاری مدل (نمایشگر Lite)"
+
+#: build/dashboard.js:1
+msgid "Show a preview image before the 3D model loads."
+msgstr "نمایش یک تصویر پیش‌نمایش پیش از بارگذاری مدل سه‌بعدی."
+
+#: build/dashboard.js:1
+msgid "Display a progress bar until the 3D file is fully loaded"
+msgstr "نمایش نوار پیشرفت تا زمانی که پرونده سه‌بعدی کامل بارگذاری شود"
+
+#: build/dashboard.js:1
+msgid "Keep users informed during loading."
+msgstr "کاربران را هنگام بارگذاری در جریان بگذارید."
+
+#: build/dashboard.js:1
+msgid "Display loading progress as a percentage"
+msgstr "نمایش پیشرفت بارگذاری به‌صورت درصد"
+
+#: build/dashboard.js:1
+msgid "Show exact loading percentage."
+msgstr "نمایش درصد دقیق بارگذاری."
+
+#: build/dashboard.js:1
+msgid "Enable/Disable moving control"
+msgstr "فعال/غیرفعال کردن کنترل حرکت"
+
+#: build/dashboard.js:1
+msgid "Turn on or off model movement."
+msgstr "روشن یا خاموش کردن حرکت مدل."
+
+#: build/dashboard.js:1
+msgid "Elementor Widget/Addons"
+msgstr "ابزارک/افزودنی‌های Elementor"
+
+#: build/dashboard.js:1
+msgid "Use with Elementor and more add-ons."
+msgstr "استفاده با Elementor و افزودنی‌های دیگر."
+
+#: build/dashboard.js:1
+msgid "Show/Hide Fullscreen Button on the Viewer"
+msgstr "نمایش/پنهان کردن دکمه تمام‌صفحه در نمایشگر"
+
+#: build/dashboard.js:1
+msgid "Toggle fullscreen button visibility."
+msgstr "نمایش یا پنهان کردن دکمه تمام‌صفحه."
+
+#: build/dashboard.js:1
+msgid "Preset to save your preferred viewer configurations"
+msgstr "پیش‌تنظیم برای ذخیره پیکربندی‌های دلخواه نمایشگر"
+
+#: build/dashboard.js:1
+msgid "Save and reuse your settings."
+msgstr "تنظیمات خود را ذخیره و دوباره استفاده کنید."
+
+#: build/dashboard.js:1
+msgid "Auto-Rotation to view in 360° without interaction"
+msgstr "چرخش خودکار برای مشاهده ۳۶۰ درجه بدون نیاز به تعامل"
+
+#: build/dashboard.js:1
+msgid "Enable automatic rotation."
+msgstr "فعال‌سازی چرخش خودکار."
+
+#: build/dashboard.js:1
+msgid "Full viewer settings on Elementor widget/addons"
+msgstr "تنظیمات کامل نمایشگر در ابزارک/افزودنی‌های Elementor"
+
+#: build/dashboard.js:1
+msgid "Advanced viewer settings in Elementor."
+msgstr "تنظیمات پیشرفته نمایشگر در Elementor."
+
+#: build/dashboard.js:1
+msgid "Add multiple 3D models into a single viewer gallery"
+msgstr "افزودن چندین مدل سه‌بعدی به یک گالری نمایشگر"
+
+#: build/dashboard.js:1
+msgid "Create galleries with multiple models."
+msgstr "ساخت گالری با چندین مدل."
+
+#: build/dashboard.js:1
+msgid "Add 3D models for each variant for the WooCommerce product"
+msgstr "افزودن مدل سه‌بعدی برای هر متغیر محصول WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Show different models for each variant."
+msgstr "نمایش مدل‌های متفاوت برای هر متغیر."
+
+#: build/dashboard.js:1
+msgid "Adjust lighting, shadow intensity, and exposure"
+msgstr "تنظیم نورپردازی، شدت سایه و نوردهی"
+
+#: build/dashboard.js:1
+msgid "Control lighting and visual effects."
+msgstr "کنترل نورپردازی و جلوه‌های بصری."
+
+#: build/dashboard.js:1
+msgid "Enable or disable auto-rotate, and autoplay"
+msgstr "فعال یا غیرفعال کردن چرخش خودکار و پخش خودکار"
+
+#: build/dashboard.js:1
+msgid "More control over viewer behavior."
+msgstr "کنترل بیشتر بر رفتار نمایشگر."
+
+#: build/dashboard.js:1
+msgid "Set a custom camera angle for the perfect first impression"
+msgstr "تنظیم زاویه دوربین سفارشی برای بهترین برداشت نخست"
+
+#: build/dashboard.js:1
+msgid "Create the best initial view for your audience."
+msgstr "بهترین نمای آغازین را برای مخاطبان خود بسازید."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions"
+msgstr "شامل همه افزودنی‌های Premium"
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WooCommerce"
+msgstr "پیکربند محصول سه‌بعدی برای WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Cloud storage extension"
+msgstr "افزودنی فضای ذخیره‌سازی ابری"
+
+#: build/dashboard.js:1
+msgid "Hotspots and annotations"
+msgstr "هات‌اسپات‌ها و یادداشت‌ها"
+
+#: build/dashboard.js:1
+msgid "Point out product details."
+msgstr "جزئیات محصول را مشخص کنید."
+
+#: build/dashboard.js:1
+msgid "Several 3D models in one viewer gallery"
+msgstr "چند مدل سه‌بعدی در یک گالری نمایشگر"
+
+#: build/dashboard.js:1
+msgid "A different 3D model for each WooCommerce variation"
+msgstr "یک مدل سه‌بعدی متفاوت برای هر متغیر WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Auto-rotate and autoplay"
+msgstr "چرخش خودکار و پخش خودکار"
+
+#: build/dashboard.js:1
+msgid "A custom camera angle for the first view"
+msgstr "زاویه دوربین سفارشی برای نمای اول"
+
+#: build/dashboard.js:1
+msgid "Full viewer settings in the Elementor widget"
+msgstr "تنظیمات کامل نمایشگر در ابزارک Elementor"
+
+#: build/dashboard.js:1
+msgid "Tone mapping and textures"
+msgstr "نگاشت تن و بافت‌ها"
+
+#: build/dashboard.js:1
+msgid "Saved viewer presets"
+msgstr "پیش‌تنظیم‌های ذخیره‌شده نمایشگر"
+
+#: build/dashboard.js:1
+msgid "Visitors on supported phones place the model in their own room, and desktop visitors scan a QR code to open it on their phone."
+msgstr "بازدیدکنندگانی که گوشی سازگار دارند، مدل را در اتاق خودشان قرار می‌دهند و بازدیدکنندگان رایانه رومیزی یک کد QR را اسکن می‌کنند تا مدل را در گوشی خود باز کنند."
+
+#: build/dashboard.js:1
+msgid "3D models on WooCommerce product pages"
+msgstr "مدل‌های سه‌بعدی در برگه‌های محصول WooCommerce"
+
+#: build/dashboard.js:1
+msgid "3D models on FluentCart product pages"
+msgstr "مدل‌های سه‌بعدی در برگه‌های محصول FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan marketplaces"
+msgstr "بازارهای Dokan"
+
+#: build/dashboard.js:1
+msgid "Vendors add 3D models to their own products."
+msgstr "فروشندگان به محصولات خود مدل سه‌بعدی اضافه می‌کنند."
+
+#: build/dashboard.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX and more"
+msgstr "GLB، GLTF، OBJ، STL، FBX و بیشتر"
+
+#: build/dashboard.js:1
+msgid "Gutenberg block, shortcode and Elementor widget"
+msgstr "بلوک گوتنبرگ، کدکوتاه و ابزارک Elementor"
+
+#: build/dashboard.js:1
+msgid "Rotate, pan and zoom by mouse or touch"
+msgstr "چرخش، پیمایش و بزرگ‌نمایی با ماوس یا لمس"
+
+#: build/dashboard.js:1
+msgid "Lighting, shadow intensity and exposure controls"
+msgstr "کنترل‌های نورپردازی، شدت سایه و نوردهی"
+
+#: build/dashboard.js:1
+msgid "Lazy loading"
+msgstr "بارگذاری تنبل"
+
+#: build/dashboard.js:1
+msgid "Models load only when they scroll into view."
+msgstr "مدل‌ها فقط زمانی بارگذاری می‌شوند که با پیمایش صفحه در دید قرار بگیرند."
+
+#: build/dashboard.js:1
+msgid "Load models from an external URL"
+msgstr "بارگذاری مدل‌ها از یک نشانی خارجی"
+
+#: build/dashboard.js:1
+msgid "A poster image while the model loads"
+msgstr "یک تصویر پوستر هنگام بارگذاری مدل"
+
+#: build/dashboard.js:1
+msgid "Loading progress as a percentage"
+msgstr "پیشرفت بارگذاری به‌صورت درصد"
+
+#: build/dashboard.js:1
+msgid "In the Gutenberg block and Elementor widget."
+msgstr "در بلوک گوتنبرگ و ابزارک Elementor."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %d%%"
+msgstr "%d%% صرفه‌جویی"
+
+#: build/dashboard.js:1
+msgid "Billing period"
+msgstr "دوره پرداخت"
+
+#: build/dashboard.js:1
+msgid "Monthly"
+msgstr "ماهانه"
+
+#: build/dashboard.js:1
+msgid "Yearly"
+msgstr "سالانه"
+
+#: build/dashboard.js:1
+msgid "Lifetime"
+msgstr "مادام‌العمر"
+
+#: build/dashboard.js:1
+msgid "/ mo"
+msgstr "/ ماه"
+
+#: build/dashboard.js:1
+msgid "/ yr"
+msgstr "/ سال"
+
+#: build/dashboard.js:1
+msgid "one-time"
+msgstr "یک‌باره"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %s"
+msgstr "%s صرفه‌جویی"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Billed yearly • %s/mo"
+msgstr "پرداخت سالانه • %s/ماه"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "≈ %s per site"
+msgstr "≈ %s برای هر سایت"
+
+#: build/dashboard.js:1
+msgid "Billed monthly, cancel anytime."
+msgstr "پرداخت ماهانه، لغو در هر زمان."
+
+#: build/dashboard.js:1
+msgid "One-time payment, pay once forever."
+msgstr "پرداخت یک‌باره، یک بار بپردازید و برای همیشه استفاده کنید."
+
+#: build/dashboard.js:1
+msgid "Most Popular"
+msgstr "محبوب‌ترین"
+
+#: build/dashboard.js:1
+msgid "Includes some awesome premium features."
+msgstr "شامل چند ویژگی Premium فوق‌العاده."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions."
+msgstr "شامل همه افزودنی‌های Premium."
+
+#: build/dashboard.js:1
+msgid "Number of sites"
+msgstr "تعداد سایت‌ها"
+
+#: build/dashboard.js:1
+msgid "Single Site"
+msgstr "تک سایت"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] "%d سایت"
+msgstr[1] "%d سایت"
+
+#: build/dashboard.js:1
+msgid "Unlimited Sites"
+msgstr "سایت‌های نامحدود"
+
+#: build/dashboard.js:1
+msgid "if paid monthly"
+msgstr "در صورت پرداخت ماهانه"
+
+#: build/dashboard.js:1
+msgid "Buy Now"
+msgstr "خرید"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Absolutely. Every plan is backed by a %d days no-questions-asked money-back guarantee."
+msgstr "قطعاً. همه پلن‌ها با ضمانت %d روزه بازگشت وجه بدون هیچ پرسشی پشتیبانی می‌شوند."
+
+#: build/dashboard.js:1
+msgid "Can I upgrade my plan later?"
+msgstr "آیا می‌توانم بعداً پلن خود را ارتقا دهم؟"
+
+#: build/dashboard.js:1
+msgid "Yes — you can upgrade any time from your account. We prorate the difference automatically."
+msgstr "بله — می‌توانید هر زمان از حساب کاربری خود ارتقا دهید. ما مابه‌التفاوت را به‌طور خودکار و به نسبت زمان باقی‌مانده محاسبه می‌کنیم."
+
+#: build/dashboard.js:1
+msgid "What happens after my license expires?"
+msgstr "پس از انقضای لایسنس من چه اتفاقی می‌افتد؟"
+
+#: build/dashboard.js:1
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
+msgstr "افزونه برای همیشه به کار خود ادامه می‌دهد. فقط دسترسی به ویژگی‌های Premium، به‌روزرسانی‌ها و پشتیبانی Premium را از دست می‌دهید، مگر اینکه تمدید کنید."
+
+#: build/dashboard.js:1
+msgid "Do you offer refunds?"
+msgstr "آیا وجه را بازمی‌گردانید؟"
+
+#: build/dashboard.js:1
+msgid "Frequently asked questions"
+msgstr "پرسش‌های متداول"
+
+#: build/dashboard.js:1
+msgid "Find quick answers to common questions about our pricing and plans."
+msgstr "پاسخ سریع پرسش‌های رایج درباره قیمت‌ها و پلن‌های ما را پیدا کنید."
+
+#: build/dashboard.js:1
+msgid "Loading the latest pricing…"
+msgstr "در حال بارگذاری آخرین قیمت‌ها…"
+
+#: build/dashboard.js:1
+msgid "Pricing could not be loaded. Check your connection and reload this page."
+msgstr "قیمت‌ها بارگذاری نشدند. اتصال خود را بررسی کنید و این برگه را دوباره بارگذاری کنید."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d days money back"
+msgstr "%d روز ضمانت بازگشت وجه"
+
+#: build/dashboard.js:1
+msgid "Risk-free purchase"
+msgstr "خرید بدون ریسک"
+
+#: build/dashboard.js:1
+msgid "Plugin updates"
+msgstr "به‌روزرسانی‌های افزونه"
+
+#: build/dashboard.js:1
+msgid "On every plan"
+msgstr "در همه پلن‌ها"
+
+#: build/dashboard.js:1
+msgid "Priority support"
+msgstr "پشتیبانی اولویت‌دار"
+
+#: build/dashboard.js:1
+msgid "Get help when you need it"
+msgstr "هنگام نیاز کمک دریافت کنید"
+
+#: build/dashboard.js:1
+msgid "Secure checkout"
+msgstr "پرداخت امن"
+
+#: build/dashboard.js:1
+msgid "Powered by Freemius"
+msgstr "قدرت گرفته از Freemius"
+
+#: build/dashboard.js:1
+msgid "Pick the plan that fits your project"
+msgstr "پلنی را انتخاب کنید که مناسب پروژه شماست"
+
+#: build/dashboard.js:1
+msgid "Unlock more features, get better control and take your 3D viewer experience to the next level. Choose a plan that works for you."
+msgstr "ویژگی‌های بیشتری را باز کنید، کنترل بهتری داشته باشید و تجربه نمایشگر سه‌بعدی خود را به سطح بالاتری ببرید. پلنی را انتخاب کنید که مناسب شماست."
+
+#: build/dashboard.js:1
+#: build/onboarding.js:1
+msgid "Included"
+msgstr "شامل"
+
+#: build/dashboard.js:1
+msgid "Not included"
+msgstr "شامل نمی‌شود"
+
+#: build/dashboard.js:1
+msgid "Free"
+msgstr "رایگان"
+
+#: build/dashboard.js:1
+msgid "Essential features to get you started."
+msgstr "ویژگی‌های ضروری برای شروع کار."
+
+#: build/dashboard.js:1
+msgid "/ forever"
+msgstr "/ برای همیشه"
+
+#: build/dashboard.js:1
+msgid "Includes core 3D viewer mechanics"
+msgstr "شامل سازوکارهای اصلی نمایشگر سه‌بعدی"
+
+#: build/dashboard.js:1
+msgid "You Already Have It"
+msgstr "این را از قبل دارید"
+
+#: build/dashboard.js:1
+msgid "Advanced features and priority support for professionals."
+msgstr "ویژگی‌های پیشرفته و پشتیبانی اولویت‌دار برای حرفه‌ای‌ها."
+
+#: build/dashboard.js:1
+msgid "Unlocks all Pro features instantly"
+msgstr "همه ویژگی‌های Pro را بی‌درنگ باز می‌کند"
+
+#: build/dashboard.js:1
+msgid "Get Pro Now →"
+msgstr "همین حالا Pro را تهیه کنید ←"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See exactly what unlocks when you upgrade. %d feature is exclusive to Pro."
+msgid_plural "See exactly what unlocks when you upgrade. %d features are exclusive to Pro."
+msgstr[0] "دقیقاً ببینید با ارتقا چه چیزهایی باز می‌شود. %d ویژگی مختص Pro است."
+msgstr[1] "دقیقاً ببینید با ارتقا چه چیزهایی باز می‌شود. %d ویژگی مختص Pro است."
+
+#: build/dashboard.js:1
+msgid "Free vs Pro at a glance"
+msgstr "مقایسه سریع رایگان و Pro"
+
+#: build/dashboard.js:1
+msgid "See exactly what unlocks when you upgrade."
+msgstr "دقیقاً ببینید با ارتقا چه چیزهایی باز می‌شود."
+
+#: build/dashboard.js:1
+msgid "Feature Breakdown"
+msgstr "جزئیات ویژگی‌ها"
+
+#: build/dashboard.js:1
+msgid "Compare what's included in Free and Pro plans."
+msgstr "مقایسه آنچه در پلن‌های رایگان و Pro وجود دارد."
+
+#: build/dashboard.js:1
+msgid "Search features..."
+msgstr "جستجوی ویژگی‌ها..."
+
+#: build/dashboard.js:1
+msgid "Search features"
+msgstr "جستجوی ویژگی‌ها"
+
+#: build/dashboard.js:1
+msgid "Free vs Pro features"
+msgstr "ویژگی‌های رایگان در برابر Pro"
+
+#: build/dashboard.js:1
+msgid "FEATURE"
+msgstr "ویژگی"
+
+#: build/dashboard.js:1
+msgid "FREE"
+msgstr "رایگان"
+
+#: build/dashboard.js:1
+msgid "PRO"
+msgstr "PRO"
+
+#: build/dashboard.js:1
+msgid "Pro only"
+msgstr "فقط Pro"
+
+#: build/dashboard.js:1
+msgid "No features match your search."
+msgstr "هیچ ویژگی‌ای با جستجوی شما مطابقت ندارد."
+
+#: build/dashboard.js:1
+msgid "Activated"
+msgstr "فعال شده"
+
+#: build/dashboard.js:1
+msgid "Activate"
+msgstr "فعال‌سازی"
+
+#: build/dashboard.js:1
+msgid "Activating…"
+msgstr "در حال فعال‌سازی…"
+
+#: build/dashboard.js:1
+msgid "Installing…"
+msgstr "در حال نصب…"
+
+#: build/dashboard.js:1
+msgid "Failed"
+msgstr "ناموفق"
+
+#: build/dashboard.js:1
+msgid "Install & Activate"
+msgstr "نصب و فعال‌سازی"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Rated %s out of 5"
+msgstr "امتیاز %s از 5"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s downloads"
+msgstr "%s دانلود"
+
+#: build/dashboard.js:1
+msgid "Active"
+msgstr "فعال"
+
+#: build/dashboard.js:1
+msgid "Learn More"
+msgstr "بیشتر بدانید"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d free plugin"
+msgid_plural "%d free plugins"
+msgstr[0] "%d افزونه رایگان"
+msgstr[1] "%d افزونه رایگان"
+
+#: build/dashboard.js:1
+msgid "Inactive"
+msgstr "غیرفعال"
+
+#: build/dashboard.js:1
+msgid "Available"
+msgstr "موجود"
+
+#: build/dashboard.js:1
+msgid "Popular"
+msgstr "محبوب"
+
+#: build/dashboard.js:1
+msgid "Top Rated"
+msgstr "بالاترین امتیاز"
+
+#: build/dashboard.js:1
+msgid "A–Z"
+msgstr "A–Z"
+
+#: build/dashboard.js:1
+msgid "Made by bPlugins"
+msgstr "ساخته‌شده توسط bPlugins"
+
+#: build/dashboard.js:1
+msgid "Discover more plugins from our team"
+msgstr "افزونه‌های بیشتری از تیم ما را کشف کنید"
+
+#: build/dashboard.js:1
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Install any of them with a single click."
+msgstr "افزونه‌های وردپرسی دست‌ساز که با همان دقت و کیفیت ساخته شده‌اند. هر کدام را با یک کلیک نصب کنید."
+
+#: build/dashboard.js:1
+msgid "One-Click Install"
+msgstr "نصب با یک کلیک"
+
+#: build/dashboard.js:1
+msgid "On WordPress.org"
+msgstr "در WordPress.org"
+
+#: build/dashboard.js:1
+msgid "Sort plugins"
+msgstr "مرتب‌سازی افزونه‌ها"
+
+#: build/dashboard.js:1
+msgid "Search plugins..."
+msgstr "جستجوی افزونه‌ها..."
+
+#: build/dashboard.js:1
+msgid "Search plugins"
+msgstr "جستجوی افزونه‌ها"
+
+#: build/dashboard.js:1
+msgid "Filter plugins"
+msgstr "فیلتر افزونه‌ها"
+
+#: build/dashboard.js:1
+msgid "Fetching plugins from the WordPress directory…"
+msgstr "در حال دریافت افزونه‌ها از مخزن وردپرس…"
+
+#: build/dashboard.js:1
+msgid "No plugins match. Try a different keyword."
+msgstr "هیچ افزونه‌ای مطابقت ندارد. کلیدواژه دیگری را امتحان کنید."
+
+#: build/dashboard.js:1
+msgid "Looking for 3D Viewer extensions?"
+msgstr "به دنبال افزودنی‌های 3D Viewer هستید؟"
+
+#: build/dashboard.js:1
+msgid "Premium add-ons for 3D Viewer, each with its own license."
+msgstr "افزودنی‌های Premium برای 3D Viewer، هر کدام با لایسنس جداگانه."
+
+#: build/dashboard.js:1
+msgid "Read the documentation"
+msgstr "مستندات را بخوانید"
+
+#: build/dashboard.js:1
+msgid "Open Extensions"
+msgstr "باز کردن افزودنی‌ها"
+
+#: build/dashboard.js:1
+msgid "Uploading…"
+msgstr "در حال بارگذاری…"
+
+#: build/dashboard.js:1
+msgid "Upload Module"
+msgstr "بارگذاری ماژول"
+
+#: build/dashboard.js:1
+msgid "Install a module from a .zip file."
+msgstr "نصب ماژول از یک پرونده .zip."
+
+#: build/dashboard.js:1
+msgid "Reload required"
+msgstr "نیاز به بارگذاری مجدد"
+
+#: build/dashboard.js:1
+msgid "Later"
+msgstr "بعداً"
+
+#: build/dashboard.js:1
+msgid "Reload now"
+msgstr "اکنون دوباره بارگذاری شود"
+
+#: build/dashboard.js:1
+msgid "Incompatible"
+msgstr "ناسازگار"
+
+#: build/dashboard.js:1
+msgid "Missing dependency"
+msgstr "وابستگی ناموجود"
+
+#: build/dashboard.js:1
+msgid "Unlicensed"
+msgstr "بدون لایسنس"
+
+#: build/dashboard.js:1
+msgid "Error"
+msgstr "خطا"
+
+#: build/dashboard.js:1
+msgid "Installed"
+msgstr "نصب شده"
+
+#: build/dashboard.js:1
+msgid "Premium"
+msgstr "Premium"
+
+#: build/dashboard.js:1
+msgid "Requires a Pro license."
+msgstr "به لایسنس Pro نیاز دارد."
+
+#: build/dashboard.js:1
+msgid "Premium add-on."
+msgstr "افزودنی Premium."
+
+#: build/dashboard.js:1
+msgid "Free add-on."
+msgstr "افزودنی رایگان."
+
+#: build/dashboard.js:1
+msgid "Manage in Plugins"
+msgstr "مدیریت در افزونه‌ها"
+
+#: build/dashboard.js:1
+msgid "Processing…"
+msgstr "در حال پردازش…"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Buy Now · %s"
+msgstr "خرید · %s"
+
+#: build/dashboard.js:1
+msgid "Install"
+msgstr "نصب"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "by %s"
+msgstr "توسط %s"
+
+#: build/dashboard.js:1
+msgid "Requires:"
+msgstr "نیازمندی‌ها:"
+
+#: build/dashboard.js:1
+msgid "Available with a 3D Viewer Pro license."
+msgstr "با لایسنس 3D Viewer Pro در دسترس است."
+
+#: build/dashboard.js:1
+msgid "Enabled"
+msgstr "فعال شده"
+
+#: build/dashboard.js:1
+msgid "Disabled"
+msgstr "غیرفعال شده"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Enable %s"
+msgstr "فعال‌سازی %s"
+
+#: build/dashboard.js:1
+msgid "Deactivate license"
+msgstr "غیرفعال کردن لایسنس"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "License key for %s"
+msgstr "کلید لایسنس برای %s"
+
+#: build/dashboard.js:1
+msgid "Enter license key"
+msgstr "کلید لایسنس را وارد کنید"
+
+#: build/dashboard.js:1
+msgid "Buy license"
+msgstr "خرید لایسنس"
+
+#: build/dashboard.js:1
+msgid "Bundled with the plugin, so it cannot be deleted."
+msgstr "همراه با افزونه ارائه شده است، بنابراین نمی‌توان آن را حذف کرد."
+
+#: build/dashboard.js:1
+msgid "Bundled"
+msgstr "همراه افزونه"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Delete %s?"
+msgstr "%s حذف شود؟"
+
+#: build/dashboard.js:1
+msgid "Deleting…"
+msgstr "در حال حذف…"
+
+#: build/dashboard.js:1
+msgid "Delete"
+msgstr "حذف"
+
+#: build/dashboard.js:1
+msgid "Cancel"
+msgstr "لغو"
+
+#: build/dashboard.js:1
+msgid "Included in your Max plan."
+msgstr "شامل در پلن Max شما."
+
+#: build/dashboard.js:1
+msgid "Could not load the extensions list."
+msgstr "فهرست افزودنی‌ها بارگذاری نشد."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s enabled. Reload the page for this to take effect."
+msgstr "%s فعال شد. برای اعمال این تغییر، برگه را دوباره بارگذاری کنید."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s disabled. Reload the page for this to take effect."
+msgstr "%s غیرفعال شد. برای اعمال این تغییر، برگه را دوباره بارگذاری کنید."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed and active."
+msgstr "%s نصب و فعال است."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Enable it to use it."
+msgstr "%s نصب شده است. برای استفاده، آن را فعال کنید."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Activate it to use it."
+msgstr "%s نصب شده است. برای استفاده، آن را فعال کنید."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be installed."
+msgstr "%s نصب نشد."
+
+#: build/dashboard.js:1
+msgid "The license request failed."
+msgstr "درخواست لایسنس ناموفق بود."
+
+#: build/dashboard.js:1
+msgid "License deactivated."
+msgstr "لایسنس غیرفعال شد."
+
+#: build/dashboard.js:1
+msgid "License activated."
+msgstr "لایسنس فعال شد."
+
+#: build/dashboard.js:1
+msgid "This license has expired. Renew it to activate the extension."
+msgstr "این لایسنس منقضی شده است. برای فعال کردن افزودنی، آن را تمدید کنید."
+
+#: build/dashboard.js:1
+msgid "That key could not be activated. Check it and try again."
+msgstr "آن کلید فعال نشد. آن را بررسی کنید و دوباره تلاش کنید."
+
+#: build/dashboard.js:1
+msgid "The license is not active yet. Reload if it does not appear."
+msgstr "لایسنس هنوز فعال نیست. اگر نمایش داده نشد، برگه را دوباره بارگذاری کنید."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Module"
+msgid_plural "%d Modules"
+msgstr[0] "%d ماژول"
+msgstr[1] "%d ماژول"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Extension"
+msgid_plural "%d Extensions"
+msgstr[0] "%d افزودنی"
+msgstr[1] "%d افزودنی"
+
+#: build/dashboard.js:1
+msgid "Modules"
+msgstr "ماژول‌ها"
+
+#: build/dashboard.js:1
+msgid "Supercharge Your 3D Viewer"
+msgstr "3D Viewer خود را قدرتمندتر کنید"
+
+#: build/dashboard.js:1
+msgid "Add features to 3D Viewer without installing another plugin. Modules use your 3D Viewer license."
+msgstr "بدون نصب افزونه‌ای دیگر، ویژگی‌هایی به 3D Viewer اضافه کنید. ماژول‌ها از لایسنس 3D Viewer شما استفاده می‌کنند."
+
+#: build/dashboard.js:1
+msgid "Extend 3D Viewer with powerful add-ons. Each extension manages its own license independently."
+msgstr "3D Viewer را با افزودنی‌های قدرتمند گسترش دهید. هر افزودنی لایسنس خود را به‌طور مستقل مدیریت می‌کند."
+
+#: build/dashboard.js:1
+msgid "Included in Max"
+msgstr "شامل در پلن Max"
+
+#: build/dashboard.js:1
+msgid "Plugin License"
+msgstr "لایسنس افزونه"
+
+#: build/dashboard.js:1
+msgid "Own License Each"
+msgstr "هر کدام با لایسنس جداگانه"
+
+#: build/dashboard.js:1
+msgid "Extensions and modules"
+msgstr "افزودنی‌ها و ماژول‌ها"
+
+#: build/dashboard.js:1
+msgid "Refresh"
+msgstr "تازه‌سازی"
+
+#: build/dashboard.js:1
+msgid "Search modules..."
+msgstr "جستجوی ماژول‌ها..."
+
+#: build/dashboard.js:1
+msgid "Search extensions..."
+msgstr "جستجوی افزودنی‌ها..."
+
+#: build/dashboard.js:1
+msgid "Search modules"
+msgstr "جستجوی ماژول‌ها"
+
+#: build/dashboard.js:1
+msgid "Search extensions"
+msgstr "جستجوی افزودنی‌ها"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is uploaded."
+msgstr "%s بارگذاری شد."
+
+#: build/dashboard.js:1
+msgid "Module uploaded."
+msgstr "ماژول بارگذاری شد."
+
+#: build/dashboard.js:1
+msgid "The module could not be uploaded."
+msgstr "ماژول بارگذاری نشد."
+
+#: build/dashboard.js:1
+msgid "Filter modules"
+msgstr "فیلتر ماژول‌ها"
+
+#: build/dashboard.js:1
+msgid "Filter extensions"
+msgstr "فیلتر افزودنی‌ها"
+
+#: build/dashboard.js:1
+msgid "No modules match. Try a different filter or keyword."
+msgstr "هیچ ماژولی مطابقت ندارد. فیلتر یا کلیدواژه دیگری را امتحان کنید."
+
+#: build/dashboard.js:1
+msgid "No modules are available yet."
+msgstr "هنوز هیچ ماژولی در دسترس نیست."
+
+#: build/dashboard.js:1
+msgid "No extensions match. Try a different filter or keyword."
+msgstr "هیچ افزودنی‌ای مطابقت ندارد. فیلتر یا کلیدواژه دیگری را امتحان کنید."
+
+#: build/dashboard.js:1
+msgid "No extensions are available yet."
+msgstr "هنوز هیچ افزودنی‌ای در دسترس نیست."
+
+#: build/dashboard.js:1
+msgid "The change could not be saved."
+msgstr "تغییر ذخیره نشد."
+
+#: build/dashboard.js:1
+msgid "Checkout is unavailable."
+msgstr "پرداخت در دسترس نیست."
+
+#: build/dashboard.js:1
+msgid "Checkout failed to open."
+msgstr "صفحه پرداخت باز نشد."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is deleted."
+msgstr "%s حذف شد."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be deleted."
+msgstr "%s حذف نشد."
+
+#: build/dashboard.js:1
+msgid "Need help with extensions?"
+msgstr "در مورد افزودنی‌ها به کمک نیاز دارید؟"
+
+#: build/dashboard.js:1
+msgid "Check out our <a>documentation</a> or contact our support team for assistance."
+msgstr "<a>مستندات</a> ما را ببینید یا برای دریافت کمک با تیم پشتیبانی ما تماس بگیرید."
+
+#: build/dashboard.js:1
+msgid "Add a 3D Model Viewer to WordPress with One Block"
+msgstr "افزودن نمایشگر مدل سه‌بعدی به وردپرس با یک بلوک"
+
+#: build/dashboard.js:1
+msgid "Add one block, pick one model file, and visitors can spin it right away."
+msgstr "یک بلوک اضافه کنید، یک پرونده مدل انتخاب کنید و بازدیدکنندگان بی‌درنگ می‌توانند آن را بچرخانند."
+
+#: build/dashboard.js:1
+msgid "Getting started"
+msgstr "شروع به کار"
+
+#: build/dashboard.js:1
+msgid "Camera Controls: Starting View, Reset and Lock"
+msgstr "کنترل‌های دوربین: نمای آغازین، بازنشانی و قفل"
+
+#: build/dashboard.js:1
+msgid "Choose the angle a model opens on and stop visitors flipping it upside down."
+msgstr "زاویه‌ای را که مدل با آن باز می‌شود انتخاب کنید و جلوی وارونه کردن آن توسط بازدیدکنندگان را بگیرید."
+
+#: build/dashboard.js:1
+msgid "Camera & controls"
+msgstr "دوربین و کنترل‌ها"
+
+#: build/dashboard.js:1
+msgid "Customise Your 3D Viewer Control Layout"
+msgstr "سفارشی‌سازی چیدمان کنترل‌های نمایشگر سه‌بعدی"
+
+#: build/dashboard.js:1
+msgid "Rename, resize, reorder and move all seven viewer buttons."
+msgstr "نام، اندازه، ترتیب و جای هر هفت دکمه نمایشگر را تغییر دهید."
+
+#: build/dashboard.js:1
+msgid "HDR Lighting for 3D Models: Compare Four Setups"
+msgstr "نورپردازی HDR برای مدل‌های سه‌بعدی: مقایسه چهار چیدمان"
+
+#: build/dashboard.js:1
+msgid "See one toy car under four lighting setups, from default light to studio HDR."
+msgstr "یک ماشین اسباب‌بازی را زیر چهار چیدمان نورپردازی ببینید، از نور پیش‌فرض تا HDR استودیویی."
+
+#: build/dashboard.js:1
+msgid "Choose a Style for Your 3D Model Hotspots"
+msgstr "انتخاب سبک برای هات‌اسپات‌های مدل سه‌بعدی"
+
+#: build/dashboard.js:1
+msgid "Compare four hotspot styles on the same chair, from plain text tags to hover cards."
+msgstr "چهار سبک هات‌اسپات را روی یک صندلی مقایسه کنید، از برچسب‌های متنی ساده تا کارت‌هایی که با هاور ظاهر می‌شوند."
+
+#: build/dashboard.js:1
+msgid "Show Image and Video Hotspots on a 3D Model"
+msgstr "نمایش هات‌اسپات‌های تصویری و ویدیویی روی مدل سه‌بعدی"
+
+#: build/dashboard.js:1
+msgid "Click pins on a watch to open a close-up photo, play a video or follow a link."
+msgstr "روی پین‌های یک ساعت مچی کلیک کنید تا یک عکس نزدیک باز شود، ویدیویی پخش شود یا پیوندی دنبال شود."
+
+#: build/dashboard.js:1
+msgid "Create an Interactive 3D Product Tour in WordPress"
+msgstr "ساخت تور تعاملی سه‌بعدی محصول در وردپرس"
+
+#: build/dashboard.js:1
+msgid "Click numbered stops and the camera glides to each close-up in the order you set."
+msgstr "روی ایستگاه‌های شماره‌دار کلیک کنید تا دوربین به ترتیبی که تعیین کرده‌اید به‌نرمی به هر نمای نزدیک برود."
+
+#: build/dashboard.js:1
+msgid "AR Product Viewer for WordPress: See It in Your Room"
+msgstr "نمایشگر محصول با واقعیت افزوده برای وردپرس: آن را در اتاق خود ببینید"
+
+#: build/dashboard.js:1
+msgid "Check the sofa’s size with a ruler, then place it true to size on your floor."
+msgstr "اندازه مبل را با یک خط‌کش بررسی کنید، سپس آن را با اندازه واقعی روی کف اتاق خود قرار دهید."
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WordPress With 5 Colourways"
+msgstr "پیکربند محصول سه‌بعدی برای وردپرس با ۵ ترکیب رنگ"
+
+#: build/dashboard.js:1
+msgid "Switch a sofa between five colourways with no page reloads, all from one 3.1 MB file."
+msgstr "رنگ‌بندی یک مبل را بدون بارگذاری مجدد برگه بین پنج ترکیب رنگ عوض کنید، همه از یک پرونده ۳٫۱ مگابایتی."
+
+#: build/dashboard.js:1
+msgid "Variants & textures"
+msgstr "گونه‌ها و بافت‌ها"
+
+#: build/dashboard.js:1
+msgid "Play Animated 3D Models With Clickable Pins"
+msgstr "پخش مدل‌های سه‌بعدی متحرک با پین‌های قابل کلیک"
+
+#: build/dashboard.js:1
+msgid "Watch a bee animate, switch its animations from a dropdown, or click a pin to play one."
+msgstr "متحرک شدن یک زنبور را ببینید، انیمیشن‌های آن را از یک فهرست کشویی عوض کنید یا برای پخش یکی از آن‌ها روی یک پین کلیک کنید."
+
+#: build/dashboard.js:1
+msgid "Change 3D Model Colours Without Re-exporting the File"
+msgstr "تغییر رنگ‌های مدل سه‌بعدی بدون خروجی گرفتن دوباره از پرونده"
+
+#: build/dashboard.js:1
+msgid "Give one model three different colours from inside WordPress, with no Blender needed."
+msgstr "از داخل وردپرس به یک مدل سه رنگ مختلف بدهید، بدون نیاز به Blender."
+
+#: build/dashboard.js:1
+msgid "3D Model Gallery for WordPress: Many Models, One Viewer"
+msgstr "گالری مدل سه‌بعدی برای وردپرس: چندین مدل، یک نمایشگر"
+
+#: build/dashboard.js:1
+msgid "Browse a lamp, a chair and a sofa in one viewer using thumbnails or arrows."
+msgstr "یک چراغ، یک صندلی و یک مبل را در یک نمایشگر با تصاویر بندانگشتی یا پیکان‌ها مرور کنید."
+
+#: build/dashboard.js:1
+msgid "Galleries"
+msgstr "گالری‌ها"
+
+#: build/dashboard.js:1
+msgid "Fast-Loading 3D Models on Mobile With a Poster Image"
+msgstr "بارگذاری سریع مدل‌های سه‌بعدی در موبایل با تصویر پوستر"
+
+#: build/dashboard.js:1
+msgid "Phones get a light 322 KB poster image instead of a 9.6 MB 3D model."
+msgstr "گوشی‌ها به‌جای یک مدل سه‌بعدی ۹٫۶ مگابایتی، یک تصویر پوستر سبک ۳۲۲ کیلوبایتی دریافت می‌کنند."
+
+#: build/dashboard.js:1
+msgid "Performance & mobile"
+msgstr "کارایی و موبایل"
+
+#: build/dashboard.js:1
+msgid "Show Real-World 3D Model Dimensions in WordPress"
+msgstr "نمایش ابعاد واقعی مدل سه‌بعدی در وردپرس"
+
+#: build/dashboard.js:1
+msgid "See width, height and depth measured live, and how to fix a file made off-scale."
+msgstr "عرض، ارتفاع و عمق را به‌صورت زنده اندازه‌گیری‌شده ببینید و یاد بگیرید پرونده‌ای را که با مقیاس نادرست ساخته شده است چگونه اصلاح کنید."
+
+#: build/dashboard.js:1
+msgid "A WordPress STL Viewer for CAD and 3D Printing Files"
+msgstr "نمایشگر STL وردپرس برای پرونده‌های CAD و چاپ سه‌بعدی"
+
+#: build/dashboard.js:1
+msgid "Show STL, STEP, OBJ and FBX files for free, with no conversion, in the Advanced viewer."
+msgstr "پرونده‌های STL، STEP، OBJ و FBX را رایگان و بدون تبدیل در نمایشگر پیشرفته نمایش دهید."
+
+#: build/dashboard.js:1
+msgid "Formats"
+msgstr "ساختارها"
+
+#: build/dashboard.js:1
+msgid "Build a Full-Width 3D Hero Section for WordPress"
+msgstr "ساخت بخش آغازین (Hero) سه‌بعدی تمام‌عرض برای وردپرس"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Fill the top of a page at %1$s of the screen height, or sit at %2$s beside text."
+msgstr "بالای برگه را با %1$s ارتفاع صفحه‌نمایش پر می‌کند، یا با ارتفاع %2$s کنار متن قرار می‌گیرد."
+
+#: build/dashboard.js:1
+msgid "Styling & embedding"
+msgstr "استایل‌دهی و جاسازی"
+
+#: build/dashboard.js:1
+msgid "Environment & Skybox Images for 3D Models in WordPress"
+msgstr "تصاویر محیط و اسکای‌باکس برای مدل‌های سه‌بعدی در وردپرس"
+
+#: build/dashboard.js:1
+msgid "Light a model with an HDR photo, then show it as the background. Both settings are in the free plugin."
+msgstr "یک مدل را با یک عکس HDR نورپردازی کنید، سپس آن عکس را به‌عنوان پس‌زمینه نمایش دهید. هر دو تنظیم در افزونه رایگان هستند."
+
+#: build/dashboard.js:1
+msgid "Add the Block"
+msgstr "بلوک را اضافه کنید"
+
+#: build/dashboard.js:1
+msgid "In the block editor, click <strong>+</strong> or type <strong>/3D Model Viewer</strong> to insert the block."
+msgstr "در ویرایشگر بلوک، روی <strong>+</strong> کلیک کنید یا <strong>/نمایشگر مدل سه‌بعدی</strong> را تایپ کنید تا بلوک درج شود."
+
+#: build/dashboard.js:1
+msgid "Open Editor"
+msgstr "ویرایشگر را باز کنید"
+
+#: build/dashboard.js:1
+msgid "Upload & Configure"
+msgstr "بارگذاری و پیکربندی"
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, auto-rotate, and lighting right in the block sidebar."
+msgstr "پرونده سه‌بعدی خود (<code>.glb</code>، <code>.gltf</code>، <code>.obj</code> و بیشتر) را اضافه کنید و اندازه، کنترل‌های دوربین، چرخش خودکار و نورپردازی را مستقیماً در نوار کناری بلوک تنظیم کنید."
+
+#: build/dashboard.js:1
+#: build/onboarding.js:1
+msgid "Publish"
+msgstr "انتشار"
+
+#: build/dashboard.js:1
+msgid "Preview the interactive model, then publish your post or page."
+msgstr "پیش‌نمایش مدل تعاملی را ببینید، سپس نوشته یا برگه خود را منتشر کنید."
+
+#: build/dashboard.js:1
+msgid "Add the Widget"
+msgstr "ابزارک را اضافه کنید"
+
+#: build/dashboard.js:1
+msgid "Edit any page with Elementor, search the widget panel for <strong>Model Viewer</strong>, and drag it onto your layout."
+msgstr "هر برگه‌ای را با Elementor ویرایش کنید، در پنل ابزارک‌ها <strong>نمایشگر مدل</strong> را جستجو کنید و آن را به چیدمان خود بکشید."
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, and auto-rotate in the widget settings."
+msgstr "پرونده سه‌بعدی خود (<code>.glb</code>، <code>.gltf</code>، <code>.obj</code> و بیشتر) را اضافه کنید و اندازه، کنترل‌های دوربین و چرخش خودکار را در تنظیمات ابزارک تنظیم کنید."
+
+#: build/dashboard.js:1
+msgid "Fine-tune the layout, then click <strong>Publish</strong>."
+msgstr "چیدمان را دقیق تنظیم کنید، سپس روی <strong>انتشار</strong> کلیک کنید."
+
+#: build/dashboard.js:1
+msgid "Create a 3D Model"
+msgstr "یک مدل سه‌بعدی بسازید"
+
+#: build/dashboard.js:1
+msgid "Go to <strong>3D Viewer &rsaquo; Add New</strong>, upload your file, and publish the model."
+msgstr "به <strong>3D Viewer &lsaquo; افزودن جدید</strong> بروید، پرونده خود را بارگذاری کنید و مدل را منتشر کنید."
+
+#: build/dashboard.js:1
+msgid "Add New Model"
+msgstr "افزودن مدل جدید"
+
+#: build/dashboard.js:1
+msgid "Copy the Shortcode"
+msgstr "کدکوتاه را کپی کنید"
+
+#: build/dashboard.js:1
+msgid "Use the <strong>Copy Shortcode</strong> button on the model edit screen (or the <strong>ShortCode</strong> column in the models list) to grab its <code>[3d_viewer id=\"…\"]</code> code."
+msgstr "از دکمه <strong>کپی کدکوتاه</strong> در صفحه ویرایش مدل (یا ستون <strong>کدکوتاه</strong> در فهرست مدل‌ها) برای برداشتن کد <code>[3d_viewer id=\"…\"]</code> آن استفاده کنید."
+
+#: build/dashboard.js:1
+msgid "Paste & Publish"
+msgstr "جای‌گذاری و انتشار"
+
+#: build/dashboard.js:1
+msgid "Paste the shortcode into any post, page, or widget, then update to view your interactive 3D model."
+msgstr "کدکوتاه را در هر نوشته، برگه یا ابزارکی جای‌گذاری کنید، سپس به‌روزرسانی کنید تا مدل سه‌بعدی تعاملی خود را ببینید."
+
+#: build/dashboard.js:1
+msgid "Round viewer buttons with outline icons and a larger touch area"
+msgstr "دکمه‌های گرد نمایشگر با آیکون‌های خطی و ناحیه لمسی بزرگ‌تر"
+
+#: build/dashboard.js:1
+msgid "Larger AR QR code card, titled View in AR"
+msgstr "کارت بزرگ‌تر کد QR واقعیت افزوده با عنوان «مشاهده در واقعیت افزوده»"
+
+#: build/dashboard.js:1
+msgid "FluentCart integration: show 3D models on FluentCart product pages"
+msgstr "یکپارچه‌سازی با FluentCart: نمایش مدل‌های سه‌بعدی در برگه‌های محصول FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan integration: vendors can add 3D models to their own products"
+msgstr "یکپارچه‌سازی با Dokan: فروشندگان می‌توانند به محصولات خود مدل سه‌بعدی اضافه کنند"
+
+#: build/dashboard.js:1
+msgid "New admin interface, with a switch back to Classic in Settings"
+msgstr "رابط مدیریت جدید، با امکان بازگشت به رابط کلاسیک در تنظیمات"
+
+#: build/dashboard.js:1
+msgid "Redesigned Help & Demos dashboard"
+msgstr "پیشخوان بازطراحی‌شده راهنما و دموها"
+
+#: build/dashboard.js:1
+msgid "Interactive hotspots and annotations"
+msgstr "هات‌اسپات‌ها و یادداشت‌های تعاملی"
+
+#: build/dashboard.js:1
+msgid "Multiple models in one viewer gallery"
+msgstr "چند مدل در یک گالری نمایشگر"
+
+#: build/dashboard.js:1
+msgid "A 3D model for each WooCommerce variation"
+msgstr "یک مدل سه‌بعدی برای هر متغیر WooCommerce"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "%1$s is larger than %2$s MB, the maximum size for 3D files."
+msgstr "حجم %1$s بیشتر از %2$s مگابایت، یعنی حداکثر اندازه مجاز برای پرونده‌های سه‌بعدی، است."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Maximum upload file size: %s MB."
+msgstr "حداکثر اندازه پرونده برای بارگذاری: %s مگابایت."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Only %s files can be used here."
+msgstr "در اینجا فقط از پرونده‌های %s می‌توان استفاده کرد."
+
+#: build/dokan-vendor.js:1
+msgid "Select a 3D model (GLB)"
+msgstr "یک مدل سه‌بعدی (GLB) انتخاب کنید"
+
+#: build/dokan-vendor.js:1
+msgid "Select a poster image"
+msgstr "یک تصویر پوستر انتخاب کنید"
+
+#: build/dokan-vendor.js:1
+msgid "Select a USDZ model for iOS AR"
+msgstr "یک مدل USDZ برای واقعیت افزوده iOS انتخاب کنید"
+
+#: build/dokan-vendor.js:1
+#: build/fluentcart-admin.js:1
+msgid "Use this file"
+msgstr "استفاده از این پرونده"
+
+#: build/dokan-vendor.js:1
+msgid "The media library is not available on this page. Please reload and try again."
+msgstr "کتابخانه رسانه در این برگه در دسترس نیست. لطفاً برگه را دوباره بارگذاری کنید و دوباره تلاش کنید."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Please choose a %s file."
+msgstr "لطفاً یک پرونده %s انتخاب کنید."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "This file is %1$s MB. The maximum size is %2$s MB."
+msgstr "حجم این پرونده %1$s مگابایت است. حداکثر اندازه %2$s مگابایت است."
+
+#: build/dokan-vendor.js:1
+msgid "The 3D settings of this product are managed by the marketplace admin."
+msgstr "تنظیمات سه‌بعدی این محصول توسط مدیر بازار مدیریت می‌شود."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Upload %s"
+msgstr "بارگذاری %s"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "GLB file, up to %s MB."
+msgstr "پرونده GLB، حداکثر %s مگابایت."
+
+#: build/dokan-vendor.js:1
+msgid "GLB file."
+msgstr "پرونده GLB."
+
+#: build/dokan-vendor.js:1
+msgid "Add a 3D model first."
+msgstr "ابتدا یک مدل سه‌بعدی اضافه کنید."
+
+#: build/dokan-vendor.js:1
+msgid "Shown while the model loads."
+msgstr "هنگام بارگذاری مدل نمایش داده می‌شود."
+
+#: build/dokan-vendor.js:1
+msgid "Let shoppers view the model in their space."
+msgstr "به خریداران اجازه دهید مدل را در فضای خودشان ببینند."
+
+#: build/fluentcart-admin.js:1
+msgid "Loading the 3D settings…"
+msgstr "در حال بارگذاری تنظیمات سه‌بعدی…"
+
+#: build/fluentcart-admin.js:1
+msgid "Unsaved Changes"
+msgstr "تغییرات ذخیره‌نشده"
+
+#: build/fluentcart-admin.js:1
+msgid "Discard"
+msgstr "رها کردن"
+
+#: build/fluentcart-admin.js:1
+msgid "Updating…"
+msgstr "در حال به‌روزرسانی…"
+
+#: build/fluentcart-admin.js:1
+msgid "Update"
+msgstr "به‌روزرسانی"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a 3D model"
+msgstr "یک مدل سه‌بعدی انتخاب کنید"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a poster image"
+msgstr "یک تصویر پوستر انتخاب کنید"
+
+#: build/fluentcart-admin.js:1
+msgid "The Advanced viewer has no preview here. Save, then open the product page."
+msgstr "نمایشگر پیشرفته در اینجا پیش‌نمایش ندارد. ذخیره کنید، سپس برگه محصول را باز کنید."
+
+#: build/fluentcart-admin.js:1
+msgid "Pick a model file to see it here."
+msgstr "برای دیدن مدل در اینجا، یک پرونده مدل انتخاب کنید."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "Request failed (HTTP %d)."
+msgstr "درخواست ناموفق بود (HTTP %d)."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "This does not look like a 3D model file. Accepted: %s."
+msgstr "به نظر نمی‌رسد این یک پرونده مدل سه‌بعدی باشد. فرمت‌های پذیرفته‌شده: %s."
+
+#: build/fluentcart-admin.js:1
+msgid "Saved."
+msgstr "ذخیره‌شد."
+
+#: build/fluentcart-admin.js:1
+msgid "Lite viewer (GLB, glTF)"
+msgstr "نمایشگر Lite (GLB، glTF)"
+
+#: build/fluentcart-admin.js:1
+msgid "Advanced viewer (OBJ, STL, FBX and more)"
+msgstr "نمایشگر پیشرفته (OBJ، STL، FBX و بیشتر)"
+
+#: build/fluentcart-admin.js:1
+msgid "Model file"
+msgstr "پرونده مدل"
+
+#: build/fluentcart-admin.js:1
+msgid "A link to the file, or pick one from the Media Library."
+msgstr "پیوندی به پرونده، یا یکی را از کتابخانه رسانه انتخاب کنید."
+
+#: build/fluentcart-admin.js:1
+msgid "Media Library"
+msgstr "کتابخانه رسانه"
+
+#: build/fluentcart-admin.js:1
+msgid "Shown while the model loads, and as the gallery thumbnail."
+msgstr "هنگام بارگذاری مدل و به‌عنوان تصویر بندانگشتی گالری نمایش داده می‌شود."
+
+#: build/fluentcart-admin.js:1
+msgid "Shown as the gallery thumbnail."
+msgstr "به‌عنوان تصویر بندانگشتی گالری نمایش داده می‌شود."
+
+#: build/fluentcart-admin.js:1
+msgid "Position"
+msgstr "موقعیت"
+
+#: build/fluentcart-admin.js:1
+msgid "Where the viewer sits on the product page."
+msgstr "محل قرارگیری نمایشگر در برگه محصول."
+
+#: build/fluentcart-admin.js:1
+msgid "Open on the 3D model"
+msgstr "باز شدن گالری با مدل سه‌بعدی"
+
+#: build/fluentcart-admin.js:1
+msgid "The model shows first; the product photos stay one thumbnail away."
+msgstr "ابتدا مدل نمایش داده می‌شود؛ عکس‌های محصول با یک کلیک روی تصاویر بندانگشتی در دسترس‌اند."
+
+#: build/fluentcart-admin.js:1
+msgid "transparent, a hex colour such as #f4f4f4, or rgb()."
+msgstr "transparent، یک رنگ هگز مانند #f4f4f4، یا rgb()."
+
+#: build/fluentcart-admin.js:1
+msgid "Height (px)"
+msgstr "ارتفاع (px)"
+
+#: build/fluentcart-admin.js:1
+msgid "Above, below or instead of the gallery. The thumbnail slot fills the gallery box."
+msgstr "بالای گالری، پایین آن یا به‌جای آن. در جایگاه تصویر بندانگشتی، نمایشگر کل کادر گالری را پر می‌کند."
+
+#: build/fluentcart-admin.js:1
+msgid "Changes save with the Update bar that appears after an edit (or Ctrl+S / ⌘S)."
+msgstr "تغییرات با نوار «به‌روزرسانی» که پس از ویرایش ظاهر می‌شود ذخیره می‌شوند (یا Ctrl+S / ⌘S)."
+
+#: build/fluentcart-admin.js:1
+msgid "You have unsaved changes. Leave anyway?"
+msgstr "تغییرات ذخیره‌نشده دارید. با این حال خارج می‌شوید؟"
+
+#: build/onboarding.js:1
+msgid "What's included"
+msgstr "آنچه شامل می‌شود"
+
+#: build/onboarding.js:1
+msgid "How you'll add models"
+msgstr "نحوه افزودن مدل‌ها"
+
+#: build/onboarding.js:1
+msgid "Setup progress"
+msgstr "پیشرفت راه‌اندازی"
+
+#: build/onboarding.js:1
+msgid "Exit Setup"
+msgstr "خروج از راه‌اندازی"
+
+#: build/onboarding.js:1
+msgid "Easy Setup"
+msgstr "راه‌اندازی آسان"
+
+#: build/onboarding.js:1
+msgid "Upload your 3D model and configure in minutes."
+msgstr "مدل سه‌بعدی خود را بارگذاری کنید و در چند دقیقه پیکربندی کنید."
+
+#: build/onboarding.js:1
+msgid "Interactive Experience"
+msgstr "تجربه تعاملی"
+
+#: build/onboarding.js:1
+msgid "Let your visitors rotate, zoom and explore."
+msgstr "به بازدیدکنندگان اجازه دهید بچرخانند، بزرگ‌نمایی کنند و کاوش کنند."
+
+#: build/onboarding.js:1
+msgid "Works Everywhere"
+msgstr "کار در همه جا"
+
+#: build/onboarding.js:1
+msgid "Built for WordPress, works on all devices."
+msgstr "ساخته‌شده برای وردپرس، کار روی همه دستگاه‌ها."
+
+#: build/onboarding.js:1
+msgid "3D Viewer tutorial video"
+msgstr "ویدیوی آموزشی 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Close video"
+msgstr "بستن ویدیو"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Hello %s 👋"
+msgstr "سلام %s 👋"
+
+#: build/onboarding.js:1
+msgid "Welcome to 3D Viewer"
+msgstr "به 3D Viewer خوش آمدید"
+
+#: build/onboarding.js:1
+msgid "Bring your products to life with interactive 3D models. Let's set up your first model and get started in just a few steps."
+msgstr "با مدل‌های سه‌بعدی تعاملی به محصولات خود جان ببخشید. بیایید نخستین مدل شما را راه‌اندازی کنیم تا تنها در چند مرحله شروع کنید."
+
+#: build/onboarding.js:1
+msgid "A 3D model of a lounge chair with rotate, zoom, pan and AR view controls"
+msgstr "مدل سه‌بعدی یک صندلی راحتی با کنترل‌های چرخش، بزرگ‌نمایی، پیمایش و مشاهده در واقعیت افزوده"
+
+#: build/onboarding.js:1
+msgid "Need help?"
+msgstr "به کمک نیاز دارید؟"
+
+#: build/onboarding.js:1
+msgid "Watch the 2-minute tutorial"
+msgstr "آموزش ویدیویی ۲ دقیقه‌ای را ببینید"
+
+#: build/onboarding.js:1
+msgid "Let's Get Started"
+msgstr "بیایید شروع کنیم"
+
+#: build/onboarding.js:1
+msgid "2nd step"
+msgstr "مرحله ۲"
+
+#: build/onboarding.js:1
+msgid "What's included with 3D Viewer?"
+msgstr "3D Viewer شامل چه چیزهایی است؟"
+
+#: build/onboarding.js:1
+msgid "Everything you need to create interactive 3D experiences on your WordPress site. Your licence is active, so every feature below is unlocked."
+msgstr "هر آنچه برای ساخت تجربه‌های سه‌بعدی تعاملی در سایت وردپرسی خود نیاز دارید. لایسنس شما فعال است، بنابراین همه ویژگی‌های زیر باز شده‌اند."
+
+#: build/onboarding.js:1
+msgid "Everything marked Included works right now on the free version. Pro unlocks the rest whenever you need it."
+msgstr "هر آنچه با «شامل» علامت خورده است، همین حالا در نسخه رایگان کار می‌کند. Pro بقیه را هر زمان که نیاز داشته باشید باز می‌کند."
+
+#: build/onboarding.js:1
+msgid "Wide Format Support"
+msgstr "پشتیبانی گسترده از فرمت‌ها"
+
+#: build/onboarding.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS, and more — upload the file you already have."
+msgstr "GLB، GLTF، OBJ، STL، FBX، DAE، 3DS و بیشتر — همان پرونده‌ای را که دارید بارگذاری کنید."
+
+#: build/onboarding.js:1
+msgid "Gutenberg & Elementor"
+msgstr "گوتنبرگ و Elementor"
+
+#: build/onboarding.js:1
+msgid "Place a model with a block, the Elementor widget, or a shortcode anywhere."
+msgstr "یک مدل را با یک بلوک، ابزارک Elementor یا یک کدکوتاه در هر جایی قرار دهید."
+
+#: build/onboarding.js:1
+msgid "WooCommerce Viewers"
+msgstr "نمایشگرهای WooCommerce"
+
+#: build/onboarding.js:1
+msgid "Show a rotatable 3D model above, below, or instead of the product gallery."
+msgstr "یک مدل سه‌بعدی قابل چرخش را بالا، پایین یا به‌جای گالری محصول نمایش دهید."
+
+#: build/onboarding.js:1
+msgid "Responsive & Mobile Ready"
+msgstr "واکنش‌گرا و آماده موبایل"
+
+#: build/onboarding.js:1
+msgid "Adapts to any screen, with touch controls and a poster image while loading."
+msgstr "با هر صفحه‌نمایشی سازگار می‌شود، با کنترل‌های لمسی و تصویر پوستر هنگام بارگذاری."
+
+#: build/onboarding.js:1
+msgid "Augmented Reality"
+msgstr "واقعیت افزوده"
+
+#: build/onboarding.js:1
+msgid "View models in the room with WebXR, Scene Viewer, and iOS Quick Look."
+msgstr "مدل‌ها را با WebXR، Scene Viewer و iOS Quick Look در اتاق خود ببینید."
+
+#: build/onboarding.js:1
+msgid "Hotspots & Initial View"
+msgstr "هات‌اسپات‌ها و نمای آغازین"
+
+#: build/onboarding.js:1
+msgid "Annotate parts of the model and choose the exact camera angle it opens on."
+msgstr "بخش‌هایی از مدل را یادداشت‌گذاری کنید و زاویه دقیق دوربین را که مدل با آن باز می‌شود انتخاب کنید."
+
+#: build/onboarding.js:1
+msgid "And much more"
+msgstr "و بسیار بیشتر"
+
+#: build/onboarding.js:1
+msgid "Lighting, shadow and exposure control, axis locking, auto-rotate and fullscreen options."
+msgstr "کنترل نورپردازی، سایه و نوردهی، قفل کردن محورها، چرخش خودکار و گزینه‌های تمام‌صفحه."
+
+#: build/onboarding.js:1
+msgid "Axis locking, auto-rotate, custom camera angle and hotspot annotations."
+msgstr "قفل کردن محورها، چرخش خودکار، زاویه دوربین سفارشی و یادداشت‌های هات‌اسپات."
+
+#: build/onboarding.js:1
+msgid "Back"
+msgstr "بازگشت"
+
+#: build/onboarding.js:1
+msgid "Upgrade to Pro"
+msgstr "ارتقا به Pro"
+
+#: build/onboarding.js:1
+msgid "Next"
+msgstr "بعدی"
+
+#: build/onboarding.js:1
+msgid "Paste [3d_viewer id=\"…\"] into any post or widget"
+msgstr "[3d_viewer id=\"…\"] را در هر نوشته یا ابزارکی جای‌گذاری کنید"
+
+#: build/onboarding.js:1
+msgid "Gutenberg"
+msgstr "گوتنبرگ"
+
+#: build/onboarding.js:1
+msgid "Insert the 3D Model Viewer block in the editor"
+msgstr "بلوک «نمایشگر مدل سه‌بعدی» را در ویرایشگر درج کنید"
+
+#: build/onboarding.js:1
+msgid "Elementor"
+msgstr "Elementor"
+
+#: build/onboarding.js:1
+msgid "Drag the Model Viewer widget into a section"
+msgstr "ابزارک «نمایشگر مدل» را به یک بخش بکشید"
+
+#: build/onboarding.js:1
+msgid "Last step"
+msgstr "آخرین مرحله"
+
+#: build/onboarding.js:1
+msgid "How will you add models?"
+msgstr "چگونه مدل‌ها را اضافه می‌کنید؟"
+
+#: build/onboarding.js:1
+msgid "Pick how you usually build pages and the steps below will match. You can still use any of the other methods later."
+msgstr "روشی را که معمولاً با آن برگه می‌سازید انتخاب کنید تا مراحل زیر با آن هماهنگ شوند. بعداً هم می‌توانید از هر یک از روش‌های دیگر استفاده کنید."
+
+#: build/onboarding.js:1
+msgid "Preferred method"
+msgstr "روش ترجیحی"
+
+#: build/onboarding.js:1
+msgid "Three ways to add a model — pick one above for step-by-step instructions:"
+msgstr "سه روش برای افزودن مدل — برای دیدن دستورالعمل گام‌به‌گام، یکی را در بالا انتخاب کنید:"
+
+#: build/onboarding.js:1
+msgid "Edit with Elementor"
+msgstr "ویرایش با Elementor"
+
+#: build/onboarding.js:1
+msgid "Open any page in the editor."
+msgstr "هر برگه‌ای را در ویرایشگر باز کنید."
+
+#: build/onboarding.js:1
+msgid "Drag the widget"
+msgstr "ابزارک را بکشید"
+
+#: build/onboarding.js:1
+msgid "Find Model Viewer in the widget panel."
+msgstr "«نمایشگر مدل» را در پنل ابزارک‌ها پیدا کنید."
+
+#: build/onboarding.js:1
+msgid "Set the model file"
+msgstr "پرونده مدل را تعیین کنید"
+
+#: build/onboarding.js:1
+msgid "Pick a model and publish."
+msgstr "یک مدل انتخاب و منتشر کنید."
+
+#: build/onboarding.js:1
+msgid "Add a 3D model"
+msgstr "یک مدل سه‌بعدی اضافه کنید"
+
+#: build/onboarding.js:1
+msgid "3D Viewer → Add New, then save."
+msgstr "3D Viewer ← افزودن جدید، سپس ذخیره کنید."
+
+#: build/onboarding.js:1
+msgid "Copy the shortcode"
+msgstr "کدکوتاه را کپی کنید"
+
+#: build/onboarding.js:1
+msgid "Shown after saving the model."
+msgstr "پس از ذخیره مدل نمایش داده می‌شود."
+
+#: build/onboarding.js:1
+msgid "Paste it anywhere"
+msgstr "آن را هر جایی جای‌گذاری کنید"
+
+#: build/onboarding.js:1
+msgid "Any post, page, widget or builder."
+msgstr "هر نوشته، برگه، ابزارک یا صفحه‌ساز."
+
+#: build/onboarding.js:1
+msgid "Add the block"
+msgstr "بلوک را اضافه کنید"
+
+#: build/onboarding.js:1
+msgid "Search for \"3D Model Viewer\" in the editor."
+msgstr "در ویرایشگر عبارت «نمایشگر مدل سه‌بعدی» را جستجو کنید."
+
+#: build/onboarding.js:1
+msgid "Paste the model URL"
+msgstr "نشانی مدل را جای‌گذاری کنید"
+
+#: build/onboarding.js:1
+msgid "Or upload a file from the Media Library."
+msgstr "یا پرونده‌ای را از کتابخانه رسانه بارگذاری کنید."
+
+#: build/onboarding.js:1
+msgid "The viewer renders on the page."
+msgstr "نمایشگر در برگه نمایش داده می‌شود."
+
+#: build/onboarding.js:1
+msgid "Go to Dashboard"
+msgstr "رفتن به پیشخوان 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Add Your First 3D Model"
+msgstr "نخستین مدل سه‌بعدی خود را اضافه کنید"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "مرحله %1$d از %2$d: %3$s"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block title"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block description"
+msgid "Display interactive 3D models on the web."
+msgstr "نمایش مدل‌های سه‌بعدی تعاملی در وب."
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr "سه‌بعدی"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d model"
+msgstr "مدل سه‌بعدی"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d viewer"
+msgstr "نمایشگر سه‌بعدی"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block title"
+msgid "3D Model Viewer"
+msgstr "نمایشگر مدل سه‌بعدی"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block description"
+msgid "Easily embed 3D models in your WordPress site with this intuitive block."
+msgstr "با این بلوک کاربرپسند، مدل‌های سه‌بعدی را به‌آسانی در سایت وردپرسی خود جاسازی کنید."
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Embedder"
+msgstr "جاسازی سه‌بعدی"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Model Viewer"
+msgstr "نمایشگر مدل سه‌بعدی"
