@@ -1,0 +1,3997 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce 2.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/3d-viewer\n"
+"POT-Creation-Date: 2026-11-29T08:44:36+00:00\n"
+"PO-Revision-Date: 2026-11-30 11:05+0000\n"
+"Last-Translator: bPlugins\n"
+"Language-Team: Slovak\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n >= 2 && n <= 4) ? 1 : 2);\n"
+"X-Domain: 3d-viewer\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: 3d-viewer.php
+msgid "3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce"
+msgstr "3D Viewer - prehliadač 3D modelov a 3D produktov s AR pre WooCommerce"
+
+#. Plugin URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com/"
+msgstr "https://bplugins.com/"
+
+#. Description of the plugin
+#: 3d-viewer.php
+msgid "Display interactive 3D models. Upload GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF and STEP (.step, .stp); the Advanced viewer also opens PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD and BIM from a URL."
+msgstr "Zobrazujte interaktívne 3D modely. Nahrávajte GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF a STEP (.step, .stp); Pokročilý prehliadač otvára z URL adresy aj PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD a BIM."
+
+#. Author of the plugin
+#: 3d-viewer.php
+msgid "bPlugins"
+msgstr "bPlugins"
+
+#. Author URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com"
+msgstr "https://bplugins.com"
+
+#: inc/Addons/BP3DProductModel.php:32
+msgid "3D Product Model"
+msgstr "3D model produktu"
+
+#: inc/Addons/BP3DProductModel.php:90 inc/Addons/ModelViewer.php:99
+msgid "Model Viewer"
+msgstr "Prehliadač modelov"
+
+#: inc/Addons/BP3DProductModel.php:97 inc/Addons/ModelViewer.php:381 inc/Field/Viewer.php:344 build/blocks/3d-viewer/index.js:1
+msgid "Model"
+msgstr "Model"
+
+#: inc/Addons/BP3DProductModel.php:102 inc/Addons/ModelViewer.php:387 inc/Field/Viewer.php:558
+msgid "Width"
+msgstr "Šírka"
+
+#: inc/Addons/BP3DProductModel.php:117 inc/Addons/ModelViewer.php:404 inc/Field/Viewer.php:570
+msgid "Height"
+msgstr "Výška"
+
+#: inc/Addons/Controls/b-select-file.php:114
+msgid "No file selected"
+msgstr "Nebol vybraný súbor"
+
+#: inc/Addons/Controls/b-select-file.php:122 inc/Addons/Controls/b-select-file.php:124
+msgid "Choose File"
+msgstr "Vyberte súbor"
+
+#: inc/Addons/Controls/b-select-file.php:123 inc/Integrations/Dokan/ClassicForm.php:225 build/dokan-vendor.js:1
+msgid "Replace"
+msgstr "Nahradiť"
+
+#: inc/Addons/Controls/b-select-file.php:129 inc/Addons/Controls/b-select-file.php:130
+msgid "Remove"
+msgstr "Odstrániť"
+
+#: inc/Addons/ModelViewer.php:33 inc/Addons/ModelViewer.php:567
+msgid "3D Model Viewer"
+msgstr "Prehliadač 3D modelov"
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:110 inc/Field/Viewer.php:194 inc/Woocommerce/ProductMeta.php:102
+#, php-format
+msgid "<strong>Notice:</strong> All 3D file formats are currently disabled for upload. Please enable the formats you need in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "<strong>Upozornenie:</strong> Všetky formáty 3D súborov sú momentálne zakázané na nahrávanie. Povoľte potrebné formáty v <a href=\"%s\" target=\"_blank\">nastaveniach 3D Viewer</a>."
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:117 inc/Field/Viewer.php:223
+#, php-format
+msgid "All supported 3D formats (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) are enabled for upload by default. You can turn any of them off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Všetky podporované 3D formáty (GLB, GLTF, OBJ, STL, FBX, HDR atď.) sú predvolene povolené na nahrávanie. Ktorýkoľvek z nich môžete vypnúť v <a href=\"%s\" target=\"_blank\">nastaveniach 3D Viewer</a>."
+
+#: inc/Addons/ModelViewer.php:131 inc/Base/ViewerListModern.php:154 inc/Field/Viewer.php:236 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Viewer"
+msgstr "Prehliadač"
+
+#: inc/Addons/ModelViewer.php:135 inc/Base/ViewerListModern.php:218
+msgid "Lite"
+msgstr "Lite"
+
+#: inc/Addons/ModelViewer.php:136 inc/Base/ViewerListModern.php:218
+msgid "Advanced"
+msgstr "Pokročilé"
+
+#: inc/Addons/ModelViewer.php:142
+msgid "Select Model"
+msgstr "Vybrať model"
+
+#: inc/Addons/ModelViewer.php:146
+msgid "Paste Model URL"
+msgstr "Vložte URL adresu modelu"
+
+#: inc/Addons/ModelViewer.php:150 build/blocks/3d-viewer/index.js:1
+msgid "Use Decoder"
+msgstr "Použiť dekóder"
+
+#: inc/Addons/ModelViewer.php:154 inc/Field/Viewer.php:267 inc/Integrations/Dokan/VendorPolicy.php:130 inc/Woocommerce/ProductMeta.php:196
+msgid "None"
+msgstr "Žiadny"
+
+#: inc/Addons/ModelViewer.php:155 inc/Field/Viewer.php:268
+msgid "Draco"
+msgstr "Draco"
+
+#: inc/Addons/ModelViewer.php:161
+msgid "Upload bin file"
+msgstr "Nahrať súbor bin"
+
+#: inc/Addons/ModelViewer.php:164
+msgid "Paste bin file URL"
+msgstr "Vložte URL adresu súboru bin"
+
+#: inc/Addons/ModelViewer.php:169
+msgid "Select Poster"
+msgstr "Vybrať plagátový obrázok"
+
+#: inc/Addons/ModelViewer.php:171
+msgid "Paste Poster URL"
+msgstr "Vložte URL adresu plagátového obrázka"
+
+#: inc/Addons/ModelViewer.php:176 inc/Field/Viewer.php:306 build/blocks/3d-viewer/index.js:1
+msgid "Environment Image"
+msgstr "Obrázok prostredia"
+
+#: inc/Addons/ModelViewer.php:177
+msgid "Improves lighting and reflections on the model."
+msgstr "Zlepšuje osvetlenie a odrazy na modeli."
+
+#: inc/Addons/ModelViewer.php:181 inc/Field/Viewer.php:310
+msgid "Neutral"
+msgstr "Neutrálny"
+
+#: inc/Addons/ModelViewer.php:182 inc/Field/Viewer.php:311
+msgid "Legacy"
+msgstr "Starší"
+
+#: inc/Addons/ModelViewer.php:183 inc/Field/Viewer.php:312 build/blocks/3d-viewer/index.js:1
+msgid "Custom"
+msgstr "Vlastný"
+
+#: inc/Addons/ModelViewer.php:189 inc/Field/Viewer.php:322 build/blocks/3d-viewer/index.js:1
+msgid "Custom Environment Image"
+msgstr "Vlastný obrázok prostredia"
+
+#: inc/Addons/ModelViewer.php:191
+msgid "Paste Image URL"
+msgstr "Vložte URL adresu obrázka"
+
+#: inc/Addons/ModelViewer.php:196 inc/Field/Viewer.php:332 build/blocks/3d-viewer/index.js:1
+msgid "HDR Skybox Image"
+msgstr "Obrázok skyboxu HDR"
+
+#: inc/Addons/ModelViewer.php:197
+msgid "Shown as the background and used for environmental lighting. Accepts .hdr as well as JPG and PNG."
+msgstr "Zobrazuje sa ako pozadie a používa sa na osvetlenie prostredia. Podporuje .hdr aj JPG a PNG."
+
+#: inc/Addons/ModelViewer.php:199
+msgid "Paste Skybox Image URL"
+msgstr "Vložte URL adresu obrázka skyboxu"
+
+#: inc/Addons/ModelViewer.php:210
+msgid "Fullscreen Button"
+msgstr "Tlačidlo celej obrazovky"
+
+#: inc/Addons/ModelViewer.php:217 build/blocks/3d-viewer/index.js:1
+msgid "Mouse Control"
+msgstr "Ovládanie myšou"
+
+#: inc/Addons/ModelViewer.php:219 inc/Addons/ModelViewer.php:228 inc/Addons/ModelViewer.php:246 inc/Addons/ModelViewer.php:294 inc/Addons/ModelViewer.php:326
+msgid "Enable"
+msgstr "Zapnúť"
+
+#: inc/Addons/ModelViewer.php:220 inc/Addons/ModelViewer.php:229 inc/Addons/ModelViewer.php:247 inc/Addons/ModelViewer.php:295 inc/Addons/ModelViewer.php:327
+msgid "Disable"
+msgstr "Vypnúť"
+
+#: inc/Addons/ModelViewer.php:226 build/blocks/3d-viewer/index.js:1
+msgid "Lazy Load"
+msgstr "Oneskorené načítanie"
+
+#: inc/Addons/ModelViewer.php:236 build/blocks/3d-viewer/index.js:1
+msgid "Show progress bar"
+msgstr "Zobraziť ukazovateľ priebehu"
+
+#: inc/Addons/ModelViewer.php:244 inc/Field/Settings.php:163 inc/Field/Viewer.php:407
+msgid "Enable Zoom"
+msgstr "Zapnúť priblíženie"
+
+#: inc/Addons/ModelViewer.php:254 inc/Field/Viewer.php:432 build/blocks/3d-viewer/index.js:1
+msgid "Zoom In/Out Button"
+msgstr "Tlačidlo priblíženia/oddialenia"
+
+#: inc/Addons/ModelViewer.php:256 inc/Addons/ModelViewer.php:265 inc/Addons/ModelViewer.php:275 inc/Addons/ModelViewer.php:284
+msgid "Show"
+msgstr "Zobraziť"
+
+#: inc/Addons/ModelViewer.php:257 inc/Addons/ModelViewer.php:266 inc/Addons/ModelViewer.php:276 inc/Addons/ModelViewer.php:285
+msgid "Hide"
+msgstr "Skryť"
+
+#: inc/Addons/ModelViewer.php:263 inc/Field/Viewer.php:444 build/blocks/3d-viewer/index.js:1
+msgid "Capture image"
+msgstr "Zachytiť obrázok"
+
+#: inc/Addons/ModelViewer.php:273 inc/Field/Viewer.php:457 build/blocks/3d-viewer/index.js:1
+msgid "3D File Download Button"
+msgstr "Tlačidlo na stiahnutie 3D súboru"
+
+#: inc/Addons/ModelViewer.php:282 build/blocks/3d-viewer/index.js:1
+msgid "Show Loading Percentage"
+msgstr "Zobraziť percento načítania"
+
+#: inc/Addons/ModelViewer.php:292 build/blocks/3d-viewer/index.js:1
+msgid "Enable Shadow"
+msgstr "Zapnúť tieň"
+
+#: inc/Addons/ModelViewer.php:302 inc/Field/Viewer.php:363 build/blocks/3d-viewer/index.js:1
+msgid "Exposure"
+msgstr "Expozícia"
+
+#: inc/Addons/ModelViewer.php:324 inc/Field/Viewer.php:499 inc/Woocommerce/ProductMeta.php:179 build/blocks/3d-viewer/index.js:1 build/dokan-vendor.js:1
+msgid "Enable AR"
+msgstr "Zapnúť AR"
+
+#: inc/Addons/ModelViewer.php:334 inc/Field/Viewer.php:510
+msgid "3D Source for iOS (Optional)"
+msgstr "3D zdroj pre iOS (voliteľné)"
+
+#: inc/Addons/ModelViewer.php:336
+msgid "Paste USDZ Model URL"
+msgstr "Vložte URL adresu modelu USDZ"
+
+#: inc/Addons/ModelViewer.php:344 inc/Field/Viewer.php:521 build/blocks/3d-viewer/index.js:1
+msgid "AR Placement"
+msgstr "Umiestnenie v AR"
+
+#: inc/Addons/ModelViewer.php:348
+msgid "Floor"
+msgstr "Podlaha"
+
+#: inc/Addons/ModelViewer.php:349
+msgid "Wall"
+msgstr "Stena"
+
+#: inc/Addons/ModelViewer.php:358 inc/Field/Viewer.php:534 build/blocks/3d-viewer/index.js:1
+msgid "AR Mode"
+msgstr "Režim AR"
+
+#: inc/Addons/ModelViewer.php:362
+msgid "WebXR"
+msgstr "WebXR"
+
+#: inc/Addons/ModelViewer.php:363
+msgid "Scene Viewer"
+msgstr "Scene Viewer"
+
+#: inc/Addons/ModelViewer.php:364
+msgid "Quick Look"
+msgstr "Quick Look"
+
+#: inc/Addons/ModelViewer.php:420 inc/Field/Viewer.php:597 build/blocks/3d-viewer/index.js:1
+msgid "Background Color"
+msgstr "Farba pozadia"
+
+#: inc/Addons/ModelViewer.php:570
+msgid "Select a model to preview it here."
+msgstr "Vyberte model a zobrazí sa tu jeho náhľad."
+
+#: inc/admin.php:206
+msgid "Help & Demos - 3D Viewer"
+msgstr "Pomocník a ukážky - 3D Viewer"
+
+#: inc/admin.php:207
+msgid "Help & Demos"
+msgstr "Pomocník a ukážky"
+
+#: inc/admin.php:223 inc/admin.php:237
+msgid "Guided Setup - 3D Viewer"
+msgstr "Sprievodca nastavením - 3D Viewer"
+
+#: inc/admin.php:224 build/dashboard.js:1
+msgid "Guided Setup"
+msgstr "Sprievodca nastavením"
+
+#: inc/Base/AdminUi.php:195
+msgid "Recommended"
+msgstr "Odporúčané"
+
+#: inc/Base/AdminUi.php:195
+msgid "GLB and glTF"
+msgstr "GLB a glTF"
+
+#: inc/Base/AdminUi.php:195 build/dashboard.js:1
+msgid "Augmented reality"
+msgstr "Rozšírená realita"
+
+#: inc/Base/AdminUi.php:196
+msgid "OBJ, STL, FBX, STEP and more"
+msgstr "OBJ, STL, FBX, STEP a ďalšie"
+
+#: inc/Base/AdminUi.php:217
+msgid "You do not have permission to change the admin interface."
+msgstr "Nemáte oprávnenie meniť administrátorské rozhranie."
+
+#: inc/Base/AdminUi.php:223
+msgid "Unknown admin interface."
+msgstr "Neznáme administrátorské rozhranie."
+
+#: inc/Base/AdminUi.php:243
+msgid "Only changes how the screens look. Settings and viewers stay the same."
+msgstr "Mení iba vzhľad obrazoviek. Nastavenia a prehliadače zostanú rovnaké."
+
+#: inc/Base/AdminUi.php:247
+msgid "The interface is set by the BP3D_ADMIN_UI constant in wp-config.php."
+msgstr "Rozhranie je nastavené konštantou BP3D_ADMIN_UI v súbore wp-config.php."
+
+#: inc/Base/AdminUi.php:248
+msgid "The interface is set by the bp3d_admin_ui filter."
+msgstr "Rozhranie je nastavené filtrom bp3d_admin_ui."
+
+#: inc/Base/AdminUi.php:251
+msgid "The new interface could not be loaded on this site, so the classic one is used."
+msgstr "Nové rozhranie sa na tejto webovej stránke nepodarilo načítať, preto sa používa klasické."
+
+#: inc/Base/AdminUi.php:256 inc/Base/AdminUi.php:317 build/dashboard.js:1
+msgid "New"
+msgstr "Nové"
+
+#: inc/Base/AdminUi.php:256
+msgid "Switch to the new interface"
+msgstr "Prepnúť na nové rozhranie"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:317
+msgid "Classic (legacy)"
+msgstr "Klasické (staršie)"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:359
+msgid "Switch to the classic interface"
+msgstr "Prepnúť na klasické rozhranie"
+
+#: inc/Base/AdminUi.php:260
+msgid "Classic is the older form, kept as a fallback. It lacks the newer tools: the preview beside the form, the redesigned viewer list and saving without a reload. New features come to New only."
+msgstr "Klasické je staršie rozhranie, ponechané ako záložné riešenie. Chýbajú mu novšie nástroje: náhľad vedľa formulára, prepracovaný zoznam prehliadačov a ukladanie bez obnovenia stránky. Nové funkcie pribúdajú iba v rozhraní Nové."
+
+#: inc/Base/AdminUi.php:277 inc/Base/AdminUi.php:280
+msgid "Admin interface"
+msgstr "Administrátorské rozhranie"
+
+#: inc/Base/AdminUi.php:305
+msgid "Switch to classic"
+msgstr "Prepnúť na klasické"
+
+#: inc/Base/AdminUi.php:305
+msgid "Try the new interface"
+msgstr "Vyskúšať nové rozhranie"
+
+#: inc/Base/AdminUi.php:311
+msgid "No preview beside the form in Classic: use Live Preview or the Preview tab."
+msgstr "V rozhraní Klasické nie je náhľad vedľa formulára: použite Živý náhľad alebo kartu Náhľad."
+
+#: inc/Base/AdminUi.php:316
+msgid "3D Viewer interface:"
+msgstr "Rozhranie 3D Viewer:"
+
+#: inc/Base/AdminUi.php:352
+msgid "3D Viewer has a new interface."
+msgstr "3D Viewer má nové rozhranie."
+
+#: inc/Base/AdminUi.php:353
+msgid "Your settings and viewers have not changed. If you prefer the previous screens, you can switch back now or at any time from 3D Viewer → Settings."
+msgstr "Vaše nastavenia a prehliadače sa nezmenili. Ak uprednostňujete predchádzajúce obrazovky, môžete sa prepnúť späť teraz alebo kedykoľvek v 3D Viewer → Nastavenia."
+
+#: inc/Base/AdminUi.php:355
+msgid "Learn more"
+msgstr "Zistiť viac"
+
+#: inc/Base/AdminUi.php:357
+msgid "Keep the new interface"
+msgstr "Ponechať nové rozhranie"
+
+#: inc/Base/AdminUi.php:408
+msgid "The 3D Viewer settings on this page were not saved: the admin interface was switched while the page was open. Make those changes again."
+msgstr "Nastavenia 3D Viewer na tejto stránke neboli uložené: počas otvorenia stránky bolo prepnuté administrátorské rozhranie. Urobte tieto zmeny znova."
+
+#: inc/Base/EnqueueAssets.php:112 inc/Base/PostTypeModelViewer.php:300
+msgid "Copy and paste this shortcode into your posts, pages and widget"
+msgstr "Skopírujte tento shortcode a vložte ho do svojich článkov, stránok a widgetov"
+
+#. translators: %s: file extension in capitals, e.g. "IGES"
+#: inc/Base/ExtendMimeType.php:71
+#, php-format
+msgid "%s files can be uploaded with 3D Viewer Pro."
+msgstr "Súbory %s je možné nahrávať s 3D Viewer Pro."
+
+#: inc/Base/ExtendMimeType.php:73
+msgid "In the free plugin, the Advanced viewer can still open one from its URL."
+msgstr "V bezplatnom plugine ho Pokročilý prehliadač môže stále otvoriť z jeho URL adresy."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:87
+#, php-format
+msgid "%s uploads are turned off. Tick it under 3D Viewer › Settings › General › Allowed Mime Types, then upload again."
+msgstr "Nahrávanie súborov %s je vypnuté. Začiarknite ho v 3D Viewer › Nastavenia › Všeobecné › Povolené typy MIME a potom súbor nahrajte znova."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:91
+#, php-format
+msgid "%s uploads are turned off on this site. Ask a site administrator to allow it in 3D Viewer Settings."
+msgstr "Nahrávanie súborov %s je na tejto webovej stránke vypnuté. Požiadajte administrátora webovej stránky, aby ho povolil v nastaveniach 3D Viewer."
+
+#: inc/Base/ExtendMimeType.php:107
+msgid "3D models"
+msgstr "3D modely"
+
+#. translators: %s: comma-separated list of 3D model file extensions.
+#: inc/Base/ExtendMimeType.php:109
+#, php-format
+msgid "This is not a 3D model file. Upload one of: %s."
+msgstr "Toto nie je súbor 3D modelu. Nahrajte jeden z týchto formátov: %s."
+
+#: inc/Base/OnboardingNotice.php:75
+msgid "New to 3D Viewer? Take the 1-minute guided setup — it walks you through the file formats you can upload, your viewer defaults, and adding your first 3D model."
+msgstr "Ste v 3D Viewer noví? Prejdite 1-minútovým sprievodcom nastavením – prevedie vás formátmi súborov, ktoré môžete nahrávať, predvolenými nastaveniami prehliadača a pridaním prvého 3D modelu."
+
+#: inc/Base/OnboardingNotice.php:77
+msgid "Start Guided Setup"
+msgstr "Spustiť sprievodcu nastavením"
+
+#: inc/Base/PostTypeModelViewer.php:148
+msgid "Model Updated"
+msgstr "Model bol aktualizovaný"
+
+#: inc/Base/PostTypeModelViewer.php:160
+msgid "Date"
+msgstr "Dátum"
+
+#: inc/Base/PostTypeModelViewer.php:162 build/dashboard.js:1 build/onboarding.js:1
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#. translators: %s: the viewer's shortcode.
+#: inc/Base/PostTypeModelViewer.php:187
+#, php-format
+msgid "Copy shortcode: %s"
+msgstr "Kopírovať shortcode: %s"
+
+#: inc/Base/PostTypeModelViewer.php:188
+msgid "Copy To Clipboard"
+msgstr "Kopírovať do schránky"
+
+#: inc/Base/PostTypeModelViewer.php:200 inc/Base/PostTypeModelViewer.php:201 inc/Base/PostTypeModelViewer.php:202 build/blocks/3d-viewer/index.js:1 build/onboarding.js:1
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: inc/Base/PostTypeModelViewer.php:203
+msgid "Add New"
+msgstr "Pridať nový"
+
+#: inc/Base/PostTypeModelViewer.php:204
+msgid " Add New"
+msgstr " Pridať nový"
+
+#: inc/Base/PostTypeModelViewer.php:205
+msgid "New 3D Viewer"
+msgstr "Nový 3D prehliadač"
+
+#: inc/Base/PostTypeModelViewer.php:206
+msgid "Edit 3D Viewer"
+msgstr "Upraviť 3D prehliadač"
+
+#: inc/Base/PostTypeModelViewer.php:207
+msgid "Search Viewers"
+msgstr "Hľadať prehliadače"
+
+#: inc/Base/PostTypeModelViewer.php:208
+msgid "View 3D Viewer"
+msgstr "Zobraziť 3D prehliadač"
+
+#: inc/Base/PostTypeModelViewer.php:209
+msgid "All 3D Viewers"
+msgstr "Všetky 3D prehliadače"
+
+#: inc/Base/PostTypeModelViewer.php:210
+msgid "Sorry, we couldn't find the Feed you are looking for."
+msgstr "Ľutujeme, nepodarilo sa nájsť feed, ktorý hľadáte."
+
+#: inc/Base/PostTypeModelViewer.php:212
+msgid "3D Viewer Options."
+msgstr "Možnosti 3D Viewer."
+
+#: inc/Base/PostTypeModelViewer.php:336 build/admin-preview.js:1
+msgid "Live Preview"
+msgstr "Živý náhľad"
+
+#: inc/Base/VendorUploadGuard.php:70 inc/Base/VendorUploadGuard.php:291
+msgid "This file type is not allowed for vendors."
+msgstr "Tento typ súboru nie je pre predajcov povolený."
+
+#: inc/Base/VendorUploadGuard.php:74 inc/Base/VendorUploadGuard.php:79 inc/Base/VendorUploadGuard.php:261 inc/Base/VendorUploadGuard.php:267
+msgid "The uploaded file could not be read."
+msgstr "Nahraný súbor sa nepodarilo prečítať."
+
+#: inc/Base/VendorUploadGuard.php:88
+msgid "This file contains HTML or script content and cannot be uploaded."
+msgstr "Tento súbor obsahuje HTML alebo skript, a preto ho nemožno nahrať."
+
+#: inc/Base/VendorUploadGuard.php:95
+msgid "This file is not a valid USDZ model."
+msgstr "Tento súbor nie je platný model USDZ."
+
+#: inc/Base/VendorUploadGuard.php:109
+msgid "This file is not a valid GLB model."
+msgstr "Tento súbor nie je platný model GLB."
+
+#: inc/Base/VendorUploadGuard.php:129
+msgid "The GLB model header is too large to check."
+msgstr "Hlavička modelu GLB je príliš veľká na kontrolu."
+
+#: inc/Base/VendorUploadGuard.php:169
+msgid "This GLB model links to external files. Upload a self-contained GLB instead."
+msgstr "Tento model GLB odkazuje na externé súbory. Nahrajte namiesto neho samostatný súbor GLB."
+
+#. translators: %s: maximum file size in megabytes
+#: inc/Base/VendorUploadGuard.php:304
+#, php-format
+msgid "This file is larger than the %s MB limit for vendor uploads."
+msgstr "Tento súbor je väčší ako limit %s MB pre nahrávanie predajcami."
+
+#: inc/Base/ViewerListModern.php:150 inc/Field/Viewer.php:609 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Preview"
+msgstr "Náhľad"
+
+#: inc/Base/ViewerListModern.php:155
+msgid "Status"
+msgstr "Stav"
+
+#: inc/Base/ViewerListModern.php:203
+msgid "No poster"
+msgstr "Bez plagátového obrázka"
+
+#. translators: %s: number of 3D models in the viewer.
+#: inc/Base/ViewerListModern.php:227
+#, php-format
+msgid "%s model"
+msgid_plural "%s models"
+msgstr[0] "%s model"
+msgstr[1] "%s modely"
+msgstr[2] "%s modelov"
+
+#: inc/Base/ViewerListModern.php:252
+msgid "Password protected"
+msgstr "Chránené heslom"
+
+#: inc/Base/ViewerListModern.php:338
+msgid "List view"
+msgstr "Zoznamové zobrazenie"
+
+#: inc/Base/ViewerListModern.php:339
+msgid "Grid view"
+msgstr "Mriežkové zobrazenie"
+
+#: inc/Base/ViewerListModern.php:342
+msgid "Layout"
+msgstr "Rozloženie"
+
+#: inc/Field/Settings.php:79 inc/Field/Viewer.php:160
+msgid "3D Viewer Settings"
+msgstr "Nastavenia 3D Viewer"
+
+#: inc/Field/Settings.php:93
+msgid "General"
+msgstr "Všeobecné"
+
+#: inc/Field/Settings.php:93
+msgid "General Settings"
+msgstr "Všeobecné nastavenia"
+
+#: inc/Field/Settings.php:100
+msgid "Allowed Mime Types"
+msgstr "Povolené typy MIME"
+
+#: inc/Field/Settings.php:101
+msgid "Select which 3D model and HDR file types can be uploaded to the media library. All supported formats are enabled by default; uncheck any you want to block."
+msgstr "Vyberte, ktoré typy súborov 3D modelov a HDR je možné nahrávať do knižnice multimédií. Všetky podporované formáty sú predvolene povolené; zrušte začiarknutie tých, ktoré chcete zablokovať."
+
+#: inc/Field/Settings.php:110
+msgid "Delete data on uninstall"
+msgstr "Odstrániť údaje pri odinštalovaní"
+
+#: inc/Field/Settings.php:112
+msgid "When you delete the plugin from the Plugins screen, this removes all 3D Viewer settings and viewers. Deactivating keeps everything. Nothing is removed while the Pro version is installed."
+msgstr "Keď plugin odstránite na obrazovke Pluginy, odstránia sa všetky nastavenia a prehliadače 3D Viewer. Deaktivácia všetko zachová. Kým je nainštalovaná verzia Pro, nič sa neodstráni."
+
+#: inc/Field/Settings.php:113 inc/Field/Settings.php:155 inc/Field/Settings.php:165 inc/Field/Viewer.php:410 inc/Field/Viewer.php:424 inc/Field/Viewer.php:435 inc/Field/Viewer.php:447 inc/Field/Viewer.php:460 inc/Field/Viewer.php:488 inc/Integrations/Dokan/Settings.php:108 inc/Integrations/Dokan/Settings.php:141 inc/Integrations/FluentCart/Settings.php:40
+msgid "Yes"
+msgstr "Áno"
+
+#: inc/Field/Settings.php:114 inc/Field/Settings.php:156 inc/Field/Settings.php:166 inc/Field/Viewer.php:411 inc/Field/Viewer.php:425 inc/Field/Viewer.php:436 inc/Field/Viewer.php:448 inc/Field/Viewer.php:461 inc/Field/Viewer.php:489 inc/Integrations/Dokan/Settings.php:109 inc/Integrations/Dokan/Settings.php:142 inc/Integrations/FluentCart/Settings.php:41
+msgid "No"
+msgstr "Nie"
+
+#: inc/Field/Settings.php:130
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:130
+msgid "Woocommerce Settings"
+msgstr "Nastavenia WooCommerce"
+
+#: inc/Field/Settings.php:137
+msgid "Woocommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:138
+msgid "Adds 3D models to products and shows them on product pages."
+msgstr "Pridáva 3D modely k produktom a zobrazuje ich na stránkach produktov."
+
+#: inc/Field/Settings.php:145
+msgid "Theme Compatibility Mode"
+msgstr "Režim kompatibility s témou"
+
+#: inc/Field/Settings.php:146
+msgid "Enable if 3D Viewer is not compatible with this theme"
+msgstr "Zapnite, ak 3D Viewer nie je kompatibilný s touto témou"
+
+#: inc/Field/Settings.php:153 inc/Field/Viewer.php:395
+msgid "Moving Controls"
+msgstr "Ovládanie pohybu"
+
+#: inc/Field/Settings.php:154
+msgid "Lets visitors rotate and pan the model with the mouse or a finger."
+msgstr "Umožňuje návštevníkom otáčať a posúvať model myšou alebo prstom."
+
+#: inc/Field/Settings.php:164
+msgid "Lets visitors zoom with the scroll wheel or a pinch. Needs Moving Controls."
+msgstr "Umožňuje návštevníkom približovať kolieskom myši alebo roztiahnutím prstov. Vyžaduje Ovládanie pohybu."
+
+#: inc/Field/Settings.php:176 inc/Field/Viewer.php:470
+msgid "Loading Type"
+msgstr "Typ načítania"
+
+#: inc/Field/Settings.php:177
+msgid "When the model file starts downloading: Auto lets the browser decide, Lazy waits until the viewer scrolls into view, Eager starts with the page."
+msgstr "Kedy sa začne sťahovať súbor modelu: Auto nechá rozhodnutie na webovom prehliadači, Oneskorené počká, kým sa 3D prehliadač pri posúvaní objaví na obrazovke, Okamžité začne spolu so stránkou."
+
+#: inc/Field/Settings.php:179 inc/Field/Viewer.php:473 3d-viewer-block/build/index.js:1
+msgid "Auto"
+msgstr "Auto"
+
+#: inc/Field/Settings.php:180 inc/Field/Viewer.php:474 3d-viewer-block/build/index.js:1
+msgid "Lazy"
+msgstr "Oneskorené"
+
+#: inc/Field/Settings.php:181 inc/Field/Viewer.php:475 3d-viewer-block/build/index.js:1
+msgid "Eager"
+msgstr "Okamžité"
+
+#: inc/Field/Settings.php:195
+msgid "Woo Selectors"
+msgstr "Selektory Woo"
+
+#: inc/Field/Settings.php:195
+msgid "WooCommerce Selectors"
+msgstr "Selektory WooCommerce"
+
+#: inc/Field/Settings.php:204
+msgid "Gallery Selector"
+msgstr "Selektor galérie"
+
+#: inc/Field/Settings.php:205
+msgid "Write here the gallery selector"
+msgstr "Sem zadajte selektor galérie"
+
+#: inc/Field/Settings.php:213
+msgid "Gallery Item Selector"
+msgstr "Selektor položky galérie"
+
+#: inc/Field/Settings.php:214
+msgid "Write here the gallery item selector"
+msgstr "Sem zadajte selektor položky galérie"
+
+#: inc/Field/Settings.php:222
+msgid "Gallery Item Active Selector"
+msgstr "Selektor aktívnej položky galérie"
+
+#: inc/Field/Settings.php:223
+msgid "Write here the gallery item active selector"
+msgstr "Sem zadajte selektor aktívnej položky galérie"
+
+#: inc/Field/Settings.php:231
+msgid "Gallery Thumbnail Item Selector"
+msgstr "Selektor položky miniatúry galérie"
+
+#: inc/Field/Settings.php:232
+msgid "Write here the gallery thumbnail item selector"
+msgstr "Sem zadajte selektor položky miniatúry galérie"
+
+#: inc/Field/Settings.php:240
+msgid "Gallery Trigger Selector"
+msgstr "Selektor spúšťača galérie"
+
+#: inc/Field/Settings.php:241
+msgid "Write here the gallery trigger selector"
+msgstr "Sem zadajte selektor spúšťača galérie"
+
+#: inc/Field/Settings.php:252
+msgid "Shortcode Generator"
+msgstr "Generátor shortcodov"
+
+#: inc/Field/Settings.php:260
+msgid "Enable Gutenberg"
+msgstr "Zapnúť Gutenberg"
+
+#: inc/Field/Settings.php:261
+msgid "New viewers open in the block editor. Off uses the 3D Viewer form. Existing viewers keep the editor they were made with."
+msgstr "Nové prehliadače sa otvárajú v editore blokov. Pri vypnutí sa použije formulár 3D Viewer. Existujúce prehliadače si ponechajú editor, v ktorom boli vytvorené."
+
+#. translators: 1: 3D file extension, 2: URL to the settings page.
+#: inc/Field/Viewer.php:204 inc/Woocommerce/ProductMeta.php:112
+#, php-format
+msgid "<strong>Warning:</strong> The uploaded 3D model format (.%1$s) is currently disabled. Please enable it in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a> to ensure it loads properly."
+msgstr "<strong>Varovanie:</strong> Formát nahraného 3D modelu (.%1$s) je momentálne zakázaný. Povoľte ho v <a href=\"%2$s\" target=\"_blank\">nastaveniach 3D Viewer</a>, aby sa správne načítal."
+
+#: inc/Field/Viewer.php:237
+msgid "Choose Viewer"
+msgstr "Vybrať prehliadač"
+
+#: inc/Field/Viewer.php:238 build/blocks/3d-viewer/index.js:1
+msgid "Choose between Lite and Advanced viewer modes. Lite is optimized for GLB and GLTF files with strong performance and essential features. Advanced supports almost all 3D file types but offers a more streamlined feature set."
+msgstr "Vyberte si medzi režimami prehliadača Lite a Pokročilé. Lite je optimalizovaný pre súbory GLB a GLTF, s vysokým výkonom a základnými funkciami. Pokročilé podporuje takmer všetky typy 3D súborov, ale ponúka zjednodušenú sadu funkcií."
+
+#: inc/Field/Viewer.php:251
+msgid "Upload Source"
+msgstr "Nahrať zdroj"
+
+#: inc/Field/Viewer.php:254 inc/Woocommerce/ProductMeta.php:154
+msgid "3D Source"
+msgstr "3D zdroj"
+
+#: inc/Field/Viewer.php:255
+msgid "Choose 3D Model"
+msgstr "Vyberte 3D model"
+
+#: inc/Field/Viewer.php:256 build/blocks/3d-viewer/index.js:1
+msgid "Specifies the URL of the 3D model file to be displayed in the viewer."
+msgstr "Určuje URL adresu súboru 3D modelu, ktorý sa zobrazí v prehliadači."
+
+#: inc/Field/Viewer.php:263
+msgid "Decoder"
+msgstr "Dekóder"
+
+#: inc/Field/Viewer.php:264
+msgid "Choose Decoder"
+msgstr "Vybrať dekóder"
+
+#: inc/Field/Viewer.php:265
+msgid "Choose Decoder to decode the 3D model."
+msgstr "Vyberte dekóder na dekódovanie 3D modelu."
+
+#: inc/Field/Viewer.php:278 inc/Field/Viewer.php:280
+msgid "Upload Decoder File"
+msgstr "Nahrať súbor dekódera"
+
+#: inc/Field/Viewer.php:279
+msgid "Draco File"
+msgstr "Súbor Draco"
+
+#: inc/Field/Viewer.php:281
+msgid "Upload Decoder File to decode the 3D model."
+msgstr "Nahrajte súbor dekódera na dekódovanie 3D modelu."
+
+#: inc/Field/Viewer.php:288
+msgid "Upload Poster"
+msgstr "Nahrať plagátový obrázok"
+
+#: inc/Field/Viewer.php:290
+msgid "3D Poster Image"
+msgstr "Plagátový obrázok 3D"
+
+#: inc/Field/Viewer.php:291
+msgid "Display a poster until loaded"
+msgstr "Zobraziť plagátový obrázok až do načítania"
+
+#: inc/Field/Viewer.php:292
+msgid "Upload or Select 3d Poster Image.  if you don't want to use just leave it empty"
+msgstr "Nahrajte alebo vyberte plagátový obrázok 3D. Ak ho nechcete použiť, nechajte pole prázdne."
+
+#: inc/Field/Viewer.php:298
+msgid "Lighting & Environment"
+msgstr "Osvetlenie a prostredie"
+
+#: inc/Field/Viewer.php:307
+msgid "Lighting and reflections"
+msgstr "Osvetlenie a odrazy"
+
+#: inc/Field/Viewer.php:308 build/blocks/3d-viewer/index.js:1
+msgid "Sets an environment image to improve lighting and reflections on the model."
+msgstr "Nastavuje obrázok prostredia na zlepšenie osvetlenia a odrazov na modeli."
+
+#: inc/Field/Viewer.php:321 inc/Field/Viewer.php:331 3d-viewer-block/build/index.js:1 build/dokan-vendor.js:1
+msgid "Upload"
+msgstr "Nahrať"
+
+#: inc/Field/Viewer.php:323
+msgid "Your own image"
+msgstr "Vlastný obrázok"
+
+#: inc/Field/Viewer.php:324
+msgid "Upload or paste the URL of the image to use for lighting and reflections."
+msgstr "Nahrajte obrázok alebo vložte jeho URL adresu na osvetlenie a odrazy."
+
+#: inc/Field/Viewer.php:333
+msgid "Background and environmental lighting"
+msgstr "Pozadie a osvetlenie prostredia"
+
+#: inc/Field/Viewer.php:334 build/blocks/3d-viewer/index.js:1
+msgid "Sets a skybox image that appears as the background and provides environmental lighting for the model. Accepts .hdr as well as JPG and PNG."
+msgstr "Nastavuje obrázok skyboxu, ktorý sa zobrazí ako pozadie a poskytuje osvetlenie prostredia pre model. Podporuje .hdr aj JPG a PNG."
+
+#: inc/Field/Viewer.php:364
+msgid "Brightness for Model"
+msgstr "Jas modelu"
+
+#: inc/Field/Viewer.php:365 build/blocks/3d-viewer/index.js:1
+msgid "Adjusts the brightness of the model scene. Higher values make the model brighter."
+msgstr "Upravuje jas scény modelu. Vyššie hodnoty model zosvetlia."
+
+#: inc/Field/Viewer.php:373
+msgid "Shadow Intensity"
+msgstr "Intenzita tieňa"
+
+#: inc/Field/Viewer.php:374
+msgid "Shadow Intensity for Model"
+msgstr "Intenzita tieňa modelu"
+
+#: inc/Field/Viewer.php:375
+msgid "Controls how dark or light the model’s shadow appears. Higher values create darker, more visible shadows."
+msgstr "Určuje, aký tmavý alebo svetlý bude tieň modelu. Vyššie hodnoty vytvárajú tmavšie a výraznejšie tiene."
+
+#: inc/Field/Viewer.php:388 build/blocks/3d-viewer/index.js:1 build/dashboard.js:1
+msgid "Settings"
+msgstr "Nastavenia"
+
+#: inc/Field/Viewer.php:396 build/blocks/3d-viewer/index.js:1
+msgid "Allows users to rotate, pan, and interact with the model using a mouse or touch input."
+msgstr "Umožňuje používateľom otáčať, posúvať a ovládať model myšou alebo dotykom."
+
+#: inc/Field/Viewer.php:408
+msgid "Enable or Disable Zooming Behaviour"
+msgstr "Zapnúť alebo vypnúť priblíženie"
+
+#: inc/Field/Viewer.php:409
+msgid "Enables zooming in and out of the 3D model using mouse scroll or touch gestures."
+msgstr "Umožňuje približovať a odďaľovať 3D model kolieskom myši alebo dotykovými gestami."
+
+#: inc/Field/Viewer.php:421
+msgid "Full Screen Button"
+msgstr "Tlačidlo celej obrazovky"
+
+#: inc/Field/Viewer.php:422
+msgid "Show/Hide Full Screen Button"
+msgstr "Zobraziť/skryť tlačidlo celej obrazovky"
+
+#: inc/Field/Viewer.php:423
+msgid "Show/Hide Full Screen Button in the 3D model viewer."
+msgstr "Zobrazenie/skrytie tlačidla celej obrazovky v prehliadači 3D modelov."
+
+#: inc/Field/Viewer.php:433
+msgid "Show/Hide Zoom In/Out Button"
+msgstr "Zobraziť/skryť tlačidlo priblíženia/oddialenia"
+
+#: inc/Field/Viewer.php:434
+msgid "Show/Hide Zoom In/Out Button in the 3D model viewer."
+msgstr "Zobrazenie/skrytie tlačidla priblíženia/oddialenia v prehliadači 3D modelov."
+
+#: inc/Field/Viewer.php:445
+msgid "Show a button that saves an image of the model"
+msgstr "Zobraziť tlačidlo, ktoré uloží obrázok modelu"
+
+#: inc/Field/Viewer.php:446
+msgid "Show/Hide Camera Button in the 3D model viewer."
+msgstr "Zobrazenie/skrytie tlačidla fotoaparátu v prehliadači 3D modelov."
+
+#: inc/Field/Viewer.php:458
+msgid "Show/Hide 3D File Download Button"
+msgstr "Zobraziť/skryť tlačidlo na stiahnutie 3D súboru"
+
+#: inc/Field/Viewer.php:459
+msgid "Show/Hide 3D File Download Button in the 3D model viewer."
+msgstr "Zobrazenie/skrytie tlačidla na stiahnutie 3D súboru v prehliadači 3D modelov."
+
+#: inc/Field/Viewer.php:471
+msgid "Choose Loading type, default:  'Auto' "
+msgstr "Vyberte typ načítania, predvolené: „Auto“ "
+
+#: inc/Field/Viewer.php:485
+msgid "Progress bar"
+msgstr "Ukazovateľ priebehu"
+
+#: inc/Field/Viewer.php:486
+msgid "Show or hide the progress bar"
+msgstr "Zobraziť alebo skryť ukazovateľ priebehu"
+
+#: inc/Field/Viewer.php:487 build/blocks/3d-viewer/index.js:1
+msgid "Displays a progress bar during model loading to indicate loading status."
+msgstr "Počas načítavania modelu zobrazuje ukazovateľ priebehu, ktorý indikuje stav načítania."
+
+#: inc/Field/Viewer.php:500
+msgid "Enables AR (Augmented Reality) so visitors can view the 3D model in their real environment on supported devices."
+msgstr "Zapína AR (rozšírenú realitu), aby si návštevníci mohli na podporovaných zariadeniach zobraziť 3D model vo svojom skutočnom prostredí."
+
+#: inc/Field/Viewer.php:511 inc/Woocommerce/ProductMeta.php:155
+msgid "Upload Model Or Input Valid Model url"
+msgstr "Nahrajte model alebo zadajte platnú URL adresu modelu"
+
+#: inc/Field/Viewer.php:512
+msgid "Specifies the iOS-specific model file (.usdz) used for viewing the 3D model in AR on Apple devices."
+msgstr "Určuje súbor modelu špecifický pre iOS (.usdz), ktorý sa používa na zobrazenie 3D modelu v AR na zariadeniach Apple."
+
+#: inc/Field/Viewer.php:513 inc/Woocommerce/ProductMeta.php:157
+msgid "Paste a URL or upload a file"
+msgstr "Vložte URL adresu alebo nahrajte súbor"
+
+#: inc/Field/Viewer.php:522
+msgid "Defines how the model is placed in AR. Choose 'floor' to place the model on the ground or 'wall' to attach it to a vertical surface."
+msgstr "Určuje, ako sa model umiestni v AR. Zvoľte „Podlaha“ na umiestnenie modelu na zem alebo „Stena“ na jeho pripevnenie k zvislej ploche."
+
+#: inc/Field/Viewer.php:535
+msgid "Selects the AR viewing mode. 'Quick Look' is used for iOS devices, while other modes enable AR on supported Android devices."
+msgstr "Vyberá režim zobrazenia v AR. „Quick Look“ sa používa pre zariadenia so systémom iOS, zatiaľ čo ostatné režimy zapínajú AR na podporovaných zariadeniach s Androidom."
+
+#: inc/Field/Viewer.php:551 build/blocks/3d-viewer/index.js:1
+msgid "Style"
+msgstr "Štýl"
+
+#: inc/Field/Viewer.php:559
+msgid "Sets the width of the 3D viewer. Use % for a width that follows its container, or a fixed unit such as px. Note: Width does not apply to the right-side live preview"
+msgstr "Nastavuje šírku 3D prehliadača. Použite % pre šírku, ktorá sa prispôsobí kontajneru, alebo pevnú jednotku, napríklad px. Poznámka: Šírka sa nevzťahuje na živý náhľad na pravej strane"
+
+#: inc/Field/Viewer.php:571
+msgid "Sets the height of the 3D viewer. Adjust this to control how much vertical space the model occupies."
+msgstr "Nastavuje výšku 3D prehliadača. Upravte ju podľa toho, koľko zvislého priestoru má model zaberať."
+
+#: inc/Field/Viewer.php:583
+msgid "Align"
+msgstr "Zarovnanie"
+
+#: inc/Field/Viewer.php:584
+msgid "Controls the alignment of the 3D viewer within its container, such as left, center, or right."
+msgstr "Určuje zarovnanie 3D prehliadača v rámci kontajnera, napríklad vľavo, na stred alebo vpravo."
+
+#: inc/Field/Viewer.php:598
+msgid "Set Background Color For 3d Model.If You don't need just leave blank. Default : 'transparent color'"
+msgstr "Nastavte farbu pozadia pre 3D model. Ak ju nepotrebujete, nechajte pole prázdne. Predvolené: „transparentná farba“"
+
+#: inc/Field/Viewer.php:599
+msgid "Sets the background color of the 3D viewer. Use transparent or any valid CSS color value."
+msgstr "Nastavuje farbu pozadia 3D prehliadača. Použite transparent alebo ľubovoľnú platnú hodnotu farby CSS."
+
+#. translators: 1: comma-separated file extensions, 2: URL to the settings page.
+#: inc/Helper/Utils.php:291
+#, php-format
+msgid "Enabled for upload: %1$s. You can change this in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Povolené na nahrávanie: %1$s. Môžete to zmeniť v <a href=\"%2$s\" target=\"_blank\">nastaveniach 3D Viewer</a>."
+
+#: inc/Integrations/Dokan/ClassicForm.php:54 inc/Integrations/Dokan/ProductEditor.php:84 inc/Integrations/Dokan/VendorModel.php:633 inc/Integrations/FluentCart/AdminPage.php:52 build/fluentcart-admin.js:1
+msgid "3D Model"
+msgstr "3D model"
+
+#: inc/Integrations/Dokan/ClassicForm.php:55 inc/Integrations/Dokan/ProductEditor.php:85
+msgid "Show an interactive 3D model on the product page."
+msgstr "Zobraziť interaktívny 3D model na stránke produktu."
+
+#: inc/Integrations/Dokan/ClassicForm.php:79
+msgid "Enable AR (view in your space)"
+msgstr "Zapnúť AR (zobrazenie vo vašom priestore)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:166
+msgid "3D model (GLB)"
+msgstr "3D model (GLB)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:167
+msgid "Upload / select GLB"
+msgstr "Nahrať / vybrať GLB"
+
+#: inc/Integrations/Dokan/ClassicForm.php:168
+msgid "A .glb file. It is shown in an interactive viewer on the product page."
+msgstr "Súbor .glb. Zobrazí sa v interaktívnom prehliadači na stránke produktu."
+
+#: inc/Integrations/Dokan/ClassicForm.php:174 inc/Integrations/Dokan/Settings.php:211 inc/Integrations/Dokan/VendorModel.php:630 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Poster image"
+msgstr "Plagátový obrázok"
+
+#: inc/Integrations/Dokan/ClassicForm.php:175
+msgid "Upload / select image"
+msgstr "Nahrať / vybrať obrázok"
+
+#: inc/Integrations/Dokan/ClassicForm.php:176
+msgid "Shown while the 3D model loads."
+msgstr "Zobrazuje sa počas načítavania 3D modelu."
+
+#: inc/Integrations/Dokan/ClassicForm.php:182 inc/Woocommerce/ProductMeta.php:187 build/dokan-vendor.js:1
+msgid "USDZ model (iOS AR)"
+msgstr "Model USDZ (AR v iOS)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:183
+msgid "Upload / select USDZ"
+msgstr "Nahrať / vybrať USDZ"
+
+#: inc/Integrations/Dokan/ClassicForm.php:184 build/dokan-vendor.js:1
+msgid "Optional. Used for AR on iPhone and iPad."
+msgstr "Voliteľné. Používa sa pre AR na iPhone a iPad."
+
+#. translators: %s: maximum file size in MB.
+#: inc/Integrations/Dokan/ClassicForm.php:207
+#, php-format
+msgid "(max %s MB)"
+msgstr "(max. %s MB)"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:224 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Replace %s"
+msgstr "Nahradiť %s"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:228 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Remove %s"
+msgstr "Odstrániť %s"
+
+#: inc/Integrations/Dokan/ClassicForm.php:248 inc/Integrations/Dokan/Settings.php:214 build/dokan-vendor.js:1
+msgid "Viewer position"
+msgstr "Pozícia prehliadača"
+
+#: inc/Integrations/Dokan/ClassicForm.php:250 inc/Integrations/Dokan/ClassicForm.php:275 build/dokan-vendor.js:1
+msgid "Set by the marketplace admin"
+msgstr "Nastavené administrátorom trhoviska"
+
+#: inc/Integrations/Dokan/ClassicForm.php:273 inc/Integrations/Dokan/Settings.php:215 inc/Woocommerce/ProductMeta.php:229 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Background"
+msgstr "Pozadie"
+
+#: inc/Integrations/Dokan/ClassicForm.php:281 build/dokan-vendor.js:1
+msgid "Transparent"
+msgstr "Priehľadné"
+
+#: inc/Integrations/Dokan/ClassicForm.php:284 build/dokan-vendor.js:1
+msgid "Shown behind the 3D model."
+msgstr "Zobrazuje sa za 3D modelom."
+
+#: inc/Integrations/Dokan/ProductEditor.php:94
+msgid "3D viewer"
+msgstr "3D prehliadač"
+
+#: inc/Integrations/Dokan/Settings.php:54
+msgid "Marketplace (Dokan)"
+msgstr "Trhovisko (Dokan)"
+
+#: inc/Integrations/Dokan/Settings.php:61
+msgid "3D Viewer for Dokan marketplaces"
+msgstr "3D Viewer pre trhoviská Dokan"
+
+#: inc/Integrations/Dokan/Settings.php:72
+msgid "Vendors"
+msgstr "Predajcovia"
+
+#: inc/Integrations/Dokan/Settings.php:105
+msgid "Allow vendors to add 3D models"
+msgstr "Povoliť predajcom pridávať 3D modely"
+
+#: inc/Integrations/Dokan/Settings.php:107
+msgid "Vendors can add a GLB model, a poster image, an optional USDZ file for iOS AR, a viewer position and a background color to their own products in the Dokan dashboard. Off by default."
+msgstr "Predajcovia môžu na nástenke Dokan pridať k svojim produktom model GLB, plagátový obrázok, voliteľný súbor USDZ pre AR v iOS, pozíciu prehliadača a farbu pozadia. Predvolene vypnuté."
+
+#: inc/Integrations/Dokan/Settings.php:114
+msgid "GLB and USDZ files only."
+msgstr "Iba súbory GLB a USDZ."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:116
+#, php-format
+msgid "Maximum file size: %s MB."
+msgstr "Maximálna veľkosť súboru: %s MB."
+
+#: inc/Integrations/Dokan/Settings.php:117
+msgid "Vendors can only use files they uploaded themselves."
+msgstr "Predajcovia môžu používať iba súbory, ktoré sami nahrali."
+
+#: inc/Integrations/Dokan/Settings.php:118
+msgid "One 3D model per product."
+msgstr "Jeden 3D model na produkt."
+
+#: inc/Integrations/Dokan/Settings.php:119
+msgid "Products with advanced 3D settings stay read-only for vendors."
+msgstr "Produkty s pokročilými 3D nastaveniami zostávajú pre predajcov len na čítanie."
+
+#: inc/Integrations/Dokan/Settings.php:124
+msgid "Safety limits"
+msgstr "Bezpečnostné limity"
+
+#: inc/Integrations/Dokan/Settings.php:132
+msgid "Saved restrictions"
+msgstr "Uložené obmedzenia"
+
+#: inc/Integrations/Dokan/Settings.php:133
+msgid "These vendor restrictions were saved earlier and still apply:"
+msgstr "Tieto obmedzenia pre predajcov boli uložené skôr a stále platia:"
+
+#: inc/Integrations/Dokan/Settings.php:139
+msgid "Use free defaults"
+msgstr "Použiť bezplatné predvolené nastavenia"
+
+#: inc/Integrations/Dokan/Settings.php:140
+msgid "Ignore the saved restrictions above and use the free defaults for every enabled vendor. This deletes nothing."
+msgstr "Ignorovať vyššie uložené obmedzenia a použiť bezplatné predvolené nastavenia pre každého povoleného predajcu. Nič sa neodstráni."
+
+#: inc/Integrations/Dokan/Settings.php:149
+msgid "More vendor controls are available in 3D Viewer Pro."
+msgstr "Ďalšie možnosti správy predajcov sú dostupné v 3D Viewer Pro."
+
+#. translators: %s: file types, e.g. "GLB, USDZ".
+#: inc/Integrations/Dokan/Settings.php:171
+#, php-format
+msgid "%s uploads are turned off in 3D Viewer Settings (Allowed Mime Types), so vendors cannot upload them."
+msgstr "Nahrávanie súborov %s je vypnuté v nastaveniach 3D Viewer (Povolené typy MIME), preto ich predajcovia nemôžu nahrávať."
+
+#. translators: %s: Dokan version number.
+#: inc/Integrations/Dokan/Settings.php:184
+#, php-format
+msgid "The 3D Model field needs Dokan %s or newer in the new product editor. Vendors can still use it in the classic editor."
+msgstr "Pole 3D model vyžaduje v novom editore produktov Dokan %s alebo novší. Predajcovia ho môžu naďalej používať v klasickom editore."
+
+#: inc/Integrations/Dokan/Settings.php:195
+msgid "Dokan did not show the 3D Model field in its new product editor recently. Vendors can still use the classic editor. Updating 3D Viewer and Dokan usually fixes this."
+msgstr "Dokan v poslednom čase nezobrazil pole 3D model vo svojom novom editore produktov. Predajcovia môžu naďalej používať klasický editor. Zvyčajne to vyrieši aktualizácia pluginov 3D Viewer a Dokan."
+
+#: inc/Integrations/Dokan/Settings.php:210 inc/Integrations/Dokan/VendorModel.php:629 build/dokan-vendor.js:1
+msgid "3D model"
+msgstr "3D model"
+
+#: inc/Integrations/Dokan/Settings.php:212 inc/Integrations/Dokan/VendorModel.php:631
+msgid "USDZ model"
+msgstr "Model USDZ"
+
+#: inc/Integrations/Dokan/Settings.php:213
+msgid "AR"
+msgstr "AR"
+
+#. translators: %d: number of vendors.
+#: inc/Integrations/Dokan/Settings.php:222
+#, php-format
+msgid "Only %d selected vendor may add 3D models."
+msgid_plural "Only %d selected vendors may add 3D models."
+msgstr[0] "3D modely môže pridávať iba %d vybraný predajca."
+msgstr[1] "3D modely môžu pridávať iba %d vybraní predajcovia."
+msgstr[2] "3D modely môže pridávať iba %d vybraných predajcov."
+
+#: inc/Integrations/Dokan/Settings.php:224
+msgid "Vendor access uses a rule this version cannot apply, so no vendor can add 3D models."
+msgstr "Prístup predajcov používa pravidlo, ktoré táto verzia nevie uplatniť, preto žiadny predajca nemôže pridávať 3D modely."
+
+#. translators: %s: comma-separated field names.
+#: inc/Integrations/Dokan/Settings.php:234
+#, php-format
+msgid "Vendors may edit only: %s."
+msgstr "Predajcovia môžu upravovať iba: %s."
+
+#: inc/Integrations/Dokan/Settings.php:235
+msgid "Vendors may not edit any 3D field."
+msgstr "Predajcovia nesmú upravovať žiadne 3D pole."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:241
+#, php-format
+msgid "Lower maximum file size: %s MB."
+msgstr "Nižšia maximálna veľkosť súboru: %s MB."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:246
+#, php-format
+msgid "Storage limit per vendor: %s MB."
+msgstr "Limit úložiska na predajcu: %s MB."
+
+#: inc/Integrations/Dokan/Settings.php:250
+msgid "Published products are read-only for vendors."
+msgstr "Publikované produkty sú pre predajcov len na čítanie."
+
+#. translators: %s: viewer position name.
+#: inc/Integrations/Dokan/Settings.php:261
+#, php-format
+msgid "Default viewer position for a first model: %s."
+msgstr "Predvolená pozícia prehliadača pre prvý model: %s."
+
+#: inc/Integrations/Dokan/Settings.php:265
+msgid "Free defaults are on, so these restrictions are currently ignored."
+msgstr "Bezplatné predvolené nastavenia sú zapnuté, preto sa tieto obmedzenia momentálne ignorujú."
+
+#: inc/Integrations/Dokan/VendorModel.php:271
+msgid "3D Model: this viewer position is not available."
+msgstr "3D model: táto pozícia prehliadača nie je dostupná."
+
+#: inc/Integrations/Dokan/VendorModel.php:280
+msgid "3D Model: please choose a valid background color."
+msgstr "3D model: vyberte platnú farbu pozadia."
+
+#: inc/Integrations/Dokan/VendorModel.php:496
+msgid "3D Model: these 3D settings are too large to save."
+msgstr "3D model: tieto 3D nastavenia sú príliš veľké na uloženie."
+
+#: inc/Integrations/Dokan/VendorModel.php:601
+msgid "An earlier change is awaiting review."
+msgstr "Predchádzajúca zmena čaká na kontrolu."
+
+#: inc/Integrations/Dokan/VendorModel.php:603
+msgid "The 3D settings of published products are managed by the marketplace admin."
+msgstr "3D nastavenia publikovaných produktov spravuje administrátor trhoviska."
+
+#: inc/Integrations/Dokan/VendorModel.php:605
+msgid "This product's 3D settings are managed by the marketplace admin."
+msgstr "3D nastavenia tohto produktu spravuje administrátor trhoviska."
+
+#. translators: 1: field name, e.g. "3D model", 2: reason.
+#: inc/Integrations/Dokan/VendorModel.php:636
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/Integrations/Dokan/VendorModel.php:640
+msgid "this file is not one of your uploads."
+msgstr "tento súbor nepatrí medzi vami nahrané súbory."
+
+#: inc/Integrations/Dokan/VendorModel.php:645 inc/Integrations/Dokan/VendorModel.php:683
+msgid "the file could not be found."
+msgstr "súbor sa nepodarilo nájsť."
+
+#: inc/Integrations/Dokan/VendorModel.php:652
+msgid "please choose a JPG, PNG, WebP or GIF image."
+msgstr "vyberte obrázok JPG, PNG, WebP alebo GIF."
+
+#. translators: %s: file extension, e.g. GLB.
+#: inc/Integrations/Dokan/VendorModel.php:657
+#, php-format
+msgid "please choose a .%s file."
+msgstr "vyberte súbor .%s."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/VendorModel.php:672
+#, php-format
+msgid "the file is larger than %s MB."
+msgstr "súbor je väčší ako %s MB."
+
+#: inc/Integrations/Dokan/VendorModel.php:677
+msgid "your storage space for 3D files is full."
+msgstr "váš úložný priestor pre 3D súbory je plný."
+
+#: inc/Integrations/Dokan/VendorModel.php:832
+msgid "This 3D model has extra settings from the marketplace admin, so only the admin can remove it."
+msgstr "Tento 3D model má ďalšie nastavenia od administrátora trhoviska, preto ho môže odstrániť iba administrátor."
+
+#: inc/Integrations/Dokan/VendorPolicy.php:131 inc/Woocommerce/ProductMeta.php:197
+msgid "Top of the product image"
+msgstr "Nad obrázkom produktu"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:132 inc/Woocommerce/ProductMeta.php:198
+msgid "Bottom of the product image"
+msgstr "Pod obrázkom produktu"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:133
+msgid "Replace the product image with 3D"
+msgstr "Nahradiť obrázok produktu 3D modelom"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:134
+msgid "Show 3D on the first gallery image"
+msgstr "Zobraziť 3D na prvom obrázku galérie"
+
+#: inc/Integrations/FluentCart/ProductModel.php:102
+msgid "In the gallery, as a thumbnail (recommended)"
+msgstr "V galérii ako miniatúra (odporúčané)"
+
+#: inc/Integrations/FluentCart/ProductModel.php:103
+msgid "Above the gallery"
+msgstr "Nad galériou"
+
+#: inc/Integrations/FluentCart/ProductModel.php:104
+msgid "Below the gallery"
+msgstr "Pod galériou"
+
+#: inc/Integrations/FluentCart/ProductModel.php:105
+msgid "Instead of the gallery"
+msgstr "Namiesto galérie"
+
+#: inc/Integrations/FluentCart/ProductModel.php:106
+msgid "Nowhere (shortcode only)"
+msgstr "Nikde (iba shortcode)"
+
+#: inc/Integrations/FluentCart/Rest.php:48
+msgid "That is not a FluentCart product."
+msgstr "Toto nie je produkt FluentCart."
+
+#: inc/Integrations/FluentCart/Rest.php:51
+msgid "You are not allowed to edit this product."
+msgstr "Nemáte oprávnenie upravovať tento produkt."
+
+#: inc/Integrations/FluentCart/Rest.php:76
+msgid "Choose a 3D model file, for example a .glb."
+msgstr "Vyberte súbor 3D modelu, napríklad .glb."
+
+#: inc/Integrations/FluentCart/Settings.php:32 inc/Integrations/FluentCart/Settings.php:39
+msgid "FluentCart"
+msgstr "FluentCart"
+
+#: inc/Integrations/FluentCart/Settings.php:42
+msgid "Show 3D models on FluentCart product pages."
+msgstr "Zobrazovať 3D modely na stránkach produktov FluentCart."
+
+#: inc/Integrations/FluentCart/Settings.php:43
+msgid "Each product picks its model under 3D Model in the FluentCart product editor. Default is Enable."
+msgstr "Každý produkt si vyberá model v sekcii 3D model v editore produktov FluentCart. Predvolená hodnota je Zapnúť."
+
+#: inc/Integrations/FluentCart/Storefront.php:182
+msgid "View the 3D model"
+msgstr "Zobraziť 3D model"
+
+#: inc/Promo.php:130
+msgid "Upgrade to Pro & Save 45% This Black Friday!"
+msgstr "Prejdite na Pro a ušetrite 45 % počas Black Friday!"
+
+#: inc/Promo.php:417
+msgid "FLAT 45% OFF!"
+msgstr "ZĽAVA 45 %!"
+
+#. translators: %s: discount badge, e.g. "FLAT 45% OFF!"
+#: inc/Promo.php:435
+#, php-format
+msgid "3D Viewer's Biggest Black Friday Sale is Live – %s"
+msgstr "Najväčší výpredaj Black Friday pre 3D Viewer práve prebieha – %s"
+
+#: inc/Promo.php:438
+msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to 3D Viewer Premium at an exclusive price."
+msgstr "Najväčšia zľava roka je tu v predstihu! Toto je vaša jedinečná príležitosť raz do roka prejsť na 3D Viewer Premium za exkluzívnu cenu."
+
+#: inc/Promo.php:441
+msgid "Hotspots & Annotations"
+msgstr "Hotspoty a anotácie"
+
+#: inc/Promo.php:442
+msgid "Real-Time 3D Product Configuration"
+msgstr "3D konfigurácia produktov v reálnom čase"
+
+#: inc/Promo.php:443
+msgid "WooCommerce 3D Gallery"
+msgstr "3D galéria pre WooCommerce"
+
+#: inc/Promo.php:444
+msgid "More 3D Formats"
+msgstr "Viac 3D formátov"
+
+#: inc/Promo.php:445
+msgid "AR on Product Pages"
+msgstr "AR na stránkach produktov"
+
+#: inc/Promo.php:451
+msgid "Unlock PRO Features →"
+msgstr "Odomknúť funkcie PRO →"
+
+#: inc/Promo.php:456 build/dashboard.js:1
+msgid "Dismiss"
+msgstr "Skryť"
+
+#: inc/Shortcode/Shortcode.php:44
+msgid "This 3D viewer has no model yet."
+msgstr "Tento 3D prehliadač zatiaľ nemá model."
+
+#: inc/Woocommerce/ProductMeta.php:46
+msgid "3D Product Settings"
+msgstr "Nastavenia 3D produktu"
+
+#. translators: %s: URL to the settings page.
+#: inc/Woocommerce/ProductMeta.php:131
+#, php-format
+msgid "Uploading 3D files (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) is allowed by default. You can turn any format off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Nahrávanie 3D súborov (GLB, GLTF, OBJ, STL, FBX, HDR atď.) je predvolene povolené. Ktorýkoľvek formát môžete vypnúť v <a href=\"%s\" target=\"_blank\">nastaveniach 3D Viewer</a>."
+
+#: inc/Woocommerce/ProductMeta.php:143
+msgid "Support"
+msgstr "Podpora"
+
+#: inc/Woocommerce/ProductMeta.php:144
+msgid "Please leave a message if you encounter any issues on the product page."
+msgstr "Ak narazíte na akékoľvek problémy na stránke produktu, zanechajte nám správu."
+
+#: inc/Woocommerce/ProductMeta.php:145
+msgid "Support Center"
+msgstr "Centrum podpory"
+
+#: inc/Woocommerce/ProductMeta.php:146
+msgid "The free product viewer displays GLB and GLTF models. Premium adds OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY and WRL."
+msgstr "Bezplatný prehliadač produktov zobrazuje modely GLB a GLTF. Premium pridáva OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY a WRL."
+
+#: inc/Woocommerce/ProductMeta.php:156
+msgid "Upload or paste a model URL. GLB and GLTF are supported; other formats need Premium."
+msgstr "Nahrajte model alebo vložte URL adresu modelu. Podporované sú GLB a GLTF; ostatné formáty vyžadujú Premium."
+
+#: inc/Woocommerce/ProductMeta.php:164
+msgid "3D Poster"
+msgstr "Plagátový obrázok 3D"
+
+#: inc/Woocommerce/ProductMeta.php:165
+msgid "Upload Poster Or Input Valid poster/image url"
+msgstr "Nahrajte plagátový obrázok alebo zadajte platnú URL adresu plagátového obrázka"
+
+#: inc/Woocommerce/ProductMeta.php:166
+msgid "Paste a URL or upload an image"
+msgstr "Vložte URL adresu alebo nahrajte obrázok"
+
+#: inc/Woocommerce/ProductMeta.php:167
+msgid "This image will display until the model is either loaded or fails to load."
+msgstr "Tento obrázok sa bude zobrazovať, kým sa model nenačíta alebo kým sa načítanie nepodarí."
+
+#: inc/Woocommerce/ProductMeta.php:180
+msgid "Let visitors view the model in their own space on supported devices."
+msgstr "Umožnite návštevníkom zobraziť si model vo vlastnom priestore na podporovaných zariadeniach."
+
+#: inc/Woocommerce/ProductMeta.php:188
+msgid "Optional .usdz file used for AR on iPhone and iPad."
+msgstr "Voliteľný súbor .usdz používaný pre AR na iPhone a iPad."
+
+#: inc/Woocommerce/ProductMeta.php:199
+msgid "Replace Product Image with 3D"
+msgstr "Nahradiť obrázok produktu 3D modelom"
+
+#: inc/Woocommerce/ProductMeta.php:200
+msgid "Show 3D on First Image of Woocommerce Gallery"
+msgstr "Zobraziť 3D na prvom obrázku galérie WooCommerce"
+
+#. translators: %s: stored viewer position key.
+#: inc/Woocommerce/ProductMeta.php:207
+#, php-format
+msgid "%s (Premium)"
+msgstr "%s (Premium)"
+
+#: inc/Woocommerce/ProductMeta.php:216
+msgid "3D Viewer Position"
+msgstr "Pozícia 3D prehliadača"
+
+#: inc/Woocommerce/ProductMeta.php:217
+msgid "Select the position of the viewer"
+msgstr "Vyberte pozíciu prehliadača"
+
+#: inc/Woocommerce/ProductMeta.php:230
+msgid "Set Background color"
+msgstr "Nastaviť farbu pozadia"
+
+#: inc/Woocommerce/SingleProduct.php:183
+msgid "Awaiting product image"
+msgstr "Čaká sa na obrázok produktu"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Link"
+msgstr "Odkaz"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model Settings"
+msgstr "Nastavenia 3D modelu"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Model Source (.glb or .gltf)"
+msgstr "Zdroj modelu (.glb alebo .gltf)"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enter Model URL"
+msgstr "Zadajte URL adresu modelu"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Width:"
+msgstr "Šírka:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep width 0, to auto width."
+msgstr "Ponechajte šírku 0 pre automatickú šírku."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Height:"
+msgstr "Výška:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep height 0, to 350px height."
+msgstr "Ponechajte výšku 0 pre výšku 350 px."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Controls via mouse/touch"
+msgstr "Ovládanie myšou/dotykom"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Zoom"
+msgstr "Priblíženie"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enable 'Controls via mouse/touch' to work Zoom!"
+msgstr "Aby priblíženie fungovalo, zapnite „Ovládanie myšou/dotykom“!"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Loading Type:"
+msgstr "Typ načítania:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Edit 3D Model:"
+msgstr "Upraviť 3D model:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in left"
+msgstr "3D model vľavo"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in center"
+msgstr "3D model na stred"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in right"
+msgstr "3D model vpravo"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Please, upload Model or enter Model Link first!"
+msgstr "Najprv nahrajte model alebo zadajte odkaz na model!"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in 3D"
+msgstr "Zobraziť v 3D"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View image"
+msgstr "Zobraziť obrázok"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "The 3D model could not be loaded."
+msgstr "3D model sa nepodarilo načítať."
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in AR"
+msgstr "Zobraziť v AR"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Close QR code"
+msgstr "Zatvoriť QR kód"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Point your phone camera at the code"
+msgstr "Namierte fotoaparát telefónu na kód"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "QR code to view in AR"
+msgstr "QR kód na zobrazenie v AR"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Exit fullscreen"
+msgstr "Opustiť režim celej obrazovky"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom in"
+msgstr "Priblížiť"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom out"
+msgstr "Oddialiť"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Enter fullscreen"
+msgstr "Režim celej obrazovky"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Take screenshot"
+msgstr "Urobiť snímku obrazovky"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Download 3D model"
+msgstr "Stiahnuť 3D model"
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+#, js-format
+msgid "The Lite viewer opens only .glb and .gltf files, not %s."
+msgstr "Prehliadač Lite otvára iba súbory .glb a .gltf, nie %s."
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+msgid "Switch the 3D Viewer to Advanced."
+msgstr "Prepnite 3D Viewer na možnosť Pokročilé."
+
+#: build/admin-preview.js:1
+msgid "No model selected"
+msgstr "Nie je vybraný žiadny model"
+
+#: build/admin-preview.js:1
+msgid "Loading your 3D model…"
+msgstr "Načítava sa váš 3D model…"
+
+#: build/admin-preview.js:1
+msgid "Your 3D model is ready to preview. Make sure all settings are configured correctly for the best experience."
+msgstr "Váš 3D model je pripravený na náhľad. Uistite sa, že sú všetky nastavenia správne nakonfigurované pre najlepší zážitok."
+
+#: build/admin-preview.js:1
+msgid "The 3D model could not be loaded. Check its file or URL on the Model tab."
+msgstr "3D model sa nepodarilo načítať. Skontrolujte jeho súbor alebo URL adresu na karte Model."
+
+#: build/admin-preview.js:1
+msgid "The browser stopped drawing 3D (WebGL context lost). Reload the page to restore the preview."
+msgstr "Webový prehliadač prestal vykresľovať 3D (strata kontextu WebGL). Ak chcete obnoviť náhľad, obnovte stránku."
+
+#: build/admin-preview.js:1
+msgid "Live"
+msgstr "Naživo"
+
+#: build/admin-preview.js:1
+msgid "Refresh Preview"
+msgstr "Obnoviť náhľad"
+
+#: build/admin-preview.js:1
+msgid "Expand Preview"
+msgstr "Rozbaliť náhľad"
+
+#: build/admin-preview.js:1
+msgid "Collapse Preview"
+msgstr "Zbaliť náhľad"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see a live preview here."
+msgstr "Nahrajte 3D model na karte Model a zobrazí sa tu živý náhľad."
+
+#: build/admin-preview.js:1
+msgid "Desktop"
+msgstr "Desktop"
+
+#: build/admin-preview.js:1
+msgid "Tablet"
+msgstr "Tablet"
+
+#: build/admin-preview.js:1
+msgid "Mobile"
+msgstr "Mobil"
+
+#: build/admin-preview.js:1
+msgid "Preview device"
+msgstr "Zariadenie náhľadu"
+
+#: build/admin-preview.js:1
+msgid "Close preview"
+msgstr "Zatvoriť náhľad"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see the preview."
+msgstr "Nahrajte 3D model na karte Model a zobrazí sa náhľad."
+
+#: build/admin-preview.js:1
+msgid "Model Live Preview"
+msgstr "Živý náhľad modelu"
+
+#: build/admin-preview.js:1
+msgid "Copy shortcode"
+msgstr "Kopírovať shortcode"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Copied"
+msgstr "Skopírované"
+
+#: build/admin-preview.js:1
+msgid "Open a larger preview"
+msgstr "Otvoriť väčší náhľad"
+
+#: build/admin-preview.js:1
+msgid "Add a 3D model on the Model tab to preview it here."
+msgstr "Pridajte 3D model na karte Model a zobrazí sa tu jeho náhľad."
+
+#: build/admin-preview.js:1
+msgid "Reset view"
+msgstr "Obnoviť zobrazenie"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Fullscreen"
+msgstr "Na celú obrazovku"
+
+#: build/admin-preview.js:1
+msgid "Model preview failed to load. See the browser console for details."
+msgstr "Náhľad modelu sa nepodarilo načítať. Podrobnosti nájdete v konzole webového prehliadača."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "GLB and glTF, every feature"
+msgstr "GLB a glTF, všetky funkcie"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "OBJ, STL, FBX, STEP and 14 more, fewer features"
+msgstr "OBJ, STL, FBX, STEP a 14 ďalších, menej funkcií"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets a placeholder image that is shown before the 3D model finishes loading."
+msgstr "Nastavuje zástupný obrázok, ktorý sa zobrazí, kým sa 3D model nenačíta."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Selects which decoder to use for loading the model. Choose Draco if your model is compressed, or None for standard models."
+msgstr "Vyberá, ktorý dekóder sa použije na načítanie modelu. Ak je váš model komprimovaný, zvoľte Draco, pre štandardné modely zvoľte Žiadny."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays zoom in and zoom out buttons on the viewer interface."
+msgstr "Zobrazí tlačidlá na priblíženie a oddialenie v rozhraní prehliadača."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows a fullscreen button so users can view the model in fullscreen mode."
+msgstr "Zobrazí tlačidlo celej obrazovky, aby si používatelia mohli model pozrieť v režime celej obrazovky."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a camera button that lets users capture the current view of the model."
+msgstr "Zobrazí tlačidlo fotoaparátu, ktorým používatelia zachytia aktuálny pohľad na model."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a download button that allows users to download the 3D model file."
+msgstr "Zobrazí tlačidlo na stiahnutie, ktoré používateľom umožní stiahnuť súbor 3D modelu."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows the loading percentage while the 3D model is being loaded."
+msgstr "Zobrazuje percento načítania počas načítavania 3D modelu."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Delays loading the 3D model until it becomes visible on the screen, improving performance."
+msgstr "Odloží načítanie 3D modelu, kým sa nezobrazí na obrazovke, čím zlepší výkon."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All 3D file formats are currently disabled for upload. Please enable them in settings."
+msgstr "Všetky formáty 3D súborov sú momentálne zakázané na nahrávanie. Povoľte ich v nastaveniach."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Notice: "
+msgstr "Upozornenie: "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Enable in settings"
+msgstr "Zapnúť v nastaveniach"
+
+#: build/blocks/3d-viewer/index.js:1
+#, js-format
+msgid "Enabled for upload: %s. You can change this in "
+msgstr "Povolené na nahrávanie: %s. Môžete to zmeniť v "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All supported 3D formats are enabled for upload by default. You can turn any of them off in "
+msgstr "Všetky podporované 3D formáty sú predvolene povolené na nahrávanie. Ktorýkoľvek z nich môžete vypnúť v "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model URL"
+msgstr "URL adresa modelu"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model Poster"
+msgstr "Plagátový obrázok modelu"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Environment Image URL"
+msgstr "URL adresa obrázka prostredia"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "HDR Image URL"
+msgstr "URL adresa obrázka HDR"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Bin File"
+msgstr "Súbor bin"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model for iOS (Optional)"
+msgstr "3D model pre iOS (voliteľné)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model (iOS)"
+msgstr "3D model (iOS)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Premium Features"
+msgstr "Prémiové funkcie"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Multiple models, tone mapping and applying textures are available in the premium version"
+msgstr "Viac modelov, mapovanie tónov a aplikovanie textúr sú dostupné v prémiovej verzii"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Width "
+msgstr "Šírka "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Height "
+msgstr "Výška "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Options"
+msgstr "Možnosti"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "autoplay, variant selector, animation selector, lock left-right, up-down rotation, auto rotate, zoom, set initial zoom available in premium version"
+msgstr "automatické prehrávanie, výber variantu, výber animácie, uzamknutie otáčania doľava-doprava a hore-dole, automatické otáčanie, priblíženie a nastavenie počiatočného priblíženia sú dostupné v prémiovej verzii"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Mouse control does not work in Editor (Backend)."
+msgstr "Ovládanie myšou v editore (administrácii) nefunguje."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Copy Shortcode"
+msgstr "Kopírovať shortcode"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D file is not valid"
+msgstr "3D súbor nie je platný"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Add Your 3D Model"
+msgstr "Pridajte svoj 3D model"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Paste a model URL or upload a file to get started."
+msgstr "Začnite vložením URL adresy modelu alebo nahraním súboru."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Upload 3D model"
+msgstr "Nahrať 3D model"
+
+#: build/dashboard.js:1
+msgid "Page width"
+msgstr "Šírka stránky"
+
+#: build/dashboard.js:1
+msgid "Drag to resize · double-click to reset"
+msgstr "Ťahaním zmeníte veľkosť · dvojitým kliknutím obnovíte"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Welcome"
+msgstr "Vitajte"
+
+#: build/dashboard.js:1
+msgid "Demos"
+msgstr "Ukážky"
+
+#: build/dashboard.js:1
+msgid "Pricing"
+msgstr "Ceny"
+
+#: build/dashboard.js:1
+msgid "Feature Comparison"
+msgstr "Porovnanie funkcií"
+
+#: build/dashboard.js:1
+msgid "Our Plugins"
+msgstr "Naše pluginy"
+
+#: build/dashboard.js:1
+msgid "Extensions"
+msgstr "Rozšírenia"
+
+#: build/dashboard.js:1
+msgid "3D Viewer dashboard"
+msgstr "Nástenka 3D Viewer"
+
+#: build/dashboard.js:1
+msgid "NEW"
+msgstr "NOVÉ"
+
+#: build/dashboard.js:1
+msgid "Upgrade"
+msgstr "Prejsť na vyššiu verziu"
+
+#: build/dashboard.js:1
+msgid "Plugin Active"
+msgstr "Plugin je aktívny"
+
+#: build/dashboard.js:1
+msgid "Pro Plan"
+msgstr "Plán Pro"
+
+#: build/dashboard.js:1
+msgid "Free Plan"
+msgstr "Plán Free"
+
+#: build/dashboard.js:1
+msgid "Analytics"
+msgstr "Analytika"
+
+#: build/dashboard.js:1
+msgid "Plugin"
+msgstr "Plugin"
+
+#: build/dashboard.js:1
+msgid "Hotspots"
+msgstr "Hotspoty"
+
+#: build/dashboard.js:1
+msgid "Welcome to 3D Viewer 👋"
+msgstr "Vitajte v 3D Viewer 👋"
+
+#: build/dashboard.js:1
+msgid "Display interactive 3D models on your website with beautiful controls and smooth performance."
+msgstr "Zobrazujte na svojej webovej stránke interaktívne 3D modely s krásnymi ovládacími prvkami a plynulým výkonom."
+
+#: build/dashboard.js:1
+msgid "Create 3D Viewer"
+msgstr "Vytvoriť 3D prehliadač"
+
+#: build/dashboard.js:1
+msgid "View Demos"
+msgstr "Zobraziť ukážky"
+
+#: build/dashboard.js:1
+msgid "Easy to use"
+msgstr "Jednoduché použitie"
+
+#: build/dashboard.js:1
+msgid "No coding required"
+msgstr "Bez potreby programovania"
+
+#: build/dashboard.js:1
+msgid "Works with any theme"
+msgstr "Funguje s akoukoľvek témou"
+
+#: build/dashboard.js:1
+msgid "Build a new 3D viewer for your product or model."
+msgstr "Vytvorte nový 3D prehliadač pre svoj produkt alebo model."
+
+#: build/dashboard.js:1
+msgid "Explore ready-made demos and templates."
+msgstr "Preskúmajte hotové ukážky a šablóny."
+
+#: build/dashboard.js:1
+msgid "Shortcodes"
+msgstr "Shortcody"
+
+#: build/dashboard.js:1
+msgid "Copy any viewer's shortcode from the 3D Viewer list."
+msgstr "Skopírujte shortcode ľubovoľného prehliadača zo zoznamu 3D Viewer."
+
+#: build/dashboard.js:1
+msgid "Configure general settings and preferences."
+msgstr "Nakonfigurujte všeobecné nastavenia a predvoľby."
+
+#: build/dashboard.js:1
+msgid "Help & Documentation"
+msgstr "Pomocník a dokumentácia"
+
+#: build/dashboard.js:1
+msgid "Get support and find helpful guides."
+msgstr "Získajte podporu a nájdite užitočné návody."
+
+#: build/dashboard.js:1
+msgid "Explore more features with premium extensions."
+msgstr "Objavte ďalšie funkcie s prémiovými rozšíreniami."
+
+#: build/dashboard.js:1
+msgid "Quick Access"
+msgstr "Rýchly prístup"
+
+#: build/dashboard.js:1
+msgid "Jump into the most used features and start creating your 3D viewer."
+msgstr "Vyskúšajte najpoužívanejšie funkcie a začnite vytvárať svoj 3D prehliadač."
+
+#: build/dashboard.js:1
+msgid "Latest Updates & Changelog"
+msgstr "Najnovšie aktualizácie a zoznam zmien"
+
+#: build/dashboard.js:1
+msgid "View All Updates →"
+msgstr "Zobraziť všetky aktualizácie →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Version %s"
+msgstr "Verzia %s"
+
+#: build/dashboard.js:1
+msgid "Getting Started"
+msgstr "Začíname"
+
+#: build/dashboard.js:1
+msgid "Follow these simple setup steps."
+msgstr "Postupujte podľa týchto jednoduchých krokov nastavenia."
+
+#: build/dashboard.js:1
+msgid "Editor"
+msgstr "Editor"
+
+#: build/dashboard.js:1
+msgid "Read the Full Documentation"
+msgstr "Prečítajte si celú dokumentáciu"
+
+#: build/dashboard.js:1
+msgid "Browse through our guides, settings reference, and examples for every single feature."
+msgstr "Prezrite si naše návody, prehľad nastavení a príklady pre každú funkciu."
+
+#: build/dashboard.js:1
+msgid "Open Documentation →"
+msgstr "Otvoriť dokumentáciu →"
+
+#: build/dashboard.js:1
+msgid "Go 3D Viewer Pro!"
+msgstr "Prejdite na 3D Viewer Pro!"
+
+#: build/dashboard.js:1
+msgid "Unlock advanced rendering & custom features."
+msgstr "Odomknite pokročilé vykresľovanie a vlastné funkcie."
+
+#: build/dashboard.js:1
+msgid "View Pricing Plan →"
+msgstr "Zobraziť cenové plány →"
+
+#: build/dashboard.js:1
+msgid "Need Any Assistance?"
+msgstr "Potrebujete s niečím pomôcť?"
+
+#: build/dashboard.js:1
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr "Náš odborný tím podpory je vždy pripravený rýchlo vám pomôcť."
+
+#: build/dashboard.js:1
+msgid "Contact Support"
+msgstr "Kontaktovať podporu"
+
+#: build/dashboard.js:1
+msgid "Join Our Community"
+msgstr "Pridajte sa k našej komunite"
+
+#: build/dashboard.js:1
+msgid "Get tutorials, plugin updates, and share thoughts with other creators."
+msgstr "Získajte návody, novinky o plugine a deľte sa o názory s ďalšími tvorcami."
+
+#: build/dashboard.js:1
+msgid "Join Community"
+msgstr "Pridať sa ku komunite"
+
+#: build/dashboard.js:1
+msgid "Request a Feature"
+msgstr "Navrhnúť funkciu"
+
+#: build/dashboard.js:1
+msgid "Have an idea that would make this plugin better? Let us know!"
+msgstr "Máte nápad, ako tento plugin vylepšiť? Dajte nám vedieť!"
+
+#: build/dashboard.js:1
+msgid "Submit Idea"
+msgstr "Odoslať nápad"
+
+#: build/dashboard.js:1
+msgid "Loving This Plugin?"
+msgstr "Páči sa vám tento plugin?"
+
+#: build/dashboard.js:1
+msgid "We're a small team pouring our heart and soul into this plugin."
+msgstr "Sme malý tím, ktorý do tohto pluginu vkladá celé svoje srdce."
+
+#: build/dashboard.js:1
+msgid "Leave a Review"
+msgstr "Zanechať recenziu"
+
+#: build/dashboard.js:1
+msgid "All"
+msgstr "Všetky"
+
+#: build/dashboard.js:1
+msgid "Camera & Controls"
+msgstr "Kamera a ovládanie"
+
+#: build/dashboard.js:1
+msgid "Lighting"
+msgstr "Osvetlenie"
+
+#: build/dashboard.js:1
+msgid "Variants & Textures"
+msgstr "Varianty a textúry"
+
+#: build/dashboard.js:1
+msgid "Performance & Mobile"
+msgstr "Výkon a mobilné zariadenia"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See the %s in action"
+msgstr "Pozrite si %s v akcii"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Demo Example"
+msgid_plural "%d Demo Examples"
+msgstr[0] "%d ukážkový príklad"
+msgstr[1] "%d ukážkové príklady"
+msgstr[2] "%d ukážkových príkladov"
+
+#: build/dashboard.js:1
+msgid "Browse ready-made demos - click any card to open a live, interactive preview."
+msgstr "Prezrite si hotové ukážky – kliknutím na ľubovoľnú kartu otvoríte živý interaktívny náhľad."
+
+#: build/dashboard.js:1
+msgid "Fully Interactive"
+msgstr "Plne interaktívne"
+
+#: build/dashboard.js:1
+msgid "Works with Any Theme"
+msgstr "Funguje s akoukoľvek témou"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Pro"
+msgstr "Pro"
+
+#: build/dashboard.js:1
+msgid "Need Help?"
+msgstr "Potrebujete pomoc?"
+
+#: build/dashboard.js:1
+msgid "Check our documentation or get support from our team."
+msgstr "Pozrite si našu dokumentáciu alebo získajte podporu od nášho tímu."
+
+#: build/dashboard.js:1
+msgid "View Docs"
+msgstr "Zobraziť dokumentáciu"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%1$d of %2$d"
+msgstr "%1$d z %2$d"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s demo"
+msgstr "Ukážka: %s"
+
+#: build/dashboard.js:1
+msgid "Open in new tab"
+msgstr "Otvoriť na novej karte"
+
+#: build/dashboard.js:1
+msgid "Close demo"
+msgstr "Zatvoriť ukážku"
+
+#: build/dashboard.js:1
+msgid "Loading demo…"
+msgstr "Načítava sa ukážka…"
+
+#: build/dashboard.js:1
+msgid "Previous demo"
+msgstr "Predchádzajúca ukážka"
+
+#: build/dashboard.js:1
+msgid "Next demo"
+msgstr "Ďalšia ukážka"
+
+#: build/dashboard.js:1
+msgid "Search demos..."
+msgstr "Hľadať ukážky…"
+
+#: build/dashboard.js:1
+msgid "Search demos"
+msgstr "Hľadať ukážky"
+
+#: build/dashboard.js:1
+msgid "Filter demos"
+msgstr "Filtrovať ukážky"
+
+#: build/dashboard.js:1
+msgid "More Filters"
+msgstr "Ďalšie filtre"
+
+#: build/dashboard.js:1
+msgid "No demos match your search."
+msgstr "Vášmu vyhľadávaniu nezodpovedajú žiadne ukážky."
+
+#: build/dashboard.js:1
+msgid "Gutenberg Block"
+msgstr "Blok Gutenberg"
+
+#: build/dashboard.js:1
+msgid "Add the 3D viewer using Gutenberg block."
+msgstr "Pridajte 3D prehliadač pomocou bloku Gutenberg."
+
+#: build/dashboard.js:1
+msgid "Supports Popular 3D Formats (GLB, GLTF, OBJ, STL, and more)"
+msgstr "Podpora populárnych 3D formátov (GLB, GLTF, OBJ, STL a ďalšie)"
+
+#: build/dashboard.js:1
+msgid "Works with all major 3D model formats."
+msgstr "Funguje so všetkými hlavnými formátmi 3D modelov."
+
+#: build/dashboard.js:1
+msgid "Support for external model URLs"
+msgstr "Podpora externých URL adries modelov"
+
+#: build/dashboard.js:1
+msgid "Load models from any external source."
+msgstr "Načítavajte modely z ľubovoľného externého zdroja."
+
+#: build/dashboard.js:1
+msgid "Show 3D product on your WooCommerce product pages"
+msgstr "Zobrazenie 3D produktu na stránkach produktov WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Display 3D models on product pages."
+msgstr "Zobrazujte 3D modely na stránkach produktov."
+
+#: build/dashboard.js:1
+msgid "Touch, Pan, Zoom & Rotate controls"
+msgstr "Ovládanie dotykom, posúvanie, priblíženie a otáčanie"
+
+#: build/dashboard.js:1
+msgid "Interactive 3D viewing controls."
+msgstr "Interaktívne ovládacie prvky 3D zobrazenia."
+
+#: build/dashboard.js:1
+msgid "Lazy Loading for Performance"
+msgstr "Oneskorené načítanie pre lepší výkon"
+
+#: build/dashboard.js:1
+msgid "Load models only when needed."
+msgstr "Načítavajte modely, iba keď sú potrebné."
+
+#: build/dashboard.js:1
+msgid "Add a poster image to show while the model is loading (Lite View)"
+msgstr "Pridanie plagátového obrázka, ktorý sa zobrazí počas načítavania modelu (prehliadač Lite)"
+
+#: build/dashboard.js:1
+msgid "Show a preview image before the 3D model loads."
+msgstr "Zobrazte náhľadový obrázok pred načítaním 3D modelu."
+
+#: build/dashboard.js:1
+msgid "Display a progress bar until the 3D file is fully loaded"
+msgstr "Zobrazenie ukazovateľa priebehu, kým sa 3D súbor úplne nenačíta"
+
+#: build/dashboard.js:1
+msgid "Keep users informed during loading."
+msgstr "Informujte používateľov počas načítavania."
+
+#: build/dashboard.js:1
+msgid "Display loading progress as a percentage"
+msgstr "Zobrazenie priebehu načítania v percentách"
+
+#: build/dashboard.js:1
+msgid "Show exact loading percentage."
+msgstr "Zobrazte presné percento načítania."
+
+#: build/dashboard.js:1
+msgid "Enable/Disable moving control"
+msgstr "Zapnutie/vypnutie ovládania pohybu"
+
+#: build/dashboard.js:1
+msgid "Turn on or off model movement."
+msgstr "Zapnite alebo vypnite pohyb modelu."
+
+#: build/dashboard.js:1
+msgid "Elementor Widget/Addons"
+msgstr "Widget/doplnky Elementor"
+
+#: build/dashboard.js:1
+msgid "Use with Elementor and more add-ons."
+msgstr "Používajte s Elementorom a ďalšími doplnkami."
+
+#: build/dashboard.js:1
+msgid "Show/Hide Fullscreen Button on the Viewer"
+msgstr "Zobrazenie/skrytie tlačidla celej obrazovky v prehliadači"
+
+#: build/dashboard.js:1
+msgid "Toggle fullscreen button visibility."
+msgstr "Prepnite viditeľnosť tlačidla celej obrazovky."
+
+#: build/dashboard.js:1
+msgid "Preset to save your preferred viewer configurations"
+msgstr "Predvoľba na uloženie obľúbených konfigurácií prehliadača"
+
+#: build/dashboard.js:1
+msgid "Save and reuse your settings."
+msgstr "Uložte a opakovane používajte svoje nastavenia."
+
+#: build/dashboard.js:1
+msgid "Auto-Rotation to view in 360° without interaction"
+msgstr "Automatické otáčanie pre zobrazenie v 360° bez interakcie"
+
+#: build/dashboard.js:1
+msgid "Enable automatic rotation."
+msgstr "Zapnite automatické otáčanie."
+
+#: build/dashboard.js:1
+msgid "Full viewer settings on Elementor widget/addons"
+msgstr "Kompletné nastavenia prehliadača vo widgete/doplnkoch Elementor"
+
+#: build/dashboard.js:1
+msgid "Advanced viewer settings in Elementor."
+msgstr "Pokročilé nastavenia prehliadača v Elementore."
+
+#: build/dashboard.js:1
+msgid "Add multiple 3D models into a single viewer gallery"
+msgstr "Pridanie viacerých 3D modelov do jednej galérie prehliadača"
+
+#: build/dashboard.js:1
+msgid "Create galleries with multiple models."
+msgstr "Vytvárajte galérie s viacerými modelmi."
+
+#: build/dashboard.js:1
+msgid "Add 3D models for each variant for the WooCommerce product"
+msgstr "Pridanie 3D modelov pre každý variant produktu WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Show different models for each variant."
+msgstr "Zobrazte rôzne modely pre každý variant."
+
+#: build/dashboard.js:1
+msgid "Adjust lighting, shadow intensity, and exposure"
+msgstr "Nastavenie osvetlenia, intenzity tieňa a expozície"
+
+#: build/dashboard.js:1
+msgid "Control lighting and visual effects."
+msgstr "Ovládajte osvetlenie a vizuálne efekty."
+
+#: build/dashboard.js:1
+msgid "Enable or disable auto-rotate, and autoplay"
+msgstr "Zapnutie alebo vypnutie automatického otáčania a automatického prehrávania"
+
+#: build/dashboard.js:1
+msgid "More control over viewer behavior."
+msgstr "Väčšia kontrola nad správaním prehliadača."
+
+#: build/dashboard.js:1
+msgid "Set a custom camera angle for the perfect first impression"
+msgstr "Nastavte vlastný uhol kamery pre dokonalý prvý dojem"
+
+#: build/dashboard.js:1
+msgid "Create the best initial view for your audience."
+msgstr "Vytvorte najlepší úvodný pohľad pre svoje publikum."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions"
+msgstr "Obsahuje všetky prémiové rozšírenia"
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WooCommerce"
+msgstr "3D konfigurátor produktov pre WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Cloud storage extension"
+msgstr "Rozšírenie pre cloudové úložisko"
+
+#: build/dashboard.js:1
+msgid "Hotspots and annotations"
+msgstr "Hotspoty a anotácie"
+
+#: build/dashboard.js:1
+msgid "Point out product details."
+msgstr "Zvýraznite detaily produktu."
+
+#: build/dashboard.js:1
+msgid "Several 3D models in one viewer gallery"
+msgstr "Viac 3D modelov v jednej galérii prehliadača"
+
+#: build/dashboard.js:1
+msgid "A different 3D model for each WooCommerce variation"
+msgstr "Iný 3D model pre každý variant WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Auto-rotate and autoplay"
+msgstr "Automatické otáčanie a automatické prehrávanie"
+
+#: build/dashboard.js:1
+msgid "A custom camera angle for the first view"
+msgstr "Vlastný uhol kamery pre prvé zobrazenie"
+
+#: build/dashboard.js:1
+msgid "Full viewer settings in the Elementor widget"
+msgstr "Kompletné nastavenia prehliadača vo widgete Elementor"
+
+#: build/dashboard.js:1
+msgid "Tone mapping and textures"
+msgstr "Mapovanie tónov a textúry"
+
+#: build/dashboard.js:1
+msgid "Saved viewer presets"
+msgstr "Uložené predvoľby prehliadača"
+
+#: build/dashboard.js:1
+msgid "Visitors on supported phones place the model in their own room, and desktop visitors scan a QR code to open it on their phone."
+msgstr "Návštevníci s podporovaným telefónom si umiestnia model do vlastnej izby a návštevníci na počítači naskenujú QR kód, aby ho otvorili v telefóne."
+
+#: build/dashboard.js:1
+msgid "3D models on WooCommerce product pages"
+msgstr "3D modely na stránkach produktov WooCommerce"
+
+#: build/dashboard.js:1
+msgid "3D models on FluentCart product pages"
+msgstr "3D modely na stránkach produktov FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan marketplaces"
+msgstr "Trhoviská Dokan"
+
+#: build/dashboard.js:1
+msgid "Vendors add 3D models to their own products."
+msgstr "Predajcovia pridávajú 3D modely k svojim produktom."
+
+#: build/dashboard.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX and more"
+msgstr "GLB, GLTF, OBJ, STL, FBX a ďalšie"
+
+#: build/dashboard.js:1
+msgid "Gutenberg block, shortcode and Elementor widget"
+msgstr "Blok Gutenberg, shortcode a widget Elementor"
+
+#: build/dashboard.js:1
+msgid "Rotate, pan and zoom by mouse or touch"
+msgstr "Otáčanie, posúvanie a približovanie myšou alebo dotykom"
+
+#: build/dashboard.js:1
+msgid "Lighting, shadow intensity and exposure controls"
+msgstr "Ovládanie osvetlenia, intenzity tieňa a expozície"
+
+#: build/dashboard.js:1
+msgid "Lazy loading"
+msgstr "Oneskorené načítanie"
+
+#: build/dashboard.js:1
+msgid "Models load only when they scroll into view."
+msgstr "Modely sa načítajú, až keď sa pri posúvaní objavia na obrazovke."
+
+#: build/dashboard.js:1
+msgid "Load models from an external URL"
+msgstr "Načítanie modelov z externej URL adresy"
+
+#: build/dashboard.js:1
+msgid "A poster image while the model loads"
+msgstr "Plagátový obrázok počas načítavania modelu"
+
+#: build/dashboard.js:1
+msgid "Loading progress as a percentage"
+msgstr "Priebeh načítania v percentách"
+
+#: build/dashboard.js:1
+msgid "In the Gutenberg block and Elementor widget."
+msgstr "V bloku Gutenberg a widgete Elementor."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %d%%"
+msgstr "Ušetríte %d %%"
+
+#: build/dashboard.js:1
+msgid "Billing period"
+msgstr "Fakturačné obdobie"
+
+#: build/dashboard.js:1
+msgid "Monthly"
+msgstr "Mesačne"
+
+#: build/dashboard.js:1
+msgid "Yearly"
+msgstr "Ročne"
+
+#: build/dashboard.js:1
+msgid "Lifetime"
+msgstr "Doživotne"
+
+#: build/dashboard.js:1
+msgid "/ mo"
+msgstr "/ mes."
+
+#: build/dashboard.js:1
+msgid "/ yr"
+msgstr "/ rok"
+
+#: build/dashboard.js:1
+msgid "one-time"
+msgstr "jednorazovo"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %s"
+msgstr "Ušetríte %s"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Billed yearly • %s/mo"
+msgstr "Fakturované ročne • %s/mes."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "≈ %s per site"
+msgstr "≈ %s za webovú stránku"
+
+#: build/dashboard.js:1
+msgid "Billed monthly, cancel anytime."
+msgstr "Fakturované mesačne, zrušiť môžete kedykoľvek."
+
+#: build/dashboard.js:1
+msgid "One-time payment, pay once forever."
+msgstr "Jednorazová platba, zaplatíte raz a navždy."
+
+#: build/dashboard.js:1
+msgid "Most Popular"
+msgstr "Najpopulárnejšie"
+
+#: build/dashboard.js:1
+msgid "Includes some awesome premium features."
+msgstr "Obsahuje niekoľko skvelých prémiových funkcií."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions."
+msgstr "Obsahuje všetky prémiové rozšírenia."
+
+#: build/dashboard.js:1
+msgid "Number of sites"
+msgstr "Počet webových stránok"
+
+#: build/dashboard.js:1
+msgid "Single Site"
+msgstr "Jedna webová stránka"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] "%d webová stránka"
+msgstr[1] "%d webové stránky"
+msgstr[2] "%d webových stránok"
+
+#: build/dashboard.js:1
+msgid "Unlimited Sites"
+msgstr "Neobmedzený počet webových stránok"
+
+#: build/dashboard.js:1
+msgid "if paid monthly"
+msgstr "pri mesačnej platbe"
+
+#: build/dashboard.js:1
+msgid "Buy Now"
+msgstr "Kúpiť ihneď"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Absolutely. Every plan is backed by a %d days no-questions-asked money-back guarantee."
+msgstr "Určite. Každý plán je krytý %d-dňovou zárukou vrátenia peňazí bez otázok."
+
+#: build/dashboard.js:1
+msgid "Can I upgrade my plan later?"
+msgstr "Môžem neskôr prejsť na vyšší plán?"
+
+#: build/dashboard.js:1
+msgid "Yes — you can upgrade any time from your account. We prorate the difference automatically."
+msgstr "Áno – na vyššiu verziu môžete prejsť kedykoľvek zo svojho účtu. Rozdiel v cene automaticky pomerne prepočítame."
+
+#: build/dashboard.js:1
+msgid "What happens after my license expires?"
+msgstr "Čo sa stane po vypršaní platnosti mojej licencie?"
+
+#: build/dashboard.js:1
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
+msgstr "Plugin bude fungovať navždy. Ak licenciu neobnovíte, stratíte iba prístup k prémiovým funkciám, aktualizáciám a prémiovej podpore."
+
+#: build/dashboard.js:1
+msgid "Do you offer refunds?"
+msgstr "Ponúkate vrátenie peňazí?"
+
+#: build/dashboard.js:1
+msgid "Frequently asked questions"
+msgstr "Často kladené otázky"
+
+#: build/dashboard.js:1
+msgid "Find quick answers to common questions about our pricing and plans."
+msgstr "Nájdite rýchle odpovede na časté otázky o našich cenách a plánoch."
+
+#: build/dashboard.js:1
+msgid "Loading the latest pricing…"
+msgstr "Načítavajú sa najnovšie ceny…"
+
+#: build/dashboard.js:1
+msgid "Pricing could not be loaded. Check your connection and reload this page."
+msgstr "Ceny sa nepodarilo načítať. Skontrolujte pripojenie a obnovte túto stránku."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d days money back"
+msgstr "Vrátenie peňazí do %d dní"
+
+#: build/dashboard.js:1
+msgid "Risk-free purchase"
+msgstr "Nákup bez rizika"
+
+#: build/dashboard.js:1
+msgid "Plugin updates"
+msgstr "Aktualizácie pluginu"
+
+#: build/dashboard.js:1
+msgid "On every plan"
+msgstr "V každom pláne"
+
+#: build/dashboard.js:1
+msgid "Priority support"
+msgstr "Prioritná podpora"
+
+#: build/dashboard.js:1
+msgid "Get help when you need it"
+msgstr "Získajte pomoc, keď ju potrebujete"
+
+#: build/dashboard.js:1
+msgid "Secure checkout"
+msgstr "Bezpečná pokladňa"
+
+#: build/dashboard.js:1
+msgid "Powered by Freemius"
+msgstr "Používa Freemius"
+
+#: build/dashboard.js:1
+msgid "Pick the plan that fits your project"
+msgstr "Vyberte si plán, ktorý vyhovuje vášmu projektu"
+
+#: build/dashboard.js:1
+msgid "Unlock more features, get better control and take your 3D viewer experience to the next level. Choose a plan that works for you."
+msgstr "Odomknite viac funkcií, získajte lepšiu kontrolu a posuňte svoj 3D prehliadač na vyššiu úroveň. Vyberte si plán, ktorý vám vyhovuje."
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Included"
+msgstr "Zahrnuté"
+
+#: build/dashboard.js:1
+msgid "Not included"
+msgstr "Nezahrnuté"
+
+#: build/dashboard.js:1
+msgid "Free"
+msgstr "Zadarmo"
+
+#: build/dashboard.js:1
+msgid "Essential features to get you started."
+msgstr "Základné funkcie, s ktorými môžete začať."
+
+#: build/dashboard.js:1
+msgid "/ forever"
+msgstr "/ navždy"
+
+#: build/dashboard.js:1
+msgid "Includes core 3D viewer mechanics"
+msgstr "Obsahuje základné funkcie 3D prehliadača"
+
+#: build/dashboard.js:1
+msgid "You Already Have It"
+msgstr "Už to máte"
+
+#: build/dashboard.js:1
+msgid "Advanced features and priority support for professionals."
+msgstr "Pokročilé funkcie a prioritná podpora pre profesionálov."
+
+#: build/dashboard.js:1
+msgid "Unlocks all Pro features instantly"
+msgstr "Okamžite odomkne všetky funkcie Pro"
+
+#: build/dashboard.js:1
+msgid "Get Pro Now →"
+msgstr "Získať Pro teraz →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See exactly what unlocks when you upgrade. %d feature is exclusive to Pro."
+msgid_plural "See exactly what unlocks when you upgrade. %d features are exclusive to Pro."
+msgstr[0] "Pozrite si, čo presne sa odomkne po prechode na vyššiu verziu. %d funkcia je dostupná iba v Pro."
+msgstr[1] "Pozrite si, čo presne sa odomkne po prechode na vyššiu verziu. %d funkcie sú dostupné iba v Pro."
+msgstr[2] "Pozrite si, čo presne sa odomkne po prechode na vyššiu verziu. %d funkcií je dostupných iba v Pro."
+
+#: build/dashboard.js:1
+msgid "Free vs Pro at a glance"
+msgstr "Free a Pro v skratke"
+
+#: build/dashboard.js:1
+msgid "See exactly what unlocks when you upgrade."
+msgstr "Pozrite si, čo presne sa odomkne po prechode na vyššiu verziu."
+
+#: build/dashboard.js:1
+msgid "Feature Breakdown"
+msgstr "Prehľad funkcií"
+
+#: build/dashboard.js:1
+msgid "Compare what's included in Free and Pro plans."
+msgstr "Porovnajte, čo obsahujú plány Free a Pro."
+
+#: build/dashboard.js:1
+msgid "Search features..."
+msgstr "Hľadať funkcie…"
+
+#: build/dashboard.js:1
+msgid "Search features"
+msgstr "Hľadať funkcie"
+
+#: build/dashboard.js:1
+msgid "Free vs Pro features"
+msgstr "Funkcie Free a Pro v porovnaní"
+
+#: build/dashboard.js:1
+msgid "FEATURE"
+msgstr "FUNKCIA"
+
+#: build/dashboard.js:1
+msgid "FREE"
+msgstr "ZADARMO"
+
+#: build/dashboard.js:1
+msgid "PRO"
+msgstr "PRO"
+
+#: build/dashboard.js:1
+msgid "Pro only"
+msgstr "Iba Pro"
+
+#: build/dashboard.js:1
+msgid "No features match your search."
+msgstr "Vášmu vyhľadávaniu nezodpovedajú žiadne funkcie."
+
+#: build/dashboard.js:1
+msgid "Activated"
+msgstr "Aktivované"
+
+#: build/dashboard.js:1
+msgid "Activate"
+msgstr "Aktivovať"
+
+#: build/dashboard.js:1
+msgid "Activating…"
+msgstr "Aktivuje sa…"
+
+#: build/dashboard.js:1
+msgid "Installing…"
+msgstr "Inštaluje sa…"
+
+#: build/dashboard.js:1
+msgid "Failed"
+msgstr "Zlyhalo"
+
+#: build/dashboard.js:1
+msgid "Install & Activate"
+msgstr "Inštalovať a aktivovať"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Rated %s out of 5"
+msgstr "Hodnotenie %s z 5"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s downloads"
+msgstr "%s stiahnutí"
+
+#: build/dashboard.js:1
+msgid "Active"
+msgstr "Aktívne"
+
+#: build/dashboard.js:1
+msgid "Learn More"
+msgstr "Zistiť viac"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d free plugin"
+msgid_plural "%d free plugins"
+msgstr[0] "%d bezplatný plugin"
+msgstr[1] "%d bezplatné pluginy"
+msgstr[2] "%d bezplatných pluginov"
+
+#: build/dashboard.js:1
+msgid "Inactive"
+msgstr "Neaktívne"
+
+#: build/dashboard.js:1
+msgid "Available"
+msgstr "Dostupné"
+
+#: build/dashboard.js:1
+msgid "Popular"
+msgstr "Populárne"
+
+#: build/dashboard.js:1
+msgid "Top Rated"
+msgstr "Najlepšie hodnotené"
+
+#: build/dashboard.js:1
+msgid "A–Z"
+msgstr "A–Z"
+
+#: build/dashboard.js:1
+msgid "Made by bPlugins"
+msgstr "Vytvorené tímom bPlugins"
+
+#: build/dashboard.js:1
+msgid "Discover more plugins from our team"
+msgstr "Objavte ďalšie pluginy od nášho tímu"
+
+#: build/dashboard.js:1
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Install any of them with a single click."
+msgstr "Ručne vytvorené pluginy pre WordPress, vyrobené s rovnakou starostlivosťou a kvalitou. Ktorýkoľvek z nich nainštalujete jediným kliknutím."
+
+#: build/dashboard.js:1
+msgid "One-Click Install"
+msgstr "Inštalácia jedným kliknutím"
+
+#: build/dashboard.js:1
+msgid "On WordPress.org"
+msgstr "Na WordPress.org"
+
+#: build/dashboard.js:1
+msgid "Sort plugins"
+msgstr "Zoradiť pluginy"
+
+#: build/dashboard.js:1
+msgid "Search plugins..."
+msgstr "Hľadať v pluginoch…"
+
+#: build/dashboard.js:1
+msgid "Search plugins"
+msgstr "Hľadať v pluginoch"
+
+#: build/dashboard.js:1
+msgid "Filter plugins"
+msgstr "Filtrovať pluginy"
+
+#: build/dashboard.js:1
+msgid "Fetching plugins from the WordPress directory…"
+msgstr "Načítavajú sa pluginy z katalógu WordPress…"
+
+#: build/dashboard.js:1
+msgid "No plugins match. Try a different keyword."
+msgstr "Žiadne pluginy nezodpovedajú. Skúste iné kľúčové slovo."
+
+#: build/dashboard.js:1
+msgid "Looking for 3D Viewer extensions?"
+msgstr "Hľadáte rozšírenia pre 3D Viewer?"
+
+#: build/dashboard.js:1
+msgid "Premium add-ons for 3D Viewer, each with its own license."
+msgstr "Prémiové doplnky pre 3D Viewer, každý s vlastnou licenciou."
+
+#: build/dashboard.js:1
+msgid "Read the documentation"
+msgstr "Prečítajte si dokumentáciu"
+
+#: build/dashboard.js:1
+msgid "Open Extensions"
+msgstr "Otvoriť rozšírenia"
+
+#: build/dashboard.js:1
+msgid "Uploading…"
+msgstr "Nahráva sa…"
+
+#: build/dashboard.js:1
+msgid "Upload Module"
+msgstr "Nahrať modul"
+
+#: build/dashboard.js:1
+msgid "Install a module from a .zip file."
+msgstr "Nainštalujte modul zo súboru .zip."
+
+#: build/dashboard.js:1
+msgid "Reload required"
+msgstr "Vyžaduje sa opätovné načítanie"
+
+#: build/dashboard.js:1
+msgid "Later"
+msgstr "Neskôr"
+
+#: build/dashboard.js:1
+msgid "Reload now"
+msgstr "Načítať znova"
+
+#: build/dashboard.js:1
+msgid "Incompatible"
+msgstr "Nekompatibilné"
+
+#: build/dashboard.js:1
+msgid "Missing dependency"
+msgstr "Chýbajúca závislosť"
+
+#: build/dashboard.js:1
+msgid "Unlicensed"
+msgstr "Bez licencie"
+
+#: build/dashboard.js:1
+msgid "Error"
+msgstr "Chyba"
+
+#: build/dashboard.js:1
+msgid "Installed"
+msgstr "Nainštalované"
+
+#: build/dashboard.js:1
+msgid "Premium"
+msgstr "Premium"
+
+#: build/dashboard.js:1
+msgid "Requires a Pro license."
+msgstr "Vyžaduje licenciu Pro."
+
+#: build/dashboard.js:1
+msgid "Premium add-on."
+msgstr "Prémiový doplnok."
+
+#: build/dashboard.js:1
+msgid "Free add-on."
+msgstr "Bezplatný doplnok."
+
+#: build/dashboard.js:1
+msgid "Manage in Plugins"
+msgstr "Spravovať v sekcii Pluginy"
+
+#: build/dashboard.js:1
+msgid "Processing…"
+msgstr "Spracováva sa…"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Buy Now · %s"
+msgstr "Kúpiť ihneď · %s"
+
+#: build/dashboard.js:1
+msgid "Install"
+msgstr "Nainštalovať"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "by %s"
+msgstr "od %s"
+
+#: build/dashboard.js:1
+msgid "Requires:"
+msgstr "Vyžaduje:"
+
+#: build/dashboard.js:1
+msgid "Available with a 3D Viewer Pro license."
+msgstr "Dostupné s licenciou 3D Viewer Pro."
+
+#: build/dashboard.js:1
+msgid "Enabled"
+msgstr "Povolené"
+
+#: build/dashboard.js:1
+msgid "Disabled"
+msgstr "Zakázané"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Enable %s"
+msgstr "Zapnúť %s"
+
+#: build/dashboard.js:1
+msgid "Deactivate license"
+msgstr "Deaktivovať licenciu"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "License key for %s"
+msgstr "Licenčný kľúč pre %s"
+
+#: build/dashboard.js:1
+msgid "Enter license key"
+msgstr "Zadajte licenčný kľúč"
+
+#: build/dashboard.js:1
+msgid "Buy license"
+msgstr "Kúpiť licenciu"
+
+#: build/dashboard.js:1
+msgid "Bundled with the plugin, so it cannot be deleted."
+msgstr "Je súčasťou pluginu, preto ho nemožno odstrániť."
+
+#: build/dashboard.js:1
+msgid "Bundled"
+msgstr "Súčasť pluginu"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Delete %s?"
+msgstr "Zmazať %s?"
+
+#: build/dashboard.js:1
+msgid "Deleting…"
+msgstr "Vymazáva sa…"
+
+#: build/dashboard.js:1
+msgid "Delete"
+msgstr "Zmazať"
+
+#: build/dashboard.js:1
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#: build/dashboard.js:1
+msgid "Included in your Max plan."
+msgstr "Zahrnuté vo vašom pláne Max."
+
+#: build/dashboard.js:1
+msgid "Could not load the extensions list."
+msgstr "Zoznam rozšírení sa nepodarilo načítať."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s enabled. Reload the page for this to take effect."
+msgstr "Zapnuté: %s. Aby sa zmena prejavila, obnovte stránku."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s disabled. Reload the page for this to take effect."
+msgstr "Vypnuté: %s. Aby sa zmena prejavila, obnovte stránku."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed and active."
+msgstr "Nainštalované a aktívne: %s."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Enable it to use it."
+msgstr "Nainštalované: %s. Ak ho chcete používať, zapnite ho."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Activate it to use it."
+msgstr "Nainštalované: %s. Ak ho chcete používať, aktivujte ho."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be installed."
+msgstr "%s sa nepodarilo nainštalovať."
+
+#: build/dashboard.js:1
+msgid "The license request failed."
+msgstr "Požiadavka na licenciu zlyhala."
+
+#: build/dashboard.js:1
+msgid "License deactivated."
+msgstr "Licencia bola deaktivovaná."
+
+#: build/dashboard.js:1
+msgid "License activated."
+msgstr "Licencia bola aktivovaná."
+
+#: build/dashboard.js:1
+msgid "This license has expired. Renew it to activate the extension."
+msgstr "Platnosť tejto licencie vypršala. Ak chcete aktivovať rozšírenie, obnovte ju."
+
+#: build/dashboard.js:1
+msgid "That key could not be activated. Check it and try again."
+msgstr "Tento kľúč sa nepodarilo aktivovať. Skontrolujte ho a skúste to znova."
+
+#: build/dashboard.js:1
+msgid "The license is not active yet. Reload if it does not appear."
+msgstr "Licencia ešte nie je aktívna. Ak sa nezobrazí, obnovte stránku."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Module"
+msgid_plural "%d Modules"
+msgstr[0] "%d modul"
+msgstr[1] "%d moduly"
+msgstr[2] "%d modulov"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Extension"
+msgid_plural "%d Extensions"
+msgstr[0] "%d rozšírenie"
+msgstr[1] "%d rozšírenia"
+msgstr[2] "%d rozšírení"
+
+#: build/dashboard.js:1
+msgid "Modules"
+msgstr "Moduly"
+
+#: build/dashboard.js:1
+msgid "Supercharge Your 3D Viewer"
+msgstr "Posilnite svoj 3D Viewer"
+
+#: build/dashboard.js:1
+msgid "Add features to 3D Viewer without installing another plugin. Modules use your 3D Viewer license."
+msgstr "Pridajte funkcie do 3D Viewer bez inštalácie ďalšieho pluginu. Moduly používajú vašu licenciu 3D Viewer."
+
+#: build/dashboard.js:1
+msgid "Extend 3D Viewer with powerful add-ons. Each extension manages its own license independently."
+msgstr "Rozšírte 3D Viewer o výkonné doplnky. Každé rozšírenie spravuje svoju licenciu samostatne."
+
+#: build/dashboard.js:1
+msgid "Included in Max"
+msgstr "Zahrnuté v pláne Max"
+
+#: build/dashboard.js:1
+msgid "Plugin License"
+msgstr "Licencia pluginu"
+
+#: build/dashboard.js:1
+msgid "Own License Each"
+msgstr "Každé s vlastnou licenciou"
+
+#: build/dashboard.js:1
+msgid "Extensions and modules"
+msgstr "Rozšírenia a moduly"
+
+#: build/dashboard.js:1
+msgid "Refresh"
+msgstr "Obnoviť"
+
+#: build/dashboard.js:1
+msgid "Search modules..."
+msgstr "Hľadať moduly…"
+
+#: build/dashboard.js:1
+msgid "Search extensions..."
+msgstr "Hľadať rozšírenia…"
+
+#: build/dashboard.js:1
+msgid "Search modules"
+msgstr "Hľadať moduly"
+
+#: build/dashboard.js:1
+msgid "Search extensions"
+msgstr "Hľadať rozšírenia"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is uploaded."
+msgstr "Nahrané: %s."
+
+#: build/dashboard.js:1
+msgid "Module uploaded."
+msgstr "Modul bol nahraný."
+
+#: build/dashboard.js:1
+msgid "The module could not be uploaded."
+msgstr "Modul sa nepodarilo nahrať."
+
+#: build/dashboard.js:1
+msgid "Filter modules"
+msgstr "Filtrovať moduly"
+
+#: build/dashboard.js:1
+msgid "Filter extensions"
+msgstr "Filtrovať rozšírenia"
+
+#: build/dashboard.js:1
+msgid "No modules match. Try a different filter or keyword."
+msgstr "Žiadne moduly nezodpovedajú. Skúste iný filter alebo kľúčové slovo."
+
+#: build/dashboard.js:1
+msgid "No modules are available yet."
+msgstr "Zatiaľ nie sú dostupné žiadne moduly."
+
+#: build/dashboard.js:1
+msgid "No extensions match. Try a different filter or keyword."
+msgstr "Žiadne rozšírenia nezodpovedajú. Skúste iný filter alebo kľúčové slovo."
+
+#: build/dashboard.js:1
+msgid "No extensions are available yet."
+msgstr "Zatiaľ nie sú dostupné žiadne rozšírenia."
+
+#: build/dashboard.js:1
+msgid "The change could not be saved."
+msgstr "Zmenu sa nepodarilo uložiť."
+
+#: build/dashboard.js:1
+msgid "Checkout is unavailable."
+msgstr "Pokladňa nie je dostupná."
+
+#: build/dashboard.js:1
+msgid "Checkout failed to open."
+msgstr "Pokladňu sa nepodarilo otvoriť."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is deleted."
+msgstr "Zmazané: %s."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be deleted."
+msgstr "%s sa nepodarilo zmazať."
+
+#: build/dashboard.js:1
+msgid "Need help with extensions?"
+msgstr "Potrebujete pomoc s rozšíreniami?"
+
+#: build/dashboard.js:1
+msgid "Check out our <a>documentation</a> or contact our support team for assistance."
+msgstr "Pozrite si našu <a>dokumentáciu</a> alebo požiadajte o pomoc náš tím podpory."
+
+#: build/dashboard.js:1
+msgid "Add a 3D Model Viewer to WordPress with One Block"
+msgstr "Pridajte prehliadač 3D modelov do WordPress jedným blokom"
+
+#: build/dashboard.js:1
+msgid "Add one block, pick one model file, and visitors can spin it right away."
+msgstr "Pridajte jeden blok, vyberte jeden súbor modelu a návštevníci ho môžu hneď otáčať."
+
+#: build/dashboard.js:1
+msgid "Getting started"
+msgstr "Začíname"
+
+#: build/dashboard.js:1
+msgid "Camera Controls: Starting View, Reset and Lock"
+msgstr "Ovládanie kamery: počiatočný pohľad, reset a uzamknutie"
+
+#: build/dashboard.js:1
+msgid "Choose the angle a model opens on and stop visitors flipping it upside down."
+msgstr "Zvoľte uhol, v ktorom sa model otvorí, a zabráňte návštevníkom, aby ho prevrátili hore nohami."
+
+#: build/dashboard.js:1
+msgid "Camera & controls"
+msgstr "Kamera a ovládanie"
+
+#: build/dashboard.js:1
+msgid "Customise Your 3D Viewer Control Layout"
+msgstr "Prispôsobte rozloženie ovládacích prvkov 3D prehliadača"
+
+#: build/dashboard.js:1
+msgid "Rename, resize, reorder and move all seven viewer buttons."
+msgstr "Premenujte, zmeňte veľkosť, poradie a umiestnenie všetkých siedmich tlačidiel prehliadača."
+
+#: build/dashboard.js:1
+msgid "HDR Lighting for 3D Models: Compare Four Setups"
+msgstr "Osvetlenie HDR pre 3D modely: porovnanie štyroch nastavení"
+
+#: build/dashboard.js:1
+msgid "See one toy car under four lighting setups, from default light to studio HDR."
+msgstr "Pozrite si jedno autíčko pri štyroch nastaveniach osvetlenia, od predvoleného svetla po štúdiové HDR."
+
+#: build/dashboard.js:1
+msgid "Choose a Style for Your 3D Model Hotspots"
+msgstr "Vyberte štýl pre hotspoty vášho 3D modelu"
+
+#: build/dashboard.js:1
+msgid "Compare four hotspot styles on the same chair, from plain text tags to hover cards."
+msgstr "Porovnajte štyri štýly hotspotov na tej istej stoličke, od jednoduchých textových štítkov po karty zobrazované pri prejdení myšou."
+
+#: build/dashboard.js:1
+msgid "Show Image and Video Hotspots on a 3D Model"
+msgstr "Zobrazenie hotspotov s obrázkami a videami na 3D modeli"
+
+#: build/dashboard.js:1
+msgid "Click pins on a watch to open a close-up photo, play a video or follow a link."
+msgstr "Kliknite na špendlíky na hodinkách a otvorte detailnú fotografiu, prehrajte video alebo prejdite na odkaz."
+
+#: build/dashboard.js:1
+msgid "Create an Interactive 3D Product Tour in WordPress"
+msgstr "Vytvorte interaktívnu 3D prehliadku produktu vo WordPress"
+
+#: build/dashboard.js:1
+msgid "Click numbered stops and the camera glides to each close-up in the order you set."
+msgstr "Kliknite na očíslované zastávky a kamera sa plynulo presunie ku každému detailu v poradí, ktoré nastavíte."
+
+#: build/dashboard.js:1
+msgid "AR Product Viewer for WordPress: See It in Your Room"
+msgstr "Prehliadač produktov v AR pre WordPress: pozrite si ho vo svojej izbe"
+
+#: build/dashboard.js:1
+msgid "Check the sofa’s size with a ruler, then place it true to size on your floor."
+msgstr "Overte si veľkosť pohovky pravítkom a potom ju umiestnite v skutočnej veľkosti na svoju podlahu."
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WordPress With 5 Colourways"
+msgstr "3D konfigurátor produktov pre WordPress s 5 farebnými prevedeniami"
+
+#: build/dashboard.js:1
+msgid "Switch a sofa between five colourways with no page reloads, all from one 3.1 MB file."
+msgstr "Prepínajte pohovku medzi piatimi farebnými prevedeniami bez opätovného načítania stránky, všetko z jedného súboru s veľkosťou 3,1 MB."
+
+#: build/dashboard.js:1
+msgid "Variants & textures"
+msgstr "Varianty a textúry"
+
+#: build/dashboard.js:1
+msgid "Play Animated 3D Models With Clickable Pins"
+msgstr "Prehrávanie animovaných 3D modelov s klikateľnými špendlíkmi"
+
+#: build/dashboard.js:1
+msgid "Watch a bee animate, switch its animations from a dropdown, or click a pin to play one."
+msgstr "Sledujte animáciu včely, prepínajte jej animácie z rozbaľovacieho zoznamu alebo kliknutím na špendlík jednu prehrajte."
+
+#: build/dashboard.js:1
+msgid "Change 3D Model Colours Without Re-exporting the File"
+msgstr "Zmeňte farby 3D modelu bez opätovného exportu súboru"
+
+#: build/dashboard.js:1
+msgid "Give one model three different colours from inside WordPress, with no Blender needed."
+msgstr "Dajte jednému modelu tri rôzne farby priamo vo WordPress, bez potreby Blenderu."
+
+#: build/dashboard.js:1
+msgid "3D Model Gallery for WordPress: Many Models, One Viewer"
+msgstr "Galéria 3D modelov pre WordPress: veľa modelov, jeden prehliadač"
+
+#: build/dashboard.js:1
+msgid "Browse a lamp, a chair and a sofa in one viewer using thumbnails or arrows."
+msgstr "Prezerajte si lampu, stoličku a pohovku v jednom prehliadači pomocou miniatúr alebo šípok."
+
+#: build/dashboard.js:1
+msgid "Galleries"
+msgstr "Galérie"
+
+#: build/dashboard.js:1
+msgid "Fast-Loading 3D Models on Mobile With a Poster Image"
+msgstr "Rýchlo sa načítavajúce 3D modely na mobile s plagátovým obrázkom"
+
+#: build/dashboard.js:1
+msgid "Phones get a light 322 KB poster image instead of a 9.6 MB 3D model."
+msgstr "Telefóny dostanú ľahký plagátový obrázok s veľkosťou 322 KB namiesto 3D modelu s veľkosťou 9,6 MB."
+
+#: build/dashboard.js:1
+msgid "Performance & mobile"
+msgstr "Výkon a mobilné zariadenia"
+
+#: build/dashboard.js:1
+msgid "Show Real-World 3D Model Dimensions in WordPress"
+msgstr "Zobrazte skutočné rozmery 3D modelu vo WordPress"
+
+#: build/dashboard.js:1
+msgid "See width, height and depth measured live, and how to fix a file made off-scale."
+msgstr "Pozrite si šírku, výšku a hĺbku merané naživo a ako opraviť súbor vytvorený v nesprávnej mierke."
+
+#: build/dashboard.js:1
+msgid "A WordPress STL Viewer for CAD and 3D Printing Files"
+msgstr "Prehliadač STL pre WordPress na súbory CAD a 3D tlače"
+
+#: build/dashboard.js:1
+msgid "Show STL, STEP, OBJ and FBX files for free, with no conversion, in the Advanced viewer."
+msgstr "Zobrazte súbory STL, STEP, OBJ a FBX zadarmo a bez konverzie v Pokročilom prehliadači."
+
+#: build/dashboard.js:1
+msgid "Formats"
+msgstr "Formáty"
+
+#: build/dashboard.js:1
+msgid "Build a Full-Width 3D Hero Section for WordPress"
+msgstr "Vytvorte 3D úvodnú sekciu na celú šírku pre WordPress"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Fill the top of a page at %1$s of the screen height, or sit at %2$s beside text."
+msgstr "Vyplňte hornú časť stránky na %1$s výšky obrazovky alebo umiestnite prehliadač vedľa textu so šírkou %2$s."
+
+#: build/dashboard.js:1
+msgid "Styling & embedding"
+msgstr "Štýlovanie a vkladanie"
+
+#: build/dashboard.js:1
+msgid "Environment & Skybox Images for 3D Models in WordPress"
+msgstr "Obrázky prostredia a skyboxu pre 3D modely vo WordPress"
+
+#: build/dashboard.js:1
+msgid "Light a model with an HDR photo, then show it as the background. Both settings are in the free plugin."
+msgstr "Osvetlite model fotografiou HDR a potom ju zobrazte ako pozadie. Obe nastavenia sú v bezplatnom plugine."
+
+#: build/dashboard.js:1
+msgid "Add the Block"
+msgstr "Pridať blok"
+
+#: build/dashboard.js:1
+msgid "In the block editor, click <strong>+</strong> or type <strong>/3D Model Viewer</strong> to insert the block."
+msgstr "V editore blokov kliknite na <strong>+</strong> alebo napíšte <strong>/Prehliadač 3D modelov</strong> a vložte blok."
+
+#: build/dashboard.js:1
+msgid "Open Editor"
+msgstr "Otvoriť editor"
+
+#: build/dashboard.js:1
+msgid "Upload & Configure"
+msgstr "Nahrať a nastaviť"
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, auto-rotate, and lighting right in the block sidebar."
+msgstr "Pridajte svoj 3D súbor (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> a ďalšie) a priamo v bočnom paneli bloku upravte veľkosť, ovládanie kamery, automatické otáčanie a osvetlenie."
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Publish"
+msgstr "Publikovať"
+
+#: build/dashboard.js:1
+msgid "Preview the interactive model, then publish your post or page."
+msgstr "Pozrite si náhľad interaktívneho modelu a potom publikujte článok alebo stránku."
+
+#: build/dashboard.js:1
+msgid "Add the Widget"
+msgstr "Pridajte widget"
+
+#: build/dashboard.js:1
+msgid "Edit any page with Elementor, search the widget panel for <strong>Model Viewer</strong>, and drag it onto your layout."
+msgstr "Upravte ľubovoľnú stránku v Elementore, v paneli widgetov vyhľadajte <strong>Prehliadač modelov</strong> a presuňte ho do svojho rozloženia."
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, and auto-rotate in the widget settings."
+msgstr "Pridajte svoj 3D súbor (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> a ďalšie) a v nastaveniach widgetu upravte veľkosť, ovládanie kamery a automatické otáčanie."
+
+#: build/dashboard.js:1
+msgid "Fine-tune the layout, then click <strong>Publish</strong>."
+msgstr "Dolaďte rozloženie a potom kliknite na <strong>Publikovať</strong>."
+
+#: build/dashboard.js:1
+msgid "Create a 3D Model"
+msgstr "Vytvorte 3D model"
+
+#: build/dashboard.js:1
+msgid "Go to <strong>3D Viewer &rsaquo; Add New</strong>, upload your file, and publish the model."
+msgstr "Prejdite na <strong>3D Viewer &rsaquo; Pridať nový</strong>, nahrajte súbor a publikujte model."
+
+#: build/dashboard.js:1
+msgid "Add New Model"
+msgstr "Pridať nový model"
+
+#: build/dashboard.js:1
+msgid "Copy the Shortcode"
+msgstr "Skopírujte shortcode"
+
+#: build/dashboard.js:1
+msgid "Use the <strong>Copy Shortcode</strong> button on the model edit screen (or the <strong>ShortCode</strong> column in the models list) to grab its <code>[3d_viewer id=\"…\"]</code> code."
+msgstr "Pomocou tlačidla <strong>Kopírovať shortcode</strong> na obrazovke úpravy modelu (alebo stĺpca <strong>ShortCode</strong> v zozname modelov) získate jeho kód <code>[3d_viewer id=\"…\"]</code>."
+
+#: build/dashboard.js:1
+msgid "Paste & Publish"
+msgstr "Vložiť a publikovať"
+
+#: build/dashboard.js:1
+msgid "Paste the shortcode into any post, page, or widget, then update to view your interactive 3D model."
+msgstr "Vložte shortcode do ľubovoľného článku, stránky alebo widgetu a potom aktualizujte, aby sa zobrazil váš interaktívny 3D model."
+
+#: build/dashboard.js:1
+msgid "Round viewer buttons with outline icons and a larger touch area"
+msgstr "Okrúhle tlačidlá prehliadača s obrysovými ikonami a väčšou dotykovou plochou"
+
+#: build/dashboard.js:1
+msgid "Larger AR QR code card, titled View in AR"
+msgstr "Väčšia karta s QR kódom pre AR s nadpisom Zobraziť v AR"
+
+#: build/dashboard.js:1
+msgid "FluentCart integration: show 3D models on FluentCart product pages"
+msgstr "Integrácia FluentCart: zobrazenie 3D modelov na stránkach produktov FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan integration: vendors can add 3D models to their own products"
+msgstr "Integrácia Dokan: predajcovia môžu pridávať 3D modely k svojim produktom"
+
+#: build/dashboard.js:1
+msgid "New admin interface, with a switch back to Classic in Settings"
+msgstr "Nové administrátorské rozhranie s možnosťou prepnúť späť na Klasické v Nastaveniach"
+
+#: build/dashboard.js:1
+msgid "Redesigned Help & Demos dashboard"
+msgstr "Prepracovaná nástenka Pomocník a ukážky"
+
+#: build/dashboard.js:1
+msgid "Interactive hotspots and annotations"
+msgstr "Interaktívne hotspoty a anotácie"
+
+#: build/dashboard.js:1
+msgid "Multiple models in one viewer gallery"
+msgstr "Viac modelov v jednej galérii prehliadača"
+
+#: build/dashboard.js:1
+msgid "A 3D model for each WooCommerce variation"
+msgstr "3D model pre každý variant WooCommerce"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "%1$s is larger than %2$s MB, the maximum size for 3D files."
+msgstr "%1$s je väčší ako %2$s MB, čo je maximálna veľkosť pre 3D súbory."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Maximum upload file size: %s MB."
+msgstr "Maximálna veľkosť nahrávaného súboru: %s MB."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Only %s files can be used here."
+msgstr "Tu je možné použiť iba súbory %s."
+
+#: build/dokan-vendor.js:1
+msgid "Select a 3D model (GLB)"
+msgstr "Vyberte 3D model (GLB)"
+
+#: build/dokan-vendor.js:1
+msgid "Select a poster image"
+msgstr "Vyberte plagátový obrázok"
+
+#: build/dokan-vendor.js:1
+msgid "Select a USDZ model for iOS AR"
+msgstr "Vyberte model USDZ pre AR v iOS"
+
+#: build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Use this file"
+msgstr "Použiť tento súbor"
+
+#: build/dokan-vendor.js:1
+msgid "The media library is not available on this page. Please reload and try again."
+msgstr "Knižnica multimédií nie je na tejto stránke dostupná. Obnovte stránku a skúste to znova."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Please choose a %s file."
+msgstr "Vyberte súbor %s."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "This file is %1$s MB. The maximum size is %2$s MB."
+msgstr "Tento súbor má %1$s MB. Maximálna veľkosť je %2$s MB."
+
+#: build/dokan-vendor.js:1
+msgid "The 3D settings of this product are managed by the marketplace admin."
+msgstr "3D nastavenia tohto produktu spravuje administrátor trhoviska."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Upload %s"
+msgstr "Nahrať %s"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "GLB file, up to %s MB."
+msgstr "Súbor GLB, najviac %s MB."
+
+#: build/dokan-vendor.js:1
+msgid "GLB file."
+msgstr "Súbor GLB."
+
+#: build/dokan-vendor.js:1
+msgid "Add a 3D model first."
+msgstr "Najprv pridajte 3D model."
+
+#: build/dokan-vendor.js:1
+msgid "Shown while the model loads."
+msgstr "Zobrazuje sa počas načítavania modelu."
+
+#: build/dokan-vendor.js:1
+msgid "Let shoppers view the model in their space."
+msgstr "Umožnite zákazníkom zobraziť si model vo vlastnom priestore."
+
+#: build/fluentcart-admin.js:1
+msgid "Loading the 3D settings…"
+msgstr "Načítavajú sa 3D nastavenia…"
+
+#: build/fluentcart-admin.js:1
+msgid "Unsaved Changes"
+msgstr "Neuložené zmeny"
+
+#: build/fluentcart-admin.js:1
+msgid "Discard"
+msgstr "Zahodiť"
+
+#: build/fluentcart-admin.js:1
+msgid "Updating…"
+msgstr "Aktualizuje sa…"
+
+#: build/fluentcart-admin.js:1
+msgid "Update"
+msgstr "Aktualizovať"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a 3D model"
+msgstr "Vyberte 3D model"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a poster image"
+msgstr "Vyberte plagátový obrázok"
+
+#: build/fluentcart-admin.js:1
+msgid "The Advanced viewer has no preview here. Save, then open the product page."
+msgstr "Pokročilý prehliadač tu nemá náhľad. Uložte zmeny a potom otvorte stránku produktu."
+
+#: build/fluentcart-admin.js:1
+msgid "Pick a model file to see it here."
+msgstr "Vyberte súbor modelu a zobrazí sa tu."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "Request failed (HTTP %d)."
+msgstr "Požiadavka zlyhala (HTTP %d)."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "This does not look like a 3D model file. Accepted: %s."
+msgstr "Toto nevyzerá ako súbor 3D modelu. Povolené: %s."
+
+#: build/fluentcart-admin.js:1
+msgid "Saved."
+msgstr "Uložené."
+
+#: build/fluentcart-admin.js:1
+msgid "Lite viewer (GLB, glTF)"
+msgstr "Prehliadač Lite (GLB, glTF)"
+
+#: build/fluentcart-admin.js:1
+msgid "Advanced viewer (OBJ, STL, FBX and more)"
+msgstr "Pokročilý prehliadač (OBJ, STL, FBX a ďalšie)"
+
+#: build/fluentcart-admin.js:1
+msgid "Model file"
+msgstr "Súbor modelu"
+
+#: build/fluentcart-admin.js:1
+msgid "A link to the file, or pick one from the Media Library."
+msgstr "Odkaz na súbor alebo ho vyberte z knižnice multimédií."
+
+#: build/fluentcart-admin.js:1
+msgid "Media Library"
+msgstr "Knižnica multimédií"
+
+#: build/fluentcart-admin.js:1
+msgid "Shown while the model loads, and as the gallery thumbnail."
+msgstr "Zobrazuje sa počas načítavania modelu a ako miniatúra v galérii."
+
+#: build/fluentcart-admin.js:1
+msgid "Shown as the gallery thumbnail."
+msgstr "Zobrazuje sa ako miniatúra v galérii."
+
+#: build/fluentcart-admin.js:1
+msgid "Position"
+msgstr "Pozícia"
+
+#: build/fluentcart-admin.js:1
+msgid "Where the viewer sits on the product page."
+msgstr "Kde sa prehliadač nachádza na stránke produktu."
+
+#: build/fluentcart-admin.js:1
+msgid "Open on the 3D model"
+msgstr "Otvoriť na 3D modeli"
+
+#: build/fluentcart-admin.js:1
+msgid "The model shows first; the product photos stay one thumbnail away."
+msgstr "Ako prvý sa zobrazí model; fotografie produktu sú na dosah jedným kliknutím na miniatúru."
+
+#: build/fluentcart-admin.js:1
+msgid "transparent, a hex colour such as #f4f4f4, or rgb()."
+msgstr "transparent, hexadecimálna farba, napríklad #f4f4f4, alebo rgb()."
+
+#: build/fluentcart-admin.js:1
+msgid "Height (px)"
+msgstr "Výška (px)"
+
+#: build/fluentcart-admin.js:1
+msgid "Above, below or instead of the gallery. The thumbnail slot fills the gallery box."
+msgstr "Nad galériou, pod ňou alebo namiesto nej. Pri umiestnení ako miniatúra vyplní model priestor galérie."
+
+#: build/fluentcart-admin.js:1
+msgid "Changes save with the Update bar that appears after an edit (or Ctrl+S / ⌘S)."
+msgstr "Zmeny uložíte pomocou lišty Aktualizovať, ktorá sa zobrazí po úprave (alebo Ctrl+S / ⌘S)."
+
+#: build/fluentcart-admin.js:1
+msgid "You have unsaved changes. Leave anyway?"
+msgstr "Máte neuložené zmeny. Chcete napriek tomu odísť?"
+
+#: build/onboarding.js:1
+msgid "What's included"
+msgstr "Čo je zahrnuté"
+
+#: build/onboarding.js:1
+msgid "How you'll add models"
+msgstr "Ako budete pridávať modely"
+
+#: build/onboarding.js:1
+msgid "Setup progress"
+msgstr "Priebeh nastavenia"
+
+#: build/onboarding.js:1
+msgid "Exit Setup"
+msgstr "Ukončiť nastavenie"
+
+#: build/onboarding.js:1
+msgid "Easy Setup"
+msgstr "Jednoduché nastavenie"
+
+#: build/onboarding.js:1
+msgid "Upload your 3D model and configure in minutes."
+msgstr "Nahrajte svoj 3D model a nastavte ho za pár minút."
+
+#: build/onboarding.js:1
+msgid "Interactive Experience"
+msgstr "Interaktívny zážitok"
+
+#: build/onboarding.js:1
+msgid "Let your visitors rotate, zoom and explore."
+msgstr "Umožnite návštevníkom otáčať, približovať a skúmať."
+
+#: build/onboarding.js:1
+msgid "Works Everywhere"
+msgstr "Funguje všade"
+
+#: build/onboarding.js:1
+msgid "Built for WordPress, works on all devices."
+msgstr "Vytvorené pre WordPress, funguje na všetkých zariadeniach."
+
+#: build/onboarding.js:1
+msgid "3D Viewer tutorial video"
+msgstr "Videonávod k 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Close video"
+msgstr "Zatvoriť video"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Hello %s 👋"
+msgstr "Dobrý deň, %s 👋"
+
+#: build/onboarding.js:1
+msgid "Welcome to 3D Viewer"
+msgstr "Vitajte v 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Bring your products to life with interactive 3D models. Let's set up your first model and get started in just a few steps."
+msgstr "Oživte svoje produkty interaktívnymi 3D modelmi. Poďme nastaviť váš prvý model a začať v niekoľkých krokoch."
+
+#: build/onboarding.js:1
+msgid "A 3D model of a lounge chair with rotate, zoom, pan and AR view controls"
+msgstr "3D model kresla s ovládacími prvkami na otáčanie, priblíženie, posúvanie a zobrazenie v AR"
+
+#: build/onboarding.js:1
+msgid "Need help?"
+msgstr "Potrebujete pomoc?"
+
+#: build/onboarding.js:1
+msgid "Watch the 2-minute tutorial"
+msgstr "Pozrite si 2-minútový návod"
+
+#: build/onboarding.js:1
+msgid "Let's Get Started"
+msgstr "Poďme začať"
+
+#: build/onboarding.js:1
+msgid "2nd step"
+msgstr "2. krok"
+
+#: build/onboarding.js:1
+msgid "What's included with 3D Viewer?"
+msgstr "Čo obsahuje 3D Viewer?"
+
+#: build/onboarding.js:1
+msgid "Everything you need to create interactive 3D experiences on your WordPress site. Your licence is active, so every feature below is unlocked."
+msgstr "Všetko, čo potrebujete na vytváranie interaktívnych 3D zážitkov na vašej webovej stránke WordPress. Vaša licencia je aktívna, takže všetky funkcie nižšie sú odomknuté."
+
+#: build/onboarding.js:1
+msgid "Everything marked Included works right now on the free version. Pro unlocks the rest whenever you need it."
+msgstr "Všetko označené ako Zahrnuté funguje hneď v bezplatnej verzii. Pro odomkne zvyšok, kedykoľvek to budete potrebovať."
+
+#: build/onboarding.js:1
+msgid "Wide Format Support"
+msgstr "Široká podpora formátov"
+
+#: build/onboarding.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS, and more — upload the file you already have."
+msgstr "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS a ďalšie – nahrajte súbor, ktorý už máte."
+
+#: build/onboarding.js:1
+msgid "Gutenberg & Elementor"
+msgstr "Gutenberg a Elementor"
+
+#: build/onboarding.js:1
+msgid "Place a model with a block, the Elementor widget, or a shortcode anywhere."
+msgstr "Umiestnite model kamkoľvek pomocou bloku, widgetu Elementor alebo shortcodu."
+
+#: build/onboarding.js:1
+msgid "WooCommerce Viewers"
+msgstr "Prehliadače pre WooCommerce"
+
+#: build/onboarding.js:1
+msgid "Show a rotatable 3D model above, below, or instead of the product gallery."
+msgstr "Zobrazte otáčateľný 3D model nad galériou produktu, pod ňou alebo namiesto nej."
+
+#: build/onboarding.js:1
+msgid "Responsive & Mobile Ready"
+msgstr "Responzívne a pripravené pre mobily"
+
+#: build/onboarding.js:1
+msgid "Adapts to any screen, with touch controls and a poster image while loading."
+msgstr "Prispôsobí sa akejkoľvek obrazovke, s dotykovým ovládaním a plagátovým obrázkom počas načítavania."
+
+#: build/onboarding.js:1
+msgid "Augmented Reality"
+msgstr "Rozšírená realita"
+
+#: build/onboarding.js:1
+msgid "View models in the room with WebXR, Scene Viewer, and iOS Quick Look."
+msgstr "Zobrazenie modelov v miestnosti pomocou WebXR, Scene Viewer a iOS Quick Look."
+
+#: build/onboarding.js:1
+msgid "Hotspots & Initial View"
+msgstr "Hotspoty a úvodný pohľad"
+
+#: build/onboarding.js:1
+msgid "Annotate parts of the model and choose the exact camera angle it opens on."
+msgstr "Pridajte anotácie k častiam modelu a zvoľte presný uhol kamery, v ktorom sa otvorí."
+
+#: build/onboarding.js:1
+msgid "And much more"
+msgstr "A ešte oveľa viac"
+
+#: build/onboarding.js:1
+msgid "Lighting, shadow and exposure control, axis locking, auto-rotate and fullscreen options."
+msgstr "Ovládanie osvetlenia, tieňa a expozície, uzamknutie osí, automatické otáčanie a možnosti celej obrazovky."
+
+#: build/onboarding.js:1
+msgid "Axis locking, auto-rotate, custom camera angle and hotspot annotations."
+msgstr "Uzamknutie osí, automatické otáčanie, vlastný uhol kamery a anotácie hotspotov."
+
+#: build/onboarding.js:1
+msgid "Back"
+msgstr "Späť"
+
+#: build/onboarding.js:1
+msgid "Upgrade to Pro"
+msgstr "Prejsť na Pro"
+
+#: build/onboarding.js:1
+msgid "Next"
+msgstr "Ďalej"
+
+#: build/onboarding.js:1
+msgid "Paste [3d_viewer id=\"…\"] into any post or widget"
+msgstr "Vložte [3d_viewer id=\"…\"] do ľubovoľného článku alebo widgetu"
+
+#: build/onboarding.js:1
+msgid "Gutenberg"
+msgstr "Gutenberg"
+
+#: build/onboarding.js:1
+msgid "Insert the 3D Model Viewer block in the editor"
+msgstr "Vložte v editore blok Prehliadač 3D modelov"
+
+#: build/onboarding.js:1
+msgid "Elementor"
+msgstr "Elementor"
+
+#: build/onboarding.js:1
+msgid "Drag the Model Viewer widget into a section"
+msgstr "Presuňte widget Prehliadač modelov do sekcie"
+
+#: build/onboarding.js:1
+msgid "Last step"
+msgstr "Posledný krok"
+
+#: build/onboarding.js:1
+msgid "How will you add models?"
+msgstr "Ako budete pridávať modely?"
+
+#: build/onboarding.js:1
+msgid "Pick how you usually build pages and the steps below will match. You can still use any of the other methods later."
+msgstr "Vyberte, ako zvyčajne vytvárate stránky, a kroky nižšie sa tomu prispôsobia. Ostatné spôsoby môžete neskôr stále použiť."
+
+#: build/onboarding.js:1
+msgid "Preferred method"
+msgstr "Uprednostňovaný spôsob"
+
+#: build/onboarding.js:1
+msgid "Three ways to add a model — pick one above for step-by-step instructions:"
+msgstr "Tri spôsoby, ako pridať model – vyberte jeden vyššie a zobrazia sa podrobné pokyny:"
+
+#: build/onboarding.js:1
+msgid "Edit with Elementor"
+msgstr "Upraviť s Elementorom"
+
+#: build/onboarding.js:1
+msgid "Open any page in the editor."
+msgstr "Otvorte ľubovoľnú stránku v editore."
+
+#: build/onboarding.js:1
+msgid "Drag the widget"
+msgstr "Presuňte widget"
+
+#: build/onboarding.js:1
+msgid "Find Model Viewer in the widget panel."
+msgstr "Nájdite Prehliadač modelov v paneli widgetov."
+
+#: build/onboarding.js:1
+msgid "Set the model file"
+msgstr "Nastavte súbor modelu"
+
+#: build/onboarding.js:1
+msgid "Pick a model and publish."
+msgstr "Vyberte model a publikujte."
+
+#: build/onboarding.js:1
+msgid "Add a 3D model"
+msgstr "Pridajte 3D model"
+
+#: build/onboarding.js:1
+msgid "3D Viewer → Add New, then save."
+msgstr "3D Viewer → Pridať nový, potom uložte."
+
+#: build/onboarding.js:1
+msgid "Copy the shortcode"
+msgstr "Skopírujte shortcode"
+
+#: build/onboarding.js:1
+msgid "Shown after saving the model."
+msgstr "Zobrazí sa po uložení modelu."
+
+#: build/onboarding.js:1
+msgid "Paste it anywhere"
+msgstr "Vložte ho kamkoľvek"
+
+#: build/onboarding.js:1
+msgid "Any post, page, widget or builder."
+msgstr "Akýkoľvek článok, stránka, widget alebo nástroj na tvorbu stránok."
+
+#: build/onboarding.js:1
+msgid "Add the block"
+msgstr "Pridajte blok"
+
+#: build/onboarding.js:1
+msgid "Search for \"3D Model Viewer\" in the editor."
+msgstr "V editore vyhľadajte „Prehliadač 3D modelov“."
+
+#: build/onboarding.js:1
+msgid "Paste the model URL"
+msgstr "Vložte URL adresu modelu"
+
+#: build/onboarding.js:1
+msgid "Or upload a file from the Media Library."
+msgstr "Alebo nahrajte súbor z knižnice multimédií."
+
+#: build/onboarding.js:1
+msgid "The viewer renders on the page."
+msgstr "Prehliadač sa vykreslí na stránke."
+
+#: build/onboarding.js:1
+msgid "Go to Dashboard"
+msgstr "Prejsť na nástenku"
+
+#: build/onboarding.js:1
+msgid "Add Your First 3D Model"
+msgstr "Pridajte svoj prvý 3D model"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "Krok %1$d z %2$d: %3$s"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block title"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block description"
+msgid "Display interactive 3D models on the web."
+msgstr "Zobrazujte interaktívne 3D modely na webe."
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr "3d"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d model"
+msgstr "3d model"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d viewer"
+msgstr "3d prehliadač"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block title"
+msgid "3D Model Viewer"
+msgstr "Prehliadač 3D modelov"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block description"
+msgid "Easily embed 3D models in your WordPress site with this intuitive block."
+msgstr "Jednoducho vkladajte 3D modely na svoju webovú stránku WordPress pomocou tohto intuitívneho bloku."
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Embedder"
+msgstr "vkladanie 3d"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Model Viewer"
+msgstr "prehliadač 3d modelov"

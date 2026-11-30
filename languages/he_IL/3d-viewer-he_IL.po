@@ -1,0 +1,3989 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce 2.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/3d-viewer\n"
+"POT-Creation-Date: 2026-11-29T08:44:36+00:00\n"
+"PO-Revision-Date: 2026-11-30 11:07+0000\n"
+"Last-Translator: bPlugins\n"
+"Language-Team: Hebrew\n"
+"Language: he_IL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: 3d-viewer\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: 3d-viewer.php
+msgid "3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce"
+msgstr "3D Viewer - מציג מודלים תלת-ממדיים ומציג מוצרים תלת-ממדי עם מציאות רבודה ל-WooCommerce"
+
+#. Plugin URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com/"
+msgstr "https://bplugins.com/"
+
+#. Description of the plugin
+#: 3d-viewer.php
+msgid "Display interactive 3D models. Upload GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF and STEP (.step, .stp); the Advanced viewer also opens PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD and BIM from a URL."
+msgstr "הצגת מודלים תלת-ממדיים אינטראקטיביים. אפשר להעלות GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF ו-STEP (.step, .stp); המציג המתקדם פותח גם PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD ו-BIM מכתובת URL."
+
+#. Author of the plugin
+#: 3d-viewer.php
+msgid "bPlugins"
+msgstr "bPlugins"
+
+#. Author URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com"
+msgstr "https://bplugins.com"
+
+#: inc/Addons/BP3DProductModel.php:32
+msgid "3D Product Model"
+msgstr "מודל תלת-ממדי של המוצר"
+
+#: inc/Addons/BP3DProductModel.php:90 inc/Addons/ModelViewer.php:99
+msgid "Model Viewer"
+msgstr "מציג מודלים"
+
+#: inc/Addons/BP3DProductModel.php:97 inc/Addons/ModelViewer.php:381 inc/Field/Viewer.php:344 build/blocks/3d-viewer/index.js:1
+msgid "Model"
+msgstr "מודל"
+
+#: inc/Addons/BP3DProductModel.php:102 inc/Addons/ModelViewer.php:387 inc/Field/Viewer.php:558
+msgid "Width"
+msgstr "רוחב"
+
+#: inc/Addons/BP3DProductModel.php:117 inc/Addons/ModelViewer.php:404 inc/Field/Viewer.php:570
+msgid "Height"
+msgstr "גובה"
+
+#: inc/Addons/Controls/b-select-file.php:114
+msgid "No file selected"
+msgstr "לא נבחר קובץ"
+
+#: inc/Addons/Controls/b-select-file.php:122 inc/Addons/Controls/b-select-file.php:124
+msgid "Choose File"
+msgstr "בחירת קובץ"
+
+#: inc/Addons/Controls/b-select-file.php:123 inc/Integrations/Dokan/ClassicForm.php:225 build/dokan-vendor.js:1
+msgid "Replace"
+msgstr "החלפה"
+
+#: inc/Addons/Controls/b-select-file.php:129 inc/Addons/Controls/b-select-file.php:130
+msgid "Remove"
+msgstr "הסרה"
+
+#: inc/Addons/ModelViewer.php:33 inc/Addons/ModelViewer.php:567
+msgid "3D Model Viewer"
+msgstr "מציג מודלים תלת-ממדיים"
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:110 inc/Field/Viewer.php:194 inc/Woocommerce/ProductMeta.php:102
+#, php-format
+msgid "<strong>Notice:</strong> All 3D file formats are currently disabled for upload. Please enable the formats you need in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "<strong>שימו לב:</strong> ההעלאה של כל פורמטי קובצי התלת-ממד מושבתת כרגע. יש להפעיל את הפורמטים הדרושים ב<a href=\"%s\" target=\"_blank\">הגדרות 3D Viewer</a>."
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:117 inc/Field/Viewer.php:223
+#, php-format
+msgid "All supported 3D formats (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) are enabled for upload by default. You can turn any of them off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "כל פורמטי התלת-ממד הנתמכים (GLB, GLTF, OBJ, STL, FBX, HDR וכו') מופעלים להעלאה כברירת מחדל. ניתן לכבות כל אחד מהם ב<a href=\"%s\" target=\"_blank\">הגדרות 3D Viewer</a>."
+
+#: inc/Addons/ModelViewer.php:131 inc/Base/ViewerListModern.php:154 inc/Field/Viewer.php:236 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Viewer"
+msgstr "מציג"
+
+#: inc/Addons/ModelViewer.php:135 inc/Base/ViewerListModern.php:218
+msgid "Lite"
+msgstr "Lite"
+
+#: inc/Addons/ModelViewer.php:136 inc/Base/ViewerListModern.php:218
+msgid "Advanced"
+msgstr "מתקדם"
+
+#: inc/Addons/ModelViewer.php:142
+msgid "Select Model"
+msgstr "בחירת מודל"
+
+#: inc/Addons/ModelViewer.php:146
+msgid "Paste Model URL"
+msgstr "יש להדביק כתובת URL של מודל"
+
+#: inc/Addons/ModelViewer.php:150 build/blocks/3d-viewer/index.js:1
+msgid "Use Decoder"
+msgstr "שימוש במפענח"
+
+#: inc/Addons/ModelViewer.php:154 inc/Field/Viewer.php:267 inc/Integrations/Dokan/VendorPolicy.php:130 inc/Woocommerce/ProductMeta.php:196
+msgid "None"
+msgstr "ללא"
+
+#: inc/Addons/ModelViewer.php:155 inc/Field/Viewer.php:268
+msgid "Draco"
+msgstr "Draco"
+
+#: inc/Addons/ModelViewer.php:161
+msgid "Upload bin file"
+msgstr "העלאת קובץ bin"
+
+#: inc/Addons/ModelViewer.php:164
+msgid "Paste bin file URL"
+msgstr "יש להדביק כתובת URL של קובץ bin"
+
+#: inc/Addons/ModelViewer.php:169
+msgid "Select Poster"
+msgstr "בחירת פוסטר"
+
+#: inc/Addons/ModelViewer.php:171
+msgid "Paste Poster URL"
+msgstr "יש להדביק כתובת URL של פוסטר"
+
+#: inc/Addons/ModelViewer.php:176 inc/Field/Viewer.php:306 build/blocks/3d-viewer/index.js:1
+msgid "Environment Image"
+msgstr "תמונת סביבה"
+
+#: inc/Addons/ModelViewer.php:177
+msgid "Improves lighting and reflections on the model."
+msgstr "משפר את התאורה וההשתקפויות על המודל."
+
+#: inc/Addons/ModelViewer.php:181 inc/Field/Viewer.php:310
+msgid "Neutral"
+msgstr "ניטרלית"
+
+#: inc/Addons/ModelViewer.php:182 inc/Field/Viewer.php:311
+msgid "Legacy"
+msgstr "מדור קודם"
+
+#: inc/Addons/ModelViewer.php:183 inc/Field/Viewer.php:312 build/blocks/3d-viewer/index.js:1
+msgid "Custom"
+msgstr "מותאמת אישית"
+
+#: inc/Addons/ModelViewer.php:189 inc/Field/Viewer.php:322 build/blocks/3d-viewer/index.js:1
+msgid "Custom Environment Image"
+msgstr "תמונת סביבה מותאמת אישית"
+
+#: inc/Addons/ModelViewer.php:191
+msgid "Paste Image URL"
+msgstr "יש להדביק כתובת URL של תמונה"
+
+#: inc/Addons/ModelViewer.php:196 inc/Field/Viewer.php:332 build/blocks/3d-viewer/index.js:1
+msgid "HDR Skybox Image"
+msgstr "תמונת Skybox בפורמט HDR"
+
+#: inc/Addons/ModelViewer.php:197
+msgid "Shown as the background and used for environmental lighting. Accepts .hdr as well as JPG and PNG."
+msgstr "מוצג כרקע ומשמש לתאורה סביבתית. מקבל קובצי .hdr וגם JPG ו-PNG."
+
+#: inc/Addons/ModelViewer.php:199
+msgid "Paste Skybox Image URL"
+msgstr "יש להדביק כתובת URL של תמונת Skybox"
+
+#: inc/Addons/ModelViewer.php:210
+msgid "Fullscreen Button"
+msgstr "כפתור מסך מלא"
+
+#: inc/Addons/ModelViewer.php:217 build/blocks/3d-viewer/index.js:1
+msgid "Mouse Control"
+msgstr "שליטה בעכבר"
+
+#: inc/Addons/ModelViewer.php:219 inc/Addons/ModelViewer.php:228 inc/Addons/ModelViewer.php:246 inc/Addons/ModelViewer.php:294 inc/Addons/ModelViewer.php:326
+msgid "Enable"
+msgstr "הפעלה"
+
+#: inc/Addons/ModelViewer.php:220 inc/Addons/ModelViewer.php:229 inc/Addons/ModelViewer.php:247 inc/Addons/ModelViewer.php:295 inc/Addons/ModelViewer.php:327
+msgid "Disable"
+msgstr "השבתה"
+
+#: inc/Addons/ModelViewer.php:226 build/blocks/3d-viewer/index.js:1
+msgid "Lazy Load"
+msgstr "טעינה עצלה"
+
+#: inc/Addons/ModelViewer.php:236 build/blocks/3d-viewer/index.js:1
+msgid "Show progress bar"
+msgstr "הצגת סרגל התקדמות"
+
+#: inc/Addons/ModelViewer.php:244 inc/Field/Settings.php:163 inc/Field/Viewer.php:407
+msgid "Enable Zoom"
+msgstr "הפעלת זום"
+
+#: inc/Addons/ModelViewer.php:254 inc/Field/Viewer.php:432 build/blocks/3d-viewer/index.js:1
+msgid "Zoom In/Out Button"
+msgstr "כפתור זום פנימה/החוצה"
+
+#: inc/Addons/ModelViewer.php:256 inc/Addons/ModelViewer.php:265 inc/Addons/ModelViewer.php:275 inc/Addons/ModelViewer.php:284
+msgid "Show"
+msgstr "הצגה"
+
+#: inc/Addons/ModelViewer.php:257 inc/Addons/ModelViewer.php:266 inc/Addons/ModelViewer.php:276 inc/Addons/ModelViewer.php:285
+msgid "Hide"
+msgstr "הסתרה"
+
+#: inc/Addons/ModelViewer.php:263 inc/Field/Viewer.php:444 build/blocks/3d-viewer/index.js:1
+msgid "Capture image"
+msgstr "צילום תמונה"
+
+#: inc/Addons/ModelViewer.php:273 inc/Field/Viewer.php:457 build/blocks/3d-viewer/index.js:1
+msgid "3D File Download Button"
+msgstr "כפתור הורדת קובץ תלת-ממד"
+
+#: inc/Addons/ModelViewer.php:282 build/blocks/3d-viewer/index.js:1
+msgid "Show Loading Percentage"
+msgstr "הצגת אחוז הטעינה"
+
+#: inc/Addons/ModelViewer.php:292 build/blocks/3d-viewer/index.js:1
+msgid "Enable Shadow"
+msgstr "הפעלת צל"
+
+#: inc/Addons/ModelViewer.php:302 inc/Field/Viewer.php:363 build/blocks/3d-viewer/index.js:1
+msgid "Exposure"
+msgstr "חשיפה"
+
+#: inc/Addons/ModelViewer.php:324 inc/Field/Viewer.php:499 inc/Woocommerce/ProductMeta.php:179 build/blocks/3d-viewer/index.js:1 build/dokan-vendor.js:1
+msgid "Enable AR"
+msgstr "הפעלת מציאות רבודה"
+
+#: inc/Addons/ModelViewer.php:334 inc/Field/Viewer.php:510
+msgid "3D Source for iOS (Optional)"
+msgstr "מקור תלת-ממד ל-iOS (אופציונלי)"
+
+#: inc/Addons/ModelViewer.php:336
+msgid "Paste USDZ Model URL"
+msgstr "יש להדביק כתובת URL של מודל USDZ"
+
+#: inc/Addons/ModelViewer.php:344 inc/Field/Viewer.php:521 build/blocks/3d-viewer/index.js:1
+msgid "AR Placement"
+msgstr "מיקום במציאות רבודה"
+
+#: inc/Addons/ModelViewer.php:348
+msgid "Floor"
+msgstr "רצפה"
+
+#: inc/Addons/ModelViewer.php:349
+msgid "Wall"
+msgstr "קיר"
+
+#: inc/Addons/ModelViewer.php:358 inc/Field/Viewer.php:534 build/blocks/3d-viewer/index.js:1
+msgid "AR Mode"
+msgstr "מצב מציאות רבודה"
+
+#: inc/Addons/ModelViewer.php:362
+msgid "WebXR"
+msgstr "WebXR"
+
+#: inc/Addons/ModelViewer.php:363
+msgid "Scene Viewer"
+msgstr "Scene Viewer"
+
+#: inc/Addons/ModelViewer.php:364
+msgid "Quick Look"
+msgstr "Quick Look"
+
+#: inc/Addons/ModelViewer.php:420 inc/Field/Viewer.php:597 build/blocks/3d-viewer/index.js:1
+msgid "Background Color"
+msgstr "צבע רקע"
+
+#: inc/Addons/ModelViewer.php:570
+msgid "Select a model to preview it here."
+msgstr "יש לבחור מודל כדי לצפות בו כאן בתצוגה מקדימה."
+
+#: inc/admin.php:206
+msgid "Help & Demos - 3D Viewer"
+msgstr "עזרה והדגמות - 3D Viewer"
+
+#: inc/admin.php:207
+msgid "Help & Demos"
+msgstr "עזרה והדגמות"
+
+#: inc/admin.php:223 inc/admin.php:237
+msgid "Guided Setup - 3D Viewer"
+msgstr "הגדרה מודרכת - 3D Viewer"
+
+#: inc/admin.php:224 build/dashboard.js:1
+msgid "Guided Setup"
+msgstr "הגדרה מודרכת"
+
+#: inc/Base/AdminUi.php:195
+msgid "Recommended"
+msgstr "מומלץ"
+
+#: inc/Base/AdminUi.php:195
+msgid "GLB and glTF"
+msgstr "GLB ו-glTF"
+
+#: inc/Base/AdminUi.php:195 build/dashboard.js:1
+msgid "Augmented reality"
+msgstr "מציאות רבודה"
+
+#: inc/Base/AdminUi.php:196
+msgid "OBJ, STL, FBX, STEP and more"
+msgstr "OBJ, STL, FBX, STEP ועוד"
+
+#: inc/Base/AdminUi.php:217
+msgid "You do not have permission to change the admin interface."
+msgstr "אין לך הרשאה לשנות את ממשק הניהול."
+
+#: inc/Base/AdminUi.php:223
+msgid "Unknown admin interface."
+msgstr "ממשק ניהול לא ידוע."
+
+#: inc/Base/AdminUi.php:243
+msgid "Only changes how the screens look. Settings and viewers stay the same."
+msgstr "משנה רק את מראה המסכים. ההגדרות והמציגים נשארים ללא שינוי."
+
+#: inc/Base/AdminUi.php:247
+msgid "The interface is set by the BP3D_ADMIN_UI constant in wp-config.php."
+msgstr "הממשק נקבע על ידי הקבוע BP3D_ADMIN_UI בקובץ wp-config.php."
+
+#: inc/Base/AdminUi.php:248
+msgid "The interface is set by the bp3d_admin_ui filter."
+msgstr "הממשק נקבע על ידי המסנן bp3d_admin_ui."
+
+#: inc/Base/AdminUi.php:251
+msgid "The new interface could not be loaded on this site, so the classic one is used."
+msgstr "לא ניתן היה לטעון את הממשק החדש באתר זה, ולכן נעשה שימוש בממשק הקלאסי."
+
+#: inc/Base/AdminUi.php:256 inc/Base/AdminUi.php:317 build/dashboard.js:1
+msgid "New"
+msgstr "חדש"
+
+#: inc/Base/AdminUi.php:256
+msgid "Switch to the new interface"
+msgstr "מעבר לממשק החדש"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:317
+msgid "Classic (legacy)"
+msgstr "קלאסי (מדור קודם)"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:359
+msgid "Switch to the classic interface"
+msgstr "מעבר לממשק הקלאסי"
+
+#: inc/Base/AdminUi.php:260
+msgid "Classic is the older form, kept as a fallback. It lacks the newer tools: the preview beside the form, the redesigned viewer list and saving without a reload. New features come to New only."
+msgstr "'קלאסי' הוא הטופס הישן, שנשמר כחלופה. חסרים בו הכלים החדשים: התצוגה המקדימה לצד הטופס, רשימת המציגים בעיצוב החדש ושמירה ללא רענון. תכונות חדשות מגיעות רק ל'חדש'."
+
+#: inc/Base/AdminUi.php:277 inc/Base/AdminUi.php:280
+msgid "Admin interface"
+msgstr "ממשק ניהול"
+
+#: inc/Base/AdminUi.php:305
+msgid "Switch to classic"
+msgstr "מעבר לקלאסי"
+
+#: inc/Base/AdminUi.php:305
+msgid "Try the new interface"
+msgstr "לנסות את הממשק החדש"
+
+#: inc/Base/AdminUi.php:311
+msgid "No preview beside the form in Classic: use Live Preview or the Preview tab."
+msgstr "אין תצוגה מקדימה לצד הטופס בממשק הקלאסי: יש להשתמש ב'תצוגה מקדימה חיה' או בלשונית 'תצוגה מקדימה'."
+
+#: inc/Base/AdminUi.php:316
+msgid "3D Viewer interface:"
+msgstr "ממשק 3D Viewer:"
+
+#: inc/Base/AdminUi.php:352
+msgid "3D Viewer has a new interface."
+msgstr "ל-3D Viewer יש ממשק חדש."
+
+#: inc/Base/AdminUi.php:353
+msgid "Your settings and viewers have not changed. If you prefer the previous screens, you can switch back now or at any time from 3D Viewer → Settings."
+msgstr "ההגדרות והמציגים שלך לא השתנו. אם המסכים הקודמים עדיפים בעיניך, אפשר לחזור אליהם עכשיו או בכל עת דרך 3D Viewer ← הגדרות."
+
+#: inc/Base/AdminUi.php:355
+msgid "Learn more"
+msgstr "מידע נוסף"
+
+#: inc/Base/AdminUi.php:357
+msgid "Keep the new interface"
+msgstr "להישאר בממשק החדש"
+
+#: inc/Base/AdminUi.php:408
+msgid "The 3D Viewer settings on this page were not saved: the admin interface was switched while the page was open. Make those changes again."
+msgstr "הגדרות 3D Viewer בעמוד זה לא נשמרו: ממשק הניהול הוחלף בזמן שהעמוד היה פתוח. יש לבצע את השינויים האלה שוב."
+
+#: inc/Base/EnqueueAssets.php:112 inc/Base/PostTypeModelViewer.php:300
+msgid "Copy and paste this shortcode into your posts, pages and widget"
+msgstr "יש להעתיק ולהדביק שורטקוד זה בפוסטים, בעמודים ובווידג'טים"
+
+#. translators: %s: file extension in capitals, e.g. "IGES"
+#: inc/Base/ExtendMimeType.php:71
+#, php-format
+msgid "%s files can be uploaded with 3D Viewer Pro."
+msgstr "ניתן להעלות קובצי %s עם 3D Viewer Pro."
+
+#: inc/Base/ExtendMimeType.php:73
+msgid "In the free plugin, the Advanced viewer can still open one from its URL."
+msgstr "בתוסף החינמי, המציג המתקדם עדיין יכול לפתוח קובץ כזה מכתובת ה-URL שלו."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:87
+#, php-format
+msgid "%s uploads are turned off. Tick it under 3D Viewer › Settings › General › Allowed Mime Types, then upload again."
+msgstr "העלאות של %s כבויות. יש לסמן אותו תחת 3D Viewer › הגדרות › כללי › סוגי MIME מותרים, ואז להעלות שוב."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:91
+#, php-format
+msgid "%s uploads are turned off on this site. Ask a site administrator to allow it in 3D Viewer Settings."
+msgstr "העלאות של %s כבויות באתר זה. יש לבקש ממנהל האתר לאפשר זאת בהגדרות 3D Viewer."
+
+#: inc/Base/ExtendMimeType.php:107
+msgid "3D models"
+msgstr "מודלים תלת-ממדיים"
+
+#. translators: %s: comma-separated list of 3D model file extensions.
+#: inc/Base/ExtendMimeType.php:109
+#, php-format
+msgid "This is not a 3D model file. Upload one of: %s."
+msgstr "זה אינו קובץ מודל תלת-ממדי. יש להעלות אחד מאלה: %s."
+
+#: inc/Base/OnboardingNotice.php:75
+msgid "New to 3D Viewer? Take the 1-minute guided setup — it walks you through the file formats you can upload, your viewer defaults, and adding your first 3D model."
+msgstr "חדשים ב-3D Viewer? ההגדרה המודרכת בת דקה אחת מלווה אותך בפורמטי הקבצים שניתן להעלות, בברירות המחדל של המציג ובהוספת המודל התלת-ממדי הראשון שלך."
+
+#: inc/Base/OnboardingNotice.php:77
+msgid "Start Guided Setup"
+msgstr "התחלת הגדרה מודרכת"
+
+#: inc/Base/PostTypeModelViewer.php:148
+msgid "Model Updated"
+msgstr "המודל עודכן"
+
+#: inc/Base/PostTypeModelViewer.php:160
+msgid "Date"
+msgstr "תאריך"
+
+#: inc/Base/PostTypeModelViewer.php:162 build/dashboard.js:1 build/onboarding.js:1
+msgid "Shortcode"
+msgstr "שורטקוד"
+
+#. translators: %s: the viewer's shortcode.
+#: inc/Base/PostTypeModelViewer.php:187
+#, php-format
+msgid "Copy shortcode: %s"
+msgstr "העתקת השורטקוד: %s"
+
+#: inc/Base/PostTypeModelViewer.php:188
+msgid "Copy To Clipboard"
+msgstr "העתקה ללוח"
+
+#: inc/Base/PostTypeModelViewer.php:200 inc/Base/PostTypeModelViewer.php:201 inc/Base/PostTypeModelViewer.php:202 build/blocks/3d-viewer/index.js:1 build/onboarding.js:1
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: inc/Base/PostTypeModelViewer.php:203
+msgid "Add New"
+msgstr "הוספת חדש"
+
+#: inc/Base/PostTypeModelViewer.php:204
+msgid " Add New"
+msgstr " הוספת חדש"
+
+#: inc/Base/PostTypeModelViewer.php:205
+msgid "New 3D Viewer"
+msgstr "מציג תלת-ממד חדש"
+
+#: inc/Base/PostTypeModelViewer.php:206
+msgid "Edit 3D Viewer"
+msgstr "עריכת מציג התלת-ממד"
+
+#: inc/Base/PostTypeModelViewer.php:207
+msgid "Search Viewers"
+msgstr "חיפוש מציגים"
+
+#: inc/Base/PostTypeModelViewer.php:208
+msgid "View 3D Viewer"
+msgstr "צפייה במציג התלת-ממד"
+
+#: inc/Base/PostTypeModelViewer.php:209
+msgid "All 3D Viewers"
+msgstr "כל מציגי התלת-ממד"
+
+#: inc/Base/PostTypeModelViewer.php:210
+msgid "Sorry, we couldn't find the Feed you are looking for."
+msgstr "מצטערים, לא מצאנו את הפיד שחיפשת."
+
+#: inc/Base/PostTypeModelViewer.php:212
+msgid "3D Viewer Options."
+msgstr "אפשרויות 3D Viewer."
+
+#: inc/Base/PostTypeModelViewer.php:336 build/admin-preview.js:1
+msgid "Live Preview"
+msgstr "תצוגה מקדימה חיה"
+
+#: inc/Base/VendorUploadGuard.php:70 inc/Base/VendorUploadGuard.php:291
+msgid "This file type is not allowed for vendors."
+msgstr "סוג קובץ זה אינו מותר למוכרים."
+
+#: inc/Base/VendorUploadGuard.php:74 inc/Base/VendorUploadGuard.php:79 inc/Base/VendorUploadGuard.php:261 inc/Base/VendorUploadGuard.php:267
+msgid "The uploaded file could not be read."
+msgstr "לא ניתן היה לקרוא את הקובץ שהועלה."
+
+#: inc/Base/VendorUploadGuard.php:88
+msgid "This file contains HTML or script content and cannot be uploaded."
+msgstr "קובץ זה מכיל HTML או סקריפט ולא ניתן להעלות אותו."
+
+#: inc/Base/VendorUploadGuard.php:95
+msgid "This file is not a valid USDZ model."
+msgstr "קובץ זה אינו מודל USDZ תקין."
+
+#: inc/Base/VendorUploadGuard.php:109
+msgid "This file is not a valid GLB model."
+msgstr "קובץ זה אינו מודל GLB תקין."
+
+#: inc/Base/VendorUploadGuard.php:129
+msgid "The GLB model header is too large to check."
+msgstr "הכותרת (header) של מודל ה-GLB גדולה מכדי לבדוק אותה."
+
+#: inc/Base/VendorUploadGuard.php:169
+msgid "This GLB model links to external files. Upload a self-contained GLB instead."
+msgstr "מודל GLB זה מקשר לקבצים חיצוניים. יש להעלות במקומו קובץ GLB עצמאי."
+
+#. translators: %s: maximum file size in megabytes
+#: inc/Base/VendorUploadGuard.php:304
+#, php-format
+msgid "This file is larger than the %s MB limit for vendor uploads."
+msgstr "קובץ זה חורג ממגבלת %s MB להעלאות של מוכרים."
+
+#: inc/Base/ViewerListModern.php:150 inc/Field/Viewer.php:609 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Preview"
+msgstr "תצוגה מקדימה"
+
+#: inc/Base/ViewerListModern.php:155
+msgid "Status"
+msgstr "סטטוס"
+
+#: inc/Base/ViewerListModern.php:203
+msgid "No poster"
+msgstr "ללא פוסטר"
+
+#. translators: %s: number of 3D models in the viewer.
+#: inc/Base/ViewerListModern.php:227
+#, php-format
+msgid "%s model"
+msgid_plural "%s models"
+msgstr[0] "%s מודל"
+msgstr[1] "%s מודלים"
+
+#: inc/Base/ViewerListModern.php:252
+msgid "Password protected"
+msgstr "מוגן בסיסמה"
+
+#: inc/Base/ViewerListModern.php:338
+msgid "List view"
+msgstr "תצוגת רשימה"
+
+#: inc/Base/ViewerListModern.php:339
+msgid "Grid view"
+msgstr "תצוגת רשת"
+
+#: inc/Base/ViewerListModern.php:342
+msgid "Layout"
+msgstr "פריסה"
+
+#: inc/Field/Settings.php:79 inc/Field/Viewer.php:160
+msgid "3D Viewer Settings"
+msgstr "הגדרות 3D Viewer"
+
+#: inc/Field/Settings.php:93
+msgid "General"
+msgstr "כללי"
+
+#: inc/Field/Settings.php:93
+msgid "General Settings"
+msgstr "הגדרות כלליות"
+
+#: inc/Field/Settings.php:100
+msgid "Allowed Mime Types"
+msgstr "סוגי MIME מותרים"
+
+#: inc/Field/Settings.php:101
+msgid "Select which 3D model and HDR file types can be uploaded to the media library. All supported formats are enabled by default; uncheck any you want to block."
+msgstr "יש לבחור אילו סוגי קבצים של מודלים תלת-ממדיים ו-HDR ניתן להעלות לספריית המדיה. כל הפורמטים הנתמכים מופעלים כברירת מחדל; יש לבטל את הסימון של כל פורמט שברצונך לחסום."
+
+#: inc/Field/Settings.php:110
+msgid "Delete data on uninstall"
+msgstr "מחיקת הנתונים בעת הסרת ההתקנה"
+
+#: inc/Field/Settings.php:112
+msgid "When you delete the plugin from the Plugins screen, this removes all 3D Viewer settings and viewers. Deactivating keeps everything. Nothing is removed while the Pro version is installed."
+msgstr "מחיקת התוסף ממסך 'תוספים' מסירה את כל ההגדרות והמציגים של 3D Viewer. השבתה שומרת על הכול. שום דבר לא מוסר כל עוד גרסת ה-Pro מותקנת."
+
+#: inc/Field/Settings.php:113 inc/Field/Settings.php:155 inc/Field/Settings.php:165 inc/Field/Viewer.php:410 inc/Field/Viewer.php:424 inc/Field/Viewer.php:435 inc/Field/Viewer.php:447 inc/Field/Viewer.php:460 inc/Field/Viewer.php:488 inc/Integrations/Dokan/Settings.php:108 inc/Integrations/Dokan/Settings.php:141 inc/Integrations/FluentCart/Settings.php:40
+msgid "Yes"
+msgstr "כן"
+
+#: inc/Field/Settings.php:114 inc/Field/Settings.php:156 inc/Field/Settings.php:166 inc/Field/Viewer.php:411 inc/Field/Viewer.php:425 inc/Field/Viewer.php:436 inc/Field/Viewer.php:448 inc/Field/Viewer.php:461 inc/Field/Viewer.php:489 inc/Integrations/Dokan/Settings.php:109 inc/Integrations/Dokan/Settings.php:142 inc/Integrations/FluentCart/Settings.php:41
+msgid "No"
+msgstr "לא"
+
+#: inc/Field/Settings.php:130
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:130
+msgid "Woocommerce Settings"
+msgstr "הגדרות WooCommerce"
+
+#: inc/Field/Settings.php:137
+msgid "Woocommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:138
+msgid "Adds 3D models to products and shows them on product pages."
+msgstr "מוסיף מודלים תלת-ממדיים למוצרים ומציג אותם בעמודי המוצר."
+
+#: inc/Field/Settings.php:145
+msgid "Theme Compatibility Mode"
+msgstr "מצב תאימות לתבנית"
+
+#: inc/Field/Settings.php:146
+msgid "Enable if 3D Viewer is not compatible with this theme"
+msgstr "יש להפעיל אם 3D Viewer אינו תואם לתבנית זו"
+
+#: inc/Field/Settings.php:153 inc/Field/Viewer.php:395
+msgid "Moving Controls"
+msgstr "פקדי תנועה"
+
+#: inc/Field/Settings.php:154
+msgid "Lets visitors rotate and pan the model with the mouse or a finger."
+msgstr "מאפשר למבקרים לסובב ולהזיז את המודל בעכבר או באצבע."
+
+#: inc/Field/Settings.php:164
+msgid "Lets visitors zoom with the scroll wheel or a pinch. Needs Moving Controls."
+msgstr "מאפשר למבקרים לבצע זום בגלגלת העכבר או בצביטה. דורש את 'פקדי תנועה'."
+
+#: inc/Field/Settings.php:176 inc/Field/Viewer.php:470
+msgid "Loading Type"
+msgstr "סוג טעינה"
+
+#: inc/Field/Settings.php:177
+msgid "When the model file starts downloading: Auto lets the browser decide, Lazy waits until the viewer scrolls into view, Eager starts with the page."
+msgstr "מתי מתחילה הורדת קובץ המודל: 'אוטומטי' מאפשר לדפדפן להחליט, 'עצלה' ממתינה עד שהמציג נגלל לתוך התצוגה, 'מיידית' מתחילה יחד עם העמוד."
+
+#: inc/Field/Settings.php:179 inc/Field/Viewer.php:473 3d-viewer-block/build/index.js:1
+msgid "Auto"
+msgstr "אוטומטי"
+
+#: inc/Field/Settings.php:180 inc/Field/Viewer.php:474 3d-viewer-block/build/index.js:1
+msgid "Lazy"
+msgstr "עצלה"
+
+#: inc/Field/Settings.php:181 inc/Field/Viewer.php:475 3d-viewer-block/build/index.js:1
+msgid "Eager"
+msgstr "מיידית"
+
+#: inc/Field/Settings.php:195
+msgid "Woo Selectors"
+msgstr "בוררים של Woo"
+
+#: inc/Field/Settings.php:195
+msgid "WooCommerce Selectors"
+msgstr "בוררים של WooCommerce"
+
+#: inc/Field/Settings.php:204
+msgid "Gallery Selector"
+msgstr "בורר הגלריה"
+
+#: inc/Field/Settings.php:205
+msgid "Write here the gallery selector"
+msgstr "יש לכתוב כאן את הבורר של הגלריה"
+
+#: inc/Field/Settings.php:213
+msgid "Gallery Item Selector"
+msgstr "בורר פריטי הגלריה"
+
+#: inc/Field/Settings.php:214
+msgid "Write here the gallery item selector"
+msgstr "יש לכתוב כאן את הבורר של פריטי הגלריה"
+
+#: inc/Field/Settings.php:222
+msgid "Gallery Item Active Selector"
+msgstr "בורר פריט הגלריה הפעיל"
+
+#: inc/Field/Settings.php:223
+msgid "Write here the gallery item active selector"
+msgstr "יש לכתוב כאן את הבורר של פריט הגלריה הפעיל"
+
+#: inc/Field/Settings.php:231
+msgid "Gallery Thumbnail Item Selector"
+msgstr "בורר פריטי התמונות המוקטנות בגלריה"
+
+#: inc/Field/Settings.php:232
+msgid "Write here the gallery thumbnail item selector"
+msgstr "יש לכתוב כאן את הבורר של פריטי התמונות המוקטנות בגלריה"
+
+#: inc/Field/Settings.php:240
+msgid "Gallery Trigger Selector"
+msgstr "בורר מפעיל הגלריה"
+
+#: inc/Field/Settings.php:241
+msgid "Write here the gallery trigger selector"
+msgstr "יש לכתוב כאן את הבורר של מפעיל הגלריה"
+
+#: inc/Field/Settings.php:252
+msgid "Shortcode Generator"
+msgstr "מחולל שורטקודים"
+
+#: inc/Field/Settings.php:260
+msgid "Enable Gutenberg"
+msgstr "הפעלת Gutenberg"
+
+#: inc/Field/Settings.php:261
+msgid "New viewers open in the block editor. Off uses the 3D Viewer form. Existing viewers keep the editor they were made with."
+msgstr "מציגים חדשים נפתחים בעורך הבלוקים. במצב כבוי נעשה שימוש בטופס של 3D Viewer. מציגים קיימים שומרים על העורך שבו נוצרו."
+
+#. translators: 1: 3D file extension, 2: URL to the settings page.
+#: inc/Field/Viewer.php:204 inc/Woocommerce/ProductMeta.php:112
+#, php-format
+msgid "<strong>Warning:</strong> The uploaded 3D model format (.%1$s) is currently disabled. Please enable it in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a> to ensure it loads properly."
+msgstr "<strong>אזהרה:</strong> פורמט המודל התלת-ממדי שהועלה (.%1$s) מושבת כרגע. יש להפעיל אותו ב<a href=\"%2$s\" target=\"_blank\">הגדרות 3D Viewer</a> כדי שייטען כראוי."
+
+#: inc/Field/Viewer.php:237
+msgid "Choose Viewer"
+msgstr "בחירת מציג"
+
+#: inc/Field/Viewer.php:238 build/blocks/3d-viewer/index.js:1
+msgid "Choose between Lite and Advanced viewer modes. Lite is optimized for GLB and GLTF files with strong performance and essential features. Advanced supports almost all 3D file types but offers a more streamlined feature set."
+msgstr "בחירה בין מצבי המציג Lite ומתקדם. Lite מותאם לקובצי GLB ו-GLTF עם ביצועים חזקים ותכונות חיוניות. המצב המתקדם תומך כמעט בכל סוגי קובצי התלת-ממד, אך מציע מערך תכונות מצומצם יותר."
+
+#: inc/Field/Viewer.php:251
+msgid "Upload Source"
+msgstr "העלאת מקור"
+
+#: inc/Field/Viewer.php:254 inc/Woocommerce/ProductMeta.php:154
+msgid "3D Source"
+msgstr "מקור תלת-ממד"
+
+#: inc/Field/Viewer.php:255
+msgid "Choose 3D Model"
+msgstr "בחירת מודל תלת-ממדי"
+
+#: inc/Field/Viewer.php:256 build/blocks/3d-viewer/index.js:1
+msgid "Specifies the URL of the 3D model file to be displayed in the viewer."
+msgstr "מציין את כתובת ה-URL של קובץ המודל התלת-ממדי שיוצג במציג."
+
+#: inc/Field/Viewer.php:263
+msgid "Decoder"
+msgstr "מפענח"
+
+#: inc/Field/Viewer.php:264
+msgid "Choose Decoder"
+msgstr "בחירת מפענח"
+
+#: inc/Field/Viewer.php:265
+msgid "Choose Decoder to decode the 3D model."
+msgstr "יש לבחור מפענח כדי לפענח את המודל התלת-ממדי."
+
+#: inc/Field/Viewer.php:278 inc/Field/Viewer.php:280
+msgid "Upload Decoder File"
+msgstr "העלאת קובץ מפענח"
+
+#: inc/Field/Viewer.php:279
+msgid "Draco File"
+msgstr "קובץ Draco"
+
+#: inc/Field/Viewer.php:281
+msgid "Upload Decoder File to decode the 3D model."
+msgstr "יש להעלות קובץ מפענח כדי לפענח את המודל התלת-ממדי."
+
+#: inc/Field/Viewer.php:288
+msgid "Upload Poster"
+msgstr "העלאת פוסטר"
+
+#: inc/Field/Viewer.php:290
+msgid "3D Poster Image"
+msgstr "תמונת פוסטר תלת-ממד"
+
+#: inc/Field/Viewer.php:291
+msgid "Display a poster until loaded"
+msgstr "הצגת פוסטר עד לסיום הטעינה"
+
+#: inc/Field/Viewer.php:292
+msgid "Upload or Select 3d Poster Image.  if you don't want to use just leave it empty"
+msgstr "יש להעלות או לבחור תמונת פוסטר תלת-ממד. אם אין בה צורך, פשוט להשאיר ריק"
+
+#: inc/Field/Viewer.php:298
+msgid "Lighting & Environment"
+msgstr "תאורה וסביבה"
+
+#: inc/Field/Viewer.php:307
+msgid "Lighting and reflections"
+msgstr "תאורה והשתקפויות"
+
+#: inc/Field/Viewer.php:308 build/blocks/3d-viewer/index.js:1
+msgid "Sets an environment image to improve lighting and reflections on the model."
+msgstr "קובע תמונת סביבה לשיפור התאורה וההשתקפויות על המודל."
+
+#: inc/Field/Viewer.php:321 inc/Field/Viewer.php:331 3d-viewer-block/build/index.js:1 build/dokan-vendor.js:1
+msgid "Upload"
+msgstr "העלאה"
+
+#: inc/Field/Viewer.php:323
+msgid "Your own image"
+msgstr "תמונה משלך"
+
+#: inc/Field/Viewer.php:324
+msgid "Upload or paste the URL of the image to use for lighting and reflections."
+msgstr "יש להעלות או להדביק את כתובת ה-URL של התמונה שתשמש לתאורה ולהשתקפויות."
+
+#: inc/Field/Viewer.php:333
+msgid "Background and environmental lighting"
+msgstr "רקע ותאורה סביבתית"
+
+#: inc/Field/Viewer.php:334 build/blocks/3d-viewer/index.js:1
+msgid "Sets a skybox image that appears as the background and provides environmental lighting for the model. Accepts .hdr as well as JPG and PNG."
+msgstr "קובע תמונת Skybox שמופיעה כרקע ומספקת תאורה סביבתית למודל. מקבל קובצי .hdr וגם JPG ו-PNG."
+
+#: inc/Field/Viewer.php:364
+msgid "Brightness for Model"
+msgstr "בהירות המודל"
+
+#: inc/Field/Viewer.php:365 build/blocks/3d-viewer/index.js:1
+msgid "Adjusts the brightness of the model scene. Higher values make the model brighter."
+msgstr "מכוונן את הבהירות של סצנת המודל. ערכים גבוהים יותר הופכים את המודל לבהיר יותר."
+
+#: inc/Field/Viewer.php:373
+msgid "Shadow Intensity"
+msgstr "עוצמת צל"
+
+#: inc/Field/Viewer.php:374
+msgid "Shadow Intensity for Model"
+msgstr "עוצמת הצל של המודל"
+
+#: inc/Field/Viewer.php:375
+msgid "Controls how dark or light the model’s shadow appears. Higher values create darker, more visible shadows."
+msgstr "קובע עד כמה הצל של המודל נראה כהה או בהיר. ערכים גבוהים יותר יוצרים צללים כהים ובולטים יותר."
+
+#: inc/Field/Viewer.php:388 build/blocks/3d-viewer/index.js:1 build/dashboard.js:1
+msgid "Settings"
+msgstr "הגדרות"
+
+#: inc/Field/Viewer.php:396 build/blocks/3d-viewer/index.js:1
+msgid "Allows users to rotate, pan, and interact with the model using a mouse or touch input."
+msgstr "מאפשר למשתמשים לסובב, להזיז ולתקשר עם המודל באמצעות עכבר או מגע."
+
+#: inc/Field/Viewer.php:408
+msgid "Enable or Disable Zooming Behaviour"
+msgstr "הפעלה או השבתה של אפשרות הזום"
+
+#: inc/Field/Viewer.php:409
+msgid "Enables zooming in and out of the 3D model using mouse scroll or touch gestures."
+msgstr "מאפשר זום פנימה והחוצה במודל התלת-ממדי באמצעות גלגלת העכבר או מחוות מגע."
+
+#: inc/Field/Viewer.php:421
+msgid "Full Screen Button"
+msgstr "כפתור מסך מלא"
+
+#: inc/Field/Viewer.php:422
+msgid "Show/Hide Full Screen Button"
+msgstr "הצגה/הסתרה של כפתור המסך המלא"
+
+#: inc/Field/Viewer.php:423
+msgid "Show/Hide Full Screen Button in the 3D model viewer."
+msgstr "הצגה/הסתרה של כפתור המסך המלא במציג המודלים התלת-ממדיים."
+
+#: inc/Field/Viewer.php:433
+msgid "Show/Hide Zoom In/Out Button"
+msgstr "הצגה/הסתרה של כפתור הזום פנימה/החוצה"
+
+#: inc/Field/Viewer.php:434
+msgid "Show/Hide Zoom In/Out Button in the 3D model viewer."
+msgstr "הצגה/הסתרה של כפתור הזום פנימה/החוצה במציג המודלים התלת-ממדיים."
+
+#: inc/Field/Viewer.php:445
+msgid "Show a button that saves an image of the model"
+msgstr "הצגת כפתור ששומר תמונה של המודל"
+
+#: inc/Field/Viewer.php:446
+msgid "Show/Hide Camera Button in the 3D model viewer."
+msgstr "הצגה/הסתרה של כפתור המצלמה במציג המודלים התלת-ממדיים."
+
+#: inc/Field/Viewer.php:458
+msgid "Show/Hide 3D File Download Button"
+msgstr "הצגה/הסתרה של כפתור הורדת קובץ התלת-ממד"
+
+#: inc/Field/Viewer.php:459
+msgid "Show/Hide 3D File Download Button in the 3D model viewer."
+msgstr "הצגה/הסתרה של כפתור הורדת קובץ התלת-ממד במציג המודלים התלת-ממדיים."
+
+#: inc/Field/Viewer.php:471
+msgid "Choose Loading type, default:  'Auto' "
+msgstr "יש לבחור סוג טעינה, ברירת מחדל: 'אוטומטי' "
+
+#: inc/Field/Viewer.php:485
+msgid "Progress bar"
+msgstr "סרגל התקדמות"
+
+#: inc/Field/Viewer.php:486
+msgid "Show or hide the progress bar"
+msgstr "הצגה או הסתרה של סרגל ההתקדמות"
+
+#: inc/Field/Viewer.php:487 build/blocks/3d-viewer/index.js:1
+msgid "Displays a progress bar during model loading to indicate loading status."
+msgstr "מציג סרגל התקדמות בזמן טעינת המודל כדי לציין את מצב הטעינה."
+
+#: inc/Field/Viewer.php:500
+msgid "Enables AR (Augmented Reality) so visitors can view the 3D model in their real environment on supported devices."
+msgstr "מפעיל מציאות רבודה (AR) כדי שמבקרים יוכלו לצפות במודל התלת-ממדי בסביבה האמיתית שלהם במכשירים נתמכים."
+
+#: inc/Field/Viewer.php:511 inc/Woocommerce/ProductMeta.php:155
+msgid "Upload Model Or Input Valid Model url"
+msgstr "יש להעלות מודל או להזין כתובת URL תקינה של מודל"
+
+#: inc/Field/Viewer.php:512
+msgid "Specifies the iOS-specific model file (.usdz) used for viewing the 3D model in AR on Apple devices."
+msgstr "מציין את קובץ המודל הייעודי ל-iOS (.usdz) שמשמש לצפייה במודל התלת-ממדי במציאות רבודה במכשירי Apple."
+
+#: inc/Field/Viewer.php:513 inc/Woocommerce/ProductMeta.php:157
+msgid "Paste a URL or upload a file"
+msgstr "יש להדביק כתובת URL או להעלות קובץ"
+
+#: inc/Field/Viewer.php:522
+msgid "Defines how the model is placed in AR. Choose 'floor' to place the model on the ground or 'wall' to attach it to a vertical surface."
+msgstr "קובע איך המודל ממוקם במציאות רבודה. יש לבחור 'רצפה' כדי להציב את המודל על הקרקע או 'קיר' כדי להצמיד אותו למשטח אנכי."
+
+#: inc/Field/Viewer.php:535
+msgid "Selects the AR viewing mode. 'Quick Look' is used for iOS devices, while other modes enable AR on supported Android devices."
+msgstr "בוחר את מצב הצפייה במציאות רבודה. 'Quick Look' משמש למכשירי iOS, ומצבים אחרים מפעילים מציאות רבודה במכשירי Android נתמכים."
+
+#: inc/Field/Viewer.php:551 build/blocks/3d-viewer/index.js:1
+msgid "Style"
+msgstr "סגנון"
+
+#: inc/Field/Viewer.php:559
+msgid "Sets the width of the 3D viewer. Use % for a width that follows its container, or a fixed unit such as px. Note: Width does not apply to the right-side live preview"
+msgstr "קובע את רוחב המציג התלת-ממדי. יש להשתמש ב-% לרוחב שמתאים את עצמו למכיל, או ביחידה קבועה כמו px. הערה: הרוחב אינו חל על התצוגה המקדימה החיה בצד ימין"
+
+#: inc/Field/Viewer.php:571
+msgid "Sets the height of the 3D viewer. Adjust this to control how much vertical space the model occupies."
+msgstr "קובע את הגובה של מציג התלת-ממד. אפשר לכוונן אותו כדי לשלוט בכמות השטח האנכי שהמודל תופס."
+
+#: inc/Field/Viewer.php:583
+msgid "Align"
+msgstr "יישור"
+
+#: inc/Field/Viewer.php:584
+msgid "Controls the alignment of the 3D viewer within its container, such as left, center, or right."
+msgstr "שולט ביישור של מציג התלת-ממד בתוך המכיל שלו, למשל שמאל, מרכז או ימין."
+
+#: inc/Field/Viewer.php:598
+msgid "Set Background Color For 3d Model.If You don't need just leave blank. Default : 'transparent color'"
+msgstr "הגדרת צבע רקע למודל התלת-ממדי. אם אין בו צורך, פשוט להשאיר ריק. ברירת מחדל: 'צבע שקוף'"
+
+#: inc/Field/Viewer.php:599
+msgid "Sets the background color of the 3D viewer. Use transparent or any valid CSS color value."
+msgstr "קובע את צבע הרקע של מציג התלת-ממד. יש להשתמש ב-transparent או בכל ערך צבע CSS תקין."
+
+#. translators: 1: comma-separated file extensions, 2: URL to the settings page.
+#: inc/Helper/Utils.php:291
+#, php-format
+msgid "Enabled for upload: %1$s. You can change this in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "הופעלו להעלאה: %1$s. ניתן לשנות זאת ב<a href=\"%2$s\" target=\"_blank\">הגדרות 3D Viewer</a>."
+
+#: inc/Integrations/Dokan/ClassicForm.php:54 inc/Integrations/Dokan/ProductEditor.php:84 inc/Integrations/Dokan/VendorModel.php:633 inc/Integrations/FluentCart/AdminPage.php:52 build/fluentcart-admin.js:1
+msgid "3D Model"
+msgstr "מודל תלת-ממדי"
+
+#: inc/Integrations/Dokan/ClassicForm.php:55 inc/Integrations/Dokan/ProductEditor.php:85
+msgid "Show an interactive 3D model on the product page."
+msgstr "הצגת מודל תלת-ממדי אינטראקטיבי בעמוד המוצר."
+
+#: inc/Integrations/Dokan/ClassicForm.php:79
+msgid "Enable AR (view in your space)"
+msgstr "הפעלת מציאות רבודה (צפייה במרחב שלך)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:166
+msgid "3D model (GLB)"
+msgstr "מודל תלת-ממדי (GLB)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:167
+msgid "Upload / select GLB"
+msgstr "העלאה / בחירה של GLB"
+
+#: inc/Integrations/Dokan/ClassicForm.php:168
+msgid "A .glb file. It is shown in an interactive viewer on the product page."
+msgstr "קובץ .glb. הוא מוצג במציג אינטראקטיבי בעמוד המוצר."
+
+#: inc/Integrations/Dokan/ClassicForm.php:174 inc/Integrations/Dokan/Settings.php:211 inc/Integrations/Dokan/VendorModel.php:630 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Poster image"
+msgstr "תמונת פוסטר"
+
+#: inc/Integrations/Dokan/ClassicForm.php:175
+msgid "Upload / select image"
+msgstr "העלאה / בחירה של תמונה"
+
+#: inc/Integrations/Dokan/ClassicForm.php:176
+msgid "Shown while the 3D model loads."
+msgstr "מוצג בזמן טעינת המודל התלת-ממדי."
+
+#: inc/Integrations/Dokan/ClassicForm.php:182 inc/Woocommerce/ProductMeta.php:187 build/dokan-vendor.js:1
+msgid "USDZ model (iOS AR)"
+msgstr "מודל USDZ (מציאות רבודה ב-iOS)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:183
+msgid "Upload / select USDZ"
+msgstr "העלאה / בחירה של USDZ"
+
+#: inc/Integrations/Dokan/ClassicForm.php:184 build/dokan-vendor.js:1
+msgid "Optional. Used for AR on iPhone and iPad."
+msgstr "אופציונלי. משמש למציאות רבודה ב-iPhone וב-iPad."
+
+#. translators: %s: maximum file size in MB.
+#: inc/Integrations/Dokan/ClassicForm.php:207
+#, php-format
+msgid "(max %s MB)"
+msgstr "(עד %s MB)"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:224 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Replace %s"
+msgstr "החלפת %s"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:228 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Remove %s"
+msgstr "הסרת %s"
+
+#: inc/Integrations/Dokan/ClassicForm.php:248 inc/Integrations/Dokan/Settings.php:214 build/dokan-vendor.js:1
+msgid "Viewer position"
+msgstr "מיקום המציג"
+
+#: inc/Integrations/Dokan/ClassicForm.php:250 inc/Integrations/Dokan/ClassicForm.php:275 build/dokan-vendor.js:1
+msgid "Set by the marketplace admin"
+msgstr "נקבע על ידי מנהל זירת המסחר"
+
+#: inc/Integrations/Dokan/ClassicForm.php:273 inc/Integrations/Dokan/Settings.php:215 inc/Woocommerce/ProductMeta.php:229 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Background"
+msgstr "רקע"
+
+#: inc/Integrations/Dokan/ClassicForm.php:281 build/dokan-vendor.js:1
+msgid "Transparent"
+msgstr "שקוף"
+
+#: inc/Integrations/Dokan/ClassicForm.php:284 build/dokan-vendor.js:1
+msgid "Shown behind the 3D model."
+msgstr "מוצג מאחורי המודל התלת-ממדי."
+
+#: inc/Integrations/Dokan/ProductEditor.php:94
+msgid "3D viewer"
+msgstr "מציג תלת-ממד"
+
+#: inc/Integrations/Dokan/Settings.php:54
+msgid "Marketplace (Dokan)"
+msgstr "זירת מסחר (Dokan)"
+
+#: inc/Integrations/Dokan/Settings.php:61
+msgid "3D Viewer for Dokan marketplaces"
+msgstr "3D Viewer לזירות מסחר של Dokan"
+
+#: inc/Integrations/Dokan/Settings.php:72
+msgid "Vendors"
+msgstr "מוכרים"
+
+#: inc/Integrations/Dokan/Settings.php:105
+msgid "Allow vendors to add 3D models"
+msgstr "לאפשר למוכרים להוסיף מודלים תלת-ממדיים"
+
+#: inc/Integrations/Dokan/Settings.php:107
+msgid "Vendors can add a GLB model, a poster image, an optional USDZ file for iOS AR, a viewer position and a background color to their own products in the Dokan dashboard. Off by default."
+msgstr "מוכרים יכולים להוסיף למוצרים שלהם, בלוח הבקרה של Dokan, מודל GLB, תמונת פוסטר, קובץ USDZ אופציונלי למציאות רבודה ב-iOS, מיקום מציג וצבע רקע. כבוי כברירת מחדל."
+
+#: inc/Integrations/Dokan/Settings.php:114
+msgid "GLB and USDZ files only."
+msgstr "קובצי GLB ו-USDZ בלבד."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:116
+#, php-format
+msgid "Maximum file size: %s MB."
+msgstr "גודל קובץ מרבי: %s MB."
+
+#: inc/Integrations/Dokan/Settings.php:117
+msgid "Vendors can only use files they uploaded themselves."
+msgstr "מוכרים יכולים להשתמש רק בקבצים שהעלו בעצמם."
+
+#: inc/Integrations/Dokan/Settings.php:118
+msgid "One 3D model per product."
+msgstr "מודל תלת-ממדי אחד לכל מוצר."
+
+#: inc/Integrations/Dokan/Settings.php:119
+msgid "Products with advanced 3D settings stay read-only for vendors."
+msgstr "מוצרים עם הגדרות תלת-ממד מתקדמות נשארים לקריאה בלבד עבור מוכרים."
+
+#: inc/Integrations/Dokan/Settings.php:124
+msgid "Safety limits"
+msgstr "מגבלות בטיחות"
+
+#: inc/Integrations/Dokan/Settings.php:132
+msgid "Saved restrictions"
+msgstr "הגבלות שמורות"
+
+#: inc/Integrations/Dokan/Settings.php:133
+msgid "These vendor restrictions were saved earlier and still apply:"
+msgstr "הגבלות המוכרים האלה נשמרו קודם לכן ועדיין חלות:"
+
+#: inc/Integrations/Dokan/Settings.php:139
+msgid "Use free defaults"
+msgstr "שימוש בברירות המחדל החינמיות"
+
+#: inc/Integrations/Dokan/Settings.php:140
+msgid "Ignore the saved restrictions above and use the free defaults for every enabled vendor. This deletes nothing."
+msgstr "התעלמות מההגבלות השמורות שלמעלה ושימוש בברירות המחדל של הגרסה החינמית לכל מוכר מופעל. שום דבר לא נמחק."
+
+#: inc/Integrations/Dokan/Settings.php:149
+msgid "More vendor controls are available in 3D Viewer Pro."
+msgstr "פקדים נוספים למוכרים זמינים ב-3D Viewer Pro."
+
+#. translators: %s: file types, e.g. "GLB, USDZ".
+#: inc/Integrations/Dokan/Settings.php:171
+#, php-format
+msgid "%s uploads are turned off in 3D Viewer Settings (Allowed Mime Types), so vendors cannot upload them."
+msgstr "העלאות של %s כבויות בהגדרות 3D Viewer (סוגי MIME מותרים), ולכן מוכרים אינם יכולים להעלות אותם."
+
+#. translators: %s: Dokan version number.
+#: inc/Integrations/Dokan/Settings.php:184
+#, php-format
+msgid "The 3D Model field needs Dokan %s or newer in the new product editor. Vendors can still use it in the classic editor."
+msgstr "השדה 'מודל תלת-ממדי' דורש Dokan %s ומעלה בעורך המוצרים החדש. מוכרים עדיין יכולים להשתמש בו בעורך הקלאסי."
+
+#: inc/Integrations/Dokan/Settings.php:195
+msgid "Dokan did not show the 3D Model field in its new product editor recently. Vendors can still use the classic editor. Updating 3D Viewer and Dokan usually fixes this."
+msgstr "לאחרונה Dokan לא הציג את השדה 'מודל תלת-ממדי' בעורך המוצרים החדש שלו. מוכרים עדיין יכולים להשתמש בעורך הקלאסי. עדכון של 3D Viewer ושל Dokan בדרך כלל פותר זאת."
+
+#: inc/Integrations/Dokan/Settings.php:210 inc/Integrations/Dokan/VendorModel.php:629 build/dokan-vendor.js:1
+msgid "3D model"
+msgstr "מודל תלת-ממדי"
+
+#: inc/Integrations/Dokan/Settings.php:212 inc/Integrations/Dokan/VendorModel.php:631
+msgid "USDZ model"
+msgstr "מודל USDZ"
+
+#: inc/Integrations/Dokan/Settings.php:213
+msgid "AR"
+msgstr "מציאות רבודה"
+
+#. translators: %d: number of vendors.
+#: inc/Integrations/Dokan/Settings.php:222
+#, php-format
+msgid "Only %d selected vendor may add 3D models."
+msgid_plural "Only %d selected vendors may add 3D models."
+msgstr[0] "רק %d מוכר נבחר רשאי להוסיף מודלים תלת-ממדיים."
+msgstr[1] "רק %d מוכרים נבחרים רשאים להוסיף מודלים תלת-ממדיים."
+
+#: inc/Integrations/Dokan/Settings.php:224
+msgid "Vendor access uses a rule this version cannot apply, so no vendor can add 3D models."
+msgstr "הגישה של מוכרים משתמשת בכלל שגרסה זו אינה יכולה להחיל, ולכן אף מוכר אינו יכול להוסיף מודלים תלת-ממדיים."
+
+#. translators: %s: comma-separated field names.
+#: inc/Integrations/Dokan/Settings.php:234
+#, php-format
+msgid "Vendors may edit only: %s."
+msgstr "מוכרים רשאים לערוך רק: %s."
+
+#: inc/Integrations/Dokan/Settings.php:235
+msgid "Vendors may not edit any 3D field."
+msgstr "מוכרים אינם רשאים לערוך אף שדה תלת-ממד."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:241
+#, php-format
+msgid "Lower maximum file size: %s MB."
+msgstr "גודל קובץ מרבי מופחת: %s MB."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:246
+#, php-format
+msgid "Storage limit per vendor: %s MB."
+msgstr "מגבלת אחסון לכל מוכר: %s MB."
+
+#: inc/Integrations/Dokan/Settings.php:250
+msgid "Published products are read-only for vendors."
+msgstr "מוצרים שפורסמו הם לקריאה בלבד עבור מוכרים."
+
+#. translators: %s: viewer position name.
+#: inc/Integrations/Dokan/Settings.php:261
+#, php-format
+msgid "Default viewer position for a first model: %s."
+msgstr "מיקום ברירת המחדל של המציג עבור מודל ראשון: %s."
+
+#: inc/Integrations/Dokan/Settings.php:265
+msgid "Free defaults are on, so these restrictions are currently ignored."
+msgstr "ברירות המחדל של הגרסה החינמית פעילות, ולכן ההגבלות האלה אינן חלות כרגע."
+
+#: inc/Integrations/Dokan/VendorModel.php:271
+msgid "3D Model: this viewer position is not available."
+msgstr "מודל תלת-ממדי: מיקום מציג זה אינו זמין."
+
+#: inc/Integrations/Dokan/VendorModel.php:280
+msgid "3D Model: please choose a valid background color."
+msgstr "מודל תלת-ממדי: יש לבחור צבע רקע תקין."
+
+#: inc/Integrations/Dokan/VendorModel.php:496
+msgid "3D Model: these 3D settings are too large to save."
+msgstr "מודל תלת-ממדי: הגדרות התלת-ממד האלה גדולות מכדי לשמור אותן."
+
+#: inc/Integrations/Dokan/VendorModel.php:601
+msgid "An earlier change is awaiting review."
+msgstr "שינוי קודם ממתין לבדיקה."
+
+#: inc/Integrations/Dokan/VendorModel.php:603
+msgid "The 3D settings of published products are managed by the marketplace admin."
+msgstr "הגדרות התלת-ממד של מוצרים שפורסמו מנוהלות על ידי מנהל זירת המסחר."
+
+#: inc/Integrations/Dokan/VendorModel.php:605
+msgid "This product's 3D settings are managed by the marketplace admin."
+msgstr "הגדרות התלת-ממד של מוצר זה מנוהלות על ידי מנהל זירת המסחר."
+
+#. translators: 1: field name, e.g. "3D model", 2: reason.
+#: inc/Integrations/Dokan/VendorModel.php:636
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/Integrations/Dokan/VendorModel.php:640
+msgid "this file is not one of your uploads."
+msgstr "קובץ זה אינו אחד מהקבצים שהעלית."
+
+#: inc/Integrations/Dokan/VendorModel.php:645 inc/Integrations/Dokan/VendorModel.php:683
+msgid "the file could not be found."
+msgstr "הקובץ לא נמצא."
+
+#: inc/Integrations/Dokan/VendorModel.php:652
+msgid "please choose a JPG, PNG, WebP or GIF image."
+msgstr "יש לבחור תמונת JPG, PNG, WebP או GIF."
+
+#. translators: %s: file extension, e.g. GLB.
+#: inc/Integrations/Dokan/VendorModel.php:657
+#, php-format
+msgid "please choose a .%s file."
+msgstr "יש לבחור קובץ .%s."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/VendorModel.php:672
+#, php-format
+msgid "the file is larger than %s MB."
+msgstr "הקובץ גדול מ-%s MB."
+
+#: inc/Integrations/Dokan/VendorModel.php:677
+msgid "your storage space for 3D files is full."
+msgstr "שטח האחסון שלך לקובצי תלת-ממד מלא."
+
+#: inc/Integrations/Dokan/VendorModel.php:832
+msgid "This 3D model has extra settings from the marketplace admin, so only the admin can remove it."
+msgstr "למודל התלת-ממדי הזה יש הגדרות נוספות ממנהל זירת המסחר, ולכן רק המנהל יכול להסיר אותו."
+
+#: inc/Integrations/Dokan/VendorPolicy.php:131 inc/Woocommerce/ProductMeta.php:197
+msgid "Top of the product image"
+msgstr "מעל תמונת המוצר"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:132 inc/Woocommerce/ProductMeta.php:198
+msgid "Bottom of the product image"
+msgstr "מתחת לתמונת המוצר"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:133
+msgid "Replace the product image with 3D"
+msgstr "החלפת תמונת המוצר בתלת-ממד"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:134
+msgid "Show 3D on the first gallery image"
+msgstr "הצגת תלת-ממד בתמונה הראשונה של הגלריה"
+
+#: inc/Integrations/FluentCart/ProductModel.php:102
+msgid "In the gallery, as a thumbnail (recommended)"
+msgstr "בגלריה, כתמונה מוקטנת (מומלץ)"
+
+#: inc/Integrations/FluentCart/ProductModel.php:103
+msgid "Above the gallery"
+msgstr "מעל הגלריה"
+
+#: inc/Integrations/FluentCart/ProductModel.php:104
+msgid "Below the gallery"
+msgstr "מתחת לגלריה"
+
+#: inc/Integrations/FluentCart/ProductModel.php:105
+msgid "Instead of the gallery"
+msgstr "במקום הגלריה"
+
+#: inc/Integrations/FluentCart/ProductModel.php:106
+msgid "Nowhere (shortcode only)"
+msgstr "בשום מקום (שורטקוד בלבד)"
+
+#: inc/Integrations/FluentCart/Rest.php:48
+msgid "That is not a FluentCart product."
+msgstr "זה אינו מוצר של FluentCart."
+
+#: inc/Integrations/FluentCart/Rest.php:51
+msgid "You are not allowed to edit this product."
+msgstr "אין לך הרשאה לערוך מוצר זה."
+
+#: inc/Integrations/FluentCart/Rest.php:76
+msgid "Choose a 3D model file, for example a .glb."
+msgstr "יש לבחור קובץ מודל תלת-ממדי, לדוגמה .glb."
+
+#: inc/Integrations/FluentCart/Settings.php:32 inc/Integrations/FluentCart/Settings.php:39
+msgid "FluentCart"
+msgstr "FluentCart"
+
+#: inc/Integrations/FluentCart/Settings.php:42
+msgid "Show 3D models on FluentCart product pages."
+msgstr "הצגת מודלים תלת-ממדיים בעמודי המוצר של FluentCart."
+
+#: inc/Integrations/FluentCart/Settings.php:43
+msgid "Each product picks its model under 3D Model in the FluentCart product editor. Default is Enable."
+msgstr "כל מוצר בוחר את המודל שלו תחת 'מודל תלת-ממדי' בעורך המוצרים של FluentCart. ברירת המחדל: הפעלה."
+
+#: inc/Integrations/FluentCart/Storefront.php:182
+msgid "View the 3D model"
+msgstr "צפייה במודל התלת-ממדי"
+
+#: inc/Promo.php:130
+msgid "Upgrade to Pro & Save 45% This Black Friday!"
+msgstr "שדרוג ל-Pro וחיסכון של 45% ב-Black Friday הזה!"
+
+#: inc/Promo.php:417
+msgid "FLAT 45% OFF!"
+msgstr "45% הנחה!"
+
+#. translators: %s: discount badge, e.g. "FLAT 45% OFF!"
+#: inc/Promo.php:435
+#, php-format
+msgid "3D Viewer's Biggest Black Friday Sale is Live – %s"
+msgstr "מבצע ה-Black Friday הגדול ביותר של 3D Viewer כבר כאן – %s"
+
+#: inc/Promo.php:438
+msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to 3D Viewer Premium at an exclusive price."
+msgstr "המבצע הגדול של השנה הגיע מוקדם! זו ההזדמנות השנתית היחידה לשדרג ל-3D Viewer Premium במחיר בלעדי."
+
+#: inc/Promo.php:441
+msgid "Hotspots & Annotations"
+msgstr "נקודות חמות וביאורים"
+
+#: inc/Promo.php:442
+msgid "Real-Time 3D Product Configuration"
+msgstr "הגדרת מוצרים תלת-ממדית בזמן אמת"
+
+#: inc/Promo.php:443
+msgid "WooCommerce 3D Gallery"
+msgstr "גלריית תלת-ממד ל-WooCommerce"
+
+#: inc/Promo.php:444
+msgid "More 3D Formats"
+msgstr "עוד פורמטים של תלת-ממד"
+
+#: inc/Promo.php:445
+msgid "AR on Product Pages"
+msgstr "מציאות רבודה בעמודי מוצר"
+
+#: inc/Promo.php:451
+msgid "Unlock PRO Features →"
+msgstr "פתיחת תכונות ה-PRO ←"
+
+#: inc/Promo.php:456 build/dashboard.js:1
+msgid "Dismiss"
+msgstr "סגירה"
+
+#: inc/Shortcode/Shortcode.php:44
+msgid "This 3D viewer has no model yet."
+msgstr "למציג התלת-ממדי הזה עדיין אין מודל."
+
+#: inc/Woocommerce/ProductMeta.php:46
+msgid "3D Product Settings"
+msgstr "הגדרות תלת-ממד של המוצר"
+
+#. translators: %s: URL to the settings page.
+#: inc/Woocommerce/ProductMeta.php:131
+#, php-format
+msgid "Uploading 3D files (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) is allowed by default. You can turn any format off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "העלאת קובצי תלת-ממד (GLB, GLTF, OBJ, STL, FBX, HDR וכו') מותרת כברירת מחדל. ניתן לכבות כל פורמט ב<a href=\"%s\" target=\"_blank\">הגדרות 3D Viewer</a>."
+
+#: inc/Woocommerce/ProductMeta.php:143
+msgid "Support"
+msgstr "תמיכה"
+
+#: inc/Woocommerce/ProductMeta.php:144
+msgid "Please leave a message if you encounter any issues on the product page."
+msgstr "אם נתקלת בבעיה כלשהי, אפשר להשאיר הודעה בעמוד המוצר."
+
+#: inc/Woocommerce/ProductMeta.php:145
+msgid "Support Center"
+msgstr "מרכז התמיכה"
+
+#: inc/Woocommerce/ProductMeta.php:146
+msgid "The free product viewer displays GLB and GLTF models. Premium adds OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY and WRL."
+msgstr "מציג המוצרים החינמי מציג מודלים בפורמט GLB ו-GLTF. גרסת Premium מוסיפה OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY ו-WRL."
+
+#: inc/Woocommerce/ProductMeta.php:156
+msgid "Upload or paste a model URL. GLB and GLTF are supported; other formats need Premium."
+msgstr "יש להעלות או להדביק כתובת URL של מודל. יש תמיכה ב-GLB וב-GLTF; פורמטים אחרים דורשים Premium."
+
+#: inc/Woocommerce/ProductMeta.php:164
+msgid "3D Poster"
+msgstr "פוסטר תלת-ממד"
+
+#: inc/Woocommerce/ProductMeta.php:165
+msgid "Upload Poster Or Input Valid poster/image url"
+msgstr "יש להעלות פוסטר או להזין כתובת URL תקינה של פוסטר/תמונה"
+
+#: inc/Woocommerce/ProductMeta.php:166
+msgid "Paste a URL or upload an image"
+msgstr "יש להדביק כתובת URL או להעלות תמונה"
+
+#: inc/Woocommerce/ProductMeta.php:167
+msgid "This image will display until the model is either loaded or fails to load."
+msgstr "תמונה זו תוצג עד שהמודל ייטען או שטעינתו תיכשל."
+
+#: inc/Woocommerce/ProductMeta.php:180
+msgid "Let visitors view the model in their own space on supported devices."
+msgstr "מאפשר למבקרים לצפות במודל במרחב שלהם במכשירים נתמכים."
+
+#: inc/Woocommerce/ProductMeta.php:188
+msgid "Optional .usdz file used for AR on iPhone and iPad."
+msgstr "קובץ .usdz אופציונלי לשימוש במציאות רבודה ב-iPhone וב-iPad."
+
+#: inc/Woocommerce/ProductMeta.php:199
+msgid "Replace Product Image with 3D"
+msgstr "החלפת תמונת המוצר בתלת-ממד"
+
+#: inc/Woocommerce/ProductMeta.php:200
+msgid "Show 3D on First Image of Woocommerce Gallery"
+msgstr "הצגת תלת-ממד בתמונה הראשונה של גלריית WooCommerce"
+
+#. translators: %s: stored viewer position key.
+#: inc/Woocommerce/ProductMeta.php:207
+#, php-format
+msgid "%s (Premium)"
+msgstr "%s (Premium)"
+
+#: inc/Woocommerce/ProductMeta.php:216
+msgid "3D Viewer Position"
+msgstr "מיקום מציג התלת-ממד"
+
+#: inc/Woocommerce/ProductMeta.php:217
+msgid "Select the position of the viewer"
+msgstr "יש לבחור את מיקום המציג"
+
+#: inc/Woocommerce/ProductMeta.php:230
+msgid "Set Background color"
+msgstr "הגדרת צבע רקע"
+
+#: inc/Woocommerce/SingleProduct.php:183
+msgid "Awaiting product image"
+msgstr "ממתין לתמונת מוצר"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Link"
+msgstr "קישור"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model Settings"
+msgstr "הגדרות המודל התלת-ממדי"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Model Source (.glb or .gltf)"
+msgstr "מקור המודל (.glb או .gltf)"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enter Model URL"
+msgstr "הזנת כתובת URL של המודל"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Width:"
+msgstr "רוחב:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep width 0, to auto width."
+msgstr "יש להשאיר רוחב 0 לרוחב אוטומטי."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Height:"
+msgstr "גובה:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep height 0, to 350px height."
+msgstr "יש להשאיר גובה 0 לגובה של 350px."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Controls via mouse/touch"
+msgstr "פקדים באמצעות עכבר/מגע"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Zoom"
+msgstr "זום"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enable 'Controls via mouse/touch' to work Zoom!"
+msgstr "יש להפעיל את 'פקדים באמצעות עכבר/מגע' כדי שהזום יפעל!"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Loading Type:"
+msgstr "סוג טעינה:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Edit 3D Model:"
+msgstr "עריכת מודל תלת-ממדי:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in left"
+msgstr "מודל תלת-ממדי בצד שמאל"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in center"
+msgstr "מודל תלת-ממדי במרכז"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in right"
+msgstr "מודל תלת-ממדי בצד ימין"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Please, upload Model or enter Model Link first!"
+msgstr "יש להעלות קודם מודל או להזין קישור למודל!"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in 3D"
+msgstr "צפייה בתלת-ממד"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View image"
+msgstr "צפייה בתמונה"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "The 3D model could not be loaded."
+msgstr "לא ניתן היה לטעון את המודל התלת-ממדי."
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in AR"
+msgstr "צפייה במציאות רבודה"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Close QR code"
+msgstr "סגירת קוד ה-QR"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Point your phone camera at the code"
+msgstr "יש לכוון את מצלמת הטלפון אל הקוד"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "QR code to view in AR"
+msgstr "קוד QR לצפייה במציאות רבודה"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Exit fullscreen"
+msgstr "יציאה ממסך מלא"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom in"
+msgstr "זום פנימה"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom out"
+msgstr "זום החוצה"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Enter fullscreen"
+msgstr "כניסה למסך מלא"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Take screenshot"
+msgstr "צילום מסך"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Download 3D model"
+msgstr "הורדת המודל התלת-ממדי"
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+#, js-format
+msgid "The Lite viewer opens only .glb and .gltf files, not %s."
+msgstr "מציג ה-Lite פותח רק קובצי .glb ו-.gltf, לא %s."
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+msgid "Switch the 3D Viewer to Advanced."
+msgstr "יש להעביר את מציג התלת-ממד למצב 'מתקדם'."
+
+#: build/admin-preview.js:1
+msgid "No model selected"
+msgstr "לא נבחר מודל"
+
+#: build/admin-preview.js:1
+msgid "Loading your 3D model…"
+msgstr "טוען את המודל התלת-ממדי…"
+
+#: build/admin-preview.js:1
+msgid "Your 3D model is ready to preview. Make sure all settings are configured correctly for the best experience."
+msgstr "המודל התלת-ממדי שלך מוכן לתצוגה מקדימה. כדאי לוודא שכל ההגדרות מוגדרות נכון לקבלת החוויה הטובה ביותר."
+
+#: build/admin-preview.js:1
+msgid "The 3D model could not be loaded. Check its file or URL on the Model tab."
+msgstr "לא ניתן היה לטעון את המודל התלת-ממדי. יש לבדוק את הקובץ או את כתובת ה-URL שלו בלשונית 'מודל'."
+
+#: build/admin-preview.js:1
+msgid "The browser stopped drawing 3D (WebGL context lost). Reload the page to restore the preview."
+msgstr "הדפדפן הפסיק לצייר תלת-ממד (הקשר WebGL אבד). יש לרענן את העמוד כדי לשחזר את התצוגה המקדימה."
+
+#: build/admin-preview.js:1
+msgid "Live"
+msgstr "בזמן אמת"
+
+#: build/admin-preview.js:1
+msgid "Refresh Preview"
+msgstr "רענון התצוגה המקדימה"
+
+#: build/admin-preview.js:1
+msgid "Expand Preview"
+msgstr "הרחבת התצוגה המקדימה"
+
+#: build/admin-preview.js:1
+msgid "Collapse Preview"
+msgstr "כיווץ התצוגה המקדימה"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see a live preview here."
+msgstr "יש להעלות מודל תלת-ממדי בלשונית 'מודל' כדי לראות כאן תצוגה מקדימה חיה."
+
+#: build/admin-preview.js:1
+msgid "Desktop"
+msgstr "מחשב שולחני"
+
+#: build/admin-preview.js:1
+msgid "Tablet"
+msgstr "טאבלט"
+
+#: build/admin-preview.js:1
+msgid "Mobile"
+msgstr "מובייל"
+
+#: build/admin-preview.js:1
+msgid "Preview device"
+msgstr "מכשיר התצוגה המקדימה"
+
+#: build/admin-preview.js:1
+msgid "Close preview"
+msgstr "סגירת התצוגה המקדימה"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see the preview."
+msgstr "יש להעלות מודל תלת-ממדי בלשונית 'מודל' כדי לראות את התצוגה המקדימה."
+
+#: build/admin-preview.js:1
+msgid "Model Live Preview"
+msgstr "תצוגה מקדימה חיה של המודל"
+
+#: build/admin-preview.js:1
+msgid "Copy shortcode"
+msgstr "העתקת השורטקוד"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Copied"
+msgstr "הועתק"
+
+#: build/admin-preview.js:1
+msgid "Open a larger preview"
+msgstr "פתיחת תצוגה מקדימה גדולה יותר"
+
+#: build/admin-preview.js:1
+msgid "Add a 3D model on the Model tab to preview it here."
+msgstr "יש להוסיף מודל תלת-ממדי בלשונית 'מודל' כדי לצפות בו כאן בתצוגה מקדימה."
+
+#: build/admin-preview.js:1
+msgid "Reset view"
+msgstr "איפוס תצוגה"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Fullscreen"
+msgstr "מסך מלא"
+
+#: build/admin-preview.js:1
+msgid "Model preview failed to load. See the browser console for details."
+msgstr "טעינת התצוגה המקדימה של המודל נכשלה. פרטים במסוף הדפדפן."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "GLB and glTF, every feature"
+msgstr "GLB ו-glTF, כל התכונות"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "OBJ, STL, FBX, STEP and 14 more, fewer features"
+msgstr "OBJ, STL, FBX, STEP ועוד 14, פחות תכונות"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets a placeholder image that is shown before the 3D model finishes loading."
+msgstr "קובע תמונה זמנית שמוצגת לפני שטעינת המודל התלת-ממדי מסתיימת."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Selects which decoder to use for loading the model. Choose Draco if your model is compressed, or None for standard models."
+msgstr "בוחר באיזה מפענח להשתמש לטעינת המודל. יש לבחור Draco אם המודל דחוס, או 'ללא' למודלים רגילים."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays zoom in and zoom out buttons on the viewer interface."
+msgstr "מציג כפתורי זום פנימה וזום החוצה בממשק המציג."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows a fullscreen button so users can view the model in fullscreen mode."
+msgstr "מציג כפתור מסך מלא כדי שמשתמשים יוכלו לצפות במודל במצב מסך מלא."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a camera button that lets users capture the current view of the model."
+msgstr "מציג כפתור מצלמה שמאפשר למשתמשים לצלם את התצוגה הנוכחית של המודל."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a download button that allows users to download the 3D model file."
+msgstr "מציג כפתור הורדה שמאפשר למשתמשים להוריד את קובץ המודל התלת-ממדי."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows the loading percentage while the 3D model is being loaded."
+msgstr "מציג את אחוז הטעינה בזמן שהמודל התלת-ממדי נטען."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Delays loading the 3D model until it becomes visible on the screen, improving performance."
+msgstr "מעכב את טעינת המודל התלת-ממדי עד שהוא נראה על המסך, לשיפור הביצועים."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All 3D file formats are currently disabled for upload. Please enable them in settings."
+msgstr "ההעלאה של כל פורמטי קובצי התלת-ממד מושבתת כרגע. יש להפעיל אותם בהגדרות."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Notice: "
+msgstr "שימו לב: "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Enable in settings"
+msgstr "הפעלה בהגדרות"
+
+#: build/blocks/3d-viewer/index.js:1
+#, js-format
+msgid "Enabled for upload: %s. You can change this in "
+msgstr "הופעלו להעלאה: %s. ניתן לשנות זאת דרך "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All supported 3D formats are enabled for upload by default. You can turn any of them off in "
+msgstr "כל פורמטי התלת-ממד הנתמכים מופעלים להעלאה כברירת מחדל. ניתן לכבות כל אחד מהם דרך "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model URL"
+msgstr "כתובת URL של המודל"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model Poster"
+msgstr "פוסטר המודל"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Environment Image URL"
+msgstr "כתובת URL של תמונת הסביבה"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "HDR Image URL"
+msgstr "כתובת URL של תמונת HDR"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Bin File"
+msgstr "קובץ bin"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model for iOS (Optional)"
+msgstr "מודל תלת-ממדי ל-iOS (אופציונלי)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model (iOS)"
+msgstr "מודל תלת-ממדי (iOS)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Premium Features"
+msgstr "תכונות Premium"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Multiple models, tone mapping and applying textures are available in the premium version"
+msgstr "מודלים מרובים, מיפוי טונים והחלת טקסטורות זמינים בגרסת ה-Premium"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Width "
+msgstr "רוחב "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Height "
+msgstr "גובה "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Options"
+msgstr "אפשרויות"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "autoplay, variant selector, animation selector, lock left-right, up-down rotation, auto rotate, zoom, set initial zoom available in premium version"
+msgstr "הפעלה אוטומטית, בורר וריאנטים, בורר אנימציות, נעילת סיבוב שמאלה-ימינה ולמעלה-למטה, סיבוב אוטומטי, זום והגדרת זום התחלתי זמינים בגרסת ה-Premium"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Mouse control does not work in Editor (Backend)."
+msgstr "שליטה בעכבר אינה פועלת בעורך (ממשק הניהול)."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Copy Shortcode"
+msgstr "העתקת שורטקוד"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D file is not valid"
+msgstr "קובץ התלת-ממד אינו תקין"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Add Your 3D Model"
+msgstr "הוספת המודל התלת-ממדי שלך"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Paste a model URL or upload a file to get started."
+msgstr "כדי להתחיל, יש להדביק כתובת URL של מודל או להעלות קובץ."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Upload 3D model"
+msgstr "העלאת מודל תלת-ממדי"
+
+#: build/dashboard.js:1
+msgid "Page width"
+msgstr "רוחב העמוד"
+
+#: build/dashboard.js:1
+msgid "Drag to resize · double-click to reset"
+msgstr "גרירה לשינוי גודל · לחיצה כפולה לאיפוס"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Welcome"
+msgstr "ברוכים הבאים"
+
+#: build/dashboard.js:1
+msgid "Demos"
+msgstr "הדגמות"
+
+#: build/dashboard.js:1
+msgid "Pricing"
+msgstr "מחירון"
+
+#: build/dashboard.js:1
+msgid "Feature Comparison"
+msgstr "השוואת תכונות"
+
+#: build/dashboard.js:1
+msgid "Our Plugins"
+msgstr "התוספים שלנו"
+
+#: build/dashboard.js:1
+msgid "Extensions"
+msgstr "הרחבות"
+
+#: build/dashboard.js:1
+msgid "3D Viewer dashboard"
+msgstr "לוח הבקרה של 3D Viewer"
+
+#: build/dashboard.js:1
+msgid "NEW"
+msgstr "חדש"
+
+#: build/dashboard.js:1
+msgid "Upgrade"
+msgstr "שדרוג"
+
+#: build/dashboard.js:1
+msgid "Plugin Active"
+msgstr "התוסף פעיל"
+
+#: build/dashboard.js:1
+msgid "Pro Plan"
+msgstr "תוכנית Pro"
+
+#: build/dashboard.js:1
+msgid "Free Plan"
+msgstr "תוכנית חינמית"
+
+#: build/dashboard.js:1
+msgid "Analytics"
+msgstr "אנליטיקה"
+
+#: build/dashboard.js:1
+msgid "Plugin"
+msgstr "תוסף"
+
+#: build/dashboard.js:1
+msgid "Hotspots"
+msgstr "נקודות חמות"
+
+#: build/dashboard.js:1
+msgid "Welcome to 3D Viewer 👋"
+msgstr "ברוכים הבאים ל-3D Viewer 👋"
+
+#: build/dashboard.js:1
+msgid "Display interactive 3D models on your website with beautiful controls and smooth performance."
+msgstr "הצגת מודלים תלת-ממדיים אינטראקטיביים באתר שלך עם פקדים יפים וביצועים חלקים."
+
+#: build/dashboard.js:1
+msgid "Create 3D Viewer"
+msgstr "יצירת מציג תלת-ממד"
+
+#: build/dashboard.js:1
+msgid "View Demos"
+msgstr "צפייה בהדגמות"
+
+#: build/dashboard.js:1
+msgid "Easy to use"
+msgstr "קל לשימוש"
+
+#: build/dashboard.js:1
+msgid "No coding required"
+msgstr "לא נדרש תכנות"
+
+#: build/dashboard.js:1
+msgid "Works with any theme"
+msgstr "עובד עם כל תבנית"
+
+#: build/dashboard.js:1
+msgid "Build a new 3D viewer for your product or model."
+msgstr "בניית מציג תלת-ממד חדש למוצר או למודל."
+
+#: build/dashboard.js:1
+msgid "Explore ready-made demos and templates."
+msgstr "עיון בהדגמות ובתבניות מוכנות."
+
+#: build/dashboard.js:1
+msgid "Shortcodes"
+msgstr "שורטקודים"
+
+#: build/dashboard.js:1
+msgid "Copy any viewer's shortcode from the 3D Viewer list."
+msgstr "העתקת השורטקוד של כל מציג מרשימת 3D Viewer."
+
+#: build/dashboard.js:1
+msgid "Configure general settings and preferences."
+msgstr "הגדרת ההגדרות הכלליות וההעדפות."
+
+#: build/dashboard.js:1
+msgid "Help & Documentation"
+msgstr "עזרה ותיעוד"
+
+#: build/dashboard.js:1
+msgid "Get support and find helpful guides."
+msgstr "קבלת תמיכה ומדריכים מועילים."
+
+#: build/dashboard.js:1
+msgid "Explore more features with premium extensions."
+msgstr "עוד תכונות עם הרחבות Premium."
+
+#: build/dashboard.js:1
+msgid "Quick Access"
+msgstr "גישה מהירה"
+
+#: build/dashboard.js:1
+msgid "Jump into the most used features and start creating your 3D viewer."
+msgstr "גישה ישירה לתכונות הנפוצות ביותר והתחלת יצירת מציג התלת-ממד."
+
+#: build/dashboard.js:1
+msgid "Latest Updates & Changelog"
+msgstr "עדכונים אחרונים ויומן שינויים"
+
+#: build/dashboard.js:1
+msgid "View All Updates →"
+msgstr "צפייה בכל העדכונים ←"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Version %s"
+msgstr "גרסה %s"
+
+#: build/dashboard.js:1
+msgid "Getting Started"
+msgstr "צעדים ראשונים"
+
+#: build/dashboard.js:1
+msgid "Follow these simple setup steps."
+msgstr "יש לבצע את שלבי ההגדרה הפשוטים האלה."
+
+#: build/dashboard.js:1
+msgid "Editor"
+msgstr "עורך"
+
+#: build/dashboard.js:1
+msgid "Read the Full Documentation"
+msgstr "קריאת התיעוד המלא"
+
+#: build/dashboard.js:1
+msgid "Browse through our guides, settings reference, and examples for every single feature."
+msgstr "עיון במדריכים, במדריך ההגדרות ובדוגמאות לכל תכונה ותכונה."
+
+#: build/dashboard.js:1
+msgid "Open Documentation →"
+msgstr "פתיחת התיעוד ←"
+
+#: build/dashboard.js:1
+msgid "Go 3D Viewer Pro!"
+msgstr "עוברים ל-3D Viewer Pro!"
+
+#: build/dashboard.js:1
+msgid "Unlock advanced rendering & custom features."
+msgstr "אפשר לפתוח רינדור מתקדם ותכונות מותאמות אישית."
+
+#: build/dashboard.js:1
+msgid "View Pricing Plan →"
+msgstr "צפייה בתוכניות המחירים ←"
+
+#: build/dashboard.js:1
+msgid "Need Any Assistance?"
+msgstr "צריכים עזרה כלשהי?"
+
+#: build/dashboard.js:1
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr "צוות התמיכה המומחה שלנו תמיד מוכן לעזור במהירות."
+
+#: build/dashboard.js:1
+msgid "Contact Support"
+msgstr "פנייה לתמיכה"
+
+#: build/dashboard.js:1
+msgid "Join Our Community"
+msgstr "הצטרפו לקהילה שלנו"
+
+#: build/dashboard.js:1
+msgid "Get tutorials, plugin updates, and share thoughts with other creators."
+msgstr "מדריכים, עדכוני תוסף ושיתוף מחשבות עם יוצרים אחרים."
+
+#: build/dashboard.js:1
+msgid "Join Community"
+msgstr "הצטרפות לקהילה"
+
+#: build/dashboard.js:1
+msgid "Request a Feature"
+msgstr "בקשת תכונה"
+
+#: build/dashboard.js:1
+msgid "Have an idea that would make this plugin better? Let us know!"
+msgstr "יש לכם רעיון שישפר את התוסף הזה? ספרו לנו!"
+
+#: build/dashboard.js:1
+msgid "Submit Idea"
+msgstr "שליחת רעיון"
+
+#: build/dashboard.js:1
+msgid "Loving This Plugin?"
+msgstr "אוהבים את התוסף הזה?"
+
+#: build/dashboard.js:1
+msgid "We're a small team pouring our heart and soul into this plugin."
+msgstr "אנחנו צוות קטן שמשקיע את כל הלב והנשמה בתוסף הזה."
+
+#: build/dashboard.js:1
+msgid "Leave a Review"
+msgstr "כתיבת ביקורת"
+
+#: build/dashboard.js:1
+msgid "All"
+msgstr "הכל"
+
+#: build/dashboard.js:1
+msgid "Camera & Controls"
+msgstr "מצלמה ופקדים"
+
+#: build/dashboard.js:1
+msgid "Lighting"
+msgstr "תאורה"
+
+#: build/dashboard.js:1
+msgid "Variants & Textures"
+msgstr "וריאנטים וטקסטורות"
+
+#: build/dashboard.js:1
+msgid "Performance & Mobile"
+msgstr "ביצועים ומובייל"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See the %s in action"
+msgstr "צפייה ב-%s בפעולה"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Demo Example"
+msgid_plural "%d Demo Examples"
+msgstr[0] "%d דוגמת הדגמה"
+msgstr[1] "%d דוגמאות הדגמה"
+
+#: build/dashboard.js:1
+msgid "Browse ready-made demos - click any card to open a live, interactive preview."
+msgstr "עיון בהדגמות מוכנות - לחיצה על כרטיס כלשהו פותחת תצוגה מקדימה חיה ואינטראקטיבית."
+
+#: build/dashboard.js:1
+msgid "Fully Interactive"
+msgstr "אינטראקטיבי לחלוטין"
+
+#: build/dashboard.js:1
+msgid "Works with Any Theme"
+msgstr "עובד עם כל תבנית"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Pro"
+msgstr "Pro"
+
+#: build/dashboard.js:1
+msgid "Need Help?"
+msgstr "צריכים עזרה?"
+
+#: build/dashboard.js:1
+msgid "Check our documentation or get support from our team."
+msgstr "אפשר לעיין בתיעוד שלנו או לקבל תמיכה מהצוות שלנו."
+
+#: build/dashboard.js:1
+msgid "View Docs"
+msgstr "צפייה בתיעוד"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%1$d of %2$d"
+msgstr "%1$d מתוך %2$d"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s demo"
+msgstr "הדגמה של %s"
+
+#: build/dashboard.js:1
+msgid "Open in new tab"
+msgstr "פתיחה בלשונית חדשה"
+
+#: build/dashboard.js:1
+msgid "Close demo"
+msgstr "סגירת ההדגמה"
+
+#: build/dashboard.js:1
+msgid "Loading demo…"
+msgstr "טוען הדגמה…"
+
+#: build/dashboard.js:1
+msgid "Previous demo"
+msgstr "ההדגמה הקודמת"
+
+#: build/dashboard.js:1
+msgid "Next demo"
+msgstr "ההדגמה הבאה"
+
+#: build/dashboard.js:1
+msgid "Search demos..."
+msgstr "חיפוש הדגמות..."
+
+#: build/dashboard.js:1
+msgid "Search demos"
+msgstr "חיפוש הדגמות"
+
+#: build/dashboard.js:1
+msgid "Filter demos"
+msgstr "סינון הדגמות"
+
+#: build/dashboard.js:1
+msgid "More Filters"
+msgstr "מסננים נוספים"
+
+#: build/dashboard.js:1
+msgid "No demos match your search."
+msgstr "אין הדגמות שתואמות לחיפוש."
+
+#: build/dashboard.js:1
+msgid "Gutenberg Block"
+msgstr "בלוק Gutenberg"
+
+#: build/dashboard.js:1
+msgid "Add the 3D viewer using Gutenberg block."
+msgstr "הוספת מציג התלת-ממד באמצעות בלוק Gutenberg."
+
+#: build/dashboard.js:1
+msgid "Supports Popular 3D Formats (GLB, GLTF, OBJ, STL, and more)"
+msgstr "תמיכה בפורמטי תלת-ממד פופולריים (GLB, GLTF, OBJ, STL ועוד)"
+
+#: build/dashboard.js:1
+msgid "Works with all major 3D model formats."
+msgstr "עובד עם כל פורמטי המודלים התלת-ממדיים העיקריים."
+
+#: build/dashboard.js:1
+msgid "Support for external model URLs"
+msgstr "תמיכה בכתובות URL חיצוניות של מודלים"
+
+#: build/dashboard.js:1
+msgid "Load models from any external source."
+msgstr "טעינת מודלים מכל מקור חיצוני."
+
+#: build/dashboard.js:1
+msgid "Show 3D product on your WooCommerce product pages"
+msgstr "הצגת מוצר בתלת-ממד בעמודי המוצר של WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Display 3D models on product pages."
+msgstr "הצגת מודלים תלת-ממדיים בעמודי מוצר."
+
+#: build/dashboard.js:1
+msgid "Touch, Pan, Zoom & Rotate controls"
+msgstr "פקדי מגע, הזזה, זום וסיבוב"
+
+#: build/dashboard.js:1
+msgid "Interactive 3D viewing controls."
+msgstr "פקדי צפייה תלת-ממדיים אינטראקטיביים."
+
+#: build/dashboard.js:1
+msgid "Lazy Loading for Performance"
+msgstr "טעינה עצלה לשיפור הביצועים"
+
+#: build/dashboard.js:1
+msgid "Load models only when needed."
+msgstr "טעינת מודלים רק כשצריך."
+
+#: build/dashboard.js:1
+msgid "Add a poster image to show while the model is loading (Lite View)"
+msgstr "הוספת תמונת פוסטר שתוצג בזמן טעינת המודל (מציג Lite)"
+
+#: build/dashboard.js:1
+msgid "Show a preview image before the 3D model loads."
+msgstr "הצגת תמונה מקדימה לפני שהמודל התלת-ממדי נטען."
+
+#: build/dashboard.js:1
+msgid "Display a progress bar until the 3D file is fully loaded"
+msgstr "הצגת סרגל התקדמות עד שקובץ התלת-ממד נטען במלואו"
+
+#: build/dashboard.js:1
+msgid "Keep users informed during loading."
+msgstr "עדכון המשתמשים במהלך הטעינה."
+
+#: build/dashboard.js:1
+msgid "Display loading progress as a percentage"
+msgstr "הצגת התקדמות הטעינה באחוזים"
+
+#: build/dashboard.js:1
+msgid "Show exact loading percentage."
+msgstr "הצגת אחוז הטעינה המדויק."
+
+#: build/dashboard.js:1
+msgid "Enable/Disable moving control"
+msgstr "הפעלה/השבתה של פקד התנועה"
+
+#: build/dashboard.js:1
+msgid "Turn on or off model movement."
+msgstr "הפעלה או כיבוי של תנועת המודל."
+
+#: build/dashboard.js:1
+msgid "Elementor Widget/Addons"
+msgstr "ווידג'ט/הרחבות של Elementor"
+
+#: build/dashboard.js:1
+msgid "Use with Elementor and more add-ons."
+msgstr "שימוש עם Elementor והרחבות נוספות."
+
+#: build/dashboard.js:1
+msgid "Show/Hide Fullscreen Button on the Viewer"
+msgstr "הצגה/הסתרה של כפתור המסך המלא במציג"
+
+#: build/dashboard.js:1
+msgid "Toggle fullscreen button visibility."
+msgstr "הצגה או הסתרה של כפתור המסך המלא."
+
+#: build/dashboard.js:1
+msgid "Preset to save your preferred viewer configurations"
+msgstr "הגדרות מוגדרות מראש לשמירת תצורות המציג המועדפות עליך"
+
+#: build/dashboard.js:1
+msgid "Save and reuse your settings."
+msgstr "שמירת ההגדרות ושימוש חוזר בהן."
+
+#: build/dashboard.js:1
+msgid "Auto-Rotation to view in 360° without interaction"
+msgstr "סיבוב אוטומטי לצפייה ב-360° ללא אינטראקציה"
+
+#: build/dashboard.js:1
+msgid "Enable automatic rotation."
+msgstr "הפעלת סיבוב אוטומטי."
+
+#: build/dashboard.js:1
+msgid "Full viewer settings on Elementor widget/addons"
+msgstr "הגדרות מציג מלאות בווידג'ט/בהרחבות של Elementor"
+
+#: build/dashboard.js:1
+msgid "Advanced viewer settings in Elementor."
+msgstr "הגדרות מציג מתקדמות ב-Elementor."
+
+#: build/dashboard.js:1
+msgid "Add multiple 3D models into a single viewer gallery"
+msgstr "הוספת מספר מודלים תלת-ממדיים לגלריית מציג אחת"
+
+#: build/dashboard.js:1
+msgid "Create galleries with multiple models."
+msgstr "יצירת גלריות עם מספר מודלים."
+
+#: build/dashboard.js:1
+msgid "Add 3D models for each variant for the WooCommerce product"
+msgstr "הוספת מודלים תלת-ממדיים לכל וריאנט של מוצר WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Show different models for each variant."
+msgstr "הצגת מודלים שונים לכל וריאנט."
+
+#: build/dashboard.js:1
+msgid "Adjust lighting, shadow intensity, and exposure"
+msgstr "כוונון התאורה, עוצמת הצל והחשיפה"
+
+#: build/dashboard.js:1
+msgid "Control lighting and visual effects."
+msgstr "שליטה בתאורה ובאפקטים חזותיים."
+
+#: build/dashboard.js:1
+msgid "Enable or disable auto-rotate, and autoplay"
+msgstr "הפעלה או השבתה של סיבוב אוטומטי והפעלה אוטומטית"
+
+#: build/dashboard.js:1
+msgid "More control over viewer behavior."
+msgstr "יותר שליטה בהתנהגות המציג."
+
+#: build/dashboard.js:1
+msgid "Set a custom camera angle for the perfect first impression"
+msgstr "הגדרת זווית מצלמה מותאמת אישית לרושם ראשוני מושלם"
+
+#: build/dashboard.js:1
+msgid "Create the best initial view for your audience."
+msgstr "יצירת התצוגה הראשונית הטובה ביותר לקהל שלך."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions"
+msgstr "כולל את כל הרחבות ה-Premium"
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WooCommerce"
+msgstr "מגדיר מוצרים תלת-ממדי ל-WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Cloud storage extension"
+msgstr "הרחבת אחסון בענן"
+
+#: build/dashboard.js:1
+msgid "Hotspots and annotations"
+msgstr "נקודות חמות וביאורים"
+
+#: build/dashboard.js:1
+msgid "Point out product details."
+msgstr "הדגשת פרטי המוצר."
+
+#: build/dashboard.js:1
+msgid "Several 3D models in one viewer gallery"
+msgstr "כמה מודלים תלת-ממדיים בגלריית מציג אחת"
+
+#: build/dashboard.js:1
+msgid "A different 3D model for each WooCommerce variation"
+msgstr "מודל תלת-ממדי שונה לכל וריאציה של WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Auto-rotate and autoplay"
+msgstr "סיבוב אוטומטי והפעלה אוטומטית"
+
+#: build/dashboard.js:1
+msgid "A custom camera angle for the first view"
+msgstr "זווית מצלמה מותאמת אישית לתצוגה הראשונה"
+
+#: build/dashboard.js:1
+msgid "Full viewer settings in the Elementor widget"
+msgstr "הגדרות מציג מלאות בווידג'ט של Elementor"
+
+#: build/dashboard.js:1
+msgid "Tone mapping and textures"
+msgstr "מיפוי טונים וטקסטורות"
+
+#: build/dashboard.js:1
+msgid "Saved viewer presets"
+msgstr "הגדרות מציג מוגדרות מראש שנשמרו"
+
+#: build/dashboard.js:1
+msgid "Visitors on supported phones place the model in their own room, and desktop visitors scan a QR code to open it on their phone."
+msgstr "מבקרים עם טלפונים נתמכים ממקמים את המודל בחדר שלהם, ומבקרים במחשב שולחני סורקים קוד QR כדי לפתוח אותו בטלפון."
+
+#: build/dashboard.js:1
+msgid "3D models on WooCommerce product pages"
+msgstr "מודלים תלת-ממדיים בעמודי המוצר של WooCommerce"
+
+#: build/dashboard.js:1
+msgid "3D models on FluentCart product pages"
+msgstr "מודלים תלת-ממדיים בעמודי המוצר של FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan marketplaces"
+msgstr "זירות מסחר של Dokan"
+
+#: build/dashboard.js:1
+msgid "Vendors add 3D models to their own products."
+msgstr "מוכרים מוסיפים מודלים תלת-ממדיים למוצרים שלהם."
+
+#: build/dashboard.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX and more"
+msgstr "GLB, GLTF, OBJ, STL, FBX ועוד"
+
+#: build/dashboard.js:1
+msgid "Gutenberg block, shortcode and Elementor widget"
+msgstr "בלוק Gutenberg, שורטקוד ווידג'ט Elementor"
+
+#: build/dashboard.js:1
+msgid "Rotate, pan and zoom by mouse or touch"
+msgstr "סיבוב, הזזה וזום בעכבר או במגע"
+
+#: build/dashboard.js:1
+msgid "Lighting, shadow intensity and exposure controls"
+msgstr "פקדי תאורה, עוצמת צל וחשיפה"
+
+#: build/dashboard.js:1
+msgid "Lazy loading"
+msgstr "טעינה עצלה"
+
+#: build/dashboard.js:1
+msgid "Models load only when they scroll into view."
+msgstr "המודלים נטענים רק כשהם נגללים לתוך התצוגה."
+
+#: build/dashboard.js:1
+msgid "Load models from an external URL"
+msgstr "טעינת מודלים מכתובת URL חיצונית"
+
+#: build/dashboard.js:1
+msgid "A poster image while the model loads"
+msgstr "תמונת פוסטר בזמן טעינת המודל"
+
+#: build/dashboard.js:1
+msgid "Loading progress as a percentage"
+msgstr "התקדמות הטעינה באחוזים"
+
+#: build/dashboard.js:1
+msgid "In the Gutenberg block and Elementor widget."
+msgstr "בבלוק של Gutenberg ובווידג'ט של Elementor."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %d%%"
+msgstr "חיסכון של %d%%"
+
+#: build/dashboard.js:1
+msgid "Billing period"
+msgstr "תקופת חיוב"
+
+#: build/dashboard.js:1
+msgid "Monthly"
+msgstr "חודשי"
+
+#: build/dashboard.js:1
+msgid "Yearly"
+msgstr "שנתי"
+
+#: build/dashboard.js:1
+msgid "Lifetime"
+msgstr "לכל החיים"
+
+#: build/dashboard.js:1
+msgid "/ mo"
+msgstr "/ חודש"
+
+#: build/dashboard.js:1
+msgid "/ yr"
+msgstr "/ שנה"
+
+#: build/dashboard.js:1
+msgid "one-time"
+msgstr "תשלום חד-פעמי"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %s"
+msgstr "חיסכון של %s"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Billed yearly • %s/mo"
+msgstr "חיוב שנתי • %s/חודש"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "≈ %s per site"
+msgstr "≈ %s לאתר"
+
+#: build/dashboard.js:1
+msgid "Billed monthly, cancel anytime."
+msgstr "חיוב חודשי, אפשר לבטל בכל עת."
+
+#: build/dashboard.js:1
+msgid "One-time payment, pay once forever."
+msgstr "תשלום חד-פעמי, משלמים פעם אחת ולתמיד."
+
+#: build/dashboard.js:1
+msgid "Most Popular"
+msgstr "הכי פופולרי"
+
+#: build/dashboard.js:1
+msgid "Includes some awesome premium features."
+msgstr "כולל כמה תכונות Premium מעולות."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions."
+msgstr "כולל את כל הרחבות ה-Premium."
+
+#: build/dashboard.js:1
+msgid "Number of sites"
+msgstr "מספר אתרים"
+
+#: build/dashboard.js:1
+msgid "Single Site"
+msgstr "אתר יחיד"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] "%d אתר"
+msgstr[1] "%d אתרים"
+
+#: build/dashboard.js:1
+msgid "Unlimited Sites"
+msgstr "אתרים ללא הגבלה"
+
+#: build/dashboard.js:1
+msgid "if paid monthly"
+msgstr "בתשלום חודשי"
+
+#: build/dashboard.js:1
+msgid "Buy Now"
+msgstr "לרכישה כעת"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Absolutely. Every plan is backed by a %d days no-questions-asked money-back guarantee."
+msgstr "בהחלט. כל תוכנית מגובה בהתחייבות להחזר כספי למשך %d ימים, ללא שאלות."
+
+#: build/dashboard.js:1
+msgid "Can I upgrade my plan later?"
+msgstr "האם אפשר לשדרג את התוכנית שלי בהמשך?"
+
+#: build/dashboard.js:1
+msgid "Yes — you can upgrade any time from your account. We prorate the difference automatically."
+msgstr "כן — אפשר לשדרג בכל עת מהחשבון שלך. אנחנו מחשבים את ההפרש באופן יחסי ואוטומטי."
+
+#: build/dashboard.js:1
+msgid "What happens after my license expires?"
+msgstr "מה קורה לאחר שתוקף הרישיון שלי פג?"
+
+#: build/dashboard.js:1
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
+msgstr "התוסף ממשיך לעבוד לתמיד. אם לא מחדשים, מאבדים רק את הגישה לתכונות ה-Premium, לעדכונים ולתמיכת ה-Premium."
+
+#: build/dashboard.js:1
+msgid "Do you offer refunds?"
+msgstr "האם יש החזרים כספיים?"
+
+#: build/dashboard.js:1
+msgid "Frequently asked questions"
+msgstr "שאלות נפוצות"
+
+#: build/dashboard.js:1
+msgid "Find quick answers to common questions about our pricing and plans."
+msgstr "תשובות מהירות לשאלות נפוצות על המחירים והתוכניות שלנו."
+
+#: build/dashboard.js:1
+msgid "Loading the latest pricing…"
+msgstr "טוען את המחירים העדכניים…"
+
+#: build/dashboard.js:1
+msgid "Pricing could not be loaded. Check your connection and reload this page."
+msgstr "לא ניתן היה לטעון את המחירים. יש לבדוק את החיבור ולרענן את העמוד."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d days money back"
+msgstr "החזר כספי תוך %d ימים"
+
+#: build/dashboard.js:1
+msgid "Risk-free purchase"
+msgstr "רכישה ללא סיכון"
+
+#: build/dashboard.js:1
+msgid "Plugin updates"
+msgstr "עדכוני תוסף"
+
+#: build/dashboard.js:1
+msgid "On every plan"
+msgstr "בכל תוכנית"
+
+#: build/dashboard.js:1
+msgid "Priority support"
+msgstr "תמיכה בעדיפות"
+
+#: build/dashboard.js:1
+msgid "Get help when you need it"
+msgstr "לקבל עזרה לפי הצורך"
+
+#: build/dashboard.js:1
+msgid "Secure checkout"
+msgstr "תשלום מאובטח"
+
+#: build/dashboard.js:1
+msgid "Powered by Freemius"
+msgstr "מופעל על ידי Freemius"
+
+#: build/dashboard.js:1
+msgid "Pick the plan that fits your project"
+msgstr "יש לבחור את התוכנית שמתאימה לפרויקט שלך"
+
+#: build/dashboard.js:1
+msgid "Unlock more features, get better control and take your 3D viewer experience to the next level. Choose a plan that works for you."
+msgstr "אפשר לפתוח עוד תכונות, לקבל שליטה טובה יותר ולהעלות את חוויית מציג התלת-ממד לשלב הבא. יש לבחור תוכנית שמתאימה לך."
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Included"
+msgstr "כלול"
+
+#: build/dashboard.js:1
+msgid "Not included"
+msgstr "לא כלול"
+
+#: build/dashboard.js:1
+msgid "Free"
+msgstr "חינם"
+
+#: build/dashboard.js:1
+msgid "Essential features to get you started."
+msgstr "תכונות חיוניות כדי להתחיל."
+
+#: build/dashboard.js:1
+msgid "/ forever"
+msgstr "/ לתמיד"
+
+#: build/dashboard.js:1
+msgid "Includes core 3D viewer mechanics"
+msgstr "כולל את מנגנוני הליבה של מציג התלת-ממד"
+
+#: build/dashboard.js:1
+msgid "You Already Have It"
+msgstr "זה כבר אצלך"
+
+#: build/dashboard.js:1
+msgid "Advanced features and priority support for professionals."
+msgstr "תכונות מתקדמות ותמיכה בעדיפות לאנשי מקצוע."
+
+#: build/dashboard.js:1
+msgid "Unlocks all Pro features instantly"
+msgstr "פותח מיד את כל תכונות ה-Pro"
+
+#: build/dashboard.js:1
+msgid "Get Pro Now →"
+msgstr "לקבלת Pro עכשיו ←"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See exactly what unlocks when you upgrade. %d feature is exclusive to Pro."
+msgid_plural "See exactly what unlocks when you upgrade. %d features are exclusive to Pro."
+msgstr[0] "אפשר לראות בדיוק מה נפתח בעת השדרוג. %d תכונה בלעדית ל-Pro."
+msgstr[1] "אפשר לראות בדיוק מה נפתח בעת השדרוג. %d תכונות בלעדיות ל-Pro."
+
+#: build/dashboard.js:1
+msgid "Free vs Pro at a glance"
+msgstr "חינם לעומת Pro במבט אחד"
+
+#: build/dashboard.js:1
+msgid "See exactly what unlocks when you upgrade."
+msgstr "אפשר לראות בדיוק מה נפתח בעת השדרוג."
+
+#: build/dashboard.js:1
+msgid "Feature Breakdown"
+msgstr "פירוט התכונות"
+
+#: build/dashboard.js:1
+msgid "Compare what's included in Free and Pro plans."
+msgstr "השוואה בין מה שכלול בתוכניות החינמית וה-Pro."
+
+#: build/dashboard.js:1
+msgid "Search features..."
+msgstr "חיפוש תכונות..."
+
+#: build/dashboard.js:1
+msgid "Search features"
+msgstr "חיפוש תכונות"
+
+#: build/dashboard.js:1
+msgid "Free vs Pro features"
+msgstr "תכונות בחינם לעומת Pro"
+
+#: build/dashboard.js:1
+msgid "FEATURE"
+msgstr "תכונה"
+
+#: build/dashboard.js:1
+msgid "FREE"
+msgstr "חינם"
+
+#: build/dashboard.js:1
+msgid "PRO"
+msgstr "PRO"
+
+#: build/dashboard.js:1
+msgid "Pro only"
+msgstr "Pro בלבד"
+
+#: build/dashboard.js:1
+msgid "No features match your search."
+msgstr "אין תכונות שתואמות לחיפוש."
+
+#: build/dashboard.js:1
+msgid "Activated"
+msgstr "הופעל"
+
+#: build/dashboard.js:1
+msgid "Activate"
+msgstr "הפעלה"
+
+#: build/dashboard.js:1
+msgid "Activating…"
+msgstr "מפעיל…"
+
+#: build/dashboard.js:1
+msgid "Installing…"
+msgstr "מתקין…"
+
+#: build/dashboard.js:1
+msgid "Failed"
+msgstr "נכשל"
+
+#: build/dashboard.js:1
+msgid "Install & Activate"
+msgstr "התקנה והפעלה"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Rated %s out of 5"
+msgstr "דורג %s מתוך 5"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s downloads"
+msgstr "%s הורדות"
+
+#: build/dashboard.js:1
+msgid "Active"
+msgstr "פעיל"
+
+#: build/dashboard.js:1
+msgid "Learn More"
+msgstr "מידע נוסף"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d free plugin"
+msgid_plural "%d free plugins"
+msgstr[0] "%d תוסף חינמי"
+msgstr[1] "%d תוספים חינמיים"
+
+#: build/dashboard.js:1
+msgid "Inactive"
+msgstr "לא פעיל"
+
+#: build/dashboard.js:1
+msgid "Available"
+msgstr "זמין"
+
+#: build/dashboard.js:1
+msgid "Popular"
+msgstr "פופולרי"
+
+#: build/dashboard.js:1
+msgid "Top Rated"
+msgstr "המדורגים ביותר"
+
+#: build/dashboard.js:1
+msgid "A–Z"
+msgstr "A–Z"
+
+#: build/dashboard.js:1
+msgid "Made by bPlugins"
+msgstr "נוצר על ידי bPlugins"
+
+#: build/dashboard.js:1
+msgid "Discover more plugins from our team"
+msgstr "תוספים נוספים מהצוות שלנו"
+
+#: build/dashboard.js:1
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Install any of them with a single click."
+msgstr "תוספי WordPress בעבודת יד, שנבנו באותה הקפדה ובאותה איכות. אפשר להתקין כל אחד מהם בלחיצה אחת."
+
+#: build/dashboard.js:1
+msgid "One-Click Install"
+msgstr "התקנה בלחיצה אחת"
+
+#: build/dashboard.js:1
+msgid "On WordPress.org"
+msgstr "ב-WordPress.org"
+
+#: build/dashboard.js:1
+msgid "Sort plugins"
+msgstr "מיון תוספים"
+
+#: build/dashboard.js:1
+msgid "Search plugins..."
+msgstr "חיפוש תוספים..."
+
+#: build/dashboard.js:1
+msgid "Search plugins"
+msgstr "חיפוש תוספים"
+
+#: build/dashboard.js:1
+msgid "Filter plugins"
+msgstr "סינון תוספים"
+
+#: build/dashboard.js:1
+msgid "Fetching plugins from the WordPress directory…"
+msgstr "מביא תוספים מספריית WordPress…"
+
+#: build/dashboard.js:1
+msgid "No plugins match. Try a different keyword."
+msgstr "אין תוספים תואמים. יש לנסות מילת מפתח אחרת."
+
+#: build/dashboard.js:1
+msgid "Looking for 3D Viewer extensions?"
+msgstr "מחפשים הרחבות ל-3D Viewer?"
+
+#: build/dashboard.js:1
+msgid "Premium add-ons for 3D Viewer, each with its own license."
+msgstr "הרחבות Premium ל-3D Viewer, כל אחת עם רישיון משלה."
+
+#: build/dashboard.js:1
+msgid "Read the documentation"
+msgstr "קריאת התיעוד"
+
+#: build/dashboard.js:1
+msgid "Open Extensions"
+msgstr "פתיחת ההרחבות"
+
+#: build/dashboard.js:1
+msgid "Uploading…"
+msgstr "מעלה…"
+
+#: build/dashboard.js:1
+msgid "Upload Module"
+msgstr "העלאת מודול"
+
+#: build/dashboard.js:1
+msgid "Install a module from a .zip file."
+msgstr "התקנת מודול מקובץ .zip."
+
+#: build/dashboard.js:1
+msgid "Reload required"
+msgstr "נדרש ריענון"
+
+#: build/dashboard.js:1
+msgid "Later"
+msgstr "מאוחר יותר"
+
+#: build/dashboard.js:1
+msgid "Reload now"
+msgstr "ריענון עכשיו"
+
+#: build/dashboard.js:1
+msgid "Incompatible"
+msgstr "לא תואם"
+
+#: build/dashboard.js:1
+msgid "Missing dependency"
+msgstr "תלות חסרה"
+
+#: build/dashboard.js:1
+msgid "Unlicensed"
+msgstr "ללא רישיון"
+
+#: build/dashboard.js:1
+msgid "Error"
+msgstr "שגיאה"
+
+#: build/dashboard.js:1
+msgid "Installed"
+msgstr "מותקן"
+
+#: build/dashboard.js:1
+msgid "Premium"
+msgstr "Premium"
+
+#: build/dashboard.js:1
+msgid "Requires a Pro license."
+msgstr "דורש רישיון Pro."
+
+#: build/dashboard.js:1
+msgid "Premium add-on."
+msgstr "הרחבת Premium."
+
+#: build/dashboard.js:1
+msgid "Free add-on."
+msgstr "הרחבה חינמית."
+
+#: build/dashboard.js:1
+msgid "Manage in Plugins"
+msgstr "ניהול ב'תוספים'"
+
+#: build/dashboard.js:1
+msgid "Processing…"
+msgstr "מעבד…"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Buy Now · %s"
+msgstr "לרכישה כעת · %s"
+
+#: build/dashboard.js:1
+msgid "Install"
+msgstr "התקנה"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "by %s"
+msgstr "מאת %s"
+
+#: build/dashboard.js:1
+msgid "Requires:"
+msgstr "דרישות:"
+
+#: build/dashboard.js:1
+msgid "Available with a 3D Viewer Pro license."
+msgstr "זמין עם רישיון 3D Viewer Pro."
+
+#: build/dashboard.js:1
+msgid "Enabled"
+msgstr "מופעל"
+
+#: build/dashboard.js:1
+msgid "Disabled"
+msgstr "מושבת"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Enable %s"
+msgstr "הפעלת %s"
+
+#: build/dashboard.js:1
+msgid "Deactivate license"
+msgstr "ביטול הפעלת הרישיון"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "License key for %s"
+msgstr "מפתח רישיון עבור %s"
+
+#: build/dashboard.js:1
+msgid "Enter license key"
+msgstr "הזנת מפתח רישיון"
+
+#: build/dashboard.js:1
+msgid "Buy license"
+msgstr "רכישת רישיון"
+
+#: build/dashboard.js:1
+msgid "Bundled with the plugin, so it cannot be deleted."
+msgstr "מגיע יחד עם התוסף, ולכן לא ניתן למחוק אותו."
+
+#: build/dashboard.js:1
+msgid "Bundled"
+msgstr "מובנה"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Delete %s?"
+msgstr "למחוק את %s?"
+
+#: build/dashboard.js:1
+msgid "Deleting…"
+msgstr "מוחק…"
+
+#: build/dashboard.js:1
+msgid "Delete"
+msgstr "מחיקה"
+
+#: build/dashboard.js:1
+msgid "Cancel"
+msgstr "ביטול"
+
+#: build/dashboard.js:1
+msgid "Included in your Max plan."
+msgstr "כלולה בתוכנית Max שלך."
+
+#: build/dashboard.js:1
+msgid "Could not load the extensions list."
+msgstr "לא ניתן היה לטעון את רשימת ההרחבות."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s enabled. Reload the page for this to take effect."
+msgstr "%s הופעל. יש לרענן את העמוד כדי שהשינוי ייכנס לתוקף."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s disabled. Reload the page for this to take effect."
+msgstr "%s הושבת. יש לרענן את העמוד כדי שהשינוי ייכנס לתוקף."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed and active."
+msgstr "%s מותקן ופעיל."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Enable it to use it."
+msgstr "%s מותקן. יש להפעיל אותו כדי להשתמש בו."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Activate it to use it."
+msgstr "%s מותקן. יש להפעיל אותו כדי להשתמש בו."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be installed."
+msgstr "לא ניתן היה להתקין את %s."
+
+#: build/dashboard.js:1
+msgid "The license request failed."
+msgstr "בקשת הרישיון נכשלה."
+
+#: build/dashboard.js:1
+msgid "License deactivated."
+msgstr "הרישיון בוטל."
+
+#: build/dashboard.js:1
+msgid "License activated."
+msgstr "הרישיון הופעל."
+
+#: build/dashboard.js:1
+msgid "This license has expired. Renew it to activate the extension."
+msgstr "פג תוקף הרישיון הזה. יש לחדש אותו כדי להפעיל את ההרחבה."
+
+#: build/dashboard.js:1
+msgid "That key could not be activated. Check it and try again."
+msgstr "לא ניתן היה להפעיל את המפתח הזה. יש לבדוק אותו ולנסות שוב."
+
+#: build/dashboard.js:1
+msgid "The license is not active yet. Reload if it does not appear."
+msgstr "הרישיון עדיין אינו פעיל. יש לרענן אם הוא אינו מופיע."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Module"
+msgid_plural "%d Modules"
+msgstr[0] "%d מודול"
+msgstr[1] "%d מודולים"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Extension"
+msgid_plural "%d Extensions"
+msgstr[0] "%d הרחבה"
+msgstr[1] "%d הרחבות"
+
+#: build/dashboard.js:1
+msgid "Modules"
+msgstr "מודולים"
+
+#: build/dashboard.js:1
+msgid "Supercharge Your 3D Viewer"
+msgstr "שדרוג עוצמתי ל-3D Viewer שלך"
+
+#: build/dashboard.js:1
+msgid "Add features to 3D Viewer without installing another plugin. Modules use your 3D Viewer license."
+msgstr "הוספת תכונות ל-3D Viewer בלי להתקין תוסף נוסף. המודולים משתמשים ברישיון 3D Viewer שלך."
+
+#: build/dashboard.js:1
+msgid "Extend 3D Viewer with powerful add-ons. Each extension manages its own license independently."
+msgstr "אפשר להרחיב את 3D Viewer עם הרחבות עוצמתיות. כל הרחבה מנהלת את הרישיון שלה באופן עצמאי."
+
+#: build/dashboard.js:1
+msgid "Included in Max"
+msgstr "כלולות ב-Max"
+
+#: build/dashboard.js:1
+msgid "Plugin License"
+msgstr "רישיון התוסף"
+
+#: build/dashboard.js:1
+msgid "Own License Each"
+msgstr "רישיון נפרד לכל אחת"
+
+#: build/dashboard.js:1
+msgid "Extensions and modules"
+msgstr "הרחבות ומודולים"
+
+#: build/dashboard.js:1
+msgid "Refresh"
+msgstr "ריענון"
+
+#: build/dashboard.js:1
+msgid "Search modules..."
+msgstr "חיפוש מודולים..."
+
+#: build/dashboard.js:1
+msgid "Search extensions..."
+msgstr "חיפוש הרחבות..."
+
+#: build/dashboard.js:1
+msgid "Search modules"
+msgstr "חיפוש מודולים"
+
+#: build/dashboard.js:1
+msgid "Search extensions"
+msgstr "חיפוש הרחבות"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is uploaded."
+msgstr "%s הועלה."
+
+#: build/dashboard.js:1
+msgid "Module uploaded."
+msgstr "המודול הועלה."
+
+#: build/dashboard.js:1
+msgid "The module could not be uploaded."
+msgstr "לא ניתן היה להעלות את המודול."
+
+#: build/dashboard.js:1
+msgid "Filter modules"
+msgstr "סינון מודולים"
+
+#: build/dashboard.js:1
+msgid "Filter extensions"
+msgstr "סינון הרחבות"
+
+#: build/dashboard.js:1
+msgid "No modules match. Try a different filter or keyword."
+msgstr "אין מודולים תואמים. יש לנסות מסנן או מילת מפתח אחרים."
+
+#: build/dashboard.js:1
+msgid "No modules are available yet."
+msgstr "עדיין אין מודולים זמינים."
+
+#: build/dashboard.js:1
+msgid "No extensions match. Try a different filter or keyword."
+msgstr "אין הרחבות תואמות. יש לנסות מסנן או מילת מפתח אחרים."
+
+#: build/dashboard.js:1
+msgid "No extensions are available yet."
+msgstr "עדיין אין הרחבות זמינות."
+
+#: build/dashboard.js:1
+msgid "The change could not be saved."
+msgstr "לא ניתן היה לשמור את השינוי."
+
+#: build/dashboard.js:1
+msgid "Checkout is unavailable."
+msgstr "התשלום אינו זמין."
+
+#: build/dashboard.js:1
+msgid "Checkout failed to open."
+msgstr "פתיחת התשלום נכשלה."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is deleted."
+msgstr "%s נמחק."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be deleted."
+msgstr "לא ניתן היה למחוק את %s."
+
+#: build/dashboard.js:1
+msgid "Need help with extensions?"
+msgstr "צריכים עזרה עם הרחבות?"
+
+#: build/dashboard.js:1
+msgid "Check out our <a>documentation</a> or contact our support team for assistance."
+msgstr "לעזרה, אפשר לעיין ב<a>תיעוד</a> שלנו או לפנות לצוות התמיכה שלנו."
+
+#: build/dashboard.js:1
+msgid "Add a 3D Model Viewer to WordPress with One Block"
+msgstr "הוספת מציג מודלים תלת-ממדיים ל-WordPress עם בלוק אחד"
+
+#: build/dashboard.js:1
+msgid "Add one block, pick one model file, and visitors can spin it right away."
+msgstr "מוסיפים בלוק אחד, בוחרים קובץ מודל אחד, והמבקרים יכולים לסובב אותו מיד."
+
+#: build/dashboard.js:1
+msgid "Getting started"
+msgstr "צעדים ראשונים"
+
+#: build/dashboard.js:1
+msgid "Camera Controls: Starting View, Reset and Lock"
+msgstr "פקדי מצלמה: תצוגת פתיחה, איפוס ונעילה"
+
+#: build/dashboard.js:1
+msgid "Choose the angle a model opens on and stop visitors flipping it upside down."
+msgstr "בחירת הזווית שבה מודל נפתח, ומניעה ממבקרים להפוך אותו."
+
+#: build/dashboard.js:1
+msgid "Camera & controls"
+msgstr "מצלמה ופקדים"
+
+#: build/dashboard.js:1
+msgid "Customise Your 3D Viewer Control Layout"
+msgstr "התאמה אישית של פריסת הפקדים במציג התלת-ממד"
+
+#: build/dashboard.js:1
+msgid "Rename, resize, reorder and move all seven viewer buttons."
+msgstr "שינוי השם, הגודל, הסדר והמיקום של כל שבעת כפתורי המציג."
+
+#: build/dashboard.js:1
+msgid "HDR Lighting for 3D Models: Compare Four Setups"
+msgstr "תאורת HDR למודלים תלת-ממדיים: השוואה בין ארבע תצורות"
+
+#: build/dashboard.js:1
+msgid "See one toy car under four lighting setups, from default light to studio HDR."
+msgstr "צפייה במכונית צעצוע אחת בארבע תצורות תאורה, מתאורת ברירת המחדל ועד HDR של סטודיו."
+
+#: build/dashboard.js:1
+msgid "Choose a Style for Your 3D Model Hotspots"
+msgstr "בחירת סגנון לנקודות החמות של המודל התלת-ממדי"
+
+#: build/dashboard.js:1
+msgid "Compare four hotspot styles on the same chair, from plain text tags to hover cards."
+msgstr "השוואה בין ארבעה סגנונות של נקודות חמות על אותו כיסא, מתגיות טקסט פשוטות ועד כרטיסים בריחוף."
+
+#: build/dashboard.js:1
+msgid "Show Image and Video Hotspots on a 3D Model"
+msgstr "הצגת נקודות חמות עם תמונה ווידאו על מודל תלת-ממדי"
+
+#: build/dashboard.js:1
+msgid "Click pins on a watch to open a close-up photo, play a video or follow a link."
+msgstr "לחיצה על סיכות בשעון כדי לפתוח תמונת תקריב, להפעיל וידאו או לעבור לקישור."
+
+#: build/dashboard.js:1
+msgid "Create an Interactive 3D Product Tour in WordPress"
+msgstr "יצירת סיור מוצר תלת-ממדי אינטראקטיבי ב-WordPress"
+
+#: build/dashboard.js:1
+msgid "Click numbered stops and the camera glides to each close-up in the order you set."
+msgstr "לחיצה על תחנות ממוספרות, והמצלמה גולשת לכל תקריב בסדר שקבעת."
+
+#: build/dashboard.js:1
+msgid "AR Product Viewer for WordPress: See It in Your Room"
+msgstr "מציג מוצרים במציאות רבודה ל-WordPress: לראות את זה בחדר שלך"
+
+#: build/dashboard.js:1
+msgid "Check the sofa’s size with a ruler, then place it true to size on your floor."
+msgstr "בדיקת גודל הספה בעזרת סרגל, ואז הצבתה בגודל אמיתי על הרצפה שלך."
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WordPress With 5 Colourways"
+msgstr "מגדיר מוצרים תלת-ממדי ל-WordPress עם 5 שילובי צבעים"
+
+#: build/dashboard.js:1
+msgid "Switch a sofa between five colourways with no page reloads, all from one 3.1 MB file."
+msgstr "החלפת ספה בין חמישה שילובי צבעים ללא רענון העמוד, הכול מקובץ אחד של 3.1 MB."
+
+#: build/dashboard.js:1
+msgid "Variants & textures"
+msgstr "וריאנטים וטקסטורות"
+
+#: build/dashboard.js:1
+msgid "Play Animated 3D Models With Clickable Pins"
+msgstr "הפעלת מודלים תלת-ממדיים מונפשים עם סיכות לחיצות"
+
+#: build/dashboard.js:1
+msgid "Watch a bee animate, switch its animations from a dropdown, or click a pin to play one."
+msgstr "צפייה בדבורה מונפשת, החלפת האנימציות שלה מתוך רשימה נפתחת, או לחיצה על סיכה כדי להפעיל אחת מהן."
+
+#: build/dashboard.js:1
+msgid "Change 3D Model Colours Without Re-exporting the File"
+msgstr "שינוי צבעים של מודל תלת-ממדי ללא ייצוא מחדש של הקובץ"
+
+#: build/dashboard.js:1
+msgid "Give one model three different colours from inside WordPress, with no Blender needed."
+msgstr "אפשר לתת למודל אחד שלושה צבעים שונים מתוך WordPress, ללא צורך ב-Blender."
+
+#: build/dashboard.js:1
+msgid "3D Model Gallery for WordPress: Many Models, One Viewer"
+msgstr "גלריית מודלים תלת-ממדיים ל-WordPress: מודלים רבים, מציג אחד"
+
+#: build/dashboard.js:1
+msgid "Browse a lamp, a chair and a sofa in one viewer using thumbnails or arrows."
+msgstr "דפדוף בין מנורה, כיסא וספה במציג אחד באמצעות תמונות מוקטנות או חיצים."
+
+#: build/dashboard.js:1
+msgid "Galleries"
+msgstr "גלריות"
+
+#: build/dashboard.js:1
+msgid "Fast-Loading 3D Models on Mobile With a Poster Image"
+msgstr "מודלים תלת-ממדיים שנטענים מהר במובייל עם תמונת פוסטר"
+
+#: build/dashboard.js:1
+msgid "Phones get a light 322 KB poster image instead of a 9.6 MB 3D model."
+msgstr "טלפונים מקבלים תמונת פוסטר קלה של 322 KB במקום מודל תלת-ממדי של 9.6 MB."
+
+#: build/dashboard.js:1
+msgid "Performance & mobile"
+msgstr "ביצועים ומובייל"
+
+#: build/dashboard.js:1
+msgid "Show Real-World 3D Model Dimensions in WordPress"
+msgstr "הצגת המידות האמיתיות של מודלים תלת-ממדיים ב-WordPress"
+
+#: build/dashboard.js:1
+msgid "See width, height and depth measured live, and how to fix a file made off-scale."
+msgstr "צפייה ברוחב, בגובה ובעומק שנמדדים בזמן אמת, ואיך לתקן קובץ שנוצר בקנה מידה שגוי."
+
+#: build/dashboard.js:1
+msgid "A WordPress STL Viewer for CAD and 3D Printing Files"
+msgstr "מציג STL ל-WordPress לקובצי CAD והדפסה תלת-ממדית"
+
+#: build/dashboard.js:1
+msgid "Show STL, STEP, OBJ and FBX files for free, with no conversion, in the Advanced viewer."
+msgstr "הצגת קובצי STL, STEP, OBJ ו-FBX בחינם, ללא המרה, במציג המתקדם."
+
+#: build/dashboard.js:1
+msgid "Formats"
+msgstr "פורמטים"
+
+#: build/dashboard.js:1
+msgid "Build a Full-Width 3D Hero Section for WordPress"
+msgstr "בניית אזור Hero תלת-ממדי ברוחב מלא ל-WordPress"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Fill the top of a page at %1$s of the screen height, or sit at %2$s beside text."
+msgstr "מילוי החלק העליון של עמוד בגובה %1$s מגובה המסך, או הצבה לצד טקסט בגובה %2$s."
+
+#: build/dashboard.js:1
+msgid "Styling & embedding"
+msgstr "עיצוב והטמעה"
+
+#: build/dashboard.js:1
+msgid "Environment & Skybox Images for 3D Models in WordPress"
+msgstr "תמונות סביבה ו-Skybox למודלים תלת-ממדיים ב-WordPress"
+
+#: build/dashboard.js:1
+msgid "Light a model with an HDR photo, then show it as the background. Both settings are in the free plugin."
+msgstr "תאורת מודל באמצעות תמונת HDR, ואז הצגתה כרקע. שתי ההגדרות נמצאות בתוסף החינמי."
+
+#: build/dashboard.js:1
+msgid "Add the Block"
+msgstr "הוספת הבלוק"
+
+#: build/dashboard.js:1
+msgid "In the block editor, click <strong>+</strong> or type <strong>/3D Model Viewer</strong> to insert the block."
+msgstr "בעורך הבלוקים, יש ללחוץ על <strong>+</strong> או להקליד <strong>/מציג מודלים תלת-ממדיים</strong> כדי להוסיף את הבלוק."
+
+#: build/dashboard.js:1
+msgid "Open Editor"
+msgstr "פתיחת העורך"
+
+#: build/dashboard.js:1
+msgid "Upload & Configure"
+msgstr "העלאה והגדרה"
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, auto-rotate, and lighting right in the block sidebar."
+msgstr "יש להוסיף את קובץ התלת-ממד (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> ועוד) ולהתאים את הגודל, פקדי המצלמה, הסיבוב האוטומטי והתאורה ישירות בסרגל הצדדי של הבלוק."
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Publish"
+msgstr "פרסום"
+
+#: build/dashboard.js:1
+msgid "Preview the interactive model, then publish your post or page."
+msgstr "יש לצפות בתצוגה מקדימה של המודל האינטראקטיבי, ואז לפרסם את הפוסט או העמוד."
+
+#: build/dashboard.js:1
+msgid "Add the Widget"
+msgstr "הוספת הווידג'ט"
+
+#: build/dashboard.js:1
+msgid "Edit any page with Elementor, search the widget panel for <strong>Model Viewer</strong>, and drag it onto your layout."
+msgstr "יש לערוך עמוד כלשהו עם Elementor, לחפש <strong>מציג מודלים</strong> בחלונית הווידג'טים ולגרור אותו אל הפריסה."
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, and auto-rotate in the widget settings."
+msgstr "יש להוסיף את קובץ התלת-ממד (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> ועוד) ולהתאים את הגודל, פקדי המצלמה והסיבוב האוטומטי בהגדרות הווידג'ט."
+
+#: build/dashboard.js:1
+msgid "Fine-tune the layout, then click <strong>Publish</strong>."
+msgstr "יש לכוונן את הפריסה ואז ללחוץ על <strong>פרסום</strong>."
+
+#: build/dashboard.js:1
+msgid "Create a 3D Model"
+msgstr "יצירת מודל תלת-ממדי"
+
+#: build/dashboard.js:1
+msgid "Go to <strong>3D Viewer &rsaquo; Add New</strong>, upload your file, and publish the model."
+msgstr "יש לעבור אל <strong>3D Viewer &rsaquo; הוספת חדש</strong>, להעלות את הקובץ ולפרסם את המודל."
+
+#: build/dashboard.js:1
+msgid "Add New Model"
+msgstr "הוספת מודל חדש"
+
+#: build/dashboard.js:1
+msgid "Copy the Shortcode"
+msgstr "העתקת השורטקוד"
+
+#: build/dashboard.js:1
+msgid "Use the <strong>Copy Shortcode</strong> button on the model edit screen (or the <strong>ShortCode</strong> column in the models list) to grab its <code>[3d_viewer id=\"…\"]</code> code."
+msgstr "יש להשתמש בכפתור <strong>העתקת שורטקוד</strong> במסך עריכת המודל (או בעמודה <strong>שורטקוד</strong> ברשימת המודלים) כדי לקבל את הקוד <code>[3d_viewer id=\"…\"]</code> שלו."
+
+#: build/dashboard.js:1
+msgid "Paste & Publish"
+msgstr "הדבקה ופרסום"
+
+#: build/dashboard.js:1
+msgid "Paste the shortcode into any post, page, or widget, then update to view your interactive 3D model."
+msgstr "יש להדביק את השורטקוד בפוסט, בעמוד או בווידג'ט כלשהו, ואז לעדכן כדי לראות את המודל התלת-ממדי האינטראקטיבי."
+
+#: build/dashboard.js:1
+msgid "Round viewer buttons with outline icons and a larger touch area"
+msgstr "כפתורי מציג עגולים עם סמלי קו מתאר ואזור מגע גדול יותר"
+
+#: build/dashboard.js:1
+msgid "Larger AR QR code card, titled View in AR"
+msgstr "כרטיס קוד QR גדול יותר למציאות רבודה, עם הכותרת 'צפייה במציאות רבודה'"
+
+#: build/dashboard.js:1
+msgid "FluentCart integration: show 3D models on FluentCart product pages"
+msgstr "שילוב עם FluentCart: הצגת מודלים תלת-ממדיים בעמודי המוצר של FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan integration: vendors can add 3D models to their own products"
+msgstr "שילוב עם Dokan: מוכרים יכולים להוסיף מודלים תלת-ממדיים למוצרים שלהם"
+
+#: build/dashboard.js:1
+msgid "New admin interface, with a switch back to Classic in Settings"
+msgstr "ממשק ניהול חדש, עם אפשרות לחזור לממשק הקלאסי בהגדרות"
+
+#: build/dashboard.js:1
+msgid "Redesigned Help & Demos dashboard"
+msgstr "לוח בקרה 'עזרה והדגמות' בעיצוב חדש"
+
+#: build/dashboard.js:1
+msgid "Interactive hotspots and annotations"
+msgstr "נקודות חמות וביאורים אינטראקטיביים"
+
+#: build/dashboard.js:1
+msgid "Multiple models in one viewer gallery"
+msgstr "מספר מודלים בגלריית מציג אחת"
+
+#: build/dashboard.js:1
+msgid "A 3D model for each WooCommerce variation"
+msgstr "מודל תלת-ממדי לכל וריאציה של WooCommerce"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "%1$s is larger than %2$s MB, the maximum size for 3D files."
+msgstr "%1$s גדול מ-%2$s MB, הגודל המרבי לקובצי תלת-ממד."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Maximum upload file size: %s MB."
+msgstr "גודל קובץ מרבי להעלאה: %s MB."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Only %s files can be used here."
+msgstr "ניתן להשתמש כאן רק בקובצי %s."
+
+#: build/dokan-vendor.js:1
+msgid "Select a 3D model (GLB)"
+msgstr "בחירת מודל תלת-ממדי (GLB)"
+
+#: build/dokan-vendor.js:1
+msgid "Select a poster image"
+msgstr "בחירת תמונת פוסטר"
+
+#: build/dokan-vendor.js:1
+msgid "Select a USDZ model for iOS AR"
+msgstr "בחירת מודל USDZ למציאות רבודה ב-iOS"
+
+#: build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Use this file"
+msgstr "שימוש בקובץ זה"
+
+#: build/dokan-vendor.js:1
+msgid "The media library is not available on this page. Please reload and try again."
+msgstr "ספריית המדיה אינה זמינה בעמוד זה. יש לרענן את העמוד ולנסות שוב."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Please choose a %s file."
+msgstr "יש לבחור קובץ %s."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "This file is %1$s MB. The maximum size is %2$s MB."
+msgstr "גודל הקובץ הוא %1$s MB. הגודל המרבי הוא %2$s MB."
+
+#: build/dokan-vendor.js:1
+msgid "The 3D settings of this product are managed by the marketplace admin."
+msgstr "הגדרות התלת-ממד של מוצר זה מנוהלות על ידי מנהל זירת המסחר."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Upload %s"
+msgstr "העלאת %s"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "GLB file, up to %s MB."
+msgstr "קובץ GLB, עד %s MB."
+
+#: build/dokan-vendor.js:1
+msgid "GLB file."
+msgstr "קובץ GLB."
+
+#: build/dokan-vendor.js:1
+msgid "Add a 3D model first."
+msgstr "יש להוסיף קודם מודל תלת-ממדי."
+
+#: build/dokan-vendor.js:1
+msgid "Shown while the model loads."
+msgstr "מוצג בזמן טעינת המודל."
+
+#: build/dokan-vendor.js:1
+msgid "Let shoppers view the model in their space."
+msgstr "מאפשר לקונים לצפות במודל במרחב שלהם."
+
+#: build/fluentcart-admin.js:1
+msgid "Loading the 3D settings…"
+msgstr "טוען את הגדרות התלת-ממד…"
+
+#: build/fluentcart-admin.js:1
+msgid "Unsaved Changes"
+msgstr "שינויים שלא נשמרו"
+
+#: build/fluentcart-admin.js:1
+msgid "Discard"
+msgstr "ביטול"
+
+#: build/fluentcart-admin.js:1
+msgid "Updating…"
+msgstr "מעדכן…"
+
+#: build/fluentcart-admin.js:1
+msgid "Update"
+msgstr "עדכון"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a 3D model"
+msgstr "בחירת מודל תלת-ממדי"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a poster image"
+msgstr "בחירת תמונת פוסטר"
+
+#: build/fluentcart-admin.js:1
+msgid "The Advanced viewer has no preview here. Save, then open the product page."
+msgstr "למציג המתקדם אין תצוגה מקדימה כאן. יש לשמור ואז לפתוח את עמוד המוצר."
+
+#: build/fluentcart-admin.js:1
+msgid "Pick a model file to see it here."
+msgstr "יש לבחור קובץ מודל כדי לראות אותו כאן."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "Request failed (HTTP %d)."
+msgstr "הבקשה נכשלה (HTTP %d)."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "This does not look like a 3D model file. Accepted: %s."
+msgstr "נראה שזה אינו קובץ מודל תלת-ממדי. פורמטים נתמכים: %s."
+
+#: build/fluentcart-admin.js:1
+msgid "Saved."
+msgstr "נשמר."
+
+#: build/fluentcart-admin.js:1
+msgid "Lite viewer (GLB, glTF)"
+msgstr "מציג Lite (GLB, glTF)"
+
+#: build/fluentcart-admin.js:1
+msgid "Advanced viewer (OBJ, STL, FBX and more)"
+msgstr "מציג מתקדם (OBJ, STL, FBX ועוד)"
+
+#: build/fluentcart-admin.js:1
+msgid "Model file"
+msgstr "קובץ המודל"
+
+#: build/fluentcart-admin.js:1
+msgid "A link to the file, or pick one from the Media Library."
+msgstr "קישור לקובץ, או בחירת קובץ מספריית המדיה."
+
+#: build/fluentcart-admin.js:1
+msgid "Media Library"
+msgstr "ספריית מדיה"
+
+#: build/fluentcart-admin.js:1
+msgid "Shown while the model loads, and as the gallery thumbnail."
+msgstr "מוצג בזמן טעינת המודל, וכתמונה המוקטנת של הגלריה."
+
+#: build/fluentcart-admin.js:1
+msgid "Shown as the gallery thumbnail."
+msgstr "מוצג כתמונה המוקטנת של הגלריה."
+
+#: build/fluentcart-admin.js:1
+msgid "Position"
+msgstr "מיקום"
+
+#: build/fluentcart-admin.js:1
+msgid "Where the viewer sits on the product page."
+msgstr "היכן ממוקם המציג בעמוד המוצר."
+
+#: build/fluentcart-admin.js:1
+msgid "Open on the 3D model"
+msgstr "פתיחה על המודל התלת-ממדי"
+
+#: build/fluentcart-admin.js:1
+msgid "The model shows first; the product photos stay one thumbnail away."
+msgstr "המודל מוצג ראשון; תמונות המוצר נמצאות במרחק לחיצה אחת, בתמונות המוקטנות."
+
+#: build/fluentcart-admin.js:1
+msgid "transparent, a hex colour such as #f4f4f4, or rgb()."
+msgstr "transparent, צבע הקסדצימלי כמו #f4f4f4, או rgb()."
+
+#: build/fluentcart-admin.js:1
+msgid "Height (px)"
+msgstr "גובה (px)"
+
+#: build/fluentcart-admin.js:1
+msgid "Above, below or instead of the gallery. The thumbnail slot fills the gallery box."
+msgstr "מעל הגלריה, מתחתיה או במקומה. במיקום התמונה המוקטנת, המציג ממלא את כל תיבת הגלריה."
+
+#: build/fluentcart-admin.js:1
+msgid "Changes save with the Update bar that appears after an edit (or Ctrl+S / ⌘S)."
+msgstr "השינויים נשמרים דרך סרגל 'עדכון' שמופיע לאחר עריכה (או Ctrl+S / ⌘S)."
+
+#: build/fluentcart-admin.js:1
+msgid "You have unsaved changes. Leave anyway?"
+msgstr "ישנם שינויים שלא נשמרו. לצאת בכל זאת?"
+
+#: build/onboarding.js:1
+msgid "What's included"
+msgstr "מה כלול"
+
+#: build/onboarding.js:1
+msgid "How you'll add models"
+msgstr "איך יתווספו המודלים"
+
+#: build/onboarding.js:1
+msgid "Setup progress"
+msgstr "התקדמות ההגדרה"
+
+#: build/onboarding.js:1
+msgid "Exit Setup"
+msgstr "יציאה מההגדרה"
+
+#: build/onboarding.js:1
+msgid "Easy Setup"
+msgstr "הגדרה קלה"
+
+#: build/onboarding.js:1
+msgid "Upload your 3D model and configure in minutes."
+msgstr "אפשר להעלות את המודל התלת-ממדי ולהגדיר אותו תוך דקות."
+
+#: build/onboarding.js:1
+msgid "Interactive Experience"
+msgstr "חוויה אינטראקטיבית"
+
+#: build/onboarding.js:1
+msgid "Let your visitors rotate, zoom and explore."
+msgstr "אפשר לתת למבקרים לסובב, לבצע זום ולחקור."
+
+#: build/onboarding.js:1
+msgid "Works Everywhere"
+msgstr "עובד בכל מקום"
+
+#: build/onboarding.js:1
+msgid "Built for WordPress, works on all devices."
+msgstr "נבנה עבור WordPress, עובד בכל המכשירים."
+
+#: build/onboarding.js:1
+msgid "3D Viewer tutorial video"
+msgstr "סרטון הדרכה של 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Close video"
+msgstr "סגירת הווידאו"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Hello %s 👋"
+msgstr "שלום %s 👋"
+
+#: build/onboarding.js:1
+msgid "Welcome to 3D Viewer"
+msgstr "ברוכים הבאים ל-3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Bring your products to life with interactive 3D models. Let's set up your first model and get started in just a few steps."
+msgstr "אפשר להפיח חיים במוצרים שלך עם מודלים תלת-ממדיים אינטראקטיביים. בואו נגדיר את המודל הראשון ונתחיל בכמה צעדים בלבד."
+
+#: build/onboarding.js:1
+msgid "A 3D model of a lounge chair with rotate, zoom, pan and AR view controls"
+msgstr "מודל תלת-ממדי של כורסת טרקלין עם פקדי סיבוב, זום, הזזה וצפייה במציאות רבודה"
+
+#: build/onboarding.js:1
+msgid "Need help?"
+msgstr "צריכים עזרה?"
+
+#: build/onboarding.js:1
+msgid "Watch the 2-minute tutorial"
+msgstr "צפייה במדריך בן 2 דקות"
+
+#: build/onboarding.js:1
+msgid "Let's Get Started"
+msgstr "בואו נתחיל"
+
+#: build/onboarding.js:1
+msgid "2nd step"
+msgstr "שלב 2"
+
+#: build/onboarding.js:1
+msgid "What's included with 3D Viewer?"
+msgstr "מה כלול ב-3D Viewer?"
+
+#: build/onboarding.js:1
+msgid "Everything you need to create interactive 3D experiences on your WordPress site. Your licence is active, so every feature below is unlocked."
+msgstr "כל מה שצריך כדי ליצור חוויות תלת-ממד אינטראקטיביות באתר WordPress שלך. הרישיון שלך פעיל, ולכן כל התכונות שלהלן פתוחות."
+
+#: build/onboarding.js:1
+msgid "Everything marked Included works right now on the free version. Pro unlocks the rest whenever you need it."
+msgstr "כל מה שמסומן 'כלול' עובד כבר עכשיו בגרסה החינמית. Pro פותח את השאר בכל פעם שיהיה בו צורך."
+
+#: build/onboarding.js:1
+msgid "Wide Format Support"
+msgstr "תמיכה רחבה בפורמטים"
+
+#: build/onboarding.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS, and more — upload the file you already have."
+msgstr "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS ועוד — אפשר להעלות את הקובץ שכבר יש לך."
+
+#: build/onboarding.js:1
+msgid "Gutenberg & Elementor"
+msgstr "Gutenberg ו-Elementor"
+
+#: build/onboarding.js:1
+msgid "Place a model with a block, the Elementor widget, or a shortcode anywhere."
+msgstr "הצבת מודל בכל מקום באמצעות בלוק, הווידג'ט של Elementor או שורטקוד."
+
+#: build/onboarding.js:1
+msgid "WooCommerce Viewers"
+msgstr "מציגים ל-WooCommerce"
+
+#: build/onboarding.js:1
+msgid "Show a rotatable 3D model above, below, or instead of the product gallery."
+msgstr "הצגת מודל תלת-ממדי שניתן לסובב מעל גלריית המוצר, מתחתיה או במקומה."
+
+#: build/onboarding.js:1
+msgid "Responsive & Mobile Ready"
+msgstr "רספונסיבי ומוכן למובייל"
+
+#: build/onboarding.js:1
+msgid "Adapts to any screen, with touch controls and a poster image while loading."
+msgstr "מתאים את עצמו לכל מסך, עם פקדי מגע ותמונת פוסטר בזמן הטעינה."
+
+#: build/onboarding.js:1
+msgid "Augmented Reality"
+msgstr "מציאות רבודה"
+
+#: build/onboarding.js:1
+msgid "View models in the room with WebXR, Scene Viewer, and iOS Quick Look."
+msgstr "צפייה במודלים בתוך החדר עם WebXR, Scene Viewer ו-iOS Quick Look."
+
+#: build/onboarding.js:1
+msgid "Hotspots & Initial View"
+msgstr "נקודות חמות ותצוגה ראשונית"
+
+#: build/onboarding.js:1
+msgid "Annotate parts of the model and choose the exact camera angle it opens on."
+msgstr "הוספת ביאורים לחלקים של המודל ובחירת זווית המצלמה המדויקת שבה הוא נפתח."
+
+#: build/onboarding.js:1
+msgid "And much more"
+msgstr "ועוד הרבה"
+
+#: build/onboarding.js:1
+msgid "Lighting, shadow and exposure control, axis locking, auto-rotate and fullscreen options."
+msgstr "שליטה בתאורה, בצל ובחשיפה, נעילת צירים, סיבוב אוטומטי ואפשרויות מסך מלא."
+
+#: build/onboarding.js:1
+msgid "Axis locking, auto-rotate, custom camera angle and hotspot annotations."
+msgstr "נעילת צירים, סיבוב אוטומטי, זווית מצלמה מותאמת אישית וביאורים עם נקודות חמות."
+
+#: build/onboarding.js:1
+msgid "Back"
+msgstr "חזרה"
+
+#: build/onboarding.js:1
+msgid "Upgrade to Pro"
+msgstr "שדרוג ל-Pro"
+
+#: build/onboarding.js:1
+msgid "Next"
+msgstr "הבא"
+
+#: build/onboarding.js:1
+msgid "Paste [3d_viewer id=\"…\"] into any post or widget"
+msgstr "יש להדביק את [3d_viewer id=\"…\"] בכל פוסט או וידג'ט"
+
+#: build/onboarding.js:1
+msgid "Gutenberg"
+msgstr "Gutenberg"
+
+#: build/onboarding.js:1
+msgid "Insert the 3D Model Viewer block in the editor"
+msgstr "יש להוסיף את הבלוק 'מציג מודלים תלת-ממדיים' בעורך"
+
+#: build/onboarding.js:1
+msgid "Elementor"
+msgstr "Elementor"
+
+#: build/onboarding.js:1
+msgid "Drag the Model Viewer widget into a section"
+msgstr "יש לגרור את הווידג'ט 'מציג מודלים' לתוך מקטע"
+
+#: build/onboarding.js:1
+msgid "Last step"
+msgstr "שלב אחרון"
+
+#: build/onboarding.js:1
+msgid "How will you add models?"
+msgstr "איך יתווספו המודלים?"
+
+#: build/onboarding.js:1
+msgid "Pick how you usually build pages and the steps below will match. You can still use any of the other methods later."
+msgstr "יש לבחור איך בדרך כלל נבנים העמודים שלך, והשלבים שלהלן יותאמו. עדיין אפשר להשתמש בכל אחת מהשיטות האחרות בהמשך."
+
+#: build/onboarding.js:1
+msgid "Preferred method"
+msgstr "שיטה מועדפת"
+
+#: build/onboarding.js:1
+msgid "Three ways to add a model — pick one above for step-by-step instructions:"
+msgstr "שלוש דרכים להוסיף מודל — יש לבחור אחת למעלה לקבלת הוראות שלב אחר שלב:"
+
+#: build/onboarding.js:1
+msgid "Edit with Elementor"
+msgstr "עריכה עם Elementor"
+
+#: build/onboarding.js:1
+msgid "Open any page in the editor."
+msgstr "יש לפתוח עמוד כלשהו בעורך."
+
+#: build/onboarding.js:1
+msgid "Drag the widget"
+msgstr "גרירת הווידג'ט"
+
+#: build/onboarding.js:1
+msgid "Find Model Viewer in the widget panel."
+msgstr "יש למצוא את 'מציג מודלים' בחלונית הווידג'טים."
+
+#: build/onboarding.js:1
+msgid "Set the model file"
+msgstr "הגדרת קובץ המודל"
+
+#: build/onboarding.js:1
+msgid "Pick a model and publish."
+msgstr "יש לבחור מודל ולפרסם."
+
+#: build/onboarding.js:1
+msgid "Add a 3D model"
+msgstr "הוספת מודל תלת-ממדי"
+
+#: build/onboarding.js:1
+msgid "3D Viewer → Add New, then save."
+msgstr "3D Viewer ← הוספת חדש, ואז שמירה."
+
+#: build/onboarding.js:1
+msgid "Copy the shortcode"
+msgstr "העתקת השורטקוד"
+
+#: build/onboarding.js:1
+msgid "Shown after saving the model."
+msgstr "מוצג לאחר שמירת המודל."
+
+#: build/onboarding.js:1
+msgid "Paste it anywhere"
+msgstr "אפשר להדביק אותו בכל מקום"
+
+#: build/onboarding.js:1
+msgid "Any post, page, widget or builder."
+msgstr "כל פוסט, עמוד, וידג'ט או בונה עמודים."
+
+#: build/onboarding.js:1
+msgid "Add the block"
+msgstr "הוספת הבלוק"
+
+#: build/onboarding.js:1
+msgid "Search for \"3D Model Viewer\" in the editor."
+msgstr "יש לחפש 'מציג מודלים תלת-ממדיים' בעורך."
+
+#: build/onboarding.js:1
+msgid "Paste the model URL"
+msgstr "יש להדביק את כתובת ה-URL של המודל"
+
+#: build/onboarding.js:1
+msgid "Or upload a file from the Media Library."
+msgstr "או להעלות קובץ מספריית המדיה."
+
+#: build/onboarding.js:1
+msgid "The viewer renders on the page."
+msgstr "המציג מוצג בעמוד."
+
+#: build/onboarding.js:1
+msgid "Go to Dashboard"
+msgstr "חזרה ללוח הבקרה"
+
+#: build/onboarding.js:1
+msgid "Add Your First 3D Model"
+msgstr "הוספת המודל התלת-ממדי הראשון שלך"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "שלב %1$d מתוך %2$d: %3$s"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block title"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block description"
+msgid "Display interactive 3D models on the web."
+msgstr "הצגת מודלים תלת-ממדיים אינטראקטיביים באינטרנט."
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr "תלת-ממד"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d model"
+msgstr "מודל תלת-ממדי"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d viewer"
+msgstr "מציג תלת-ממד"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block title"
+msgid "3D Model Viewer"
+msgstr "מציג מודלים תלת-ממדיים"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block description"
+msgid "Easily embed 3D models in your WordPress site with this intuitive block."
+msgstr "הטמעה קלה של מודלים תלת-ממדיים באתר WordPress שלך עם הבלוק האינטואיטיבי הזה."
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Embedder"
+msgstr "הטמעת תלת-ממד"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Model Viewer"
+msgstr "מציג מודלים תלת-ממדיים"

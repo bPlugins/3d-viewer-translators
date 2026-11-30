@@ -1,9 +1,37 @@
 [
  {
+  "code": "ar",
+  "name": "Arabic",
+  "pct": 100,
+  "size": 102013,
+  "bundled": false
+ },
+ {
+  "code": "bg_BG",
+  "name": "Bulgarian",
+  "pct": 100,
+  "size": 106659,
+  "bundled": false
+ },
+ {
   "code": "cs_CZ",
   "name": "Czech",
   "pct": 100,
   "size": 94552
+ },
+ {
+  "code": "da_DK",
+  "name": "Danish",
+  "pct": 100,
+  "size": 89228,
+  "bundled": false
+ },
+ {
+  "code": "de_CH",
+  "name": "German (Switzerland)",
+  "pct": 100,
+  "size": 92801,
+  "bundled": false
  },
  {
   "code": "de_DE",
@@ -12,10 +40,31 @@
   "size": 92482
  },
  {
+  "code": "de_DE_formal",
+  "name": "German (Formal)",
+  "pct": 100,
+  "size": 92991,
+  "bundled": false
+ },
+ {
+  "code": "el",
+  "name": "Greek",
+  "pct": 100,
+  "size": 109800,
+  "bundled": false
+ },
+ {
   "code": "en_AU",
   "name": "English (Australia)",
   "pct": 100,
   "size": 70530
+ },
+ {
+  "code": "en_CA",
+  "name": "English (Canada)",
+  "pct": 100,
+  "size": 70502,
+  "bundled": false
  },
  {
   "code": "en_GB",
@@ -24,10 +73,38 @@
   "size": 70525
  },
  {
+  "code": "en_ZA",
+  "name": "English (South Africa)",
+  "pct": 100,
+  "size": 70514,
+  "bundled": false
+ },
+ {
+  "code": "es_AR",
+  "name": "Spanish (Argentina)",
+  "pct": 100,
+  "size": 91182,
+  "bundled": false
+ },
+ {
+  "code": "es_CO",
+  "name": "Spanish (Colombia)",
+  "pct": 100,
+  "size": 90901,
+  "bundled": false
+ },
+ {
   "code": "es_ES",
   "name": "Spanish (Spain)",
   "pct": 100,
   "size": 91043
+ },
+ {
+  "code": "es_MX",
+  "name": "Spanish (Mexico)",
+  "pct": 100,
+  "size": 90947,
+  "bundled": false
  },
  {
   "code": "fa_IR",
@@ -36,10 +113,24 @@
   "size": 102507
  },
  {
+  "code": "fi",
+  "name": "Finnish",
+  "pct": 100,
+  "size": 92234,
+  "bundled": false
+ },
+ {
   "code": "fr_FR",
   "name": "French (France)",
   "pct": 100,
   "size": 93281
+ },
+ {
+  "code": "he_IL",
+  "name": "Hebrew",
+  "pct": 100,
+  "size": 97224,
+  "bundled": false
  },
  {
   "code": "hu_HU",
@@ -66,6 +157,20 @@
   "size": 97255
  },
  {
+  "code": "ko_KR",
+  "name": "Korean",
+  "pct": 100,
+  "size": 95411,
+  "bundled": false
+ },
+ {
+  "code": "nb_NO",
+  "name": "Norwegian (Bokmål)",
+  "pct": 100,
+  "size": 89212,
+  "bundled": false
+ },
+ {
   "code": "nl_NL",
   "name": "Dutch",
   "pct": 100,
@@ -90,10 +195,24 @@
   "size": 90616
  },
  {
+  "code": "ro_RO",
+  "name": "Romanian",
+  "pct": 100,
+  "size": 93181,
+  "bundled": false
+ },
+ {
   "code": "ru_RU",
   "name": "Russian",
   "pct": 100,
   "size": 108114
+ },
+ {
+  "code": "sk_SK",
+  "name": "Slovak",
+  "pct": 100,
+  "size": 95217,
+  "bundled": false
  },
  {
   "code": "sv_SE",
@@ -102,10 +221,24 @@
   "size": 89592
  },
  {
+  "code": "th",
+  "name": "Thai",
+  "pct": 100,
+  "size": 103156,
+  "bundled": false
+ },
+ {
   "code": "tr_TR",
   "name": "Turkish",
   "pct": 100,
   "size": 92842
+ },
+ {
+  "code": "uk",
+  "name": "Ukrainian",
+  "pct": 100,
+  "size": 107763,
+  "bundled": false
  },
  {
   "code": "vi",
@@ -118,5 +251,12 @@
   "name": "Chinese (China)",
   "pct": 100,
   "size": 92943
+ },
+ {
+  "code": "zh_TW",
+  "name": "Chinese (Taiwan)",
+  "pct": 100,
+  "size": 92963,
+  "bundled": false
  }
 ]

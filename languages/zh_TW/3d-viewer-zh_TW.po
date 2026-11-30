@@ -1,0 +1,3981 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce 2.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/3d-viewer\n"
+"POT-Creation-Date: 2026-11-29T08:44:36+00:00\n"
+"PO-Revision-Date: 2026-11-30 11:05+0000\n"
+"Last-Translator: bPlugins\n"
+"Language-Team: Chinese (Taiwan)\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: 3d-viewer\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: 3d-viewer.php
+msgid "3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce"
+msgstr "3D Viewer - 3D 模型檢視器與適用於 WooCommerce 的 AR 3D 商品檢視器"
+
+#. Plugin URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com/"
+msgstr "https://bplugins.com/"
+
+#. Description of the plugin
+#: 3d-viewer.php
+msgid "Display interactive 3D models. Upload GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF and STEP (.step, .stp); the Advanced viewer also opens PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD and BIM from a URL."
+msgstr "展示互動式 3D 模型。可上傳 GLB、glTF、OBJ、3DS、STL、FBX、DAE、WRL、3MF 和 STEP (.step、.stp)；進階檢視器還能從網址開啟 PLY、OFF、3DM、AMF、IFC、BREP、IGES、FCSTD 和 BIM。"
+
+#. Author of the plugin
+#: 3d-viewer.php
+msgid "bPlugins"
+msgstr "bPlugins"
+
+#. Author URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com"
+msgstr "https://bplugins.com"
+
+#: inc/Addons/BP3DProductModel.php:32
+msgid "3D Product Model"
+msgstr "3D 商品模型"
+
+#: inc/Addons/BP3DProductModel.php:90 inc/Addons/ModelViewer.php:99
+msgid "Model Viewer"
+msgstr "模型檢視器"
+
+#: inc/Addons/BP3DProductModel.php:97 inc/Addons/ModelViewer.php:381 inc/Field/Viewer.php:344 build/blocks/3d-viewer/index.js:1
+msgid "Model"
+msgstr "模型"
+
+#: inc/Addons/BP3DProductModel.php:102 inc/Addons/ModelViewer.php:387 inc/Field/Viewer.php:558
+msgid "Width"
+msgstr "寬度"
+
+#: inc/Addons/BP3DProductModel.php:117 inc/Addons/ModelViewer.php:404 inc/Field/Viewer.php:570
+msgid "Height"
+msgstr "高度"
+
+#: inc/Addons/Controls/b-select-file.php:114
+msgid "No file selected"
+msgstr "尚未選取檔案"
+
+#: inc/Addons/Controls/b-select-file.php:122 inc/Addons/Controls/b-select-file.php:124
+msgid "Choose File"
+msgstr "選擇檔案"
+
+#: inc/Addons/Controls/b-select-file.php:123 inc/Integrations/Dokan/ClassicForm.php:225 build/dokan-vendor.js:1
+msgid "Replace"
+msgstr "更換"
+
+#: inc/Addons/Controls/b-select-file.php:129 inc/Addons/Controls/b-select-file.php:130
+msgid "Remove"
+msgstr "移除"
+
+#: inc/Addons/ModelViewer.php:33 inc/Addons/ModelViewer.php:567
+msgid "3D Model Viewer"
+msgstr "3D 模型檢視器"
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:110 inc/Field/Viewer.php:194 inc/Woocommerce/ProductMeta.php:102
+#, php-format
+msgid "<strong>Notice:</strong> All 3D file formats are currently disabled for upload. Please enable the formats you need in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "<strong>注意: </strong>目前所有 3D 檔案格式均已禁止上傳。請在 <a href=\"%s\" target=\"_blank\">3D Viewer 設定</a>中啟用你需要的格式。"
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:117 inc/Field/Viewer.php:223
+#, php-format
+msgid "All supported 3D formats (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) are enabled for upload by default. You can turn any of them off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "預設允許上傳所有受支援的 3D 格式 (GLB、GLTF、OBJ、STL、FBX、HDR 等)。你可以在 <a href=\"%s\" target=\"_blank\">3D Viewer 設定</a>中關閉其中任何格式。"
+
+#: inc/Addons/ModelViewer.php:131 inc/Base/ViewerListModern.php:154 inc/Field/Viewer.php:236 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Viewer"
+msgstr "檢視器"
+
+#: inc/Addons/ModelViewer.php:135 inc/Base/ViewerListModern.php:218
+msgid "Lite"
+msgstr "Lite"
+
+#: inc/Addons/ModelViewer.php:136 inc/Base/ViewerListModern.php:218
+msgid "Advanced"
+msgstr "進階"
+
+#: inc/Addons/ModelViewer.php:142
+msgid "Select Model"
+msgstr "選取模型"
+
+#: inc/Addons/ModelViewer.php:146
+msgid "Paste Model URL"
+msgstr "貼上模型網址"
+
+#: inc/Addons/ModelViewer.php:150 build/blocks/3d-viewer/index.js:1
+msgid "Use Decoder"
+msgstr "使用解碼器"
+
+#: inc/Addons/ModelViewer.php:154 inc/Field/Viewer.php:267 inc/Integrations/Dokan/VendorPolicy.php:130 inc/Woocommerce/ProductMeta.php:196
+msgid "None"
+msgstr "無"
+
+#: inc/Addons/ModelViewer.php:155 inc/Field/Viewer.php:268
+msgid "Draco"
+msgstr "Draco"
+
+#: inc/Addons/ModelViewer.php:161
+msgid "Upload bin file"
+msgstr "上傳 bin 檔案"
+
+#: inc/Addons/ModelViewer.php:164
+msgid "Paste bin file URL"
+msgstr "貼上 bin 檔案網址"
+
+#: inc/Addons/ModelViewer.php:169
+msgid "Select Poster"
+msgstr "選取宣傳圖片"
+
+#: inc/Addons/ModelViewer.php:171
+msgid "Paste Poster URL"
+msgstr "貼上宣傳圖片網址"
+
+#: inc/Addons/ModelViewer.php:176 inc/Field/Viewer.php:306 build/blocks/3d-viewer/index.js:1
+msgid "Environment Image"
+msgstr "環境圖片"
+
+#: inc/Addons/ModelViewer.php:177
+msgid "Improves lighting and reflections on the model."
+msgstr "改善模型上的照明和反射。"
+
+#: inc/Addons/ModelViewer.php:181 inc/Field/Viewer.php:310
+msgid "Neutral"
+msgstr "中性"
+
+#: inc/Addons/ModelViewer.php:182 inc/Field/Viewer.php:311
+msgid "Legacy"
+msgstr "舊版"
+
+#: inc/Addons/ModelViewer.php:183 inc/Field/Viewer.php:312 build/blocks/3d-viewer/index.js:1
+msgid "Custom"
+msgstr "自訂"
+
+#: inc/Addons/ModelViewer.php:189 inc/Field/Viewer.php:322 build/blocks/3d-viewer/index.js:1
+msgid "Custom Environment Image"
+msgstr "自訂環境圖片"
+
+#: inc/Addons/ModelViewer.php:191
+msgid "Paste Image URL"
+msgstr "貼上圖片網址"
+
+#: inc/Addons/ModelViewer.php:196 inc/Field/Viewer.php:332 build/blocks/3d-viewer/index.js:1
+msgid "HDR Skybox Image"
+msgstr "HDR 天空盒圖片"
+
+#: inc/Addons/ModelViewer.php:197
+msgid "Shown as the background and used for environmental lighting. Accepts .hdr as well as JPG and PNG."
+msgstr "顯示為背景並用於環境照明。支援 .hdr 以及 JPG 和 PNG。"
+
+#: inc/Addons/ModelViewer.php:199
+msgid "Paste Skybox Image URL"
+msgstr "貼上天空盒圖片網址"
+
+#: inc/Addons/ModelViewer.php:210
+msgid "Fullscreen Button"
+msgstr "全螢幕按鈕"
+
+#: inc/Addons/ModelViewer.php:217 build/blocks/3d-viewer/index.js:1
+msgid "Mouse Control"
+msgstr "滑鼠控制"
+
+#: inc/Addons/ModelViewer.php:219 inc/Addons/ModelViewer.php:228 inc/Addons/ModelViewer.php:246 inc/Addons/ModelViewer.php:294 inc/Addons/ModelViewer.php:326
+msgid "Enable"
+msgstr "啟用"
+
+#: inc/Addons/ModelViewer.php:220 inc/Addons/ModelViewer.php:229 inc/Addons/ModelViewer.php:247 inc/Addons/ModelViewer.php:295 inc/Addons/ModelViewer.php:327
+msgid "Disable"
+msgstr "停用"
+
+#: inc/Addons/ModelViewer.php:226 build/blocks/3d-viewer/index.js:1
+msgid "Lazy Load"
+msgstr "延遲載入"
+
+#: inc/Addons/ModelViewer.php:236 build/blocks/3d-viewer/index.js:1
+msgid "Show progress bar"
+msgstr "顯示進度列"
+
+#: inc/Addons/ModelViewer.php:244 inc/Field/Settings.php:163 inc/Field/Viewer.php:407
+msgid "Enable Zoom"
+msgstr "啟用縮放"
+
+#: inc/Addons/ModelViewer.php:254 inc/Field/Viewer.php:432 build/blocks/3d-viewer/index.js:1
+msgid "Zoom In/Out Button"
+msgstr "放大/縮小按鈕"
+
+#: inc/Addons/ModelViewer.php:256 inc/Addons/ModelViewer.php:265 inc/Addons/ModelViewer.php:275 inc/Addons/ModelViewer.php:284
+msgid "Show"
+msgstr "顯示"
+
+#: inc/Addons/ModelViewer.php:257 inc/Addons/ModelViewer.php:266 inc/Addons/ModelViewer.php:276 inc/Addons/ModelViewer.php:285
+msgid "Hide"
+msgstr "隱藏"
+
+#: inc/Addons/ModelViewer.php:263 inc/Field/Viewer.php:444 build/blocks/3d-viewer/index.js:1
+msgid "Capture image"
+msgstr "擷取圖片"
+
+#: inc/Addons/ModelViewer.php:273 inc/Field/Viewer.php:457 build/blocks/3d-viewer/index.js:1
+msgid "3D File Download Button"
+msgstr "3D 檔案下載按鈕"
+
+#: inc/Addons/ModelViewer.php:282 build/blocks/3d-viewer/index.js:1
+msgid "Show Loading Percentage"
+msgstr "顯示載入百分比"
+
+#: inc/Addons/ModelViewer.php:292 build/blocks/3d-viewer/index.js:1
+msgid "Enable Shadow"
+msgstr "啟用陰影"
+
+#: inc/Addons/ModelViewer.php:302 inc/Field/Viewer.php:363 build/blocks/3d-viewer/index.js:1
+msgid "Exposure"
+msgstr "曝光"
+
+#: inc/Addons/ModelViewer.php:324 inc/Field/Viewer.php:499 inc/Woocommerce/ProductMeta.php:179 build/blocks/3d-viewer/index.js:1 build/dokan-vendor.js:1
+msgid "Enable AR"
+msgstr "啟用 AR"
+
+#: inc/Addons/ModelViewer.php:334 inc/Field/Viewer.php:510
+msgid "3D Source for iOS (Optional)"
+msgstr "適用於 iOS 的 3D 來源 (選用)"
+
+#: inc/Addons/ModelViewer.php:336
+msgid "Paste USDZ Model URL"
+msgstr "貼上 USDZ 模型網址"
+
+#: inc/Addons/ModelViewer.php:344 inc/Field/Viewer.php:521 build/blocks/3d-viewer/index.js:1
+msgid "AR Placement"
+msgstr "AR 放置方式"
+
+#: inc/Addons/ModelViewer.php:348
+msgid "Floor"
+msgstr "地面"
+
+#: inc/Addons/ModelViewer.php:349
+msgid "Wall"
+msgstr "牆面"
+
+#: inc/Addons/ModelViewer.php:358 inc/Field/Viewer.php:534 build/blocks/3d-viewer/index.js:1
+msgid "AR Mode"
+msgstr "AR 模式"
+
+#: inc/Addons/ModelViewer.php:362
+msgid "WebXR"
+msgstr "WebXR"
+
+#: inc/Addons/ModelViewer.php:363
+msgid "Scene Viewer"
+msgstr "Scene Viewer"
+
+#: inc/Addons/ModelViewer.php:364
+msgid "Quick Look"
+msgstr "Quick Look"
+
+#: inc/Addons/ModelViewer.php:420 inc/Field/Viewer.php:597 build/blocks/3d-viewer/index.js:1
+msgid "Background Color"
+msgstr "背景色彩"
+
+#: inc/Addons/ModelViewer.php:570
+msgid "Select a model to preview it here."
+msgstr "選取一個模型即可在此處預覽。"
+
+#: inc/admin.php:206
+msgid "Help & Demos - 3D Viewer"
+msgstr "說明與示範 - 3D Viewer"
+
+#: inc/admin.php:207
+msgid "Help & Demos"
+msgstr "說明與示範"
+
+#: inc/admin.php:223 inc/admin.php:237
+msgid "Guided Setup - 3D Viewer"
+msgstr "引導設定 - 3D Viewer"
+
+#: inc/admin.php:224 build/dashboard.js:1
+msgid "Guided Setup"
+msgstr "引導設定"
+
+#: inc/Base/AdminUi.php:195
+msgid "Recommended"
+msgstr "建議"
+
+#: inc/Base/AdminUi.php:195
+msgid "GLB and glTF"
+msgstr "GLB 和 glTF"
+
+#: inc/Base/AdminUi.php:195 build/dashboard.js:1
+msgid "Augmented reality"
+msgstr "擴增實境"
+
+#: inc/Base/AdminUi.php:196
+msgid "OBJ, STL, FBX, STEP and more"
+msgstr "OBJ、STL、FBX、STEP 等"
+
+#: inc/Base/AdminUi.php:217
+msgid "You do not have permission to change the admin interface."
+msgstr "你無權變更管理介面。"
+
+#: inc/Base/AdminUi.php:223
+msgid "Unknown admin interface."
+msgstr "未知的管理介面。"
+
+#: inc/Base/AdminUi.php:243
+msgid "Only changes how the screens look. Settings and viewers stay the same."
+msgstr "僅變更頁面的外觀。設定和檢視器保持不變。"
+
+#: inc/Base/AdminUi.php:247
+msgid "The interface is set by the BP3D_ADMIN_UI constant in wp-config.php."
+msgstr "介面由 wp-config.php 中的 BP3D_ADMIN_UI 常數設定。"
+
+#: inc/Base/AdminUi.php:248
+msgid "The interface is set by the bp3d_admin_ui filter."
+msgstr "介面由 bp3d_admin_ui 篩選器設定。"
+
+#: inc/Base/AdminUi.php:251
+msgid "The new interface could not be loaded on this site, so the classic one is used."
+msgstr "此網站無法載入新介面，因此將使用傳統介面。"
+
+#: inc/Base/AdminUi.php:256 inc/Base/AdminUi.php:317 build/dashboard.js:1
+msgid "New"
+msgstr "新式"
+
+#: inc/Base/AdminUi.php:256
+msgid "Switch to the new interface"
+msgstr "切換至新介面"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:317
+msgid "Classic (legacy)"
+msgstr "傳統 (舊版)"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:359
+msgid "Switch to the classic interface"
+msgstr "切換至傳統介面"
+
+#: inc/Base/AdminUi.php:260
+msgid "Classic is the older form, kept as a fallback. It lacks the newer tools: the preview beside the form, the redesigned viewer list and saving without a reload. New features come to New only."
+msgstr "傳統介面是舊版表單，作為後備保留。它缺少較新的工具: 表單旁的預覽、重新設計的檢視器清單，以及不必重新載入即可儲存。新功能只會加入 [新式] 介面。"
+
+#: inc/Base/AdminUi.php:277 inc/Base/AdminUi.php:280
+msgid "Admin interface"
+msgstr "管理介面"
+
+#: inc/Base/AdminUi.php:305
+msgid "Switch to classic"
+msgstr "切換至傳統介面"
+
+#: inc/Base/AdminUi.php:305
+msgid "Try the new interface"
+msgstr "試用新介面"
+
+#: inc/Base/AdminUi.php:311
+msgid "No preview beside the form in Classic: use Live Preview or the Preview tab."
+msgstr "傳統介面中表單旁沒有預覽: 請使用 [即時預覽] 或 [預覽] 分頁。"
+
+#: inc/Base/AdminUi.php:316
+msgid "3D Viewer interface:"
+msgstr "3D Viewer 介面:"
+
+#: inc/Base/AdminUi.php:352
+msgid "3D Viewer has a new interface."
+msgstr "3D Viewer 推出了新介面。"
+
+#: inc/Base/AdminUi.php:353
+msgid "Your settings and viewers have not changed. If you prefer the previous screens, you can switch back now or at any time from 3D Viewer → Settings."
+msgstr "你的設定和檢視器沒有變更。如果你更喜歡之前的頁面，可以現在或隨時透過 3D Viewer → 設定切換回去。"
+
+#: inc/Base/AdminUi.php:355
+msgid "Learn more"
+msgstr "進一步了解"
+
+#: inc/Base/AdminUi.php:357
+msgid "Keep the new interface"
+msgstr "保留新介面"
+
+#: inc/Base/AdminUi.php:408
+msgid "The 3D Viewer settings on this page were not saved: the admin interface was switched while the page was open. Make those changes again."
+msgstr "此頁面上的 3D Viewer 設定未儲存: 頁面開啟期間切換了管理介面。請重新進行這些變更。"
+
+#: inc/Base/EnqueueAssets.php:112 inc/Base/PostTypeModelViewer.php:300
+msgid "Copy and paste this shortcode into your posts, pages and widget"
+msgstr "將此短代碼複製並貼上到你的文章、頁面和小工具中"
+
+#. translators: %s: file extension in capitals, e.g. "IGES"
+#: inc/Base/ExtendMimeType.php:71
+#, php-format
+msgid "%s files can be uploaded with 3D Viewer Pro."
+msgstr "使用 3D Viewer Pro 可以上傳 %s 檔案。"
+
+#: inc/Base/ExtendMimeType.php:73
+msgid "In the free plugin, the Advanced viewer can still open one from its URL."
+msgstr "在免費外掛中，進階檢視器仍可透過網址開啟此類檔案。"
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:87
+#, php-format
+msgid "%s uploads are turned off. Tick it under 3D Viewer › Settings › General › Allowed Mime Types, then upload again."
+msgstr "%s 上傳已關閉。請在 3D Viewer › 設定 › 一般 › 允許的 MIME 類型中勾選它，然後重新上傳。"
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:91
+#, php-format
+msgid "%s uploads are turned off on this site. Ask a site administrator to allow it in 3D Viewer Settings."
+msgstr "此網站已關閉 %s 上傳。請讓網站管理員在 3D Viewer 設定中允許此類型。"
+
+#: inc/Base/ExtendMimeType.php:107
+msgid "3D models"
+msgstr "3D 模型"
+
+#. translators: %s: comma-separated list of 3D model file extensions.
+#: inc/Base/ExtendMimeType.php:109
+#, php-format
+msgid "This is not a 3D model file. Upload one of: %s."
+msgstr "這不是 3D 模型檔案。請上傳以下格式之一: %s。"
+
+#: inc/Base/OnboardingNotice.php:75
+msgid "New to 3D Viewer? Take the 1-minute guided setup — it walks you through the file formats you can upload, your viewer defaults, and adding your first 3D model."
+msgstr "初次使用 3D Viewer？試試 1 分鐘的引導設定 — 它會帶你了解可上傳的檔案格式、檢視器預設值，以及如何新增你的第一個 3D 模型。"
+
+#: inc/Base/OnboardingNotice.php:77
+msgid "Start Guided Setup"
+msgstr "開始引導設定"
+
+#: inc/Base/PostTypeModelViewer.php:148
+msgid "Model Updated"
+msgstr "模型已更新"
+
+#: inc/Base/PostTypeModelViewer.php:160
+msgid "Date"
+msgstr "日期"
+
+#: inc/Base/PostTypeModelViewer.php:162 build/dashboard.js:1 build/onboarding.js:1
+msgid "Shortcode"
+msgstr "短代碼"
+
+#. translators: %s: the viewer's shortcode.
+#: inc/Base/PostTypeModelViewer.php:187
+#, php-format
+msgid "Copy shortcode: %s"
+msgstr "複製短代碼: %s"
+
+#: inc/Base/PostTypeModelViewer.php:188
+msgid "Copy To Clipboard"
+msgstr "複製到剪貼簿"
+
+#: inc/Base/PostTypeModelViewer.php:200 inc/Base/PostTypeModelViewer.php:201 inc/Base/PostTypeModelViewer.php:202 build/blocks/3d-viewer/index.js:1 build/onboarding.js:1
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: inc/Base/PostTypeModelViewer.php:203
+msgid "Add New"
+msgstr "新增"
+
+#: inc/Base/PostTypeModelViewer.php:204
+msgid " Add New"
+msgstr " 新增"
+
+#: inc/Base/PostTypeModelViewer.php:205
+msgid "New 3D Viewer"
+msgstr "新 3D 檢視器"
+
+#: inc/Base/PostTypeModelViewer.php:206
+msgid "Edit 3D Viewer"
+msgstr "編輯 3D 檢視器"
+
+#: inc/Base/PostTypeModelViewer.php:207
+msgid "Search Viewers"
+msgstr "搜尋檢視器"
+
+#: inc/Base/PostTypeModelViewer.php:208
+msgid "View 3D Viewer"
+msgstr "檢視 3D 檢視器"
+
+#: inc/Base/PostTypeModelViewer.php:209
+msgid "All 3D Viewers"
+msgstr "所有 3D 檢視器"
+
+#: inc/Base/PostTypeModelViewer.php:210
+msgid "Sorry, we couldn't find the Feed you are looking for."
+msgstr "很抱歉，找不到你要尋找的資訊提供。"
+
+#: inc/Base/PostTypeModelViewer.php:212
+msgid "3D Viewer Options."
+msgstr "3D Viewer 選項。"
+
+#: inc/Base/PostTypeModelViewer.php:336 build/admin-preview.js:1
+msgid "Live Preview"
+msgstr "即時預覽"
+
+#: inc/Base/VendorUploadGuard.php:70 inc/Base/VendorUploadGuard.php:291
+msgid "This file type is not allowed for vendors."
+msgstr "廠商不允許使用此檔案類型。"
+
+#: inc/Base/VendorUploadGuard.php:74 inc/Base/VendorUploadGuard.php:79 inc/Base/VendorUploadGuard.php:261 inc/Base/VendorUploadGuard.php:267
+msgid "The uploaded file could not be read."
+msgstr "無法讀取上傳的檔案。"
+
+#: inc/Base/VendorUploadGuard.php:88
+msgid "This file contains HTML or script content and cannot be uploaded."
+msgstr "此檔案包含 HTML 或指令碼內容，無法上傳。"
+
+#: inc/Base/VendorUploadGuard.php:95
+msgid "This file is not a valid USDZ model."
+msgstr "此檔案不是有效的 USDZ 模型。"
+
+#: inc/Base/VendorUploadGuard.php:109
+msgid "This file is not a valid GLB model."
+msgstr "此檔案不是有效的 GLB 模型。"
+
+#: inc/Base/VendorUploadGuard.php:129
+msgid "The GLB model header is too large to check."
+msgstr "GLB 模型標頭太大，無法檢查。"
+
+#: inc/Base/VendorUploadGuard.php:169
+msgid "This GLB model links to external files. Upload a self-contained GLB instead."
+msgstr "此 GLB 模型連結到外部檔案。請改為上傳獨立的 GLB 檔案。"
+
+#. translators: %s: maximum file size in megabytes
+#: inc/Base/VendorUploadGuard.php:304
+#, php-format
+msgid "This file is larger than the %s MB limit for vendor uploads."
+msgstr "此檔案超過了廠商上傳的 %s MB 限制。"
+
+#: inc/Base/ViewerListModern.php:150 inc/Field/Viewer.php:609 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Preview"
+msgstr "預覽"
+
+#: inc/Base/ViewerListModern.php:155
+msgid "Status"
+msgstr "狀態"
+
+#: inc/Base/ViewerListModern.php:203
+msgid "No poster"
+msgstr "無宣傳圖片"
+
+#. translators: %s: number of 3D models in the viewer.
+#: inc/Base/ViewerListModern.php:227
+#, php-format
+msgid "%s model"
+msgid_plural "%s models"
+msgstr[0] "%s 個模型"
+
+#: inc/Base/ViewerListModern.php:252
+msgid "Password protected"
+msgstr "受密碼保護"
+
+#: inc/Base/ViewerListModern.php:338
+msgid "List view"
+msgstr "清單檢視"
+
+#: inc/Base/ViewerListModern.php:339
+msgid "Grid view"
+msgstr "格狀檢視"
+
+#: inc/Base/ViewerListModern.php:342
+msgid "Layout"
+msgstr "版面配置"
+
+#: inc/Field/Settings.php:79 inc/Field/Viewer.php:160
+msgid "3D Viewer Settings"
+msgstr "3D Viewer 設定"
+
+#: inc/Field/Settings.php:93
+msgid "General"
+msgstr "一般"
+
+#: inc/Field/Settings.php:93
+msgid "General Settings"
+msgstr "一般設定"
+
+#: inc/Field/Settings.php:100
+msgid "Allowed Mime Types"
+msgstr "允許的 MIME 類型"
+
+#: inc/Field/Settings.php:101
+msgid "Select which 3D model and HDR file types can be uploaded to the media library. All supported formats are enabled by default; uncheck any you want to block."
+msgstr "選取允許上傳到媒體庫的 3D 模型和 HDR 檔案類型。預設啟用所有受支援的格式；取消核取你要封鎖的格式。"
+
+#: inc/Field/Settings.php:110
+msgid "Delete data on uninstall"
+msgstr "解除安裝時刪除資料"
+
+#: inc/Field/Settings.php:112
+msgid "When you delete the plugin from the Plugins screen, this removes all 3D Viewer settings and viewers. Deactivating keeps everything. Nothing is removed while the Pro version is installed."
+msgstr "當你在 [外掛] 頁面刪除此外掛時，將移除所有 3D Viewer 設定和檢視器。停用外掛則會保留所有內容。安裝了 Pro 版本時不會移除任何內容。"
+
+#: inc/Field/Settings.php:113 inc/Field/Settings.php:155 inc/Field/Settings.php:165 inc/Field/Viewer.php:410 inc/Field/Viewer.php:424 inc/Field/Viewer.php:435 inc/Field/Viewer.php:447 inc/Field/Viewer.php:460 inc/Field/Viewer.php:488 inc/Integrations/Dokan/Settings.php:108 inc/Integrations/Dokan/Settings.php:141 inc/Integrations/FluentCart/Settings.php:40
+msgid "Yes"
+msgstr "是"
+
+#: inc/Field/Settings.php:114 inc/Field/Settings.php:156 inc/Field/Settings.php:166 inc/Field/Viewer.php:411 inc/Field/Viewer.php:425 inc/Field/Viewer.php:436 inc/Field/Viewer.php:448 inc/Field/Viewer.php:461 inc/Field/Viewer.php:489 inc/Integrations/Dokan/Settings.php:109 inc/Integrations/Dokan/Settings.php:142 inc/Integrations/FluentCart/Settings.php:41
+msgid "No"
+msgstr "否"
+
+#: inc/Field/Settings.php:130
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:130
+msgid "Woocommerce Settings"
+msgstr "Woocommerce 設定"
+
+#: inc/Field/Settings.php:137
+msgid "Woocommerce"
+msgstr "Woocommerce"
+
+#: inc/Field/Settings.php:138
+msgid "Adds 3D models to products and shows them on product pages."
+msgstr "為商品新增 3D 模型並在商品頁面上顯示。"
+
+#: inc/Field/Settings.php:145
+msgid "Theme Compatibility Mode"
+msgstr "佈景主題相容模式"
+
+#: inc/Field/Settings.php:146
+msgid "Enable if 3D Viewer is not compatible with this theme"
+msgstr "如果 3D Viewer 與此佈景主題不相容，請啟用此項"
+
+#: inc/Field/Settings.php:153 inc/Field/Viewer.php:395
+msgid "Moving Controls"
+msgstr "移動控制"
+
+#: inc/Field/Settings.php:154
+msgid "Lets visitors rotate and pan the model with the mouse or a finger."
+msgstr "允許訪客使用滑鼠或手指旋轉和平移模型。"
+
+#: inc/Field/Settings.php:164
+msgid "Lets visitors zoom with the scroll wheel or a pinch. Needs Moving Controls."
+msgstr "允許訪客使用滾輪或雙指捏合進行縮放。需要啟用 [移動控制]。"
+
+#: inc/Field/Settings.php:176 inc/Field/Viewer.php:470
+msgid "Loading Type"
+msgstr "載入類型"
+
+#: inc/Field/Settings.php:177
+msgid "When the model file starts downloading: Auto lets the browser decide, Lazy waits until the viewer scrolls into view, Eager starts with the page."
+msgstr "模型檔案開始下載的時機: [自動] 由瀏覽器決定，[延遲] 等到檢視器捲動到可視區域，[立即] 與頁面同時開始。"
+
+#: inc/Field/Settings.php:179 inc/Field/Viewer.php:473 3d-viewer-block/build/index.js:1
+msgid "Auto"
+msgstr "自動"
+
+#: inc/Field/Settings.php:180 inc/Field/Viewer.php:474 3d-viewer-block/build/index.js:1
+msgid "Lazy"
+msgstr "延遲"
+
+#: inc/Field/Settings.php:181 inc/Field/Viewer.php:475 3d-viewer-block/build/index.js:1
+msgid "Eager"
+msgstr "立即"
+
+#: inc/Field/Settings.php:195
+msgid "Woo Selectors"
+msgstr "Woo 選取器"
+
+#: inc/Field/Settings.php:195
+msgid "WooCommerce Selectors"
+msgstr "WooCommerce 選取器"
+
+#: inc/Field/Settings.php:204
+msgid "Gallery Selector"
+msgstr "圖庫選取器"
+
+#: inc/Field/Settings.php:205
+msgid "Write here the gallery selector"
+msgstr "在此填寫圖庫選取器"
+
+#: inc/Field/Settings.php:213
+msgid "Gallery Item Selector"
+msgstr "圖庫項目選取器"
+
+#: inc/Field/Settings.php:214
+msgid "Write here the gallery item selector"
+msgstr "在此填寫圖庫項目選取器"
+
+#: inc/Field/Settings.php:222
+msgid "Gallery Item Active Selector"
+msgstr "圖庫作用中項目選取器"
+
+#: inc/Field/Settings.php:223
+msgid "Write here the gallery item active selector"
+msgstr "在此填寫圖庫作用中項目選取器"
+
+#: inc/Field/Settings.php:231
+msgid "Gallery Thumbnail Item Selector"
+msgstr "圖庫縮圖項目選取器"
+
+#: inc/Field/Settings.php:232
+msgid "Write here the gallery thumbnail item selector"
+msgstr "在此填寫圖庫縮圖項目選取器"
+
+#: inc/Field/Settings.php:240
+msgid "Gallery Trigger Selector"
+msgstr "圖庫觸發器選取器"
+
+#: inc/Field/Settings.php:241
+msgid "Write here the gallery trigger selector"
+msgstr "在此填寫圖庫觸發器選取器"
+
+#: inc/Field/Settings.php:252
+msgid "Shortcode Generator"
+msgstr "短代碼產生器"
+
+#: inc/Field/Settings.php:260
+msgid "Enable Gutenberg"
+msgstr "啟用 Gutenberg"
+
+#: inc/Field/Settings.php:261
+msgid "New viewers open in the block editor. Off uses the 3D Viewer form. Existing viewers keep the editor they were made with."
+msgstr "新檢視器在區塊編輯器中開啟。關閉時使用 3D Viewer 表單。現有檢視器保留建立時所用的編輯器。"
+
+#. translators: 1: 3D file extension, 2: URL to the settings page.
+#: inc/Field/Viewer.php:204 inc/Woocommerce/ProductMeta.php:112
+#, php-format
+msgid "<strong>Warning:</strong> The uploaded 3D model format (.%1$s) is currently disabled. Please enable it in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a> to ensure it loads properly."
+msgstr "<strong>警告: </strong>上傳的 3D 模型格式 (.%1$s) 目前已被停用。請在 <a href=\"%2$s\" target=\"_blank\">3D Viewer 設定</a>中啟用它，以確保其正常載入。"
+
+#: inc/Field/Viewer.php:237
+msgid "Choose Viewer"
+msgstr "選取檢視器"
+
+#: inc/Field/Viewer.php:238 build/blocks/3d-viewer/index.js:1
+msgid "Choose between Lite and Advanced viewer modes. Lite is optimized for GLB and GLTF files with strong performance and essential features. Advanced supports almost all 3D file types but offers a more streamlined feature set."
+msgstr "在 Lite 和進階兩種檢視器模式之間選取。Lite 針對 GLB 和 GLTF 檔案進行了最佳化，效能出色並提供基本功能。進階支援幾乎所有 3D 檔案類型，但功能集更精簡。"
+
+#: inc/Field/Viewer.php:251
+msgid "Upload Source"
+msgstr "上傳來源"
+
+#: inc/Field/Viewer.php:254 inc/Woocommerce/ProductMeta.php:154
+msgid "3D Source"
+msgstr "3D 來源"
+
+#: inc/Field/Viewer.php:255
+msgid "Choose 3D Model"
+msgstr "選取 3D 模型"
+
+#: inc/Field/Viewer.php:256 build/blocks/3d-viewer/index.js:1
+msgid "Specifies the URL of the 3D model file to be displayed in the viewer."
+msgstr "指定要在檢視器中顯示的 3D 模型檔案的網址。"
+
+#: inc/Field/Viewer.php:263
+msgid "Decoder"
+msgstr "解碼器"
+
+#: inc/Field/Viewer.php:264
+msgid "Choose Decoder"
+msgstr "選取解碼器"
+
+#: inc/Field/Viewer.php:265
+msgid "Choose Decoder to decode the 3D model."
+msgstr "選取用於解碼 3D 模型的解碼器。"
+
+#: inc/Field/Viewer.php:278 inc/Field/Viewer.php:280
+msgid "Upload Decoder File"
+msgstr "上傳解碼器檔案"
+
+#: inc/Field/Viewer.php:279
+msgid "Draco File"
+msgstr "Draco 檔案"
+
+#: inc/Field/Viewer.php:281
+msgid "Upload Decoder File to decode the 3D model."
+msgstr "上傳用於解碼 3D 模型的解碼器檔案。"
+
+#: inc/Field/Viewer.php:288
+msgid "Upload Poster"
+msgstr "上傳宣傳圖片"
+
+#: inc/Field/Viewer.php:290
+msgid "3D Poster Image"
+msgstr "3D 宣傳圖片"
+
+#: inc/Field/Viewer.php:291
+msgid "Display a poster until loaded"
+msgstr "載入完成前顯示宣傳圖片"
+
+#: inc/Field/Viewer.php:292
+msgid "Upload or Select 3d Poster Image.  if you don't want to use just leave it empty"
+msgstr "上傳或選取 3D 宣傳圖片。如果不想使用，請留空。"
+
+#: inc/Field/Viewer.php:298
+msgid "Lighting & Environment"
+msgstr "照明與環境"
+
+#: inc/Field/Viewer.php:307
+msgid "Lighting and reflections"
+msgstr "照明和反射"
+
+#: inc/Field/Viewer.php:308 build/blocks/3d-viewer/index.js:1
+msgid "Sets an environment image to improve lighting and reflections on the model."
+msgstr "設定環境圖片，以改善模型上的照明和反射。"
+
+#: inc/Field/Viewer.php:321 inc/Field/Viewer.php:331 3d-viewer-block/build/index.js:1 build/dokan-vendor.js:1
+msgid "Upload"
+msgstr "上傳"
+
+#: inc/Field/Viewer.php:323
+msgid "Your own image"
+msgstr "你自己的圖片"
+
+#: inc/Field/Viewer.php:324
+msgid "Upload or paste the URL of the image to use for lighting and reflections."
+msgstr "上傳或貼上用於照明和反射的圖片網址。"
+
+#: inc/Field/Viewer.php:333
+msgid "Background and environmental lighting"
+msgstr "背景和環境照明"
+
+#: inc/Field/Viewer.php:334 build/blocks/3d-viewer/index.js:1
+msgid "Sets a skybox image that appears as the background and provides environmental lighting for the model. Accepts .hdr as well as JPG and PNG."
+msgstr "設定一張天空盒圖片，它會顯示為背景並為模型提供環境照明。支援 .hdr 以及 JPG 和 PNG。"
+
+#: inc/Field/Viewer.php:364
+msgid "Brightness for Model"
+msgstr "模型亮度"
+
+#: inc/Field/Viewer.php:365 build/blocks/3d-viewer/index.js:1
+msgid "Adjusts the brightness of the model scene. Higher values make the model brighter."
+msgstr "調整模型場景的亮度。值越高，模型越亮。"
+
+#: inc/Field/Viewer.php:373
+msgid "Shadow Intensity"
+msgstr "陰影強度"
+
+#: inc/Field/Viewer.php:374
+msgid "Shadow Intensity for Model"
+msgstr "模型陰影強度"
+
+#: inc/Field/Viewer.php:375
+msgid "Controls how dark or light the model’s shadow appears. Higher values create darker, more visible shadows."
+msgstr "控制模型陰影的深淺。值越高，陰影越深、越明顯。"
+
+#: inc/Field/Viewer.php:388 build/blocks/3d-viewer/index.js:1 build/dashboard.js:1
+msgid "Settings"
+msgstr "設定"
+
+#: inc/Field/Viewer.php:396 build/blocks/3d-viewer/index.js:1
+msgid "Allows users to rotate, pan, and interact with the model using a mouse or touch input."
+msgstr "允許使用者使用滑鼠或觸控輸入旋轉、平移模型並與其互動。"
+
+#: inc/Field/Viewer.php:408
+msgid "Enable or Disable Zooming Behaviour"
+msgstr "啟用或停用縮放功能"
+
+#: inc/Field/Viewer.php:409
+msgid "Enables zooming in and out of the 3D model using mouse scroll or touch gestures."
+msgstr "允許使用滑鼠滾輪或觸控手勢放大和縮小 3D 模型。"
+
+#: inc/Field/Viewer.php:421
+msgid "Full Screen Button"
+msgstr "全螢幕按鈕"
+
+#: inc/Field/Viewer.php:422
+msgid "Show/Hide Full Screen Button"
+msgstr "顯示/隱藏全螢幕按鈕"
+
+#: inc/Field/Viewer.php:423
+msgid "Show/Hide Full Screen Button in the 3D model viewer."
+msgstr "在 3D 模型檢視器中顯示/隱藏全螢幕按鈕。"
+
+#: inc/Field/Viewer.php:433
+msgid "Show/Hide Zoom In/Out Button"
+msgstr "顯示/隱藏放大/縮小按鈕"
+
+#: inc/Field/Viewer.php:434
+msgid "Show/Hide Zoom In/Out Button in the 3D model viewer."
+msgstr "在 3D 模型檢視器中顯示/隱藏放大/縮小按鈕。"
+
+#: inc/Field/Viewer.php:445
+msgid "Show a button that saves an image of the model"
+msgstr "顯示一個用於儲存模型圖片的按鈕"
+
+#: inc/Field/Viewer.php:446
+msgid "Show/Hide Camera Button in the 3D model viewer."
+msgstr "在 3D 模型檢視器中顯示/隱藏相機按鈕。"
+
+#: inc/Field/Viewer.php:458
+msgid "Show/Hide 3D File Download Button"
+msgstr "顯示/隱藏 3D 檔案下載按鈕"
+
+#: inc/Field/Viewer.php:459
+msgid "Show/Hide 3D File Download Button in the 3D model viewer."
+msgstr "在 3D 模型檢視器中顯示/隱藏 3D 檔案下載按鈕。"
+
+#: inc/Field/Viewer.php:471
+msgid "Choose Loading type, default:  'Auto' "
+msgstr "選取載入類型，預設: [自動] "
+
+#: inc/Field/Viewer.php:485
+msgid "Progress bar"
+msgstr "進度列"
+
+#: inc/Field/Viewer.php:486
+msgid "Show or hide the progress bar"
+msgstr "顯示或隱藏進度列"
+
+#: inc/Field/Viewer.php:487 build/blocks/3d-viewer/index.js:1
+msgid "Displays a progress bar during model loading to indicate loading status."
+msgstr "在模型載入期間顯示進度列，以指示載入狀態。"
+
+#: inc/Field/Viewer.php:500
+msgid "Enables AR (Augmented Reality) so visitors can view the 3D model in their real environment on supported devices."
+msgstr "啟用 AR (擴增實境)，讓訪客可以在受支援的裝置上於真實環境中檢視 3D 模型。"
+
+#: inc/Field/Viewer.php:511 inc/Woocommerce/ProductMeta.php:155
+msgid "Upload Model Or Input Valid Model url"
+msgstr "上傳模型，或輸入有效的模型網址"
+
+#: inc/Field/Viewer.php:512
+msgid "Specifies the iOS-specific model file (.usdz) used for viewing the 3D model in AR on Apple devices."
+msgstr "指定 iOS 專用的模型檔案 (.usdz)，用於在 Apple 裝置上以 AR 方式檢視 3D 模型。"
+
+#: inc/Field/Viewer.php:513 inc/Woocommerce/ProductMeta.php:157
+msgid "Paste a URL or upload a file"
+msgstr "貼上網址或上傳檔案"
+
+#: inc/Field/Viewer.php:522
+msgid "Defines how the model is placed in AR. Choose 'floor' to place the model on the ground or 'wall' to attach it to a vertical surface."
+msgstr "定義模型在 AR 中的放置方式。選取 [地面] 將模型放在地面上，或選取 [牆面] 將其附著在垂直表面上。"
+
+#: inc/Field/Viewer.php:535
+msgid "Selects the AR viewing mode. 'Quick Look' is used for iOS devices, while other modes enable AR on supported Android devices."
+msgstr "選取 AR 檢視模式。iOS 裝置使用 [Quick Look]，其他模式則可在受支援的 Android 裝置上啟用 AR。"
+
+#: inc/Field/Viewer.php:551 build/blocks/3d-viewer/index.js:1
+msgid "Style"
+msgstr "樣式"
+
+#: inc/Field/Viewer.php:559
+msgid "Sets the width of the 3D viewer. Use % for a width that follows its container, or a fixed unit such as px. Note: Width does not apply to the right-side live preview"
+msgstr "設定 3D 檢視器的寬度。使用 % 可讓寬度跟隨其容器，或使用固定單位 (如 px)。注意: 寬度不適用於右側的即時預覽"
+
+#: inc/Field/Viewer.php:571
+msgid "Sets the height of the 3D viewer. Adjust this to control how much vertical space the model occupies."
+msgstr "設定 3D 檢視器的高度。調整此項可控制模型佔用的垂直空間。"
+
+#: inc/Field/Viewer.php:583
+msgid "Align"
+msgstr "對齊方式"
+
+#: inc/Field/Viewer.php:584
+msgid "Controls the alignment of the 3D viewer within its container, such as left, center, or right."
+msgstr "控制 3D 檢視器在其容器中的對齊方式，例如左對齊、置中或右對齊。"
+
+#: inc/Field/Viewer.php:598
+msgid "Set Background Color For 3d Model.If You don't need just leave blank. Default : 'transparent color'"
+msgstr "為 3D 模型設定背景色彩。如果不需要，請留空。預設: [透明色]"
+
+#: inc/Field/Viewer.php:599
+msgid "Sets the background color of the 3D viewer. Use transparent or any valid CSS color value."
+msgstr "設定 3D 檢視器的背景色彩。可使用 transparent 或任何有效的 CSS 色彩值。"
+
+#. translators: 1: comma-separated file extensions, 2: URL to the settings page.
+#: inc/Helper/Utils.php:291
+#, php-format
+msgid "Enabled for upload: %1$s. You can change this in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "已允許上傳: %1$s。你可以在 <a href=\"%2$s\" target=\"_blank\">3D Viewer 設定</a>中變更此設定。"
+
+#: inc/Integrations/Dokan/ClassicForm.php:54 inc/Integrations/Dokan/ProductEditor.php:84 inc/Integrations/Dokan/VendorModel.php:633 inc/Integrations/FluentCart/AdminPage.php:52 build/fluentcart-admin.js:1
+msgid "3D Model"
+msgstr "3D 模型"
+
+#: inc/Integrations/Dokan/ClassicForm.php:55 inc/Integrations/Dokan/ProductEditor.php:85
+msgid "Show an interactive 3D model on the product page."
+msgstr "在商品頁面上顯示互動式 3D 模型。"
+
+#: inc/Integrations/Dokan/ClassicForm.php:79
+msgid "Enable AR (view in your space)"
+msgstr "啟用 AR (在你的空間中檢視)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:166
+msgid "3D model (GLB)"
+msgstr "3D 模型 (GLB)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:167
+msgid "Upload / select GLB"
+msgstr "上傳/選取 GLB"
+
+#: inc/Integrations/Dokan/ClassicForm.php:168
+msgid "A .glb file. It is shown in an interactive viewer on the product page."
+msgstr ".glb 檔案。它會在商品頁面上以互動式檢視器顯示。"
+
+#: inc/Integrations/Dokan/ClassicForm.php:174 inc/Integrations/Dokan/Settings.php:211 inc/Integrations/Dokan/VendorModel.php:630 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Poster image"
+msgstr "宣傳圖片"
+
+#: inc/Integrations/Dokan/ClassicForm.php:175
+msgid "Upload / select image"
+msgstr "上傳/選取圖片"
+
+#: inc/Integrations/Dokan/ClassicForm.php:176
+msgid "Shown while the 3D model loads."
+msgstr "在 3D 模型載入時顯示。"
+
+#: inc/Integrations/Dokan/ClassicForm.php:182 inc/Woocommerce/ProductMeta.php:187 build/dokan-vendor.js:1
+msgid "USDZ model (iOS AR)"
+msgstr "USDZ 模型 (iOS AR)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:183
+msgid "Upload / select USDZ"
+msgstr "上傳/選取 USDZ"
+
+#: inc/Integrations/Dokan/ClassicForm.php:184 build/dokan-vendor.js:1
+msgid "Optional. Used for AR on iPhone and iPad."
+msgstr "選用。用於 iPhone 和 iPad 上的 AR。"
+
+#. translators: %s: maximum file size in MB.
+#: inc/Integrations/Dokan/ClassicForm.php:207
+#, php-format
+msgid "(max %s MB)"
+msgstr "(最大 %s MB)"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:224 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Replace %s"
+msgstr "取代 %s"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:228 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Remove %s"
+msgstr "移除 %s"
+
+#: inc/Integrations/Dokan/ClassicForm.php:248 inc/Integrations/Dokan/Settings.php:214 build/dokan-vendor.js:1
+msgid "Viewer position"
+msgstr "檢視器位置"
+
+#: inc/Integrations/Dokan/ClassicForm.php:250 inc/Integrations/Dokan/ClassicForm.php:275 build/dokan-vendor.js:1
+msgid "Set by the marketplace admin"
+msgstr "由市集管理員設定"
+
+#: inc/Integrations/Dokan/ClassicForm.php:273 inc/Integrations/Dokan/Settings.php:215 inc/Woocommerce/ProductMeta.php:229 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Background"
+msgstr "背景"
+
+#: inc/Integrations/Dokan/ClassicForm.php:281 build/dokan-vendor.js:1
+msgid "Transparent"
+msgstr "透明"
+
+#: inc/Integrations/Dokan/ClassicForm.php:284 build/dokan-vendor.js:1
+msgid "Shown behind the 3D model."
+msgstr "顯示在 3D 模型後面。"
+
+#: inc/Integrations/Dokan/ProductEditor.php:94
+msgid "3D viewer"
+msgstr "3D 檢視器"
+
+#: inc/Integrations/Dokan/Settings.php:54
+msgid "Marketplace (Dokan)"
+msgstr "市集 (Dokan)"
+
+#: inc/Integrations/Dokan/Settings.php:61
+msgid "3D Viewer for Dokan marketplaces"
+msgstr "適用於 Dokan 市集的 3D Viewer"
+
+#: inc/Integrations/Dokan/Settings.php:72
+msgid "Vendors"
+msgstr "廠商"
+
+#: inc/Integrations/Dokan/Settings.php:105
+msgid "Allow vendors to add 3D models"
+msgstr "允許廠商新增 3D 模型"
+
+#: inc/Integrations/Dokan/Settings.php:107
+msgid "Vendors can add a GLB model, a poster image, an optional USDZ file for iOS AR, a viewer position and a background color to their own products in the Dokan dashboard. Off by default."
+msgstr "廠商可以在 Dokan 控制台中為自己的商品新增 GLB 模型、宣傳圖片、用於 iOS AR 的選用 USDZ 檔案、檢視器位置和背景色彩。預設關閉。"
+
+#: inc/Integrations/Dokan/Settings.php:114
+msgid "GLB and USDZ files only."
+msgstr "僅限 GLB 和 USDZ 檔案。"
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:116
+#, php-format
+msgid "Maximum file size: %s MB."
+msgstr "最大檔案大小: %s MB。"
+
+#: inc/Integrations/Dokan/Settings.php:117
+msgid "Vendors can only use files they uploaded themselves."
+msgstr "廠商只能使用自己上傳的檔案。"
+
+#: inc/Integrations/Dokan/Settings.php:118
+msgid "One 3D model per product."
+msgstr "每個商品一個 3D 模型。"
+
+#: inc/Integrations/Dokan/Settings.php:119
+msgid "Products with advanced 3D settings stay read-only for vendors."
+msgstr "具有進階 3D 設定的商品對廠商保持唯讀。"
+
+#: inc/Integrations/Dokan/Settings.php:124
+msgid "Safety limits"
+msgstr "安全限制"
+
+#: inc/Integrations/Dokan/Settings.php:132
+msgid "Saved restrictions"
+msgstr "已儲存的限制"
+
+#: inc/Integrations/Dokan/Settings.php:133
+msgid "These vendor restrictions were saved earlier and still apply:"
+msgstr "以下廠商限制是之前儲存的，目前仍然有效:"
+
+#: inc/Integrations/Dokan/Settings.php:139
+msgid "Use free defaults"
+msgstr "使用免費預設值"
+
+#: inc/Integrations/Dokan/Settings.php:140
+msgid "Ignore the saved restrictions above and use the free defaults for every enabled vendor. This deletes nothing."
+msgstr "忽略上方已儲存的限制，為每個已啟用的廠商使用免費預設值。此操作不會刪除任何內容。"
+
+#: inc/Integrations/Dokan/Settings.php:149
+msgid "More vendor controls are available in 3D Viewer Pro."
+msgstr "3D Viewer Pro 提供更多廠商控制選項。"
+
+#. translators: %s: file types, e.g. "GLB, USDZ".
+#: inc/Integrations/Dokan/Settings.php:171
+#, php-format
+msgid "%s uploads are turned off in 3D Viewer Settings (Allowed Mime Types), so vendors cannot upload them."
+msgstr "%s 上傳已在 3D Viewer 設定 (允許的 MIME 類型) 中關閉，因此廠商無法上傳這些檔案。"
+
+#. translators: %s: Dokan version number.
+#: inc/Integrations/Dokan/Settings.php:184
+#, php-format
+msgid "The 3D Model field needs Dokan %s or newer in the new product editor. Vendors can still use it in the classic editor."
+msgstr "在新商品編輯器中使用 [3D 模型] 欄位需要 Dokan %s 或更高版本。廠商仍可在傳統編輯器中使用它。"
+
+#: inc/Integrations/Dokan/Settings.php:195
+msgid "Dokan did not show the 3D Model field in its new product editor recently. Vendors can still use the classic editor. Updating 3D Viewer and Dokan usually fixes this."
+msgstr "Dokan 最近沒有在其新商品編輯器中顯示 [3D 模型] 欄位。廠商仍可使用傳統編輯器。更新 3D Viewer 和 Dokan 通常可以解決此問題。"
+
+#: inc/Integrations/Dokan/Settings.php:210 inc/Integrations/Dokan/VendorModel.php:629 build/dokan-vendor.js:1
+msgid "3D model"
+msgstr "3D 模型"
+
+#: inc/Integrations/Dokan/Settings.php:212 inc/Integrations/Dokan/VendorModel.php:631
+msgid "USDZ model"
+msgstr "USDZ 模型"
+
+#: inc/Integrations/Dokan/Settings.php:213
+msgid "AR"
+msgstr "AR"
+
+#. translators: %d: number of vendors.
+#: inc/Integrations/Dokan/Settings.php:222
+#, php-format
+msgid "Only %d selected vendor may add 3D models."
+msgid_plural "Only %d selected vendors may add 3D models."
+msgstr[0] "只有 %d 個選定的廠商可以新增 3D 模型。"
+
+#: inc/Integrations/Dokan/Settings.php:224
+msgid "Vendor access uses a rule this version cannot apply, so no vendor can add 3D models."
+msgstr "廠商存取權使用了這個版本無法套用的規則，因此所有廠商都無法新增 3D 模型。"
+
+#. translators: %s: comma-separated field names.
+#: inc/Integrations/Dokan/Settings.php:234
+#, php-format
+msgid "Vendors may edit only: %s."
+msgstr "廠商只能編輯: %s。"
+
+#: inc/Integrations/Dokan/Settings.php:235
+msgid "Vendors may not edit any 3D field."
+msgstr "廠商不能編輯任何 3D 欄位。"
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:241
+#, php-format
+msgid "Lower maximum file size: %s MB."
+msgstr "更低的最大檔案大小: %s MB。"
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:246
+#, php-format
+msgid "Storage limit per vendor: %s MB."
+msgstr "每個廠商的儲存上限: %s MB。"
+
+#: inc/Integrations/Dokan/Settings.php:250
+msgid "Published products are read-only for vendors."
+msgstr "已發佈的商品對廠商為唯讀。"
+
+#. translators: %s: viewer position name.
+#: inc/Integrations/Dokan/Settings.php:261
+#, php-format
+msgid "Default viewer position for a first model: %s."
+msgstr "第一個模型的預設檢視器位置: %s。"
+
+#: inc/Integrations/Dokan/Settings.php:265
+msgid "Free defaults are on, so these restrictions are currently ignored."
+msgstr "已啟用免費預設值，因此目前會忽略這些限制。"
+
+#: inc/Integrations/Dokan/VendorModel.php:271
+msgid "3D Model: this viewer position is not available."
+msgstr "3D 模型: 此檢視器位置無法使用。"
+
+#: inc/Integrations/Dokan/VendorModel.php:280
+msgid "3D Model: please choose a valid background color."
+msgstr "3D 模型: 請選取有效的背景色彩。"
+
+#: inc/Integrations/Dokan/VendorModel.php:496
+msgid "3D Model: these 3D settings are too large to save."
+msgstr "3D 模型: 這些 3D 設定太大，無法儲存。"
+
+#: inc/Integrations/Dokan/VendorModel.php:601
+msgid "An earlier change is awaiting review."
+msgstr "之前的一項變更正在等待審閱。"
+
+#: inc/Integrations/Dokan/VendorModel.php:603
+msgid "The 3D settings of published products are managed by the marketplace admin."
+msgstr "已發佈商品的 3D 設定由市集管理員管理。"
+
+#: inc/Integrations/Dokan/VendorModel.php:605
+msgid "This product's 3D settings are managed by the marketplace admin."
+msgstr "此商品的 3D 設定由市集管理員管理。"
+
+#. translators: 1: field name, e.g. "3D model", 2: reason.
+#: inc/Integrations/Dokan/VendorModel.php:636
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/Integrations/Dokan/VendorModel.php:640
+msgid "this file is not one of your uploads."
+msgstr "此檔案不是你上傳的檔案。"
+
+#: inc/Integrations/Dokan/VendorModel.php:645 inc/Integrations/Dokan/VendorModel.php:683
+msgid "the file could not be found."
+msgstr "找不到該檔案。"
+
+#: inc/Integrations/Dokan/VendorModel.php:652
+msgid "please choose a JPG, PNG, WebP or GIF image."
+msgstr "請選取 JPG、PNG、WebP 或 GIF 圖片。"
+
+#. translators: %s: file extension, e.g. GLB.
+#: inc/Integrations/Dokan/VendorModel.php:657
+#, php-format
+msgid "please choose a .%s file."
+msgstr "請選取 .%s 檔案。"
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/VendorModel.php:672
+#, php-format
+msgid "the file is larger than %s MB."
+msgstr "檔案超過 %s MB。"
+
+#: inc/Integrations/Dokan/VendorModel.php:677
+msgid "your storage space for 3D files is full."
+msgstr "你的 3D 檔案儲存空間已滿。"
+
+#: inc/Integrations/Dokan/VendorModel.php:832
+msgid "This 3D model has extra settings from the marketplace admin, so only the admin can remove it."
+msgstr "此 3D 模型包含市集管理員設定的額外設定，因此只有管理員可以移除它。"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:131 inc/Woocommerce/ProductMeta.php:197
+msgid "Top of the product image"
+msgstr "商品圖片上方"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:132 inc/Woocommerce/ProductMeta.php:198
+msgid "Bottom of the product image"
+msgstr "商品圖片下方"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:133
+msgid "Replace the product image with 3D"
+msgstr "以 3D 取代商品圖片"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:134
+msgid "Show 3D on the first gallery image"
+msgstr "在圖庫第一張圖片上顯示 3D"
+
+#: inc/Integrations/FluentCart/ProductModel.php:102
+msgid "In the gallery, as a thumbnail (recommended)"
+msgstr "在圖庫中作為縮圖 (建議)"
+
+#: inc/Integrations/FluentCart/ProductModel.php:103
+msgid "Above the gallery"
+msgstr "圖庫上方"
+
+#: inc/Integrations/FluentCart/ProductModel.php:104
+msgid "Below the gallery"
+msgstr "圖庫下方"
+
+#: inc/Integrations/FluentCart/ProductModel.php:105
+msgid "Instead of the gallery"
+msgstr "替代圖庫"
+
+#: inc/Integrations/FluentCart/ProductModel.php:106
+msgid "Nowhere (shortcode only)"
+msgstr "不顯示 (僅限短代碼)"
+
+#: inc/Integrations/FluentCart/Rest.php:48
+msgid "That is not a FluentCart product."
+msgstr "這不是 FluentCart 商品。"
+
+#: inc/Integrations/FluentCart/Rest.php:51
+msgid "You are not allowed to edit this product."
+msgstr "你無權編輯此商品。"
+
+#: inc/Integrations/FluentCart/Rest.php:76
+msgid "Choose a 3D model file, for example a .glb."
+msgstr "選取 3D 模型檔案，例如 .glb 檔案。"
+
+#: inc/Integrations/FluentCart/Settings.php:32 inc/Integrations/FluentCart/Settings.php:39
+msgid "FluentCart"
+msgstr "FluentCart"
+
+#: inc/Integrations/FluentCart/Settings.php:42
+msgid "Show 3D models on FluentCart product pages."
+msgstr "在 FluentCart 商品頁面上顯示 3D 模型。"
+
+#: inc/Integrations/FluentCart/Settings.php:43
+msgid "Each product picks its model under 3D Model in the FluentCart product editor. Default is Enable."
+msgstr "每個商品在 FluentCart 商品編輯器的 [3D 模型] 下選取自己的模型。預設為 [啟用]。"
+
+#: inc/Integrations/FluentCart/Storefront.php:182
+msgid "View the 3D model"
+msgstr "檢視 3D 模型"
+
+#: inc/Promo.php:130
+msgid "Upgrade to Pro & Save 45% This Black Friday!"
+msgstr "本次 Black Friday 升級至 Pro，立省 45%！"
+
+#: inc/Promo.php:417
+msgid "FLAT 45% OFF!"
+msgstr "現省 45%！"
+
+#. translators: %s: discount badge, e.g. "FLAT 45% OFF!"
+#: inc/Promo.php:435
+#, php-format
+msgid "3D Viewer's Biggest Black Friday Sale is Live – %s"
+msgstr "3D Viewer 年度最大 Black Friday 特賣開跑 – %s"
+
+#: inc/Promo.php:438
+msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to 3D Viewer Premium at an exclusive price."
+msgstr "年度最大優惠提前來了！這是你一年一次以專屬價格升級至 3D Viewer Premium 的機會。"
+
+#: inc/Promo.php:441
+msgid "Hotspots & Annotations"
+msgstr "熱點和註解"
+
+#: inc/Promo.php:442
+msgid "Real-Time 3D Product Configuration"
+msgstr "即時 3D 商品配置"
+
+#: inc/Promo.php:443
+msgid "WooCommerce 3D Gallery"
+msgstr "WooCommerce 3D 圖庫"
+
+#: inc/Promo.php:444
+msgid "More 3D Formats"
+msgstr "更多 3D 格式"
+
+#: inc/Promo.php:445
+msgid "AR on Product Pages"
+msgstr "商品頁面上的 AR"
+
+#: inc/Promo.php:451
+msgid "Unlock PRO Features →"
+msgstr "解鎖 PRO 功能 →"
+
+#: inc/Promo.php:456 build/dashboard.js:1
+msgid "Dismiss"
+msgstr "關閉"
+
+#: inc/Shortcode/Shortcode.php:44
+msgid "This 3D viewer has no model yet."
+msgstr "此 3D 檢視器尚無模型。"
+
+#: inc/Woocommerce/ProductMeta.php:46
+msgid "3D Product Settings"
+msgstr "3D 商品設定"
+
+#. translators: %s: URL to the settings page.
+#: inc/Woocommerce/ProductMeta.php:131
+#, php-format
+msgid "Uploading 3D files (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) is allowed by default. You can turn any format off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "預設允許上傳 3D 檔案 (GLB、GLTF、OBJ、STL、FBX、HDR 等)。你可以在 <a href=\"%s\" target=\"_blank\">3D Viewer 設定</a>中關閉任何格式。"
+
+#: inc/Woocommerce/ProductMeta.php:143
+msgid "Support"
+msgstr "支援"
+
+#: inc/Woocommerce/ProductMeta.php:144
+msgid "Please leave a message if you encounter any issues on the product page."
+msgstr "如果你在商品頁面上遇到任何問題，請給我們留言。"
+
+#: inc/Woocommerce/ProductMeta.php:145
+msgid "Support Center"
+msgstr "支援中心"
+
+#: inc/Woocommerce/ProductMeta.php:146
+msgid "The free product viewer displays GLB and GLTF models. Premium adds OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY and WRL."
+msgstr "免費版商品檢視器可顯示 GLB 和 GLTF 模型。Premium 另外支援 OBJ、STL、3DM、3DS、3MF、AMF、BIM、BREP、DAE、FBX、FCSTD、IFC、IGES、STEP、OFF、PLY 和 WRL。"
+
+#: inc/Woocommerce/ProductMeta.php:156
+msgid "Upload or paste a model URL. GLB and GLTF are supported; other formats need Premium."
+msgstr "上傳或貼上模型網址。支援 GLB 和 GLTF；其他格式需要 Premium。"
+
+#: inc/Woocommerce/ProductMeta.php:164
+msgid "3D Poster"
+msgstr "3D 宣傳圖片"
+
+#: inc/Woocommerce/ProductMeta.php:165
+msgid "Upload Poster Or Input Valid poster/image url"
+msgstr "上傳宣傳圖片，或輸入有效的宣傳圖片/圖片網址"
+
+#: inc/Woocommerce/ProductMeta.php:166
+msgid "Paste a URL or upload an image"
+msgstr "貼上網址或上傳圖片"
+
+#: inc/Woocommerce/ProductMeta.php:167
+msgid "This image will display until the model is either loaded or fails to load."
+msgstr "此圖片將一直顯示，直到模型載入完成或載入失敗。"
+
+#: inc/Woocommerce/ProductMeta.php:180
+msgid "Let visitors view the model in their own space on supported devices."
+msgstr "讓訪客在受支援的裝置上於自己的空間中檢視模型。"
+
+#: inc/Woocommerce/ProductMeta.php:188
+msgid "Optional .usdz file used for AR on iPhone and iPad."
+msgstr "選用的 .usdz 檔案，用於在 iPhone 和 iPad 上使用 AR。"
+
+#: inc/Woocommerce/ProductMeta.php:199
+msgid "Replace Product Image with 3D"
+msgstr "用 3D 取代商品圖片"
+
+#: inc/Woocommerce/ProductMeta.php:200
+msgid "Show 3D on First Image of Woocommerce Gallery"
+msgstr "在 Woocommerce 圖庫第一張圖片上顯示 3D"
+
+#. translators: %s: stored viewer position key.
+#: inc/Woocommerce/ProductMeta.php:207
+#, php-format
+msgid "%s (Premium)"
+msgstr "%s (Premium)"
+
+#: inc/Woocommerce/ProductMeta.php:216
+msgid "3D Viewer Position"
+msgstr "3D Viewer 位置"
+
+#: inc/Woocommerce/ProductMeta.php:217
+msgid "Select the position of the viewer"
+msgstr "選取檢視器的位置"
+
+#: inc/Woocommerce/ProductMeta.php:230
+msgid "Set Background color"
+msgstr "設定背景色彩"
+
+#: inc/Woocommerce/SingleProduct.php:183
+msgid "Awaiting product image"
+msgstr "等待中的產品圖片"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Link"
+msgstr "連結"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model Settings"
+msgstr "3D 模型設定"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Model Source (.glb or .gltf)"
+msgstr "模型來源 (.glb 或 .gltf)"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enter Model URL"
+msgstr "輸入模型網址"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Width:"
+msgstr "寬度:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep width 0, to auto width."
+msgstr "寬度保持為 0 時，使用自動寬度。"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Height:"
+msgstr "高度:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep height 0, to 350px height."
+msgstr "高度保持為 0 時，使用 350px 高度。"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Controls via mouse/touch"
+msgstr "透過滑鼠/觸控控制"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Zoom"
+msgstr "縮放"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enable 'Controls via mouse/touch' to work Zoom!"
+msgstr "請啟用 [透過滑鼠/觸控控制] 以使縮放生效！"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Loading Type:"
+msgstr "載入類型:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Edit 3D Model:"
+msgstr "編輯 3D 模型:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in left"
+msgstr "3D 模型靠左"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in center"
+msgstr "3D 模型置中"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in right"
+msgstr "3D 模型靠右"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Please, upload Model or enter Model Link first!"
+msgstr "請先上傳模型或輸入模型連結！"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in 3D"
+msgstr "以 3D 檢視"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View image"
+msgstr "檢視圖片"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "The 3D model could not be loaded."
+msgstr "無法載入 3D 模型。"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in AR"
+msgstr "在 AR 中檢視"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Close QR code"
+msgstr "關閉 QR Code"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Point your phone camera at the code"
+msgstr "將手機相機對準 QR Code"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "QR code to view in AR"
+msgstr "用於在 AR 中檢視的 QR Code"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Exit fullscreen"
+msgstr "離開全螢幕模式"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom in"
+msgstr "放大"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom out"
+msgstr "縮小"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Enter fullscreen"
+msgstr "進入全螢幕模式"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Take screenshot"
+msgstr "擷取螢幕畫面"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Download 3D model"
+msgstr "下載 3D 模型"
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+#, js-format
+msgid "The Lite viewer opens only .glb and .gltf files, not %s."
+msgstr "Lite 檢視器只能開啟 .glb 和 .gltf 檔案，無法開啟 %s。"
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+msgid "Switch the 3D Viewer to Advanced."
+msgstr "將 3D Viewer 切換為 [進階]。"
+
+#: build/admin-preview.js:1
+msgid "No model selected"
+msgstr "尚未選取模型"
+
+#: build/admin-preview.js:1
+msgid "Loading your 3D model…"
+msgstr "正在載入你的 3D 模型..."
+
+#: build/admin-preview.js:1
+msgid "Your 3D model is ready to preview. Make sure all settings are configured correctly for the best experience."
+msgstr "你的 3D 模型已可預覽。請確認所有設定皆正確，以獲得最佳體驗。"
+
+#: build/admin-preview.js:1
+msgid "The 3D model could not be loaded. Check its file or URL on the Model tab."
+msgstr "無法載入 3D 模型。請在 [模型] 分頁中檢查其檔案或網址。"
+
+#: build/admin-preview.js:1
+msgid "The browser stopped drawing 3D (WebGL context lost). Reload the page to restore the preview."
+msgstr "瀏覽器已停止繪製 3D 內容 (WebGL context lost)。請重新載入頁面以還原預覽。"
+
+#: build/admin-preview.js:1
+msgid "Live"
+msgstr "即時"
+
+#: build/admin-preview.js:1
+msgid "Refresh Preview"
+msgstr "重新整理預覽"
+
+#: build/admin-preview.js:1
+msgid "Expand Preview"
+msgstr "展開預覽"
+
+#: build/admin-preview.js:1
+msgid "Collapse Preview"
+msgstr "收合預覽"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see a live preview here."
+msgstr "在 [模型] 分頁中上傳 3D 模型，即可在此處檢視即時預覽。"
+
+#: build/admin-preview.js:1
+msgid "Desktop"
+msgstr "桌面裝置"
+
+#: build/admin-preview.js:1
+msgid "Tablet"
+msgstr "平板裝置"
+
+#: build/admin-preview.js:1
+msgid "Mobile"
+msgstr "行動裝置"
+
+#: build/admin-preview.js:1
+msgid "Preview device"
+msgstr "預覽裝置"
+
+#: build/admin-preview.js:1
+msgid "Close preview"
+msgstr "關閉預覽"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see the preview."
+msgstr "在 [模型] 分頁中上傳 3D 模型即可檢視預覽。"
+
+#: build/admin-preview.js:1
+msgid "Model Live Preview"
+msgstr "模型即時預覽"
+
+#: build/admin-preview.js:1
+msgid "Copy shortcode"
+msgstr "複製短代碼"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Copied"
+msgstr "已複製"
+
+#: build/admin-preview.js:1
+msgid "Open a larger preview"
+msgstr "開啟更大的預覽"
+
+#: build/admin-preview.js:1
+msgid "Add a 3D model on the Model tab to preview it here."
+msgstr "在 [模型] 分頁中新增 3D 模型即可在此處預覽。"
+
+#: build/admin-preview.js:1
+msgid "Reset view"
+msgstr "重設檢視"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Fullscreen"
+msgstr "全螢幕"
+
+#: build/admin-preview.js:1
+msgid "Model preview failed to load. See the browser console for details."
+msgstr "模型預覽載入失敗。詳細資訊請參閱瀏覽器主控台。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "GLB and glTF, every feature"
+msgstr "GLB 和 glTF，支援全部功能"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "OBJ, STL, FBX, STEP and 14 more, fewer features"
+msgstr "OBJ、STL、FBX、STEP 及另外 14 種格式，功能較少"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets a placeholder image that is shown before the 3D model finishes loading."
+msgstr "設定在 3D 模型載入完成前顯示的預留位置圖片。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Selects which decoder to use for loading the model. Choose Draco if your model is compressed, or None for standard models."
+msgstr "選取用於載入模型的解碼器。如果你的模型經過壓縮，請選取 Draco；標準模型請選取 [無]。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays zoom in and zoom out buttons on the viewer interface."
+msgstr "在檢視器介面上顯示放大和縮小按鈕。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows a fullscreen button so users can view the model in fullscreen mode."
+msgstr "顯示全螢幕按鈕，讓使用者以全螢幕模式檢視模型。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a camera button that lets users capture the current view of the model."
+msgstr "顯示相機按鈕，讓使用者擷取模型的目前畫面。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a download button that allows users to download the 3D model file."
+msgstr "顯示一個下載按鈕，允許使用者下載 3D 模型檔案。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows the loading percentage while the 3D model is being loaded."
+msgstr "在 3D 模型載入時顯示載入百分比。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Delays loading the 3D model until it becomes visible on the screen, improving performance."
+msgstr "延遲載入 3D 模型，直到它在螢幕上可見，以提升效能。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All 3D file formats are currently disabled for upload. Please enable them in settings."
+msgstr "目前所有 3D 檔案格式均已禁止上傳。請在設定中啟用它們。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Notice: "
+msgstr "注意: "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Enable in settings"
+msgstr "在設定中啟用"
+
+#: build/blocks/3d-viewer/index.js:1
+#, js-format
+msgid "Enabled for upload: %s. You can change this in "
+msgstr "已允許上傳: %s。如需變更，請前往 "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All supported 3D formats are enabled for upload by default. You can turn any of them off in "
+msgstr "預設允許上傳所有受支援的 3D 格式。如需關閉其中任何格式，請前往 "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model URL"
+msgstr "模型網址"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model Poster"
+msgstr "模型宣傳圖片"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Environment Image URL"
+msgstr "環境圖片網址"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "HDR Image URL"
+msgstr "HDR 圖片網址"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Bin File"
+msgstr "Bin 檔案"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model for iOS (Optional)"
+msgstr "適用於 iOS 的 3D 模型 (選用)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model (iOS)"
+msgstr "3D 模型 (iOS)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Premium Features"
+msgstr "Premium 功能"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Multiple models, tone mapping and applying textures are available in the premium version"
+msgstr "多模型、色調對映和套用紋理功能僅在 Premium 版本中提供"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Width "
+msgstr "寬度 "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Height "
+msgstr "高度 "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Options"
+msgstr "選項"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "autoplay, variant selector, animation selector, lock left-right, up-down rotation, auto rotate, zoom, set initial zoom available in premium version"
+msgstr "自動播放、變體選取器、動畫選取器、鎖定左右和上下旋轉、自動旋轉、縮放、設定初始縮放等功能在 Premium 版本中提供"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Mouse control does not work in Editor (Backend)."
+msgstr "滑鼠控制在編輯器 (後台) 中無法運作。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Copy Shortcode"
+msgstr "複製短代碼"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D file is not valid"
+msgstr "3D 檔案無效"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Add Your 3D Model"
+msgstr "新增你的 3D 模型"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Paste a model URL or upload a file to get started."
+msgstr "貼上模型網址或上傳檔案即可開始。"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Upload 3D model"
+msgstr "上傳 3D 模型"
+
+#: build/dashboard.js:1
+msgid "Page width"
+msgstr "頁面寬度"
+
+#: build/dashboard.js:1
+msgid "Drag to resize · double-click to reset"
+msgstr "拖曳以調整大小 · 點擊兩下以重設"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Welcome"
+msgstr "歡迎使用"
+
+#: build/dashboard.js:1
+msgid "Demos"
+msgstr "示範"
+
+#: build/dashboard.js:1
+msgid "Pricing"
+msgstr "價格"
+
+#: build/dashboard.js:1
+msgid "Feature Comparison"
+msgstr "功能比較"
+
+#: build/dashboard.js:1
+msgid "Our Plugins"
+msgstr "我們的外掛"
+
+#: build/dashboard.js:1
+msgid "Extensions"
+msgstr "擴充功能"
+
+#: build/dashboard.js:1
+msgid "3D Viewer dashboard"
+msgstr "3D Viewer 控制台"
+
+#: build/dashboard.js:1
+msgid "NEW"
+msgstr "全新"
+
+#: build/dashboard.js:1
+msgid "Upgrade"
+msgstr "升級"
+
+#: build/dashboard.js:1
+msgid "Plugin Active"
+msgstr "外掛已啟用"
+
+#: build/dashboard.js:1
+msgid "Pro Plan"
+msgstr "Pro 方案"
+
+#: build/dashboard.js:1
+msgid "Free Plan"
+msgstr "免費方案"
+
+#: build/dashboard.js:1
+msgid "Analytics"
+msgstr "分析"
+
+#: build/dashboard.js:1
+msgid "Plugin"
+msgstr "外掛"
+
+#: build/dashboard.js:1
+msgid "Hotspots"
+msgstr "熱點"
+
+#: build/dashboard.js:1
+msgid "Welcome to 3D Viewer 👋"
+msgstr "歡迎使用 3D Viewer 👋"
+
+#: build/dashboard.js:1
+msgid "Display interactive 3D models on your website with beautiful controls and smooth performance."
+msgstr "在你的網站上展示互動式 3D 模型，控制項美觀，效能流暢。"
+
+#: build/dashboard.js:1
+msgid "Create 3D Viewer"
+msgstr "建立 3D 檢視器"
+
+#: build/dashboard.js:1
+msgid "View Demos"
+msgstr "檢視示範"
+
+#: build/dashboard.js:1
+msgid "Easy to use"
+msgstr "簡單易用"
+
+#: build/dashboard.js:1
+msgid "No coding required"
+msgstr "無需編寫程式碼"
+
+#: build/dashboard.js:1
+msgid "Works with any theme"
+msgstr "適用於任何佈景主題"
+
+#: build/dashboard.js:1
+msgid "Build a new 3D viewer for your product or model."
+msgstr "為你的商品或模型建立新的 3D 檢視器。"
+
+#: build/dashboard.js:1
+msgid "Explore ready-made demos and templates."
+msgstr "瀏覽現成的示範和範本。"
+
+#: build/dashboard.js:1
+msgid "Shortcodes"
+msgstr "短代碼"
+
+#: build/dashboard.js:1
+msgid "Copy any viewer's shortcode from the 3D Viewer list."
+msgstr "從 3D Viewer 清單中複製任意檢視器的短代碼。"
+
+#: build/dashboard.js:1
+msgid "Configure general settings and preferences."
+msgstr "調整一般設定與偏好設定。"
+
+#: build/dashboard.js:1
+msgid "Help & Documentation"
+msgstr "協助與說明文件"
+
+#: build/dashboard.js:1
+msgid "Get support and find helpful guides."
+msgstr "取得支援並尋找實用指南。"
+
+#: build/dashboard.js:1
+msgid "Explore more features with premium extensions."
+msgstr "透過 Premium 擴充功能探索更多功能。"
+
+#: build/dashboard.js:1
+msgid "Quick Access"
+msgstr "快速存取"
+
+#: build/dashboard.js:1
+msgid "Jump into the most used features and start creating your 3D viewer."
+msgstr "直接使用最常用的功能，開始建立你的 3D 檢視器。"
+
+#: build/dashboard.js:1
+msgid "Latest Updates & Changelog"
+msgstr "最新更新和變更記錄"
+
+#: build/dashboard.js:1
+msgid "View All Updates →"
+msgstr "檢視所有更新 →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Version %s"
+msgstr "版本 %s"
+
+#: build/dashboard.js:1
+msgid "Getting Started"
+msgstr "入門"
+
+#: build/dashboard.js:1
+msgid "Follow these simple setup steps."
+msgstr "按照這些簡單的設定步驟操作。"
+
+#: build/dashboard.js:1
+msgid "Editor"
+msgstr "編輯器"
+
+#: build/dashboard.js:1
+msgid "Read the Full Documentation"
+msgstr "閱讀完整說明文件"
+
+#: build/dashboard.js:1
+msgid "Browse through our guides, settings reference, and examples for every single feature."
+msgstr "瀏覽我們針對每項功能的指南、設定參考和範例。"
+
+#: build/dashboard.js:1
+msgid "Open Documentation →"
+msgstr "開啟說明文件 →"
+
+#: build/dashboard.js:1
+msgid "Go 3D Viewer Pro!"
+msgstr "升級至 3D Viewer Pro！"
+
+#: build/dashboard.js:1
+msgid "Unlock advanced rendering & custom features."
+msgstr "解鎖進階轉譯和自訂功能。"
+
+#: build/dashboard.js:1
+msgid "View Pricing Plan →"
+msgstr "檢視價格方案 →"
+
+#: build/dashboard.js:1
+msgid "Need Any Assistance?"
+msgstr "需要任何協助嗎？"
+
+#: build/dashboard.js:1
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr "我們的專家支援團隊隨時準備好迅速協助你。"
+
+#: build/dashboard.js:1
+msgid "Contact Support"
+msgstr "聯絡支援團隊"
+
+#: build/dashboard.js:1
+msgid "Join Our Community"
+msgstr "加入我們的社群"
+
+#: build/dashboard.js:1
+msgid "Get tutorials, plugin updates, and share thoughts with other creators."
+msgstr "取得教學課程和外掛更新，並與其他創作者分享想法。"
+
+#: build/dashboard.js:1
+msgid "Join Community"
+msgstr "加入社群"
+
+#: build/dashboard.js:1
+msgid "Request a Feature"
+msgstr "要求新功能"
+
+#: build/dashboard.js:1
+msgid "Have an idea that would make this plugin better? Let us know!"
+msgstr "有讓這個外掛變得更好的想法嗎？請告訴我們！"
+
+#: build/dashboard.js:1
+msgid "Submit Idea"
+msgstr "提交想法"
+
+#: build/dashboard.js:1
+msgid "Loving This Plugin?"
+msgstr "喜歡這個外掛嗎？"
+
+#: build/dashboard.js:1
+msgid "We're a small team pouring our heart and soul into this plugin."
+msgstr "我們是一個小團隊，全心全意投入到這個外掛中。"
+
+#: build/dashboard.js:1
+msgid "Leave a Review"
+msgstr "留下評價"
+
+#: build/dashboard.js:1
+msgid "All"
+msgstr "全部"
+
+#: build/dashboard.js:1
+msgid "Camera & Controls"
+msgstr "攝影機與控制項"
+
+#: build/dashboard.js:1
+msgid "Lighting"
+msgstr "照明"
+
+#: build/dashboard.js:1
+msgid "Variants & Textures"
+msgstr "變體與紋理"
+
+#: build/dashboard.js:1
+msgid "Performance & Mobile"
+msgstr "效能與行動裝置"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See the %s in action"
+msgstr "檢視 %s 的實際效果"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Demo Example"
+msgid_plural "%d Demo Examples"
+msgstr[0] "%d 個示範範例"
+
+#: build/dashboard.js:1
+msgid "Browse ready-made demos - click any card to open a live, interactive preview."
+msgstr "瀏覽現成的示範 — 點擊任意卡片即可開啟即時互動式預覽。"
+
+#: build/dashboard.js:1
+msgid "Fully Interactive"
+msgstr "完全互動"
+
+#: build/dashboard.js:1
+msgid "Works with Any Theme"
+msgstr "適用於任何佈景主題"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Pro"
+msgstr "Pro"
+
+#: build/dashboard.js:1
+msgid "Need Help?"
+msgstr "需要協助嗎？"
+
+#: build/dashboard.js:1
+msgid "Check our documentation or get support from our team."
+msgstr "請參閱我們的說明文件，或向我們的團隊取得支援。"
+
+#: build/dashboard.js:1
+msgid "View Docs"
+msgstr "檢視說明文件"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%1$d of %2$d"
+msgstr "第 %1$d 個，共 %2$d 個"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s demo"
+msgstr "%s 示範"
+
+#: build/dashboard.js:1
+msgid "Open in new tab"
+msgstr "在新分頁中開啟"
+
+#: build/dashboard.js:1
+msgid "Close demo"
+msgstr "關閉示範"
+
+#: build/dashboard.js:1
+msgid "Loading demo…"
+msgstr "正在載入示範..."
+
+#: build/dashboard.js:1
+msgid "Previous demo"
+msgstr "上一個示範"
+
+#: build/dashboard.js:1
+msgid "Next demo"
+msgstr "下一個示範"
+
+#: build/dashboard.js:1
+msgid "Search demos..."
+msgstr "搜尋示範..."
+
+#: build/dashboard.js:1
+msgid "Search demos"
+msgstr "搜尋示範"
+
+#: build/dashboard.js:1
+msgid "Filter demos"
+msgstr "篩選示範"
+
+#: build/dashboard.js:1
+msgid "More Filters"
+msgstr "更多篩選條件"
+
+#: build/dashboard.js:1
+msgid "No demos match your search."
+msgstr "沒有與你的搜尋相符的示範。"
+
+#: build/dashboard.js:1
+msgid "Gutenberg Block"
+msgstr "Gutenberg 區塊"
+
+#: build/dashboard.js:1
+msgid "Add the 3D viewer using Gutenberg block."
+msgstr "使用 Gutenberg 區塊新增 3D 檢視器。"
+
+#: build/dashboard.js:1
+msgid "Supports Popular 3D Formats (GLB, GLTF, OBJ, STL, and more)"
+msgstr "支援常用 3D 格式 (GLB、GLTF、OBJ、STL 等)"
+
+#: build/dashboard.js:1
+msgid "Works with all major 3D model formats."
+msgstr "支援所有主流 3D 模型格式。"
+
+#: build/dashboard.js:1
+msgid "Support for external model URLs"
+msgstr "支援外部模型網址"
+
+#: build/dashboard.js:1
+msgid "Load models from any external source."
+msgstr "從任意外部來源載入模型。"
+
+#: build/dashboard.js:1
+msgid "Show 3D product on your WooCommerce product pages"
+msgstr "在你的 WooCommerce 商品頁面上顯示 3D 商品"
+
+#: build/dashboard.js:1
+msgid "Display 3D models on product pages."
+msgstr "在商品頁面上顯示 3D 模型。"
+
+#: build/dashboard.js:1
+msgid "Touch, Pan, Zoom & Rotate controls"
+msgstr "觸控、平移、縮放和旋轉控制項"
+
+#: build/dashboard.js:1
+msgid "Interactive 3D viewing controls."
+msgstr "互動式 3D 檢視控制項。"
+
+#: build/dashboard.js:1
+msgid "Lazy Loading for Performance"
+msgstr "延遲載入以提升效能"
+
+#: build/dashboard.js:1
+msgid "Load models only when needed."
+msgstr "僅在需要時載入模型。"
+
+#: build/dashboard.js:1
+msgid "Add a poster image to show while the model is loading (Lite View)"
+msgstr "新增在模型載入時顯示的宣傳圖片 (Lite 檢視)"
+
+#: build/dashboard.js:1
+msgid "Show a preview image before the 3D model loads."
+msgstr "在 3D 模型載入前顯示預覽圖片。"
+
+#: build/dashboard.js:1
+msgid "Display a progress bar until the 3D file is fully loaded"
+msgstr "在 3D 檔案完全載入前顯示進度列"
+
+#: build/dashboard.js:1
+msgid "Keep users informed during loading."
+msgstr "在載入期間讓使用者掌握進度。"
+
+#: build/dashboard.js:1
+msgid "Display loading progress as a percentage"
+msgstr "以百分比顯示載入進度"
+
+#: build/dashboard.js:1
+msgid "Show exact loading percentage."
+msgstr "顯示精確的載入百分比。"
+
+#: build/dashboard.js:1
+msgid "Enable/Disable moving control"
+msgstr "啟用/停用移動控制"
+
+#: build/dashboard.js:1
+msgid "Turn on or off model movement."
+msgstr "開啟或關閉模型移動。"
+
+#: build/dashboard.js:1
+msgid "Elementor Widget/Addons"
+msgstr "Elementor 小工具/附加元件"
+
+#: build/dashboard.js:1
+msgid "Use with Elementor and more add-ons."
+msgstr "與 Elementor 及更多附加元件一起使用。"
+
+#: build/dashboard.js:1
+msgid "Show/Hide Fullscreen Button on the Viewer"
+msgstr "在檢視器上顯示/隱藏全螢幕按鈕"
+
+#: build/dashboard.js:1
+msgid "Toggle fullscreen button visibility."
+msgstr "切換全螢幕按鈕的顯示。"
+
+#: build/dashboard.js:1
+msgid "Preset to save your preferred viewer configurations"
+msgstr "透過預設集儲存你偏好的檢視器設定"
+
+#: build/dashboard.js:1
+msgid "Save and reuse your settings."
+msgstr "儲存並重複使用你的設定。"
+
+#: build/dashboard.js:1
+msgid "Auto-Rotation to view in 360° without interaction"
+msgstr "自動旋轉，無需操作即可 360° 檢視"
+
+#: build/dashboard.js:1
+msgid "Enable automatic rotation."
+msgstr "啟用自動旋轉。"
+
+#: build/dashboard.js:1
+msgid "Full viewer settings on Elementor widget/addons"
+msgstr "Elementor 小工具/附加元件中的完整檢視器設定"
+
+#: build/dashboard.js:1
+msgid "Advanced viewer settings in Elementor."
+msgstr "Elementor 中的進階檢視器設定。"
+
+#: build/dashboard.js:1
+msgid "Add multiple 3D models into a single viewer gallery"
+msgstr "將多個 3D 模型新增到一個檢視器圖庫中"
+
+#: build/dashboard.js:1
+msgid "Create galleries with multiple models."
+msgstr "建立包含多個模型的圖庫。"
+
+#: build/dashboard.js:1
+msgid "Add 3D models for each variant for the WooCommerce product"
+msgstr "為 WooCommerce 商品的每個款式新增 3D 模型"
+
+#: build/dashboard.js:1
+msgid "Show different models for each variant."
+msgstr "為每個款式顯示不同的模型。"
+
+#: build/dashboard.js:1
+msgid "Adjust lighting, shadow intensity, and exposure"
+msgstr "調整照明、陰影強度和曝光"
+
+#: build/dashboard.js:1
+msgid "Control lighting and visual effects."
+msgstr "控制照明和視覺效果。"
+
+#: build/dashboard.js:1
+msgid "Enable or disable auto-rotate, and autoplay"
+msgstr "啟用或停用自動旋轉和自動播放"
+
+#: build/dashboard.js:1
+msgid "More control over viewer behavior."
+msgstr "更能掌控檢視器的行為。"
+
+#: build/dashboard.js:1
+msgid "Set a custom camera angle for the perfect first impression"
+msgstr "設定自訂攝影機角度，打造完美的第一印象"
+
+#: build/dashboard.js:1
+msgid "Create the best initial view for your audience."
+msgstr "為你的受眾打造最佳初始檢視。"
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions"
+msgstr "包含所有 Premium 擴充功能"
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WooCommerce"
+msgstr "3D Product Configurator for WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Cloud storage extension"
+msgstr "雲端儲存空間擴充功能"
+
+#: build/dashboard.js:1
+msgid "Hotspots and annotations"
+msgstr "熱點和註解"
+
+#: build/dashboard.js:1
+msgid "Point out product details."
+msgstr "標示商品細節。"
+
+#: build/dashboard.js:1
+msgid "Several 3D models in one viewer gallery"
+msgstr "在一個檢視器圖庫中展示多個 3D 模型"
+
+#: build/dashboard.js:1
+msgid "A different 3D model for each WooCommerce variation"
+msgstr "為每個 WooCommerce 款式設定不同的 3D 模型"
+
+#: build/dashboard.js:1
+msgid "Auto-rotate and autoplay"
+msgstr "自動旋轉和自動播放"
+
+#: build/dashboard.js:1
+msgid "A custom camera angle for the first view"
+msgstr "首次檢視時的自訂攝影機角度"
+
+#: build/dashboard.js:1
+msgid "Full viewer settings in the Elementor widget"
+msgstr "Elementor 小工具中的完整檢視器設定"
+
+#: build/dashboard.js:1
+msgid "Tone mapping and textures"
+msgstr "色調對映和紋理"
+
+#: build/dashboard.js:1
+msgid "Saved viewer presets"
+msgstr "已儲存的檢視器預設集"
+
+#: build/dashboard.js:1
+msgid "Visitors on supported phones place the model in their own room, and desktop visitors scan a QR code to open it on their phone."
+msgstr "使用受支援手機的訪客可以將模型放在自己的房間中，使用桌上型電腦的訪客則可掃描 QR Code，在手機上開啟模型。"
+
+#: build/dashboard.js:1
+msgid "3D models on WooCommerce product pages"
+msgstr "WooCommerce 商品頁面上的 3D 模型"
+
+#: build/dashboard.js:1
+msgid "3D models on FluentCart product pages"
+msgstr "FluentCart 商品頁面上的 3D 模型"
+
+#: build/dashboard.js:1
+msgid "Dokan marketplaces"
+msgstr "Dokan 市集"
+
+#: build/dashboard.js:1
+msgid "Vendors add 3D models to their own products."
+msgstr "廠商可以為自己的商品新增 3D 模型。"
+
+#: build/dashboard.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX and more"
+msgstr "GLB、GLTF、OBJ、STL、FBX 等格式"
+
+#: build/dashboard.js:1
+msgid "Gutenberg block, shortcode and Elementor widget"
+msgstr "Gutenberg 區塊、短代碼和 Elementor 小工具"
+
+#: build/dashboard.js:1
+msgid "Rotate, pan and zoom by mouse or touch"
+msgstr "透過滑鼠或觸控進行旋轉、平移和縮放"
+
+#: build/dashboard.js:1
+msgid "Lighting, shadow intensity and exposure controls"
+msgstr "照明、陰影強度和曝光控制"
+
+#: build/dashboard.js:1
+msgid "Lazy loading"
+msgstr "延遲載入"
+
+#: build/dashboard.js:1
+msgid "Models load only when they scroll into view."
+msgstr "模型捲動進入畫面時才會載入。"
+
+#: build/dashboard.js:1
+msgid "Load models from an external URL"
+msgstr "從外部網址載入模型"
+
+#: build/dashboard.js:1
+msgid "A poster image while the model loads"
+msgstr "模型載入時顯示宣傳圖片"
+
+#: build/dashboard.js:1
+msgid "Loading progress as a percentage"
+msgstr "以百分比顯示載入進度"
+
+#: build/dashboard.js:1
+msgid "In the Gutenberg block and Elementor widget."
+msgstr "在 Gutenberg 區塊和 Elementor 小工具中。"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %d%%"
+msgstr "享 %d%% 折扣"
+
+#: build/dashboard.js:1
+msgid "Billing period"
+msgstr "計費週期"
+
+#: build/dashboard.js:1
+msgid "Monthly"
+msgstr "每月"
+
+#: build/dashboard.js:1
+msgid "Yearly"
+msgstr "每年"
+
+#: build/dashboard.js:1
+msgid "Lifetime"
+msgstr "終生"
+
+#: build/dashboard.js:1
+msgid "/ mo"
+msgstr "/ 月"
+
+#: build/dashboard.js:1
+msgid "/ yr"
+msgstr "/ 年"
+
+#: build/dashboard.js:1
+msgid "one-time"
+msgstr "單次付費"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %s"
+msgstr "享 %s 折扣"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Billed yearly • %s/mo"
+msgstr "按年計費 • %s/月"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "≈ %s per site"
+msgstr "≈ 每個網站 %s"
+
+#: build/dashboard.js:1
+msgid "Billed monthly, cancel anytime."
+msgstr "按月計費，可隨時取消。"
+
+#: build/dashboard.js:1
+msgid "One-time payment, pay once forever."
+msgstr "單次付款，永久使用。"
+
+#: build/dashboard.js:1
+msgid "Most Popular"
+msgstr "最受歡迎"
+
+#: build/dashboard.js:1
+msgid "Includes some awesome premium features."
+msgstr "包含一些出色的 Premium 功能。"
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions."
+msgstr "包含所有 Premium 擴充功能。"
+
+#: build/dashboard.js:1
+msgid "Number of sites"
+msgstr "網站數量"
+
+#: build/dashboard.js:1
+msgid "Single Site"
+msgstr "單一網站"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] "%d 個網站"
+
+#: build/dashboard.js:1
+msgid "Unlimited Sites"
+msgstr "網站數量不限"
+
+#: build/dashboard.js:1
+msgid "if paid monthly"
+msgstr "按月付費時"
+
+#: build/dashboard.js:1
+msgid "Buy Now"
+msgstr "立即購買"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Absolutely. Every plan is backed by a %d days no-questions-asked money-back guarantee."
+msgstr "當然可以。每個方案都提供 %d 天無條件退款保證。"
+
+#: build/dashboard.js:1
+msgid "Can I upgrade my plan later?"
+msgstr "我以後可以升級我的方案嗎？"
+
+#: build/dashboard.js:1
+msgid "Yes — you can upgrade any time from your account. We prorate the difference automatically."
+msgstr "可以 — 你可以隨時從你的帳號升級。我們會自動按比例計算差價。"
+
+#: build/dashboard.js:1
+msgid "What happens after my license expires?"
+msgstr "我的授權過期後會怎樣？"
+
+#: build/dashboard.js:1
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
+msgstr "外掛會永久持續運作。除非續訂，否則你將無法再使用 Premium 功能、更新及 Premium 支援。"
+
+#: build/dashboard.js:1
+msgid "Do you offer refunds?"
+msgstr "是否提供退款？"
+
+#: build/dashboard.js:1
+msgid "Frequently asked questions"
+msgstr "常見問題"
+
+#: build/dashboard.js:1
+msgid "Find quick answers to common questions about our pricing and plans."
+msgstr "快速找到有關價格與方案的常見問題解答。"
+
+#: build/dashboard.js:1
+msgid "Loading the latest pricing…"
+msgstr "正在載入最新價格..."
+
+#: build/dashboard.js:1
+msgid "Pricing could not be loaded. Check your connection and reload this page."
+msgstr "無法載入價格。請檢查網路連線並重新載入此頁面。"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d days money back"
+msgstr "%d 天退款保證"
+
+#: build/dashboard.js:1
+msgid "Risk-free purchase"
+msgstr "無風險購買"
+
+#: build/dashboard.js:1
+msgid "Plugin updates"
+msgstr "外掛更新"
+
+#: build/dashboard.js:1
+msgid "On every plan"
+msgstr "所有方案均提供"
+
+#: build/dashboard.js:1
+msgid "Priority support"
+msgstr "優先支援"
+
+#: build/dashboard.js:1
+msgid "Get help when you need it"
+msgstr "隨傳隨到的支援服務"
+
+#: build/dashboard.js:1
+msgid "Secure checkout"
+msgstr "安全結帳"
+
+#: build/dashboard.js:1
+msgid "Powered by Freemius"
+msgstr "由 Freemius 提供"
+
+#: build/dashboard.js:1
+msgid "Pick the plan that fits your project"
+msgstr "選取適合你專案的方案"
+
+#: build/dashboard.js:1
+msgid "Unlock more features, get better control and take your 3D viewer experience to the next level. Choose a plan that works for you."
+msgstr "解鎖更多功能、更能掌控檢視器，讓你的 3D 檢視器體驗更上一層樓。選取適合你的方案。"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Included"
+msgstr "已包含"
+
+#: build/dashboard.js:1
+msgid "Not included"
+msgstr "不包含"
+
+#: build/dashboard.js:1
+msgid "Free"
+msgstr "免費"
+
+#: build/dashboard.js:1
+msgid "Essential features to get you started."
+msgstr "協助你入門的基本功能。"
+
+#: build/dashboard.js:1
+msgid "/ forever"
+msgstr "/ 永久"
+
+#: build/dashboard.js:1
+msgid "Includes core 3D viewer mechanics"
+msgstr "包含核心 3D 檢視器功能"
+
+#: build/dashboard.js:1
+msgid "You Already Have It"
+msgstr "你已擁有"
+
+#: build/dashboard.js:1
+msgid "Advanced features and priority support for professionals."
+msgstr "專為專業人士打造的進階功能與優先支援。"
+
+#: build/dashboard.js:1
+msgid "Unlocks all Pro features instantly"
+msgstr "立即解鎖所有 Pro 功能"
+
+#: build/dashboard.js:1
+msgid "Get Pro Now →"
+msgstr "立即取得 Pro →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See exactly what unlocks when you upgrade. %d feature is exclusive to Pro."
+msgid_plural "See exactly what unlocks when you upgrade. %d features are exclusive to Pro."
+msgstr[0] "清楚了解升級後可解鎖哪些功能。有 %d 項功能為 Pro 獨享。"
+
+#: build/dashboard.js:1
+msgid "Free vs Pro at a glance"
+msgstr "免費版與 Pro 一覽"
+
+#: build/dashboard.js:1
+msgid "See exactly what unlocks when you upgrade."
+msgstr "清楚了解升級後可解鎖哪些功能。"
+
+#: build/dashboard.js:1
+msgid "Feature Breakdown"
+msgstr "功能明細"
+
+#: build/dashboard.js:1
+msgid "Compare what's included in Free and Pro plans."
+msgstr "比較免費版和 Pro 方案包含的內容。"
+
+#: build/dashboard.js:1
+msgid "Search features..."
+msgstr "搜尋功能..."
+
+#: build/dashboard.js:1
+msgid "Search features"
+msgstr "搜尋功能"
+
+#: build/dashboard.js:1
+msgid "Free vs Pro features"
+msgstr "免費版與 Pro 版功能比較"
+
+#: build/dashboard.js:1
+msgid "FEATURE"
+msgstr "功能"
+
+#: build/dashboard.js:1
+msgid "FREE"
+msgstr "免費"
+
+#: build/dashboard.js:1
+msgid "PRO"
+msgstr "PRO"
+
+#: build/dashboard.js:1
+msgid "Pro only"
+msgstr "僅限 Pro"
+
+#: build/dashboard.js:1
+msgid "No features match your search."
+msgstr "沒有與你的搜尋相符的功能。"
+
+#: build/dashboard.js:1
+msgid "Activated"
+msgstr "已啟用"
+
+#: build/dashboard.js:1
+msgid "Activate"
+msgstr "啟用"
+
+#: build/dashboard.js:1
+msgid "Activating…"
+msgstr "正在啟用…"
+
+#: build/dashboard.js:1
+msgid "Installing…"
+msgstr "正在安裝..."
+
+#: build/dashboard.js:1
+msgid "Failed"
+msgstr "失敗"
+
+#: build/dashboard.js:1
+msgid "Install & Activate"
+msgstr "安裝並啟用"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Rated %s out of 5"
+msgstr "評分 %s 滿分 5"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s downloads"
+msgstr "%s 次下載"
+
+#: build/dashboard.js:1
+msgid "Active"
+msgstr "使用中"
+
+#: build/dashboard.js:1
+msgid "Learn More"
+msgstr "進一步了解"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d free plugin"
+msgid_plural "%d free plugins"
+msgstr[0] "%d 個免費外掛"
+
+#: build/dashboard.js:1
+msgid "Inactive"
+msgstr "未啟用"
+
+#: build/dashboard.js:1
+msgid "Available"
+msgstr "可安裝"
+
+#: build/dashboard.js:1
+msgid "Popular"
+msgstr "熱門"
+
+#: build/dashboard.js:1
+msgid "Top Rated"
+msgstr "最高評分"
+
+#: build/dashboard.js:1
+msgid "A–Z"
+msgstr "A–Z"
+
+#: build/dashboard.js:1
+msgid "Made by bPlugins"
+msgstr "由 bPlugins 製作"
+
+#: build/dashboard.js:1
+msgid "Discover more plugins from our team"
+msgstr "探索我們團隊的更多外掛"
+
+#: build/dashboard.js:1
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Install any of them with a single click."
+msgstr "以同樣的用心和品質精心打造的 WordPress 外掛。只要點擊一下即可安裝其中任何一個。"
+
+#: build/dashboard.js:1
+msgid "One-Click Install"
+msgstr "一鍵安裝"
+
+#: build/dashboard.js:1
+msgid "On WordPress.org"
+msgstr "在 WordPress.org 上"
+
+#: build/dashboard.js:1
+msgid "Sort plugins"
+msgstr "排序外掛"
+
+#: build/dashboard.js:1
+msgid "Search plugins..."
+msgstr "搜尋外掛..."
+
+#: build/dashboard.js:1
+msgid "Search plugins"
+msgstr "搜尋外掛"
+
+#: build/dashboard.js:1
+msgid "Filter plugins"
+msgstr "篩選外掛"
+
+#: build/dashboard.js:1
+msgid "Fetching plugins from the WordPress directory…"
+msgstr "正在從 WordPress 目錄取得外掛..."
+
+#: build/dashboard.js:1
+msgid "No plugins match. Try a different keyword."
+msgstr "沒有相符的外掛。請嘗試其他關鍵字。"
+
+#: build/dashboard.js:1
+msgid "Looking for 3D Viewer extensions?"
+msgstr "在尋找 3D Viewer 擴充功能嗎？"
+
+#: build/dashboard.js:1
+msgid "Premium add-ons for 3D Viewer, each with its own license."
+msgstr "3D Viewer 的 Premium 附加元件，每個都有自己的授權。"
+
+#: build/dashboard.js:1
+msgid "Read the documentation"
+msgstr "閱讀說明文件"
+
+#: build/dashboard.js:1
+msgid "Open Extensions"
+msgstr "開啟擴充功能"
+
+#: build/dashboard.js:1
+msgid "Uploading…"
+msgstr "正在上傳..."
+
+#: build/dashboard.js:1
+msgid "Upload Module"
+msgstr "上傳模組"
+
+#: build/dashboard.js:1
+msgid "Install a module from a .zip file."
+msgstr "從 .zip 檔案安裝模組。"
+
+#: build/dashboard.js:1
+msgid "Reload required"
+msgstr "需要重新載入"
+
+#: build/dashboard.js:1
+msgid "Later"
+msgstr "稍後"
+
+#: build/dashboard.js:1
+msgid "Reload now"
+msgstr "立即重新載入"
+
+#: build/dashboard.js:1
+msgid "Incompatible"
+msgstr "不相容"
+
+#: build/dashboard.js:1
+msgid "Missing dependency"
+msgstr "缺少相依性項目"
+
+#: build/dashboard.js:1
+msgid "Unlicensed"
+msgstr "未授權"
+
+#: build/dashboard.js:1
+msgid "Error"
+msgstr "錯誤"
+
+#: build/dashboard.js:1
+msgid "Installed"
+msgstr "已安裝"
+
+#: build/dashboard.js:1
+msgid "Premium"
+msgstr "Premium"
+
+#: build/dashboard.js:1
+msgid "Requires a Pro license."
+msgstr "需要 Pro 授權。"
+
+#: build/dashboard.js:1
+msgid "Premium add-on."
+msgstr "Premium 附加元件。"
+
+#: build/dashboard.js:1
+msgid "Free add-on."
+msgstr "免費附加元件。"
+
+#: build/dashboard.js:1
+msgid "Manage in Plugins"
+msgstr "在外掛中管理"
+
+#: build/dashboard.js:1
+msgid "Processing…"
+msgstr "正在處理..."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Buy Now · %s"
+msgstr "立即購買 · %s"
+
+#: build/dashboard.js:1
+msgid "Install"
+msgstr "安裝"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "by %s"
+msgstr "作者: %s"
+
+#: build/dashboard.js:1
+msgid "Requires:"
+msgstr "需要:"
+
+#: build/dashboard.js:1
+msgid "Available with a 3D Viewer Pro license."
+msgstr "需要 3D Viewer Pro 授權。"
+
+#: build/dashboard.js:1
+msgid "Enabled"
+msgstr "已啟用"
+
+#: build/dashboard.js:1
+msgid "Disabled"
+msgstr "已停用"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Enable %s"
+msgstr "啟用「%s」"
+
+#: build/dashboard.js:1
+msgid "Deactivate license"
+msgstr "停用授權"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "License key for %s"
+msgstr "%s 的授權金鑰"
+
+#: build/dashboard.js:1
+msgid "Enter license key"
+msgstr "輸入授權金鑰"
+
+#: build/dashboard.js:1
+msgid "Buy license"
+msgstr "購買授權"
+
+#: build/dashboard.js:1
+msgid "Bundled with the plugin, so it cannot be deleted."
+msgstr "隨外掛一併提供，因此無法刪除。"
+
+#: build/dashboard.js:1
+msgid "Bundled"
+msgstr "隨附"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Delete %s?"
+msgstr "要刪除 %s 嗎？"
+
+#: build/dashboard.js:1
+msgid "Deleting…"
+msgstr "正在刪除..."
+
+#: build/dashboard.js:1
+msgid "Delete"
+msgstr "刪除"
+
+#: build/dashboard.js:1
+msgid "Cancel"
+msgstr "取消"
+
+#: build/dashboard.js:1
+msgid "Included in your Max plan."
+msgstr "已包含在你的 Max 方案中。"
+
+#: build/dashboard.js:1
+msgid "Could not load the extensions list."
+msgstr "無法載入擴充功能清單。"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s enabled. Reload the page for this to take effect."
+msgstr "%s 已啟用。請重新載入頁面以使其生效。"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s disabled. Reload the page for this to take effect."
+msgstr "%s 已停用。請重新載入頁面以使其生效。"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed and active."
+msgstr "%s 已安裝並已啟用。"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Enable it to use it."
+msgstr "%s 已安裝。啟用後即可使用。"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Activate it to use it."
+msgstr "%s 已安裝。啟用後即可使用。"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be installed."
+msgstr "無法安裝 %s。"
+
+#: build/dashboard.js:1
+msgid "The license request failed."
+msgstr "授權要求失敗。"
+
+#: build/dashboard.js:1
+msgid "License deactivated."
+msgstr "授權已停用。"
+
+#: build/dashboard.js:1
+msgid "License activated."
+msgstr "授權已啟用。"
+
+#: build/dashboard.js:1
+msgid "This license has expired. Renew it to activate the extension."
+msgstr "此授權已過期。請續訂以啟用該擴充功能。"
+
+#: build/dashboard.js:1
+msgid "That key could not be activated. Check it and try again."
+msgstr "無法啟用該金鑰。請檢查後再試一次。"
+
+#: build/dashboard.js:1
+msgid "The license is not active yet. Reload if it does not appear."
+msgstr "授權尚未啟用。如果沒有顯示，請重新載入。"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Module"
+msgid_plural "%d Modules"
+msgstr[0] "%d 個模組"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Extension"
+msgid_plural "%d Extensions"
+msgstr[0] "%d 個擴充功能"
+
+#: build/dashboard.js:1
+msgid "Modules"
+msgstr "模組"
+
+#: build/dashboard.js:1
+msgid "Supercharge Your 3D Viewer"
+msgstr "全面增強你的 3D Viewer"
+
+#: build/dashboard.js:1
+msgid "Add features to 3D Viewer without installing another plugin. Modules use your 3D Viewer license."
+msgstr "無需安裝其他外掛即可為 3D Viewer 新增功能。模組使用你的 3D Viewer 授權。"
+
+#: build/dashboard.js:1
+msgid "Extend 3D Viewer with powerful add-ons. Each extension manages its own license independently."
+msgstr "使用強大的附加元件擴充 3D Viewer 的功能。每個擴充功能各自獨立管理授權。"
+
+#: build/dashboard.js:1
+msgid "Included in Max"
+msgstr "已包含在 Max 中"
+
+#: build/dashboard.js:1
+msgid "Plugin License"
+msgstr "外掛授權"
+
+#: build/dashboard.js:1
+msgid "Own License Each"
+msgstr "各自獨立授權"
+
+#: build/dashboard.js:1
+msgid "Extensions and modules"
+msgstr "擴充功能和模組"
+
+#: build/dashboard.js:1
+msgid "Refresh"
+msgstr "重新整理"
+
+#: build/dashboard.js:1
+msgid "Search modules..."
+msgstr "搜尋模組..."
+
+#: build/dashboard.js:1
+msgid "Search extensions..."
+msgstr "搜尋擴充功能..."
+
+#: build/dashboard.js:1
+msgid "Search modules"
+msgstr "搜尋模組"
+
+#: build/dashboard.js:1
+msgid "Search extensions"
+msgstr "搜尋擴充功能"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is uploaded."
+msgstr "%s 已上傳。"
+
+#: build/dashboard.js:1
+msgid "Module uploaded."
+msgstr "模組已上傳。"
+
+#: build/dashboard.js:1
+msgid "The module could not be uploaded."
+msgstr "無法上傳該模組。"
+
+#: build/dashboard.js:1
+msgid "Filter modules"
+msgstr "篩選模組"
+
+#: build/dashboard.js:1
+msgid "Filter extensions"
+msgstr "篩選擴充功能"
+
+#: build/dashboard.js:1
+msgid "No modules match. Try a different filter or keyword."
+msgstr "沒有相符的模組。請嘗試其他篩選條件或關鍵字。"
+
+#: build/dashboard.js:1
+msgid "No modules are available yet."
+msgstr "暫無可用的模組。"
+
+#: build/dashboard.js:1
+msgid "No extensions match. Try a different filter or keyword."
+msgstr "沒有相符的擴充功能。請嘗試其他篩選條件或關鍵字。"
+
+#: build/dashboard.js:1
+msgid "No extensions are available yet."
+msgstr "暫無可用的擴充功能。"
+
+#: build/dashboard.js:1
+msgid "The change could not be saved."
+msgstr "無法儲存這項變更。"
+
+#: build/dashboard.js:1
+msgid "Checkout is unavailable."
+msgstr "結帳無法使用。"
+
+#: build/dashboard.js:1
+msgid "Checkout failed to open."
+msgstr "結帳頁面開啟失敗。"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is deleted."
+msgstr "%s 已刪除。"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be deleted."
+msgstr "無法刪除 %s。"
+
+#: build/dashboard.js:1
+msgid "Need help with extensions?"
+msgstr "需要擴充功能方面的協助嗎？"
+
+#: build/dashboard.js:1
+msgid "Check out our <a>documentation</a> or contact our support team for assistance."
+msgstr "請參閱我們的<a>說明文件</a>，或聯絡我們的支援團隊以取得協助。"
+
+#: build/dashboard.js:1
+msgid "Add a 3D Model Viewer to WordPress with One Block"
+msgstr "只要一個區塊即可為 WordPress 新增 3D 模型檢視器"
+
+#: build/dashboard.js:1
+msgid "Add one block, pick one model file, and visitors can spin it right away."
+msgstr "新增一個區塊，選取一個模型檔案，訪客即可立即旋轉檢視。"
+
+#: build/dashboard.js:1
+msgid "Getting started"
+msgstr "入門"
+
+#: build/dashboard.js:1
+msgid "Camera Controls: Starting View, Reset and Lock"
+msgstr "攝影機控制: 初始檢視、重設和鎖定"
+
+#: build/dashboard.js:1
+msgid "Choose the angle a model opens on and stop visitors flipping it upside down."
+msgstr "選取模型開啟時的角度，並防止訪客將其上下翻轉。"
+
+#: build/dashboard.js:1
+msgid "Camera & controls"
+msgstr "攝影機與控制項"
+
+#: build/dashboard.js:1
+msgid "Customise Your 3D Viewer Control Layout"
+msgstr "自訂你的 3D 檢視器控制項版面配置"
+
+#: build/dashboard.js:1
+msgid "Rename, resize, reorder and move all seven viewer buttons."
+msgstr "重新命名全部七個檢視器按鈕，並調整其大小、順序和位置。"
+
+#: build/dashboard.js:1
+msgid "HDR Lighting for 3D Models: Compare Four Setups"
+msgstr "3D 模型的 HDR 照明: 比較四種設定"
+
+#: build/dashboard.js:1
+msgid "See one toy car under four lighting setups, from default light to studio HDR."
+msgstr "在四種照明設定下檢視同一輛玩具車，從預設照明到工作室 HDR。"
+
+#: build/dashboard.js:1
+msgid "Choose a Style for Your 3D Model Hotspots"
+msgstr "為你的 3D 模型熱點選取樣式"
+
+#: build/dashboard.js:1
+msgid "Compare four hotspot styles on the same chair, from plain text tags to hover cards."
+msgstr "在同一把椅子上比較四種熱點樣式，從純文字標籤到游標暫留卡片。"
+
+#: build/dashboard.js:1
+msgid "Show Image and Video Hotspots on a 3D Model"
+msgstr "在 3D 模型上顯示圖片和視訊熱點"
+
+#: build/dashboard.js:1
+msgid "Click pins on a watch to open a close-up photo, play a video or follow a link."
+msgstr "點擊手錶上的圖釘，即可開啟特寫照片、播放視訊或前往連結。"
+
+#: build/dashboard.js:1
+msgid "Create an Interactive 3D Product Tour in WordPress"
+msgstr "在 WordPress 中建立互動式 3D 商品導覽"
+
+#: build/dashboard.js:1
+msgid "Click numbered stops and the camera glides to each close-up in the order you set."
+msgstr "點擊編號的停靠點，攝影機會按你設定的順序平滑移動到每個特寫。"
+
+#: build/dashboard.js:1
+msgid "AR Product Viewer for WordPress: See It in Your Room"
+msgstr "WordPress AR 商品檢視器: 在你的房間中檢視"
+
+#: build/dashboard.js:1
+msgid "Check the sofa’s size with a ruler, then place it true to size on your floor."
+msgstr "用標尺檢查沙發的尺寸，然後按真實大小將其放在你的地板上。"
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WordPress With 5 Colourways"
+msgstr "支援 5 種配色的 WordPress 3D 商品配置器"
+
+#: build/dashboard.js:1
+msgid "Switch a sofa between five colourways with no page reloads, all from one 3.1 MB file."
+msgstr "無需重新載入頁面即可在五種配色之間切換沙發，全部來自一個 3.1 MB 的檔案。"
+
+#: build/dashboard.js:1
+msgid "Variants & textures"
+msgstr "變體與紋理"
+
+#: build/dashboard.js:1
+msgid "Play Animated 3D Models With Clickable Pins"
+msgstr "播放帶可點擊圖釘的 3D 動畫模型"
+
+#: build/dashboard.js:1
+msgid "Watch a bee animate, switch its animations from a dropdown, or click a pin to play one."
+msgstr "觀看一隻蜜蜂的動畫，透過下拉選單切換其動畫，或點擊圖釘播放動畫。"
+
+#: build/dashboard.js:1
+msgid "Change 3D Model Colours Without Re-exporting the File"
+msgstr "無需重新匯出檔案即可變更 3D 模型色彩"
+
+#: build/dashboard.js:1
+msgid "Give one model three different colours from inside WordPress, with no Blender needed."
+msgstr "直接在 WordPress 中為一個模型設定三種不同色彩，無需 Blender。"
+
+#: build/dashboard.js:1
+msgid "3D Model Gallery for WordPress: Many Models, One Viewer"
+msgstr "WordPress 3D 模型圖庫: 多個模型，一個檢視器"
+
+#: build/dashboard.js:1
+msgid "Browse a lamp, a chair and a sofa in one viewer using thumbnails or arrows."
+msgstr "使用縮圖或箭頭，在一個檢視器中瀏覽一盞燈、一把椅子和一張沙發。"
+
+#: build/dashboard.js:1
+msgid "Galleries"
+msgstr "圖庫"
+
+#: build/dashboard.js:1
+msgid "Fast-Loading 3D Models on Mobile With a Poster Image"
+msgstr "透過宣傳圖片在行動裝置快速載入 3D 模型"
+
+#: build/dashboard.js:1
+msgid "Phones get a light 322 KB poster image instead of a 9.6 MB 3D model."
+msgstr "手機載入的是 322 KB 的輕量宣傳圖片，而不是 9.6 MB 的 3D 模型。"
+
+#: build/dashboard.js:1
+msgid "Performance & mobile"
+msgstr "效能與行動裝置"
+
+#: build/dashboard.js:1
+msgid "Show Real-World 3D Model Dimensions in WordPress"
+msgstr "在 WordPress 中顯示 3D 模型的真實尺寸"
+
+#: build/dashboard.js:1
+msgid "See width, height and depth measured live, and how to fix a file made off-scale."
+msgstr "即時檢視寬度、高度和深度的測量結果，並了解如何修復比例不正確的檔案。"
+
+#: build/dashboard.js:1
+msgid "A WordPress STL Viewer for CAD and 3D Printing Files"
+msgstr "用於 CAD 和 3D 列印檔案的 WordPress STL 檢視器"
+
+#: build/dashboard.js:1
+msgid "Show STL, STEP, OBJ and FBX files for free, with no conversion, in the Advanced viewer."
+msgstr "在進階檢視器中免費顯示 STL、STEP、OBJ 和 FBX 檔案，無需轉換。"
+
+#: build/dashboard.js:1
+msgid "Formats"
+msgstr "格式"
+
+#: build/dashboard.js:1
+msgid "Build a Full-Width 3D Hero Section for WordPress"
+msgstr "為 WordPress 打造全寬 3D 主視覺區塊"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Fill the top of a page at %1$s of the screen height, or sit at %2$s beside text."
+msgstr "以螢幕高度的 %1$s 填滿頁面頂端，或以 %2$s 置於文字旁邊。"
+
+#: build/dashboard.js:1
+msgid "Styling & embedding"
+msgstr "樣式與嵌入"
+
+#: build/dashboard.js:1
+msgid "Environment & Skybox Images for 3D Models in WordPress"
+msgstr "WordPress 中 3D 模型的環境圖片和天空盒圖片"
+
+#: build/dashboard.js:1
+msgid "Light a model with an HDR photo, then show it as the background. Both settings are in the free plugin."
+msgstr "用 HDR 照片為模型照明，再將其顯示為背景。這兩項設定都包含在免費外掛中。"
+
+#: build/dashboard.js:1
+msgid "Add the Block"
+msgstr "新增區塊"
+
+#: build/dashboard.js:1
+msgid "In the block editor, click <strong>+</strong> or type <strong>/3D Model Viewer</strong> to insert the block."
+msgstr "在區塊編輯器中，點擊 <strong>+</strong> 或輸入 <strong>/3D 模型檢視器</strong>來插入區塊。"
+
+#: build/dashboard.js:1
+msgid "Open Editor"
+msgstr "開啟編輯器"
+
+#: build/dashboard.js:1
+msgid "Upload & Configure"
+msgstr "上傳並設定"
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, auto-rotate, and lighting right in the block sidebar."
+msgstr "新增你的 3D 檔案 (<code>.glb</code>、<code>.gltf</code>、<code>.obj</code> 等)，並直接在區塊資訊欄中調整尺寸、攝影機控制、自動旋轉和照明。"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Publish"
+msgstr "發佈"
+
+#: build/dashboard.js:1
+msgid "Preview the interactive model, then publish your post or page."
+msgstr "預覽互動式模型，然後發佈你的文章或頁面。"
+
+#: build/dashboard.js:1
+msgid "Add the Widget"
+msgstr "新增小工具"
+
+#: build/dashboard.js:1
+msgid "Edit any page with Elementor, search the widget panel for <strong>Model Viewer</strong>, and drag it onto your layout."
+msgstr "使用 Elementor 編輯任意頁面，在小工具面板中搜尋<strong>模型檢視器</strong>，然後將其拖曳到你的版面配置中。"
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, and auto-rotate in the widget settings."
+msgstr "新增你的 3D 檔案 (<code>.glb</code>、<code>.gltf</code>、<code>.obj</code> 等)，並在小工具設定中調整尺寸、攝影機控制和自動旋轉。"
+
+#: build/dashboard.js:1
+msgid "Fine-tune the layout, then click <strong>Publish</strong>."
+msgstr "微調版面配置，然後點擊<strong>發佈</strong>。"
+
+#: build/dashboard.js:1
+msgid "Create a 3D Model"
+msgstr "建立 3D 模型"
+
+#: build/dashboard.js:1
+msgid "Go to <strong>3D Viewer &rsaquo; Add New</strong>, upload your file, and publish the model."
+msgstr "前往 <strong>3D Viewer &rsaquo; 新增</strong>，上傳你的檔案，然後發佈模型。"
+
+#: build/dashboard.js:1
+msgid "Add New Model"
+msgstr "新增模型"
+
+#: build/dashboard.js:1
+msgid "Copy the Shortcode"
+msgstr "複製短代碼"
+
+#: build/dashboard.js:1
+msgid "Use the <strong>Copy Shortcode</strong> button on the model edit screen (or the <strong>ShortCode</strong> column in the models list) to grab its <code>[3d_viewer id=\"…\"]</code> code."
+msgstr "使用模型編輯頁面上的<strong>複製短代碼</strong>按鈕 (或模型清單中的<strong>短代碼</strong>欄) 取得模型的 <code>[3d_viewer id=\"…\"]</code> 短代碼。"
+
+#: build/dashboard.js:1
+msgid "Paste & Publish"
+msgstr "貼上並發佈"
+
+#: build/dashboard.js:1
+msgid "Paste the shortcode into any post, page, or widget, then update to view your interactive 3D model."
+msgstr "將短代碼貼上到任意文章、頁面或小工具中，然後更新即可檢視你的互動式 3D 模型。"
+
+#: build/dashboard.js:1
+msgid "Round viewer buttons with outline icons and a larger touch area"
+msgstr "圓形檢視器按鈕，採用線框圖示並具有更大的觸控區域"
+
+#: build/dashboard.js:1
+msgid "Larger AR QR code card, titled View in AR"
+msgstr "更大的 AR QR Code 卡片，標題為 [在 AR 中檢視]"
+
+#: build/dashboard.js:1
+msgid "FluentCart integration: show 3D models on FluentCart product pages"
+msgstr "FluentCart 整合: 在 FluentCart 商品頁面上顯示 3D 模型"
+
+#: build/dashboard.js:1
+msgid "Dokan integration: vendors can add 3D models to their own products"
+msgstr "Dokan 整合: 廠商可以為自己的商品新增 3D 模型"
+
+#: build/dashboard.js:1
+msgid "New admin interface, with a switch back to Classic in Settings"
+msgstr "全新的管理介面，可在 [設定] 中切換回傳統介面"
+
+#: build/dashboard.js:1
+msgid "Redesigned Help & Demos dashboard"
+msgstr "重新設計的 [說明與示範] 控制台"
+
+#: build/dashboard.js:1
+msgid "Interactive hotspots and annotations"
+msgstr "互動式熱點和註解"
+
+#: build/dashboard.js:1
+msgid "Multiple models in one viewer gallery"
+msgstr "在一個檢視器圖庫中展示多個模型"
+
+#: build/dashboard.js:1
+msgid "A 3D model for each WooCommerce variation"
+msgstr "為每個 WooCommerce 款式設定一個 3D 模型"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "%1$s is larger than %2$s MB, the maximum size for 3D files."
+msgstr "%1$s 超過了 %2$s MB，這是 3D 檔案的最大大小。"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Maximum upload file size: %s MB."
+msgstr "最大上傳檔案大小: %s MB。"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Only %s files can be used here."
+msgstr "此處只能使用 %s 檔案。"
+
+#: build/dokan-vendor.js:1
+msgid "Select a 3D model (GLB)"
+msgstr "選取 3D 模型 (GLB)"
+
+#: build/dokan-vendor.js:1
+msgid "Select a poster image"
+msgstr "選取宣傳圖片"
+
+#: build/dokan-vendor.js:1
+msgid "Select a USDZ model for iOS AR"
+msgstr "選取用於 iOS AR 的 USDZ 模型"
+
+#: build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Use this file"
+msgstr "使用此檔案"
+
+#: build/dokan-vendor.js:1
+msgid "The media library is not available on this page. Please reload and try again."
+msgstr "此頁面無法使用媒體庫。請重新載入頁面後再試一次。"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Please choose a %s file."
+msgstr "請選取 %s 檔案。"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "This file is %1$s MB. The maximum size is %2$s MB."
+msgstr "此檔案大小為 %1$s MB，最大允許 %2$s MB。"
+
+#: build/dokan-vendor.js:1
+msgid "The 3D settings of this product are managed by the marketplace admin."
+msgstr "此商品的 3D 設定由市集管理員管理。"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Upload %s"
+msgstr "上傳 %s"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "GLB file, up to %s MB."
+msgstr "GLB 檔案，最大 %s MB。"
+
+#: build/dokan-vendor.js:1
+msgid "GLB file."
+msgstr "GLB 檔案。"
+
+#: build/dokan-vendor.js:1
+msgid "Add a 3D model first."
+msgstr "請先新增 3D 模型。"
+
+#: build/dokan-vendor.js:1
+msgid "Shown while the model loads."
+msgstr "在模型載入時顯示。"
+
+#: build/dokan-vendor.js:1
+msgid "Let shoppers view the model in their space."
+msgstr "讓購物者在自己的空間中檢視模型。"
+
+#: build/fluentcart-admin.js:1
+msgid "Loading the 3D settings…"
+msgstr "正在載入 3D 設定..."
+
+#: build/fluentcart-admin.js:1
+msgid "Unsaved Changes"
+msgstr "未儲存的變更"
+
+#: build/fluentcart-admin.js:1
+msgid "Discard"
+msgstr "捨棄"
+
+#: build/fluentcart-admin.js:1
+msgid "Updating…"
+msgstr "正在更新…"
+
+#: build/fluentcart-admin.js:1
+msgid "Update"
+msgstr "更新"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a 3D model"
+msgstr "選取 3D 模型"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a poster image"
+msgstr "選取宣傳圖片"
+
+#: build/fluentcart-admin.js:1
+msgid "The Advanced viewer has no preview here. Save, then open the product page."
+msgstr "進階檢視器在此處無法預覽。請先儲存，然後開啟商品頁面。"
+
+#: build/fluentcart-admin.js:1
+msgid "Pick a model file to see it here."
+msgstr "選取一個模型檔案，即可在此處檢視。"
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "Request failed (HTTP %d)."
+msgstr "要求失敗 (HTTP %d)。"
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "This does not look like a 3D model file. Accepted: %s."
+msgstr "這似乎不是 3D 模型檔案。支援的格式: %s。"
+
+#: build/fluentcart-admin.js:1
+msgid "Saved."
+msgstr "已儲存。"
+
+#: build/fluentcart-admin.js:1
+msgid "Lite viewer (GLB, glTF)"
+msgstr "Lite 檢視器 (GLB、glTF)"
+
+#: build/fluentcart-admin.js:1
+msgid "Advanced viewer (OBJ, STL, FBX and more)"
+msgstr "進階檢視器 (OBJ、STL、FBX 等)"
+
+#: build/fluentcart-admin.js:1
+msgid "Model file"
+msgstr "模型檔案"
+
+#: build/fluentcart-admin.js:1
+msgid "A link to the file, or pick one from the Media Library."
+msgstr "檔案的連結，或從媒體庫中選取一個檔案。"
+
+#: build/fluentcart-admin.js:1
+msgid "Media Library"
+msgstr "媒體庫"
+
+#: build/fluentcart-admin.js:1
+msgid "Shown while the model loads, and as the gallery thumbnail."
+msgstr "在模型載入時顯示，並用作圖庫縮圖。"
+
+#: build/fluentcart-admin.js:1
+msgid "Shown as the gallery thumbnail."
+msgstr "顯示為圖庫縮圖。"
+
+#: build/fluentcart-admin.js:1
+msgid "Position"
+msgstr "位置"
+
+#: build/fluentcart-admin.js:1
+msgid "Where the viewer sits on the product page."
+msgstr "檢視器在商品頁面上的位置。"
+
+#: build/fluentcart-admin.js:1
+msgid "Open on the 3D model"
+msgstr "開啟時先顯示 3D 模型"
+
+#: build/fluentcart-admin.js:1
+msgid "The model shows first; the product photos stay one thumbnail away."
+msgstr "先顯示模型；商品照片只要點一下縮圖即可檢視。"
+
+#: build/fluentcart-admin.js:1
+msgid "transparent, a hex colour such as #f4f4f4, or rgb()."
+msgstr "transparent、十六進位色彩 (例如 #f4f4f4) 或 rgb()。"
+
+#: build/fluentcart-admin.js:1
+msgid "Height (px)"
+msgstr "高度 (px)"
+
+#: build/fluentcart-admin.js:1
+msgid "Above, below or instead of the gallery. The thumbnail slot fills the gallery box."
+msgstr "在圖庫上方、下方或取代圖庫。縮圖位置會填滿整個圖庫方塊。"
+
+#: build/fluentcart-admin.js:1
+msgid "Changes save with the Update bar that appears after an edit (or Ctrl+S / ⌘S)."
+msgstr "編輯後會出現 [更新] 列，用它儲存變更 (或按 Ctrl+S / ⌘S)。"
+
+#: build/fluentcart-admin.js:1
+msgid "You have unsaved changes. Leave anyway?"
+msgstr "你有未儲存的變更。仍要離開嗎？"
+
+#: build/onboarding.js:1
+msgid "What's included"
+msgstr "包含的內容"
+
+#: build/onboarding.js:1
+msgid "How you'll add models"
+msgstr "你將如何新增模型"
+
+#: build/onboarding.js:1
+msgid "Setup progress"
+msgstr "設定進度"
+
+#: build/onboarding.js:1
+msgid "Exit Setup"
+msgstr "離開設定"
+
+#: build/onboarding.js:1
+msgid "Easy Setup"
+msgstr "輕鬆設定"
+
+#: build/onboarding.js:1
+msgid "Upload your 3D model and configure in minutes."
+msgstr "上傳你的 3D 模型，幾分鐘即可完成設定。"
+
+#: build/onboarding.js:1
+msgid "Interactive Experience"
+msgstr "互動式體驗"
+
+#: build/onboarding.js:1
+msgid "Let your visitors rotate, zoom and explore."
+msgstr "讓訪客旋轉、縮放和探索。"
+
+#: build/onboarding.js:1
+msgid "Works Everywhere"
+msgstr "隨處可用"
+
+#: build/onboarding.js:1
+msgid "Built for WordPress, works on all devices."
+msgstr "專為 WordPress 打造，適用於所有裝置。"
+
+#: build/onboarding.js:1
+msgid "3D Viewer tutorial video"
+msgstr "3D Viewer 教學課程視訊"
+
+#: build/onboarding.js:1
+msgid "Close video"
+msgstr "關閉視訊"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Hello %s 👋"
+msgstr "%s，你好 👋"
+
+#: build/onboarding.js:1
+msgid "Welcome to 3D Viewer"
+msgstr "歡迎使用 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Bring your products to life with interactive 3D models. Let's set up your first model and get started in just a few steps."
+msgstr "用互動式 3D 模型讓你的商品栩栩如生。讓我們設定你的第一個模型，只要幾個步驟即可開始。"
+
+#: build/onboarding.js:1
+msgid "A 3D model of a lounge chair with rotate, zoom, pan and AR view controls"
+msgstr "一把休閒椅的 3D 模型，帶有旋轉、縮放、平移和 AR 檢視控制項"
+
+#: build/onboarding.js:1
+msgid "Need help?"
+msgstr "需要協助嗎？"
+
+#: build/onboarding.js:1
+msgid "Watch the 2-minute tutorial"
+msgstr "觀看 2 分鐘的教學課程"
+
+#: build/onboarding.js:1
+msgid "Let's Get Started"
+msgstr "讓我們開始吧"
+
+#: build/onboarding.js:1
+msgid "2nd step"
+msgstr "第 2 步"
+
+#: build/onboarding.js:1
+msgid "What's included with 3D Viewer?"
+msgstr "3D Viewer 包含哪些內容？"
+
+#: build/onboarding.js:1
+msgid "Everything you need to create interactive 3D experiences on your WordPress site. Your licence is active, so every feature below is unlocked."
+msgstr "在你的 WordPress 網站上打造互動式 3D 體驗所需的一切。你的授權已啟用，因此下方所有功能均已解鎖。"
+
+#: build/onboarding.js:1
+msgid "Everything marked Included works right now on the free version. Pro unlocks the rest whenever you need it."
+msgstr "所有標記為 [已包含] 的功能現在即可在免費版中使用。Pro 可在你需要時解鎖其餘功能。"
+
+#: build/onboarding.js:1
+msgid "Wide Format Support"
+msgstr "廣泛的格式支援"
+
+#: build/onboarding.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS, and more — upload the file you already have."
+msgstr "GLB、GLTF、OBJ、STL、FBX、DAE、3DS 等 — 直接上傳你現有的檔案。"
+
+#: build/onboarding.js:1
+msgid "Gutenberg & Elementor"
+msgstr "Gutenberg 和 Elementor"
+
+#: build/onboarding.js:1
+msgid "Place a model with a block, the Elementor widget, or a shortcode anywhere."
+msgstr "使用區塊、Elementor 小工具或短代碼在任意位置放置模型。"
+
+#: build/onboarding.js:1
+msgid "WooCommerce Viewers"
+msgstr "WooCommerce 檢視器"
+
+#: build/onboarding.js:1
+msgid "Show a rotatable 3D model above, below, or instead of the product gallery."
+msgstr "在商品圖庫上方、下方或替代商品圖庫顯示可旋轉的 3D 模型。"
+
+#: build/onboarding.js:1
+msgid "Responsive & Mobile Ready"
+msgstr "回應式設計，支援行動裝置"
+
+#: build/onboarding.js:1
+msgid "Adapts to any screen, with touch controls and a poster image while loading."
+msgstr "適應任何螢幕，支援觸控操作，並在載入時顯示宣傳圖片。"
+
+#: build/onboarding.js:1
+msgid "Augmented Reality"
+msgstr "擴增實境"
+
+#: build/onboarding.js:1
+msgid "View models in the room with WebXR, Scene Viewer, and iOS Quick Look."
+msgstr "透過 WebXR、Scene Viewer 和 iOS Quick Look 在房間中檢視模型。"
+
+#: build/onboarding.js:1
+msgid "Hotspots & Initial View"
+msgstr "熱點和初始檢視"
+
+#: build/onboarding.js:1
+msgid "Annotate parts of the model and choose the exact camera angle it opens on."
+msgstr "為模型的各個部分新增註解，並選取模型開啟時的精確攝影機角度。"
+
+#: build/onboarding.js:1
+msgid "And much more"
+msgstr "還有更多"
+
+#: build/onboarding.js:1
+msgid "Lighting, shadow and exposure control, axis locking, auto-rotate and fullscreen options."
+msgstr "照明、陰影和曝光控制，軸鎖定、自動旋轉和全螢幕選項。"
+
+#: build/onboarding.js:1
+msgid "Axis locking, auto-rotate, custom camera angle and hotspot annotations."
+msgstr "軸鎖定、自動旋轉、自訂攝影機角度和熱點註解。"
+
+#: build/onboarding.js:1
+msgid "Back"
+msgstr "返回"
+
+#: build/onboarding.js:1
+msgid "Upgrade to Pro"
+msgstr "升級至 Pro"
+
+#: build/onboarding.js:1
+msgid "Next"
+msgstr "下一步"
+
+#: build/onboarding.js:1
+msgid "Paste [3d_viewer id=\"…\"] into any post or widget"
+msgstr "將 [3d_viewer id=\"…\"] 貼到任何文章或小工具中"
+
+#: build/onboarding.js:1
+msgid "Gutenberg"
+msgstr "Gutenberg"
+
+#: build/onboarding.js:1
+msgid "Insert the 3D Model Viewer block in the editor"
+msgstr "在編輯器中插入 [3D 模型檢視器] 區塊"
+
+#: build/onboarding.js:1
+msgid "Elementor"
+msgstr "Elementor"
+
+#: build/onboarding.js:1
+msgid "Drag the Model Viewer widget into a section"
+msgstr "將 [模型檢視器] 小工具拖曳到某個區段中"
+
+#: build/onboarding.js:1
+msgid "Last step"
+msgstr "最後一步"
+
+#: build/onboarding.js:1
+msgid "How will you add models?"
+msgstr "你將如何新增模型？"
+
+#: build/onboarding.js:1
+msgid "Pick how you usually build pages and the steps below will match. You can still use any of the other methods later."
+msgstr "選取你通常建立頁面的方式，下方步驟會隨之調整。之後你仍可使用其他任何方式。"
+
+#: build/onboarding.js:1
+msgid "Preferred method"
+msgstr "首選方式"
+
+#: build/onboarding.js:1
+msgid "Three ways to add a model — pick one above for step-by-step instructions:"
+msgstr "新增模型的三種方式 — 在上方選取一種即可檢視逐步說明:"
+
+#: build/onboarding.js:1
+msgid "Edit with Elementor"
+msgstr "使用 Elementor 編輯"
+
+#: build/onboarding.js:1
+msgid "Open any page in the editor."
+msgstr "在編輯器中開啟任意頁面。"
+
+#: build/onboarding.js:1
+msgid "Drag the widget"
+msgstr "拖曳小工具"
+
+#: build/onboarding.js:1
+msgid "Find Model Viewer in the widget panel."
+msgstr "在小工具面板中找到 [模型檢視器]。"
+
+#: build/onboarding.js:1
+msgid "Set the model file"
+msgstr "設定模型檔案"
+
+#: build/onboarding.js:1
+msgid "Pick a model and publish."
+msgstr "選取一個模型並發佈。"
+
+#: build/onboarding.js:1
+msgid "Add a 3D model"
+msgstr "新增 3D 模型"
+
+#: build/onboarding.js:1
+msgid "3D Viewer → Add New, then save."
+msgstr "3D Viewer → 新增，然後儲存。"
+
+#: build/onboarding.js:1
+msgid "Copy the shortcode"
+msgstr "複製短代碼"
+
+#: build/onboarding.js:1
+msgid "Shown after saving the model."
+msgstr "儲存模型後顯示。"
+
+#: build/onboarding.js:1
+msgid "Paste it anywhere"
+msgstr "貼到任何位置"
+
+#: build/onboarding.js:1
+msgid "Any post, page, widget or builder."
+msgstr "任何文章、頁面、小工具或頁面編輯器。"
+
+#: build/onboarding.js:1
+msgid "Add the block"
+msgstr "新增區塊"
+
+#: build/onboarding.js:1
+msgid "Search for \"3D Model Viewer\" in the editor."
+msgstr "在編輯器中搜尋 [3D 模型檢視器]。"
+
+#: build/onboarding.js:1
+msgid "Paste the model URL"
+msgstr "貼上模型網址"
+
+#: build/onboarding.js:1
+msgid "Or upload a file from the Media Library."
+msgstr "或者從媒體庫上傳檔案。"
+
+#: build/onboarding.js:1
+msgid "The viewer renders on the page."
+msgstr "檢視器會在頁面上轉譯。"
+
+#: build/onboarding.js:1
+msgid "Go to Dashboard"
+msgstr "前往控制台"
+
+#: build/onboarding.js:1
+msgid "Add Your First 3D Model"
+msgstr "新增你的第一個 3D 模型"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "第 %1$d 步，共 %2$d 步: %3$s"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block title"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block description"
+msgid "Display interactive 3D models on the web."
+msgstr "在網頁上展示互動式 3D 模型。"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr "3d"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d model"
+msgstr "3d 模型"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d viewer"
+msgstr "3d 檢視器"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block title"
+msgid "3D Model Viewer"
+msgstr "3D 模型檢視器"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block description"
+msgid "Easily embed 3D models in your WordPress site with this intuitive block."
+msgstr "使用這個直觀的區塊，輕鬆將 3D 模型嵌入你的 WordPress 網站。"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Viewer"
+msgstr "3d viewer"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Embedder"
+msgstr "3d 嵌入"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Model Viewer"
+msgstr "3d 模型檢視器"

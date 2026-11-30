@@ -1,0 +1,3989 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce 2.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/3d-viewer\n"
+"POT-Creation-Date: 2026-11-29T08:44:36+00:00\n"
+"PO-Revision-Date: 2026-11-30 11:04+0000\n"
+"Last-Translator: bPlugins\n"
+"Language-Team: Bulgarian\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: 3d-viewer\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: 3d-viewer.php
+msgid "3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce"
+msgstr "3D Viewer - 3D визуализатор на модели и продукти с AR за WooCommerce"
+
+#. Plugin URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com/"
+msgstr "https://bplugins.com/"
+
+#. Description of the plugin
+#: 3d-viewer.php
+msgid "Display interactive 3D models. Upload GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF and STEP (.step, .stp); the Advanced viewer also opens PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD and BIM from a URL."
+msgstr "Показване на интерактивни 3D модели. Качвайте GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF и STEP (.step, .stp); разширеният визуализатор отваря и PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD и BIM от адрес."
+
+#. Author of the plugin
+#: 3d-viewer.php
+msgid "bPlugins"
+msgstr "bPlugins"
+
+#. Author URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com"
+msgstr "https://bplugins.com"
+
+#: inc/Addons/BP3DProductModel.php:32
+msgid "3D Product Model"
+msgstr "3D модел на продукта"
+
+#: inc/Addons/BP3DProductModel.php:90 inc/Addons/ModelViewer.php:99
+msgid "Model Viewer"
+msgstr "Визуализатор на модели"
+
+#: inc/Addons/BP3DProductModel.php:97 inc/Addons/ModelViewer.php:381 inc/Field/Viewer.php:344 build/blocks/3d-viewer/index.js:1
+msgid "Model"
+msgstr "Модел"
+
+#: inc/Addons/BP3DProductModel.php:102 inc/Addons/ModelViewer.php:387 inc/Field/Viewer.php:558
+msgid "Width"
+msgstr "Ширина"
+
+#: inc/Addons/BP3DProductModel.php:117 inc/Addons/ModelViewer.php:404 inc/Field/Viewer.php:570
+msgid "Height"
+msgstr "Височина"
+
+#: inc/Addons/Controls/b-select-file.php:114
+msgid "No file selected"
+msgstr "Няма избран файл"
+
+#: inc/Addons/Controls/b-select-file.php:122 inc/Addons/Controls/b-select-file.php:124
+msgid "Choose File"
+msgstr "Изберете файл"
+
+#: inc/Addons/Controls/b-select-file.php:123 inc/Integrations/Dokan/ClassicForm.php:225 build/dokan-vendor.js:1
+msgid "Replace"
+msgstr "Смяна"
+
+#: inc/Addons/Controls/b-select-file.php:129 inc/Addons/Controls/b-select-file.php:130
+msgid "Remove"
+msgstr "Премахване"
+
+#: inc/Addons/ModelViewer.php:33 inc/Addons/ModelViewer.php:567
+msgid "3D Model Viewer"
+msgstr "3D визуализатор на модели"
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:110 inc/Field/Viewer.php:194 inc/Woocommerce/ProductMeta.php:102
+#, php-format
+msgid "<strong>Notice:</strong> All 3D file formats are currently disabled for upload. Please enable the formats you need in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "<strong>Забележка:</strong> В момента качването на всички формати на 3D файлове е изключено. Моля, включете нужните ви формати в <a href=\"%s\" target=\"_blank\">настройките на 3D Viewer</a>."
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:117 inc/Field/Viewer.php:223
+#, php-format
+msgid "All supported 3D formats (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) are enabled for upload by default. You can turn any of them off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Всички поддържани 3D формати (GLB, GLTF, OBJ, STL, FBX, HDR и др.) са разрешени за качване по подразбиране. Можете да изключите всеки от тях в <a href=\"%s\" target=\"_blank\">настройките на 3D Viewer</a>."
+
+#: inc/Addons/ModelViewer.php:131 inc/Base/ViewerListModern.php:154 inc/Field/Viewer.php:236 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Viewer"
+msgstr "Визуализатор"
+
+#: inc/Addons/ModelViewer.php:135 inc/Base/ViewerListModern.php:218
+msgid "Lite"
+msgstr "Lite"
+
+#: inc/Addons/ModelViewer.php:136 inc/Base/ViewerListModern.php:218
+msgid "Advanced"
+msgstr "Разширен"
+
+#: inc/Addons/ModelViewer.php:142
+msgid "Select Model"
+msgstr "Избор на модел"
+
+#: inc/Addons/ModelViewer.php:146
+msgid "Paste Model URL"
+msgstr "Поставете адреса на модела"
+
+#: inc/Addons/ModelViewer.php:150 build/blocks/3d-viewer/index.js:1
+msgid "Use Decoder"
+msgstr "Използване на декодер"
+
+#: inc/Addons/ModelViewer.php:154 inc/Field/Viewer.php:267 inc/Integrations/Dokan/VendorPolicy.php:130 inc/Woocommerce/ProductMeta.php:196
+msgid "None"
+msgstr "Без"
+
+#: inc/Addons/ModelViewer.php:155 inc/Field/Viewer.php:268
+msgid "Draco"
+msgstr "Draco"
+
+#: inc/Addons/ModelViewer.php:161
+msgid "Upload bin file"
+msgstr "Качване на bin файл"
+
+#: inc/Addons/ModelViewer.php:164
+msgid "Paste bin file URL"
+msgstr "Поставете адреса на bin файла"
+
+#: inc/Addons/ModelViewer.php:169
+msgid "Select Poster"
+msgstr "Избор на обложка"
+
+#: inc/Addons/ModelViewer.php:171
+msgid "Paste Poster URL"
+msgstr "Поставете адреса на обложката"
+
+#: inc/Addons/ModelViewer.php:176 inc/Field/Viewer.php:306 build/blocks/3d-viewer/index.js:1
+msgid "Environment Image"
+msgstr "Изображение на средата"
+
+#: inc/Addons/ModelViewer.php:177
+msgid "Improves lighting and reflections on the model."
+msgstr "Подобрява осветлението и отраженията на модела."
+
+#: inc/Addons/ModelViewer.php:181 inc/Field/Viewer.php:310
+msgid "Neutral"
+msgstr "Неутрално"
+
+#: inc/Addons/ModelViewer.php:182 inc/Field/Viewer.php:311
+msgid "Legacy"
+msgstr "Старо"
+
+#: inc/Addons/ModelViewer.php:183 inc/Field/Viewer.php:312 build/blocks/3d-viewer/index.js:1
+msgid "Custom"
+msgstr "Собствено"
+
+#: inc/Addons/ModelViewer.php:189 inc/Field/Viewer.php:322 build/blocks/3d-viewer/index.js:1
+msgid "Custom Environment Image"
+msgstr "Собствено изображение на средата"
+
+#: inc/Addons/ModelViewer.php:191
+msgid "Paste Image URL"
+msgstr "Поставете адреса на изображението"
+
+#: inc/Addons/ModelViewer.php:196 inc/Field/Viewer.php:332 build/blocks/3d-viewer/index.js:1
+msgid "HDR Skybox Image"
+msgstr "HDR изображение за скайбокс"
+
+#: inc/Addons/ModelViewer.php:197
+msgid "Shown as the background and used for environmental lighting. Accepts .hdr as well as JPG and PNG."
+msgstr "Показва се като фон и се използва за осветление от средата. Приема .hdr, както и JPG и PNG."
+
+#: inc/Addons/ModelViewer.php:199
+msgid "Paste Skybox Image URL"
+msgstr "Поставете адреса на изображението за скайбокс"
+
+#: inc/Addons/ModelViewer.php:210
+msgid "Fullscreen Button"
+msgstr "Бутон за цял екран"
+
+#: inc/Addons/ModelViewer.php:217 build/blocks/3d-viewer/index.js:1
+msgid "Mouse Control"
+msgstr "Управление с мишка"
+
+#: inc/Addons/ModelViewer.php:219 inc/Addons/ModelViewer.php:228 inc/Addons/ModelViewer.php:246 inc/Addons/ModelViewer.php:294 inc/Addons/ModelViewer.php:326
+msgid "Enable"
+msgstr "Включване"
+
+#: inc/Addons/ModelViewer.php:220 inc/Addons/ModelViewer.php:229 inc/Addons/ModelViewer.php:247 inc/Addons/ModelViewer.php:295 inc/Addons/ModelViewer.php:327
+msgid "Disable"
+msgstr "Изключване"
+
+#: inc/Addons/ModelViewer.php:226 build/blocks/3d-viewer/index.js:1
+msgid "Lazy Load"
+msgstr "Отложено зареждане"
+
+#: inc/Addons/ModelViewer.php:236 build/blocks/3d-viewer/index.js:1
+msgid "Show progress bar"
+msgstr "Показване на лента за напредък"
+
+#: inc/Addons/ModelViewer.php:244 inc/Field/Settings.php:163 inc/Field/Viewer.php:407
+msgid "Enable Zoom"
+msgstr "Включване на мащабирането"
+
+#: inc/Addons/ModelViewer.php:254 inc/Field/Viewer.php:432 build/blocks/3d-viewer/index.js:1
+msgid "Zoom In/Out Button"
+msgstr "Бутон за увеличаване/отдалечаване"
+
+#: inc/Addons/ModelViewer.php:256 inc/Addons/ModelViewer.php:265 inc/Addons/ModelViewer.php:275 inc/Addons/ModelViewer.php:284
+msgid "Show"
+msgstr "Показване"
+
+#: inc/Addons/ModelViewer.php:257 inc/Addons/ModelViewer.php:266 inc/Addons/ModelViewer.php:276 inc/Addons/ModelViewer.php:285
+msgid "Hide"
+msgstr "Скриване"
+
+#: inc/Addons/ModelViewer.php:263 inc/Field/Viewer.php:444 build/blocks/3d-viewer/index.js:1
+msgid "Capture image"
+msgstr "Заснемане на изображение"
+
+#: inc/Addons/ModelViewer.php:273 inc/Field/Viewer.php:457 build/blocks/3d-viewer/index.js:1
+msgid "3D File Download Button"
+msgstr "Бутон за изтегляне на 3D файла"
+
+#: inc/Addons/ModelViewer.php:282 build/blocks/3d-viewer/index.js:1
+msgid "Show Loading Percentage"
+msgstr "Показване на процента на зареждане"
+
+#: inc/Addons/ModelViewer.php:292 build/blocks/3d-viewer/index.js:1
+msgid "Enable Shadow"
+msgstr "Включване на сянката"
+
+#: inc/Addons/ModelViewer.php:302 inc/Field/Viewer.php:363 build/blocks/3d-viewer/index.js:1
+msgid "Exposure"
+msgstr "Експонация"
+
+#: inc/Addons/ModelViewer.php:324 inc/Field/Viewer.php:499 inc/Woocommerce/ProductMeta.php:179 build/blocks/3d-viewer/index.js:1 build/dokan-vendor.js:1
+msgid "Enable AR"
+msgstr "Включване на AR"
+
+#: inc/Addons/ModelViewer.php:334 inc/Field/Viewer.php:510
+msgid "3D Source for iOS (Optional)"
+msgstr "3D източник за iOS (незадължително)"
+
+#: inc/Addons/ModelViewer.php:336
+msgid "Paste USDZ Model URL"
+msgstr "Поставете адреса на USDZ модела"
+
+#: inc/Addons/ModelViewer.php:344 inc/Field/Viewer.php:521 build/blocks/3d-viewer/index.js:1
+msgid "AR Placement"
+msgstr "Поставяне в AR"
+
+#: inc/Addons/ModelViewer.php:348
+msgid "Floor"
+msgstr "Под"
+
+#: inc/Addons/ModelViewer.php:349
+msgid "Wall"
+msgstr "Стена"
+
+#: inc/Addons/ModelViewer.php:358 inc/Field/Viewer.php:534 build/blocks/3d-viewer/index.js:1
+msgid "AR Mode"
+msgstr "Режим на AR"
+
+#: inc/Addons/ModelViewer.php:362
+msgid "WebXR"
+msgstr "WebXR"
+
+#: inc/Addons/ModelViewer.php:363
+msgid "Scene Viewer"
+msgstr "Scene Viewer"
+
+#: inc/Addons/ModelViewer.php:364
+msgid "Quick Look"
+msgstr "Quick Look"
+
+#: inc/Addons/ModelViewer.php:420 inc/Field/Viewer.php:597 build/blocks/3d-viewer/index.js:1
+msgid "Background Color"
+msgstr "Цвят на фона"
+
+#: inc/Addons/ModelViewer.php:570
+msgid "Select a model to preview it here."
+msgstr "Изберете модел, за да го прегледате тук."
+
+#: inc/admin.php:206
+msgid "Help & Demos - 3D Viewer"
+msgstr "Помощ и демонстрации - 3D Viewer"
+
+#: inc/admin.php:207
+msgid "Help & Demos"
+msgstr "Помощ и демонстрации"
+
+#: inc/admin.php:223 inc/admin.php:237
+msgid "Guided Setup - 3D Viewer"
+msgstr "Настройка с помощник - 3D Viewer"
+
+#: inc/admin.php:224 build/dashboard.js:1
+msgid "Guided Setup"
+msgstr "Настройка с помощник"
+
+#: inc/Base/AdminUi.php:195
+msgid "Recommended"
+msgstr "Препоръчано"
+
+#: inc/Base/AdminUi.php:195
+msgid "GLB and glTF"
+msgstr "GLB и glTF"
+
+#: inc/Base/AdminUi.php:195 build/dashboard.js:1
+msgid "Augmented reality"
+msgstr "Обогатена реалност"
+
+#: inc/Base/AdminUi.php:196
+msgid "OBJ, STL, FBX, STEP and more"
+msgstr "OBJ, STL, FBX, STEP и други"
+
+#: inc/Base/AdminUi.php:217
+msgid "You do not have permission to change the admin interface."
+msgstr "Нямате права да променяте административния интерфейс."
+
+#: inc/Base/AdminUi.php:223
+msgid "Unknown admin interface."
+msgstr "Непознат административен интерфейс."
+
+#: inc/Base/AdminUi.php:243
+msgid "Only changes how the screens look. Settings and viewers stay the same."
+msgstr "Променя само външния вид на екраните. Настройките и визуализаторите остават същите."
+
+#: inc/Base/AdminUi.php:247
+msgid "The interface is set by the BP3D_ADMIN_UI constant in wp-config.php."
+msgstr "Интерфейсът е зададен чрез константата BP3D_ADMIN_UI в wp-config.php."
+
+#: inc/Base/AdminUi.php:248
+msgid "The interface is set by the bp3d_admin_ui filter."
+msgstr "Интерфейсът е зададен чрез филтъра bp3d_admin_ui."
+
+#: inc/Base/AdminUi.php:251
+msgid "The new interface could not be loaded on this site, so the classic one is used."
+msgstr "Новият интерфейс не може да бъде зареден на този сайт, затова се използва класическият."
+
+#: inc/Base/AdminUi.php:256 inc/Base/AdminUi.php:317 build/dashboard.js:1
+msgid "New"
+msgstr "Нов"
+
+#: inc/Base/AdminUi.php:256
+msgid "Switch to the new interface"
+msgstr "Превключване към новия интерфейс"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:317
+msgid "Classic (legacy)"
+msgstr "Класически (стар)"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:359
+msgid "Switch to the classic interface"
+msgstr "Превключване към класическия интерфейс"
+
+#: inc/Base/AdminUi.php:260
+msgid "Classic is the older form, kept as a fallback. It lacks the newer tools: the preview beside the form, the redesigned viewer list and saving without a reload. New features come to New only."
+msgstr "„Класически“ е по-старият формуляр, запазен като резервен вариант. В него липсват по-новите инструменти: прегледът до формуляра, обновеният списък с визуализатори и запазването без презареждане. Новите функции се добавят само в „Нов“."
+
+#: inc/Base/AdminUi.php:277 inc/Base/AdminUi.php:280
+msgid "Admin interface"
+msgstr "Административен интерфейс"
+
+#: inc/Base/AdminUi.php:305
+msgid "Switch to classic"
+msgstr "Превключване към класическия"
+
+#: inc/Base/AdminUi.php:305
+msgid "Try the new interface"
+msgstr "Изпробвайте новия интерфейс"
+
+#: inc/Base/AdminUi.php:311
+msgid "No preview beside the form in Classic: use Live Preview or the Preview tab."
+msgstr "В класическия интерфейс няма преглед до формуляра: използвайте „Преглед на живо“ или подпрозореца „Преглед“."
+
+#: inc/Base/AdminUi.php:316
+msgid "3D Viewer interface:"
+msgstr "Интерфейс на 3D Viewer:"
+
+#: inc/Base/AdminUi.php:352
+msgid "3D Viewer has a new interface."
+msgstr "3D Viewer има нов интерфейс."
+
+#: inc/Base/AdminUi.php:353
+msgid "Your settings and viewers have not changed. If you prefer the previous screens, you can switch back now or at any time from 3D Viewer → Settings."
+msgstr "Настройките и визуализаторите ви не са променени. Ако предпочитате предишните екрани, можете да превключите обратно сега или по всяко време от 3D Viewer → Настройки."
+
+#: inc/Base/AdminUi.php:355
+msgid "Learn more"
+msgstr "Научете повече"
+
+#: inc/Base/AdminUi.php:357
+msgid "Keep the new interface"
+msgstr "Запазване на новия интерфейс"
+
+#: inc/Base/AdminUi.php:408
+msgid "The 3D Viewer settings on this page were not saved: the admin interface was switched while the page was open. Make those changes again."
+msgstr "Настройките на 3D Viewer на тази страница не бяха запазени: административният интерфейс беше превключен, докато страницата е била отворена. Направете тези промени отново."
+
+#: inc/Base/EnqueueAssets.php:112 inc/Base/PostTypeModelViewer.php:300
+msgid "Copy and paste this shortcode into your posts, pages and widget"
+msgstr "Копирайте и поставете този кратък код в публикациите, страниците и джаджите си"
+
+#. translators: %s: file extension in capitals, e.g. "IGES"
+#: inc/Base/ExtendMimeType.php:71
+#, php-format
+msgid "%s files can be uploaded with 3D Viewer Pro."
+msgstr "Файлове %s могат да се качват с 3D Viewer Pro."
+
+#: inc/Base/ExtendMimeType.php:73
+msgid "In the free plugin, the Advanced viewer can still open one from its URL."
+msgstr "В безплатното разширение разширеният визуализатор все пак може да отвори такъв файл от неговия адрес."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:87
+#, php-format
+msgid "%s uploads are turned off. Tick it under 3D Viewer › Settings › General › Allowed Mime Types, then upload again."
+msgstr "Качването на %s е изключено. Отметнете го в 3D Viewer › Настройки › Общи › Разрешени MIME типове, след което качете отново."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:91
+#, php-format
+msgid "%s uploads are turned off on this site. Ask a site administrator to allow it in 3D Viewer Settings."
+msgstr "Качването на %s е изключено на този сайт. Помолете администратор на сайта да го разреши в настройките на 3D Viewer."
+
+#: inc/Base/ExtendMimeType.php:107
+msgid "3D models"
+msgstr "3D модели"
+
+#. translators: %s: comma-separated list of 3D model file extensions.
+#: inc/Base/ExtendMimeType.php:109
+#, php-format
+msgid "This is not a 3D model file. Upload one of: %s."
+msgstr "Това не е файл с 3D модел. Качете файл в един от форматите: %s."
+
+#: inc/Base/OnboardingNotice.php:75
+msgid "New to 3D Viewer? Take the 1-minute guided setup — it walks you through the file formats you can upload, your viewer defaults, and adding your first 3D model."
+msgstr "За първи път използвате 3D Viewer? Преминете през 1-минутната настройка с помощник – тя ще ви покаже файловите формати, които можете да качвате, настройките по подразбиране на визуализатора и добавянето на първия ви 3D модел."
+
+#: inc/Base/OnboardingNotice.php:77
+msgid "Start Guided Setup"
+msgstr "Стартиране на настройката с помощник"
+
+#: inc/Base/PostTypeModelViewer.php:148
+msgid "Model Updated"
+msgstr "Моделът е обновен"
+
+#: inc/Base/PostTypeModelViewer.php:160
+msgid "Date"
+msgstr "Дата"
+
+#: inc/Base/PostTypeModelViewer.php:162 build/dashboard.js:1 build/onboarding.js:1
+msgid "Shortcode"
+msgstr "Кратък код"
+
+#. translators: %s: the viewer's shortcode.
+#: inc/Base/PostTypeModelViewer.php:187
+#, php-format
+msgid "Copy shortcode: %s"
+msgstr "Копиране на краткия код: %s"
+
+#: inc/Base/PostTypeModelViewer.php:188
+msgid "Copy To Clipboard"
+msgstr "Копиране в междинната памет"
+
+#: inc/Base/PostTypeModelViewer.php:200 inc/Base/PostTypeModelViewer.php:201 inc/Base/PostTypeModelViewer.php:202 build/blocks/3d-viewer/index.js:1 build/onboarding.js:1
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: inc/Base/PostTypeModelViewer.php:203
+msgid "Add New"
+msgstr "Добавяне на нов"
+
+#: inc/Base/PostTypeModelViewer.php:204
+msgid " Add New"
+msgstr " Добавяне на нов"
+
+#: inc/Base/PostTypeModelViewer.php:205
+msgid "New 3D Viewer"
+msgstr "Нов 3D визуализатор"
+
+#: inc/Base/PostTypeModelViewer.php:206
+msgid "Edit 3D Viewer"
+msgstr "Редактиране на 3D визуализатора"
+
+#: inc/Base/PostTypeModelViewer.php:207
+msgid "Search Viewers"
+msgstr "Търсене на визуализатори"
+
+#: inc/Base/PostTypeModelViewer.php:208
+msgid "View 3D Viewer"
+msgstr "Преглед на 3D визуализатора"
+
+#: inc/Base/PostTypeModelViewer.php:209
+msgid "All 3D Viewers"
+msgstr "Всички 3D визуализатори"
+
+#: inc/Base/PostTypeModelViewer.php:210
+msgid "Sorry, we couldn't find the Feed you are looking for."
+msgstr "За съжаление, не успяхме да намерим потока, който търсите."
+
+#: inc/Base/PostTypeModelViewer.php:212
+msgid "3D Viewer Options."
+msgstr "Опции на 3D Viewer."
+
+#: inc/Base/PostTypeModelViewer.php:336 build/admin-preview.js:1
+msgid "Live Preview"
+msgstr "Преглед на живо"
+
+#: inc/Base/VendorUploadGuard.php:70 inc/Base/VendorUploadGuard.php:291
+msgid "This file type is not allowed for vendors."
+msgstr "Този вид файл не е разрешен за продавачите."
+
+#: inc/Base/VendorUploadGuard.php:74 inc/Base/VendorUploadGuard.php:79 inc/Base/VendorUploadGuard.php:261 inc/Base/VendorUploadGuard.php:267
+msgid "The uploaded file could not be read."
+msgstr "Каченият файл не може да бъде прочетен."
+
+#: inc/Base/VendorUploadGuard.php:88
+msgid "This file contains HTML or script content and cannot be uploaded."
+msgstr "Този файл съдържа HTML или скриптове и не може да бъде качен."
+
+#: inc/Base/VendorUploadGuard.php:95
+msgid "This file is not a valid USDZ model."
+msgstr "Този файл не е валиден USDZ модел."
+
+#: inc/Base/VendorUploadGuard.php:109
+msgid "This file is not a valid GLB model."
+msgstr "Този файл не е валиден GLB модел."
+
+#: inc/Base/VendorUploadGuard.php:129
+msgid "The GLB model header is too large to check."
+msgstr "Заглавната част на GLB модела е твърде голяма, за да бъде проверена."
+
+#: inc/Base/VendorUploadGuard.php:169
+msgid "This GLB model links to external files. Upload a self-contained GLB instead."
+msgstr "Този GLB модел сочи към външни файлове. Вместо това качете самостоятелен GLB файл."
+
+#. translators: %s: maximum file size in megabytes
+#: inc/Base/VendorUploadGuard.php:304
+#, php-format
+msgid "This file is larger than the %s MB limit for vendor uploads."
+msgstr "Този файл надвишава ограничението от %s MB за качвания от продавачи."
+
+#: inc/Base/ViewerListModern.php:150 inc/Field/Viewer.php:609 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Preview"
+msgstr "Преглед"
+
+#: inc/Base/ViewerListModern.php:155
+msgid "Status"
+msgstr "Състояние"
+
+#: inc/Base/ViewerListModern.php:203
+msgid "No poster"
+msgstr "Без обложка"
+
+#. translators: %s: number of 3D models in the viewer.
+#: inc/Base/ViewerListModern.php:227
+#, php-format
+msgid "%s model"
+msgid_plural "%s models"
+msgstr[0] "%s модел"
+msgstr[1] "%s модела"
+
+#: inc/Base/ViewerListModern.php:252
+msgid "Password protected"
+msgstr "Защитено с парола"
+
+#: inc/Base/ViewerListModern.php:338
+msgid "List view"
+msgstr "Изглед в списък"
+
+#: inc/Base/ViewerListModern.php:339
+msgid "Grid view"
+msgstr "Изглед в мрежа"
+
+#: inc/Base/ViewerListModern.php:342
+msgid "Layout"
+msgstr "Оформление"
+
+#: inc/Field/Settings.php:79 inc/Field/Viewer.php:160
+msgid "3D Viewer Settings"
+msgstr "Настройки на 3D Viewer"
+
+#: inc/Field/Settings.php:93
+msgid "General"
+msgstr "Общи"
+
+#: inc/Field/Settings.php:93
+msgid "General Settings"
+msgstr "Общи настройки"
+
+#: inc/Field/Settings.php:100
+msgid "Allowed Mime Types"
+msgstr "Разрешени MIME типове"
+
+#: inc/Field/Settings.php:101
+msgid "Select which 3D model and HDR file types can be uploaded to the media library. All supported formats are enabled by default; uncheck any you want to block."
+msgstr "Изберете кои видове файлове с 3D модели и HDR могат да се качват във файловата библиотека. Всички поддържани формати са разрешени по подразбиране; махнете отметката от тези, които искате да блокирате."
+
+#: inc/Field/Settings.php:110
+msgid "Delete data on uninstall"
+msgstr "Изтриване на данните при деинсталиране"
+
+#: inc/Field/Settings.php:112
+msgid "When you delete the plugin from the Plugins screen, this removes all 3D Viewer settings and viewers. Deactivating keeps everything. Nothing is removed while the Pro version is installed."
+msgstr "Когато изтриете разширението от екрана „Разширения“, всички настройки и визуализатори на 3D Viewer се премахват. При деактивиране всичко се запазва. Нищо не се премахва, докато е инсталирана Pro версията."
+
+#: inc/Field/Settings.php:113 inc/Field/Settings.php:155 inc/Field/Settings.php:165 inc/Field/Viewer.php:410 inc/Field/Viewer.php:424 inc/Field/Viewer.php:435 inc/Field/Viewer.php:447 inc/Field/Viewer.php:460 inc/Field/Viewer.php:488 inc/Integrations/Dokan/Settings.php:108 inc/Integrations/Dokan/Settings.php:141 inc/Integrations/FluentCart/Settings.php:40
+msgid "Yes"
+msgstr "Да"
+
+#: inc/Field/Settings.php:114 inc/Field/Settings.php:156 inc/Field/Settings.php:166 inc/Field/Viewer.php:411 inc/Field/Viewer.php:425 inc/Field/Viewer.php:436 inc/Field/Viewer.php:448 inc/Field/Viewer.php:461 inc/Field/Viewer.php:489 inc/Integrations/Dokan/Settings.php:109 inc/Integrations/Dokan/Settings.php:142 inc/Integrations/FluentCart/Settings.php:41
+msgid "No"
+msgstr "Не"
+
+#: inc/Field/Settings.php:130
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:130
+msgid "Woocommerce Settings"
+msgstr "Настройки на WooCommerce"
+
+#: inc/Field/Settings.php:137
+msgid "Woocommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:138
+msgid "Adds 3D models to products and shows them on product pages."
+msgstr "Добавя 3D модели към продуктите и ги показва на страниците на продуктите."
+
+#: inc/Field/Settings.php:145
+msgid "Theme Compatibility Mode"
+msgstr "Режим на съвместимост с темата"
+
+#: inc/Field/Settings.php:146
+msgid "Enable if 3D Viewer is not compatible with this theme"
+msgstr "Включете, ако 3D Viewer не е съвместим с тази тема"
+
+#: inc/Field/Settings.php:153 inc/Field/Viewer.php:395
+msgid "Moving Controls"
+msgstr "Контроли за движение"
+
+#: inc/Field/Settings.php:154
+msgid "Lets visitors rotate and pan the model with the mouse or a finger."
+msgstr "Позволява на посетителите да завъртат и отместват модела с мишката или с пръст."
+
+#: inc/Field/Settings.php:164
+msgid "Lets visitors zoom with the scroll wheel or a pinch. Needs Moving Controls."
+msgstr "Позволява на посетителите да мащабират с колелцето на мишката или с щипване. Изисква „Контроли за движение“."
+
+#: inc/Field/Settings.php:176 inc/Field/Viewer.php:470
+msgid "Loading Type"
+msgstr "Вид зареждане"
+
+#: inc/Field/Settings.php:177
+msgid "When the model file starts downloading: Auto lets the browser decide, Lazy waits until the viewer scrolls into view, Eager starts with the page."
+msgstr "Кога започва изтеглянето на файла на модела: при „Автоматично“ решава браузърът, при „Отложено“ се изчаква визуализаторът да се появи на екрана при превъртане, а при „Незабавно“ изтеглянето започва заедно със страницата."
+
+#: inc/Field/Settings.php:179 inc/Field/Viewer.php:473 3d-viewer-block/build/index.js:1
+msgid "Auto"
+msgstr "Автоматично"
+
+#: inc/Field/Settings.php:180 inc/Field/Viewer.php:474 3d-viewer-block/build/index.js:1
+msgid "Lazy"
+msgstr "Отложено"
+
+#: inc/Field/Settings.php:181 inc/Field/Viewer.php:475 3d-viewer-block/build/index.js:1
+msgid "Eager"
+msgstr "Незабавно"
+
+#: inc/Field/Settings.php:195
+msgid "Woo Selectors"
+msgstr "Селектори на Woo"
+
+#: inc/Field/Settings.php:195
+msgid "WooCommerce Selectors"
+msgstr "Селектори на WooCommerce"
+
+#: inc/Field/Settings.php:204
+msgid "Gallery Selector"
+msgstr "Селектор на галерията"
+
+#: inc/Field/Settings.php:205
+msgid "Write here the gallery selector"
+msgstr "Въведете тук селектора на галерията"
+
+#: inc/Field/Settings.php:213
+msgid "Gallery Item Selector"
+msgstr "Селектор на елемента в галерията"
+
+#: inc/Field/Settings.php:214
+msgid "Write here the gallery item selector"
+msgstr "Въведете тук селектора на елемента в галерията"
+
+#: inc/Field/Settings.php:222
+msgid "Gallery Item Active Selector"
+msgstr "Селектор на активния елемент в галерията"
+
+#: inc/Field/Settings.php:223
+msgid "Write here the gallery item active selector"
+msgstr "Въведете тук селектора на активния елемент в галерията"
+
+#: inc/Field/Settings.php:231
+msgid "Gallery Thumbnail Item Selector"
+msgstr "Селектор на елемента на умалената картинка в галерията"
+
+#: inc/Field/Settings.php:232
+msgid "Write here the gallery thumbnail item selector"
+msgstr "Въведете тук селектора на елемента на умалената картинка в галерията"
+
+#: inc/Field/Settings.php:240
+msgid "Gallery Trigger Selector"
+msgstr "Селектор на елемента, който отваря галерията"
+
+#: inc/Field/Settings.php:241
+msgid "Write here the gallery trigger selector"
+msgstr "Въведете тук селектора на елемента, който отваря галерията"
+
+#: inc/Field/Settings.php:252
+msgid "Shortcode Generator"
+msgstr "Генератор на кратки кодове"
+
+#: inc/Field/Settings.php:260
+msgid "Enable Gutenberg"
+msgstr "Включване на Gutenberg"
+
+#: inc/Field/Settings.php:261
+msgid "New viewers open in the block editor. Off uses the 3D Viewer form. Existing viewers keep the editor they were made with."
+msgstr "Новите визуализатори се отварят в блоковия редактор. Когато е изключено, се използва формулярът на 3D Viewer. Съществуващите визуализатори запазват редактора, в който са създадени."
+
+#. translators: 1: 3D file extension, 2: URL to the settings page.
+#: inc/Field/Viewer.php:204 inc/Woocommerce/ProductMeta.php:112
+#, php-format
+msgid "<strong>Warning:</strong> The uploaded 3D model format (.%1$s) is currently disabled. Please enable it in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a> to ensure it loads properly."
+msgstr "<strong>Предупреждение:</strong> Форматът на качения 3D модел (.%1$s) в момента е изключен. Моля, включете го в <a href=\"%2$s\" target=\"_blank\">настройките на 3D Viewer</a>, за да се зарежда правилно."
+
+#: inc/Field/Viewer.php:237
+msgid "Choose Viewer"
+msgstr "Изберете визуализатор"
+
+#: inc/Field/Viewer.php:238 build/blocks/3d-viewer/index.js:1
+msgid "Choose between Lite and Advanced viewer modes. Lite is optimized for GLB and GLTF files with strong performance and essential features. Advanced supports almost all 3D file types but offers a more streamlined feature set."
+msgstr "Изберете между режимите на визуализатора Lite и „Разширен“. Lite е оптимизиран за файлове GLB и GLTF с висока производителност и основни функции. „Разширен“ поддържа почти всички видове 3D файлове, но предлага по-ограничен набор от функции."
+
+#: inc/Field/Viewer.php:251
+msgid "Upload Source"
+msgstr "Качване на източник"
+
+#: inc/Field/Viewer.php:254 inc/Woocommerce/ProductMeta.php:154
+msgid "3D Source"
+msgstr "3D източник"
+
+#: inc/Field/Viewer.php:255
+msgid "Choose 3D Model"
+msgstr "Избор на 3D модел"
+
+#: inc/Field/Viewer.php:256 build/blocks/3d-viewer/index.js:1
+msgid "Specifies the URL of the 3D model file to be displayed in the viewer."
+msgstr "Указва адреса на файла на 3D модела, който да се показва във визуализатора."
+
+#: inc/Field/Viewer.php:263
+msgid "Decoder"
+msgstr "Декодер"
+
+#: inc/Field/Viewer.php:264
+msgid "Choose Decoder"
+msgstr "Избор на декодер"
+
+#: inc/Field/Viewer.php:265
+msgid "Choose Decoder to decode the 3D model."
+msgstr "Изберете декодер, за да декодирате 3D модела."
+
+#: inc/Field/Viewer.php:278 inc/Field/Viewer.php:280
+msgid "Upload Decoder File"
+msgstr "Качване на файл на декодер"
+
+#: inc/Field/Viewer.php:279
+msgid "Draco File"
+msgstr "Файл на Draco"
+
+#: inc/Field/Viewer.php:281
+msgid "Upload Decoder File to decode the 3D model."
+msgstr "Качете файл на декодер, за да декодирате 3D модела."
+
+#: inc/Field/Viewer.php:288
+msgid "Upload Poster"
+msgstr "Качване на обложка"
+
+#: inc/Field/Viewer.php:290
+msgid "3D Poster Image"
+msgstr "3D обложка"
+
+#: inc/Field/Viewer.php:291
+msgid "Display a poster until loaded"
+msgstr "Показване на обложка до зареждането"
+
+#: inc/Field/Viewer.php:292
+msgid "Upload or Select 3d Poster Image.  if you don't want to use just leave it empty"
+msgstr "Качете или изберете 3D обложка. Ако не искате да използвате такава, оставете празно"
+
+#: inc/Field/Viewer.php:298
+msgid "Lighting & Environment"
+msgstr "Осветление и среда"
+
+#: inc/Field/Viewer.php:307
+msgid "Lighting and reflections"
+msgstr "Осветление и отражения"
+
+#: inc/Field/Viewer.php:308 build/blocks/3d-viewer/index.js:1
+msgid "Sets an environment image to improve lighting and reflections on the model."
+msgstr "Задава изображение на средата за по-добро осветление и отражения на модела."
+
+#: inc/Field/Viewer.php:321 inc/Field/Viewer.php:331 3d-viewer-block/build/index.js:1 build/dokan-vendor.js:1
+msgid "Upload"
+msgstr "Качване"
+
+#: inc/Field/Viewer.php:323
+msgid "Your own image"
+msgstr "Ваше собствено изображение"
+
+#: inc/Field/Viewer.php:324
+msgid "Upload or paste the URL of the image to use for lighting and reflections."
+msgstr "Качете изображението или поставете адреса му, за да се използва за осветление и отражения."
+
+#: inc/Field/Viewer.php:333
+msgid "Background and environmental lighting"
+msgstr "Фон и осветление от средата"
+
+#: inc/Field/Viewer.php:334 build/blocks/3d-viewer/index.js:1
+msgid "Sets a skybox image that appears as the background and provides environmental lighting for the model. Accepts .hdr as well as JPG and PNG."
+msgstr "Задава изображение за скайбокс, което се показва като фон и осигурява осветление от средата за модела. Приема .hdr, както и JPG и PNG."
+
+#: inc/Field/Viewer.php:364
+msgid "Brightness for Model"
+msgstr "Яркост на модела"
+
+#: inc/Field/Viewer.php:365 build/blocks/3d-viewer/index.js:1
+msgid "Adjusts the brightness of the model scene. Higher values make the model brighter."
+msgstr "Настройва яркостта на сцената на модела. По-високите стойности правят модела по-ярък."
+
+#: inc/Field/Viewer.php:373
+msgid "Shadow Intensity"
+msgstr "Интензивност на сянката"
+
+#: inc/Field/Viewer.php:374
+msgid "Shadow Intensity for Model"
+msgstr "Интензивност на сянката на модела"
+
+#: inc/Field/Viewer.php:375
+msgid "Controls how dark or light the model’s shadow appears. Higher values create darker, more visible shadows."
+msgstr "Определя колко тъмна или светла изглежда сянката на модела. По-високите стойности създават по-тъмни и по-видими сенки."
+
+#: inc/Field/Viewer.php:388 build/blocks/3d-viewer/index.js:1 build/dashboard.js:1
+msgid "Settings"
+msgstr "Настройки"
+
+#: inc/Field/Viewer.php:396 build/blocks/3d-viewer/index.js:1
+msgid "Allows users to rotate, pan, and interact with the model using a mouse or touch input."
+msgstr "Позволява на потребителите да завъртат, отместват и взаимодействат с модела с мишка или докосване."
+
+#: inc/Field/Viewer.php:408
+msgid "Enable or Disable Zooming Behaviour"
+msgstr "Включване или изключване на мащабирането"
+
+#: inc/Field/Viewer.php:409
+msgid "Enables zooming in and out of the 3D model using mouse scroll or touch gestures."
+msgstr "Позволява увеличаване и отдалечаване на 3D модела с колелцето на мишката или с жестове с докосване."
+
+#: inc/Field/Viewer.php:421
+msgid "Full Screen Button"
+msgstr "Бутон за цял екран"
+
+#: inc/Field/Viewer.php:422
+msgid "Show/Hide Full Screen Button"
+msgstr "Показване/скриване на бутона за цял екран"
+
+#: inc/Field/Viewer.php:423
+msgid "Show/Hide Full Screen Button in the 3D model viewer."
+msgstr "Показване/скриване на бутона за цял екран в 3D визуализатора на модели."
+
+#: inc/Field/Viewer.php:433
+msgid "Show/Hide Zoom In/Out Button"
+msgstr "Показване/скриване на бутона за увеличаване/отдалечаване"
+
+#: inc/Field/Viewer.php:434
+msgid "Show/Hide Zoom In/Out Button in the 3D model viewer."
+msgstr "Показване/скриване на бутона за увеличаване/отдалечаване в 3D визуализатора на модели."
+
+#: inc/Field/Viewer.php:445
+msgid "Show a button that saves an image of the model"
+msgstr "Показване на бутон, който запазва изображение на модела"
+
+#: inc/Field/Viewer.php:446
+msgid "Show/Hide Camera Button in the 3D model viewer."
+msgstr "Показване/скриване на бутона за камера в 3D визуализатора на модели."
+
+#: inc/Field/Viewer.php:458
+msgid "Show/Hide 3D File Download Button"
+msgstr "Показване/скриване на бутона за изтегляне на 3D файла"
+
+#: inc/Field/Viewer.php:459
+msgid "Show/Hide 3D File Download Button in the 3D model viewer."
+msgstr "Показване/скриване на бутона за изтегляне на 3D файла в 3D визуализатора на модели."
+
+#: inc/Field/Viewer.php:471
+msgid "Choose Loading type, default:  'Auto' "
+msgstr "Изберете вида зареждане, по подразбиране: „Автоматично“ "
+
+#: inc/Field/Viewer.php:485
+msgid "Progress bar"
+msgstr "Лента за напредък"
+
+#: inc/Field/Viewer.php:486
+msgid "Show or hide the progress bar"
+msgstr "Показване или скриване на лентата за напредък"
+
+#: inc/Field/Viewer.php:487 build/blocks/3d-viewer/index.js:1
+msgid "Displays a progress bar during model loading to indicate loading status."
+msgstr "Показва лента за напредък по време на зареждането на модела, която указва състоянието на зареждането."
+
+#: inc/Field/Viewer.php:500
+msgid "Enables AR (Augmented Reality) so visitors can view the 3D model in their real environment on supported devices."
+msgstr "Включва AR (обогатена реалност), за да могат посетителите да разглеждат 3D модела в реалната си среда на поддържаните устройства."
+
+#: inc/Field/Viewer.php:511 inc/Woocommerce/ProductMeta.php:155
+msgid "Upload Model Or Input Valid Model url"
+msgstr "Качете модел или въведете валиден адрес на модел"
+
+#: inc/Field/Viewer.php:512
+msgid "Specifies the iOS-specific model file (.usdz) used for viewing the 3D model in AR on Apple devices."
+msgstr "Указва специфичния за iOS файл на модела (.usdz), който се използва за преглед на 3D модела в AR на устройства на Apple."
+
+#: inc/Field/Viewer.php:513 inc/Woocommerce/ProductMeta.php:157
+msgid "Paste a URL or upload a file"
+msgstr "Поставете адрес или качете файл"
+
+#: inc/Field/Viewer.php:522
+msgid "Defines how the model is placed in AR. Choose 'floor' to place the model on the ground or 'wall' to attach it to a vertical surface."
+msgstr "Определя как моделът се поставя в AR. Изберете „Под“, за да поставите модела на пода, или „Стена“, за да го прикрепите към вертикална повърхност."
+
+#: inc/Field/Viewer.php:535
+msgid "Selects the AR viewing mode. 'Quick Look' is used for iOS devices, while other modes enable AR on supported Android devices."
+msgstr "Избира режима за преглед в AR. „Quick Look“ се използва за устройства с iOS, а другите режими включват AR на поддържаните устройства с Android."
+
+#: inc/Field/Viewer.php:551 build/blocks/3d-viewer/index.js:1
+msgid "Style"
+msgstr "Стил"
+
+#: inc/Field/Viewer.php:559
+msgid "Sets the width of the 3D viewer. Use % for a width that follows its container, or a fixed unit such as px. Note: Width does not apply to the right-side live preview"
+msgstr "Задава ширината на 3D визуализатора. Използвайте %, за да следва ширината контейнера, или фиксирана единица, например px. Забележка: ширината не се прилага към прегледа на живо вдясно"
+
+#: inc/Field/Viewer.php:571
+msgid "Sets the height of the 3D viewer. Adjust this to control how much vertical space the model occupies."
+msgstr "Задава височината на 3D визуализатора. Променете я, за да определите колко вертикално пространство заема моделът."
+
+#: inc/Field/Viewer.php:583
+msgid "Align"
+msgstr "Подравняване"
+
+#: inc/Field/Viewer.php:584
+msgid "Controls the alignment of the 3D viewer within its container, such as left, center, or right."
+msgstr "Управлява подравняването на 3D визуализатора в контейнера му, например ляво, център или дясно."
+
+#: inc/Field/Viewer.php:598
+msgid "Set Background Color For 3d Model.If You don't need just leave blank. Default : 'transparent color'"
+msgstr "Задайте цвят на фона за 3D модела. Ако не ви е нужен, оставете празно. По подразбиране: „transparent“ (прозрачен цвят)"
+
+#: inc/Field/Viewer.php:599
+msgid "Sets the background color of the 3D viewer. Use transparent or any valid CSS color value."
+msgstr "Задава цвета на фона на 3D визуализатора. Използвайте transparent или всяка валидна CSS стойност за цвят."
+
+#. translators: 1: comma-separated file extensions, 2: URL to the settings page.
+#: inc/Helper/Utils.php:291
+#, php-format
+msgid "Enabled for upload: %1$s. You can change this in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Разрешени за качване: %1$s. Можете да промените това в <a href=\"%2$s\" target=\"_blank\">настройките на 3D Viewer</a>."
+
+#: inc/Integrations/Dokan/ClassicForm.php:54 inc/Integrations/Dokan/ProductEditor.php:84 inc/Integrations/Dokan/VendorModel.php:633 inc/Integrations/FluentCart/AdminPage.php:52 build/fluentcart-admin.js:1
+msgid "3D Model"
+msgstr "3D модел"
+
+#: inc/Integrations/Dokan/ClassicForm.php:55 inc/Integrations/Dokan/ProductEditor.php:85
+msgid "Show an interactive 3D model on the product page."
+msgstr "Показване на интерактивен 3D модел на страницата на продукта."
+
+#: inc/Integrations/Dokan/ClassicForm.php:79
+msgid "Enable AR (view in your space)"
+msgstr "Включване на AR (преглед в пространството ви)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:166
+msgid "3D model (GLB)"
+msgstr "3D модел (GLB)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:167
+msgid "Upload / select GLB"
+msgstr "Качване / избор на GLB"
+
+#: inc/Integrations/Dokan/ClassicForm.php:168
+msgid "A .glb file. It is shown in an interactive viewer on the product page."
+msgstr "Файл .glb. Показва се в интерактивен визуализатор на страницата на продукта."
+
+#: inc/Integrations/Dokan/ClassicForm.php:174 inc/Integrations/Dokan/Settings.php:211 inc/Integrations/Dokan/VendorModel.php:630 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Poster image"
+msgstr "Обложка"
+
+#: inc/Integrations/Dokan/ClassicForm.php:175
+msgid "Upload / select image"
+msgstr "Качване / избор на изображение"
+
+#: inc/Integrations/Dokan/ClassicForm.php:176
+msgid "Shown while the 3D model loads."
+msgstr "Показва се, докато 3D моделът се зарежда."
+
+#: inc/Integrations/Dokan/ClassicForm.php:182 inc/Woocommerce/ProductMeta.php:187 build/dokan-vendor.js:1
+msgid "USDZ model (iOS AR)"
+msgstr "USDZ модел (AR на iOS)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:183
+msgid "Upload / select USDZ"
+msgstr "Качване / избор на USDZ"
+
+#: inc/Integrations/Dokan/ClassicForm.php:184 build/dokan-vendor.js:1
+msgid "Optional. Used for AR on iPhone and iPad."
+msgstr "Незадължително. Използва се за AR на iPhone и iPad."
+
+#. translators: %s: maximum file size in MB.
+#: inc/Integrations/Dokan/ClassicForm.php:207
+#, php-format
+msgid "(max %s MB)"
+msgstr "(макс. %s MB)"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:224 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Replace %s"
+msgstr "Смяна на %s"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:228 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Remove %s"
+msgstr "Премахване на %s"
+
+#: inc/Integrations/Dokan/ClassicForm.php:248 inc/Integrations/Dokan/Settings.php:214 build/dokan-vendor.js:1
+msgid "Viewer position"
+msgstr "Позиция на визуализатора"
+
+#: inc/Integrations/Dokan/ClassicForm.php:250 inc/Integrations/Dokan/ClassicForm.php:275 build/dokan-vendor.js:1
+msgid "Set by the marketplace admin"
+msgstr "Зададено от администратора на онлайн пазара"
+
+#: inc/Integrations/Dokan/ClassicForm.php:273 inc/Integrations/Dokan/Settings.php:215 inc/Woocommerce/ProductMeta.php:229 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Background"
+msgstr "Фон"
+
+#: inc/Integrations/Dokan/ClassicForm.php:281 build/dokan-vendor.js:1
+msgid "Transparent"
+msgstr "Прозрачен"
+
+#: inc/Integrations/Dokan/ClassicForm.php:284 build/dokan-vendor.js:1
+msgid "Shown behind the 3D model."
+msgstr "Показва се зад 3D модела."
+
+#: inc/Integrations/Dokan/ProductEditor.php:94
+msgid "3D viewer"
+msgstr "3D визуализатор"
+
+#: inc/Integrations/Dokan/Settings.php:54
+msgid "Marketplace (Dokan)"
+msgstr "Онлайн пазар (Dokan)"
+
+#: inc/Integrations/Dokan/Settings.php:61
+msgid "3D Viewer for Dokan marketplaces"
+msgstr "3D Viewer за онлайн пазари с Dokan"
+
+#: inc/Integrations/Dokan/Settings.php:72
+msgid "Vendors"
+msgstr "Продавачи"
+
+#: inc/Integrations/Dokan/Settings.php:105
+msgid "Allow vendors to add 3D models"
+msgstr "Разрешаване на продавачите да добавят 3D модели"
+
+#: inc/Integrations/Dokan/Settings.php:107
+msgid "Vendors can add a GLB model, a poster image, an optional USDZ file for iOS AR, a viewer position and a background color to their own products in the Dokan dashboard. Off by default."
+msgstr "Продавачите могат да добавят GLB модел, обложка, незадължителен USDZ файл за AR на iOS, позиция на визуализатора и цвят на фона към собствените си продукти в таблото на Dokan. Изключено по подразбиране."
+
+#: inc/Integrations/Dokan/Settings.php:114
+msgid "GLB and USDZ files only."
+msgstr "Само GLB и USDZ файлове."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:116
+#, php-format
+msgid "Maximum file size: %s MB."
+msgstr "Максимален размер на файла: %s MB."
+
+#: inc/Integrations/Dokan/Settings.php:117
+msgid "Vendors can only use files they uploaded themselves."
+msgstr "Продавачите могат да използват само файлове, които са качили сами."
+
+#: inc/Integrations/Dokan/Settings.php:118
+msgid "One 3D model per product."
+msgstr "Един 3D модел на продукт."
+
+#: inc/Integrations/Dokan/Settings.php:119
+msgid "Products with advanced 3D settings stay read-only for vendors."
+msgstr "Продуктите с разширени 3D настройки остават само за четене за продавачите."
+
+#: inc/Integrations/Dokan/Settings.php:124
+msgid "Safety limits"
+msgstr "Ограничения за безопасност"
+
+#: inc/Integrations/Dokan/Settings.php:132
+msgid "Saved restrictions"
+msgstr "Запазени ограничения"
+
+#: inc/Integrations/Dokan/Settings.php:133
+msgid "These vendor restrictions were saved earlier and still apply:"
+msgstr "Тези ограничения за продавачите са запазени по-рано и все още важат:"
+
+#: inc/Integrations/Dokan/Settings.php:139
+msgid "Use free defaults"
+msgstr "Използване на безплатните стойности по подразбиране"
+
+#: inc/Integrations/Dokan/Settings.php:140
+msgid "Ignore the saved restrictions above and use the free defaults for every enabled vendor. This deletes nothing."
+msgstr "Пренебрегване на запазените ограничения по-горе и използване на безплатните стойности по подразбиране за всеки разрешен продавач. Нищо не се изтрива."
+
+#: inc/Integrations/Dokan/Settings.php:149
+msgid "More vendor controls are available in 3D Viewer Pro."
+msgstr "Още възможности за управление на продавачите са налични в 3D Viewer Pro."
+
+#. translators: %s: file types, e.g. "GLB, USDZ".
+#: inc/Integrations/Dokan/Settings.php:171
+#, php-format
+msgid "%s uploads are turned off in 3D Viewer Settings (Allowed Mime Types), so vendors cannot upload them."
+msgstr "Качването на %s е изключено в настройките на 3D Viewer („Разрешени MIME типове“), затова продавачите не могат да качват такива файлове."
+
+#. translators: %s: Dokan version number.
+#: inc/Integrations/Dokan/Settings.php:184
+#, php-format
+msgid "The 3D Model field needs Dokan %s or newer in the new product editor. Vendors can still use it in the classic editor."
+msgstr "Полето „3D модел“ изисква Dokan %s или по-нова версия в новия редактор на продукти. Продавачите все още могат да го използват в класическия редактор."
+
+#: inc/Integrations/Dokan/Settings.php:195
+msgid "Dokan did not show the 3D Model field in its new product editor recently. Vendors can still use the classic editor. Updating 3D Viewer and Dokan usually fixes this."
+msgstr "Наскоро Dokan не показваше полето „3D модел“ в новия си редактор на продукти. Продавачите все още могат да използват класическия редактор. Обновяването на 3D Viewer и Dokan обикновено решава проблема."
+
+#: inc/Integrations/Dokan/Settings.php:210 inc/Integrations/Dokan/VendorModel.php:629 build/dokan-vendor.js:1
+msgid "3D model"
+msgstr "3D модел"
+
+#: inc/Integrations/Dokan/Settings.php:212 inc/Integrations/Dokan/VendorModel.php:631
+msgid "USDZ model"
+msgstr "USDZ модел"
+
+#: inc/Integrations/Dokan/Settings.php:213
+msgid "AR"
+msgstr "AR"
+
+#. translators: %d: number of vendors.
+#: inc/Integrations/Dokan/Settings.php:222
+#, php-format
+msgid "Only %d selected vendor may add 3D models."
+msgid_plural "Only %d selected vendors may add 3D models."
+msgstr[0] "Само %d избран продавач може да добавя 3D модели."
+msgstr[1] "Само %d избрани продавачи могат да добавят 3D модели."
+
+#: inc/Integrations/Dokan/Settings.php:224
+msgid "Vendor access uses a rule this version cannot apply, so no vendor can add 3D models."
+msgstr "Достъпът на продавачите използва правило, което тази версия не може да приложи, затова нито един продавач не може да добавя 3D модели."
+
+#. translators: %s: comma-separated field names.
+#: inc/Integrations/Dokan/Settings.php:234
+#, php-format
+msgid "Vendors may edit only: %s."
+msgstr "Продавачите могат да редактират само: %s."
+
+#: inc/Integrations/Dokan/Settings.php:235
+msgid "Vendors may not edit any 3D field."
+msgstr "Продавачите не могат да редактират нито едно 3D поле."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:241
+#, php-format
+msgid "Lower maximum file size: %s MB."
+msgstr "По-нисък максимален размер на файла: %s MB."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:246
+#, php-format
+msgid "Storage limit per vendor: %s MB."
+msgstr "Ограничение за съхранение на продавач: %s MB."
+
+#: inc/Integrations/Dokan/Settings.php:250
+msgid "Published products are read-only for vendors."
+msgstr "Публикуваните продукти са само за четене за продавачите."
+
+#. translators: %s: viewer position name.
+#: inc/Integrations/Dokan/Settings.php:261
+#, php-format
+msgid "Default viewer position for a first model: %s."
+msgstr "Позиция на визуализатора по подразбиране за първи модел: %s."
+
+#: inc/Integrations/Dokan/Settings.php:265
+msgid "Free defaults are on, so these restrictions are currently ignored."
+msgstr "Безплатните стойности по подразбиране са включени, затова тези ограничения в момента не се прилагат."
+
+#: inc/Integrations/Dokan/VendorModel.php:271
+msgid "3D Model: this viewer position is not available."
+msgstr "3D модел: тази позиция на визуализатора не е налична."
+
+#: inc/Integrations/Dokan/VendorModel.php:280
+msgid "3D Model: please choose a valid background color."
+msgstr "3D модел: изберете валиден цвят на фона."
+
+#: inc/Integrations/Dokan/VendorModel.php:496
+msgid "3D Model: these 3D settings are too large to save."
+msgstr "3D модел: тези 3D настройки са твърде големи, за да бъдат запазени."
+
+#: inc/Integrations/Dokan/VendorModel.php:601
+msgid "An earlier change is awaiting review."
+msgstr "По-ранна промяна очаква преглед."
+
+#: inc/Integrations/Dokan/VendorModel.php:603
+msgid "The 3D settings of published products are managed by the marketplace admin."
+msgstr "3D настройките на публикуваните продукти се управляват от администратора на онлайн пазара."
+
+#: inc/Integrations/Dokan/VendorModel.php:605
+msgid "This product's 3D settings are managed by the marketplace admin."
+msgstr "3D настройките на този продукт се управляват от администратора на онлайн пазара."
+
+#. translators: 1: field name, e.g. "3D model", 2: reason.
+#: inc/Integrations/Dokan/VendorModel.php:636
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/Integrations/Dokan/VendorModel.php:640
+msgid "this file is not one of your uploads."
+msgstr "този файл не е от качените от вас файлове."
+
+#: inc/Integrations/Dokan/VendorModel.php:645 inc/Integrations/Dokan/VendorModel.php:683
+msgid "the file could not be found."
+msgstr "файлът не може да бъде намерен."
+
+#: inc/Integrations/Dokan/VendorModel.php:652
+msgid "please choose a JPG, PNG, WebP or GIF image."
+msgstr "изберете изображение JPG, PNG, WebP или GIF."
+
+#. translators: %s: file extension, e.g. GLB.
+#: inc/Integrations/Dokan/VendorModel.php:657
+#, php-format
+msgid "please choose a .%s file."
+msgstr "изберете файл .%s."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/VendorModel.php:672
+#, php-format
+msgid "the file is larger than %s MB."
+msgstr "файлът е по-голям от %s MB."
+
+#: inc/Integrations/Dokan/VendorModel.php:677
+msgid "your storage space for 3D files is full."
+msgstr "пространството ви за съхранение на 3D файлове е запълнено."
+
+#: inc/Integrations/Dokan/VendorModel.php:832
+msgid "This 3D model has extra settings from the marketplace admin, so only the admin can remove it."
+msgstr "Този 3D модел има допълнителни настройки от администратора на онлайн пазара, затова само администраторът може да го премахне."
+
+#: inc/Integrations/Dokan/VendorPolicy.php:131 inc/Woocommerce/ProductMeta.php:197
+msgid "Top of the product image"
+msgstr "Над изображението на продукта"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:132 inc/Woocommerce/ProductMeta.php:198
+msgid "Bottom of the product image"
+msgstr "Под изображението на продукта"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:133
+msgid "Replace the product image with 3D"
+msgstr "Замяна на изображението на продукта с 3D"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:134
+msgid "Show 3D on the first gallery image"
+msgstr "Показване на 3D върху първото изображение в галерията"
+
+#: inc/Integrations/FluentCart/ProductModel.php:102
+msgid "In the gallery, as a thumbnail (recommended)"
+msgstr "В галерията, като умалена картинка (препоръчително)"
+
+#: inc/Integrations/FluentCart/ProductModel.php:103
+msgid "Above the gallery"
+msgstr "Над галерията"
+
+#: inc/Integrations/FluentCart/ProductModel.php:104
+msgid "Below the gallery"
+msgstr "Под галерията"
+
+#: inc/Integrations/FluentCart/ProductModel.php:105
+msgid "Instead of the gallery"
+msgstr "Вместо галерията"
+
+#: inc/Integrations/FluentCart/ProductModel.php:106
+msgid "Nowhere (shortcode only)"
+msgstr "Никъде (само кратък код)"
+
+#: inc/Integrations/FluentCart/Rest.php:48
+msgid "That is not a FluentCart product."
+msgstr "Това не е продукт на FluentCart."
+
+#: inc/Integrations/FluentCart/Rest.php:51
+msgid "You are not allowed to edit this product."
+msgstr "Нямате права да редактирате този продукт."
+
+#: inc/Integrations/FluentCart/Rest.php:76
+msgid "Choose a 3D model file, for example a .glb."
+msgstr "Изберете файл с 3D модел, например .glb."
+
+#: inc/Integrations/FluentCart/Settings.php:32 inc/Integrations/FluentCart/Settings.php:39
+msgid "FluentCart"
+msgstr "FluentCart"
+
+#: inc/Integrations/FluentCart/Settings.php:42
+msgid "Show 3D models on FluentCart product pages."
+msgstr "Показване на 3D модели на страниците на продуктите във FluentCart."
+
+#: inc/Integrations/FluentCart/Settings.php:43
+msgid "Each product picks its model under 3D Model in the FluentCart product editor. Default is Enable."
+msgstr "Всеки продукт избира своя модел в „3D модел“ в редактора на продукти на FluentCart. По подразбиране е „Включване“."
+
+#: inc/Integrations/FluentCart/Storefront.php:182
+msgid "View the 3D model"
+msgstr "Преглед на 3D модела"
+
+#: inc/Promo.php:130
+msgid "Upgrade to Pro & Save 45% This Black Friday!"
+msgstr "Надградете до Pro и спестете 45% този Black Friday!"
+
+#: inc/Promo.php:417
+msgid "FLAT 45% OFF!"
+msgstr "ЦЕЛИ 45% ОТСТЪПКА!"
+
+#. translators: %s: discount badge, e.g. "FLAT 45% OFF!"
+#: inc/Promo.php:435
+#, php-format
+msgid "3D Viewer's Biggest Black Friday Sale is Live – %s"
+msgstr "Най-голямата разпродажба на 3D Viewer за Black Friday започна – %s"
+
+#: inc/Promo.php:438
+msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to 3D Viewer Premium at an exclusive price."
+msgstr "Най-голямата отстъпка за годината пристигна по-рано! Това е вашата единствена за годината възможност да надградите до 3D Viewer Premium на ексклузивна цена."
+
+#: inc/Promo.php:441
+msgid "Hotspots & Annotations"
+msgstr "Горещи точки и анотации"
+
+#: inc/Promo.php:442
+msgid "Real-Time 3D Product Configuration"
+msgstr "3D конфигуриране на продукти в реално време"
+
+#: inc/Promo.php:443
+msgid "WooCommerce 3D Gallery"
+msgstr "3D галерия за WooCommerce"
+
+#: inc/Promo.php:444
+msgid "More 3D Formats"
+msgstr "Повече 3D формати"
+
+#: inc/Promo.php:445
+msgid "AR on Product Pages"
+msgstr "AR на страниците на продуктите"
+
+#: inc/Promo.php:451
+msgid "Unlock PRO Features →"
+msgstr "Отключете PRO функциите →"
+
+#: inc/Promo.php:456 build/dashboard.js:1
+msgid "Dismiss"
+msgstr "Затваряне"
+
+#: inc/Shortcode/Shortcode.php:44
+msgid "This 3D viewer has no model yet."
+msgstr "Този 3D визуализатор все още няма модел."
+
+#: inc/Woocommerce/ProductMeta.php:46
+msgid "3D Product Settings"
+msgstr "3D настройки на продукта"
+
+#. translators: %s: URL to the settings page.
+#: inc/Woocommerce/ProductMeta.php:131
+#, php-format
+msgid "Uploading 3D files (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) is allowed by default. You can turn any format off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Качването на 3D файлове (GLB, GLTF, OBJ, STL, FBX, HDR и др.) е разрешено по подразбиране. Можете да изключите всеки формат в <a href=\"%s\" target=\"_blank\">настройките на 3D Viewer</a>."
+
+#: inc/Woocommerce/ProductMeta.php:143
+msgid "Support"
+msgstr "Поддръжка"
+
+#: inc/Woocommerce/ProductMeta.php:144
+msgid "Please leave a message if you encounter any issues on the product page."
+msgstr "Моля, оставете съобщение на страницата на продукта, ако срещнете проблеми."
+
+#: inc/Woocommerce/ProductMeta.php:145
+msgid "Support Center"
+msgstr "Център за поддръжка"
+
+#: inc/Woocommerce/ProductMeta.php:146
+msgid "The free product viewer displays GLB and GLTF models. Premium adds OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY and WRL."
+msgstr "Безплатният визуализатор на продукти показва модели GLB и GLTF. Premium добавя OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY и WRL."
+
+#: inc/Woocommerce/ProductMeta.php:156
+msgid "Upload or paste a model URL. GLB and GLTF are supported; other formats need Premium."
+msgstr "Качете модел или поставете адреса му. Поддържат се GLB и GLTF; другите формати изискват Premium."
+
+#: inc/Woocommerce/ProductMeta.php:164
+msgid "3D Poster"
+msgstr "3D обложка"
+
+#: inc/Woocommerce/ProductMeta.php:165
+msgid "Upload Poster Or Input Valid poster/image url"
+msgstr "Качете обложка или въведете валиден адрес на обложка/изображение"
+
+#: inc/Woocommerce/ProductMeta.php:166
+msgid "Paste a URL or upload an image"
+msgstr "Поставете адрес или качете изображение"
+
+#: inc/Woocommerce/ProductMeta.php:167
+msgid "This image will display until the model is either loaded or fails to load."
+msgstr "Това изображение се показва, докато моделът се зареди или зареждането му се провали."
+
+#: inc/Woocommerce/ProductMeta.php:180
+msgid "Let visitors view the model in their own space on supported devices."
+msgstr "Позволете на посетителите да разгледат модела в собственото си пространство на поддържаните устройства."
+
+#: inc/Woocommerce/ProductMeta.php:188
+msgid "Optional .usdz file used for AR on iPhone and iPad."
+msgstr "Незадължителен .usdz файл, използван за AR на iPhone и iPad."
+
+#: inc/Woocommerce/ProductMeta.php:199
+msgid "Replace Product Image with 3D"
+msgstr "Замяна на изображението на продукта с 3D"
+
+#: inc/Woocommerce/ProductMeta.php:200
+msgid "Show 3D on First Image of Woocommerce Gallery"
+msgstr "Показване на 3D върху първото изображение в галерията на WooCommerce"
+
+#. translators: %s: stored viewer position key.
+#: inc/Woocommerce/ProductMeta.php:207
+#, php-format
+msgid "%s (Premium)"
+msgstr "%s (Premium)"
+
+#: inc/Woocommerce/ProductMeta.php:216
+msgid "3D Viewer Position"
+msgstr "Позиция на 3D визуализатора"
+
+#: inc/Woocommerce/ProductMeta.php:217
+msgid "Select the position of the viewer"
+msgstr "Изберете позицията на визуализатора"
+
+#: inc/Woocommerce/ProductMeta.php:230
+msgid "Set Background color"
+msgstr "Задаване на цвят на фона"
+
+#: inc/Woocommerce/SingleProduct.php:183
+msgid "Awaiting product image"
+msgstr "Очаква се изображение за продукта"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Link"
+msgstr "Връзка"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model Settings"
+msgstr "Настройки на 3D модела"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Model Source (.glb or .gltf)"
+msgstr "Източник на модела (.glb или .gltf)"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enter Model URL"
+msgstr "Въведете адреса на модела"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Width:"
+msgstr "Ширина:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep width 0, to auto width."
+msgstr "Оставете ширината 0 за автоматична ширина."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Height:"
+msgstr "Височина:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep height 0, to 350px height."
+msgstr "Оставете височината 0 за височина 350px."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Controls via mouse/touch"
+msgstr "Управление с мишка/докосване"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Zoom"
+msgstr "Мащабиране"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enable 'Controls via mouse/touch' to work Zoom!"
+msgstr "Включете „Управление с мишка/докосване“, за да работи мащабирането!"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Loading Type:"
+msgstr "Вид зареждане:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Edit 3D Model:"
+msgstr "Редактиране на 3D модел:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in left"
+msgstr "3D модел вляво"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in center"
+msgstr "3D модел в центъра"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in right"
+msgstr "3D модел вдясно"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Please, upload Model or enter Model Link first!"
+msgstr "Моля, първо качете модел или въведете връзка към модел!"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in 3D"
+msgstr "Преглед в 3D"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View image"
+msgstr "Преглед на изображението"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "The 3D model could not be loaded."
+msgstr "3D моделът не може да бъде зареден."
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in AR"
+msgstr "Преглед в AR"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Close QR code"
+msgstr "Затваряне на QR кода"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Point your phone camera at the code"
+msgstr "Насочете камерата на телефона към кода"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "QR code to view in AR"
+msgstr "QR код за преглед в AR"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Exit fullscreen"
+msgstr "Изход от цял екран"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom in"
+msgstr "Увеличаване"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom out"
+msgstr "Отдалечаване"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Enter fullscreen"
+msgstr "Влизане в режим на цял екран"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Take screenshot"
+msgstr "Заснемане на екрана"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Download 3D model"
+msgstr "Изтегляне на 3D модела"
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+#, js-format
+msgid "The Lite viewer opens only .glb and .gltf files, not %s."
+msgstr "Визуализаторът Lite отваря само файлове .glb и .gltf, но не и %s."
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+msgid "Switch the 3D Viewer to Advanced."
+msgstr "Превключете 3D визуализатора на „Разширен“."
+
+#: build/admin-preview.js:1
+msgid "No model selected"
+msgstr "Няма избран модел"
+
+#: build/admin-preview.js:1
+msgid "Loading your 3D model…"
+msgstr "Зареждане на вашия 3D модел…"
+
+#: build/admin-preview.js:1
+msgid "Your 3D model is ready to preview. Make sure all settings are configured correctly for the best experience."
+msgstr "Вашият 3D модел е готов за преглед. Уверете се, че всички настройки са зададени правилно, за най-добро изживяване."
+
+#: build/admin-preview.js:1
+msgid "The 3D model could not be loaded. Check its file or URL on the Model tab."
+msgstr "3D моделът не може да бъде зареден. Проверете файла или адреса му в подпрозореца „Модел“."
+
+#: build/admin-preview.js:1
+msgid "The browser stopped drawing 3D (WebGL context lost). Reload the page to restore the preview."
+msgstr "Браузърът спря да изобразява 3D (контекстът на WebGL е загубен). Презаредете страницата, за да възстановите прегледа."
+
+#: build/admin-preview.js:1
+msgid "Live"
+msgstr "На живо"
+
+#: build/admin-preview.js:1
+msgid "Refresh Preview"
+msgstr "Презареждане на прегледа"
+
+#: build/admin-preview.js:1
+msgid "Expand Preview"
+msgstr "Разгъване на прегледа"
+
+#: build/admin-preview.js:1
+msgid "Collapse Preview"
+msgstr "Свиване на прегледа"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see a live preview here."
+msgstr "Качете 3D модел в подпрозореца „Модел“, за да видите тук преглед на живо."
+
+#: build/admin-preview.js:1
+msgid "Desktop"
+msgstr "Настолен компютър"
+
+#: build/admin-preview.js:1
+msgid "Tablet"
+msgstr "Таблет"
+
+#: build/admin-preview.js:1
+msgid "Mobile"
+msgstr "Мобилно устройство"
+
+#: build/admin-preview.js:1
+msgid "Preview device"
+msgstr "Устройство за преглед"
+
+#: build/admin-preview.js:1
+msgid "Close preview"
+msgstr "Затваряне на прегледа"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see the preview."
+msgstr "Качете 3D модел в подпрозореца „Модел“, за да видите прегледа."
+
+#: build/admin-preview.js:1
+msgid "Model Live Preview"
+msgstr "Преглед на живо на модела"
+
+#: build/admin-preview.js:1
+msgid "Copy shortcode"
+msgstr "Копиране на краткия код"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Copied"
+msgstr "Копирано"
+
+#: build/admin-preview.js:1
+msgid "Open a larger preview"
+msgstr "Отваряне на по-голям преглед"
+
+#: build/admin-preview.js:1
+msgid "Add a 3D model on the Model tab to preview it here."
+msgstr "Добавете 3D модел в подпрозореца „Модел“, за да го прегледате тук."
+
+#: build/admin-preview.js:1
+msgid "Reset view"
+msgstr "Възстановяване на първоначалния изглед"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Fullscreen"
+msgstr "Цял екран"
+
+#: build/admin-preview.js:1
+msgid "Model preview failed to load. See the browser console for details."
+msgstr "Прегледът на модела не успя да се зареди. Вижте конзолата на браузъра за подробности."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "GLB and glTF, every feature"
+msgstr "GLB и glTF, всички функции"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "OBJ, STL, FBX, STEP and 14 more, fewer features"
+msgstr "OBJ, STL, FBX, STEP и още 14, по-малко функции"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets a placeholder image that is shown before the 3D model finishes loading."
+msgstr "Задава временно изображение, което се показва, преди 3D моделът да се зареди напълно."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Selects which decoder to use for loading the model. Choose Draco if your model is compressed, or None for standard models."
+msgstr "Избира кой декодер да се използва за зареждане на модела. Изберете Draco, ако моделът ви е компресиран, или „Без“ за стандартни модели."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays zoom in and zoom out buttons on the viewer interface."
+msgstr "Показва бутоните за увеличаване и отдалечаване в интерфейса на визуализатора."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows a fullscreen button so users can view the model in fullscreen mode."
+msgstr "Показва бутон за цял екран, за да могат потребителите да разглеждат модела в режим на цял екран."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a camera button that lets users capture the current view of the model."
+msgstr "Показва бутон с камера, който позволява на потребителите да заснемат текущия изглед на модела."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a download button that allows users to download the 3D model file."
+msgstr "Показва бутон за изтегляне, който позволява на потребителите да изтеглят файла на 3D модела."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows the loading percentage while the 3D model is being loaded."
+msgstr "Показва процента на зареждане, докато 3D моделът се зарежда."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Delays loading the 3D model until it becomes visible on the screen, improving performance."
+msgstr "Отлага зареждането на 3D модела, докато той стане видим на екрана, което подобрява производителността."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All 3D file formats are currently disabled for upload. Please enable them in settings."
+msgstr "В момента качването на всички формати на 3D файлове е изключено. Моля, включете ги в настройките."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Notice: "
+msgstr "Забележка: "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Enable in settings"
+msgstr "Включване в настройките"
+
+#: build/blocks/3d-viewer/index.js:1
+#, js-format
+msgid "Enabled for upload: %s. You can change this in "
+msgstr "Разрешени за качване: %s. Можете да промените това в "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All supported 3D formats are enabled for upload by default. You can turn any of them off in "
+msgstr "Всички поддържани 3D формати са разрешени за качване по подразбиране. Можете да изключите всеки от тях в "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model URL"
+msgstr "Адрес на модела"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model Poster"
+msgstr "Обложка на модела"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Environment Image URL"
+msgstr "Адрес на изображението на средата"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "HDR Image URL"
+msgstr "Адрес на HDR изображението"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Bin File"
+msgstr "Bin файл"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model for iOS (Optional)"
+msgstr "3D модел за iOS (незадължително)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model (iOS)"
+msgstr "3D модел (iOS)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Premium Features"
+msgstr "Premium функции"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Multiple models, tone mapping and applying textures are available in the premium version"
+msgstr "Няколко модела, тоналното картографиране и прилагането на текстури са налични в Premium версията"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Width "
+msgstr "Ширина "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Height "
+msgstr "Височина "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Options"
+msgstr "Опции"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "autoplay, variant selector, animation selector, lock left-right, up-down rotation, auto rotate, zoom, set initial zoom available in premium version"
+msgstr "автоматично възпроизвеждане, избор на вариант, избор на анимация, заключване на завъртането наляво-надясно и нагоре-надолу, автоматично завъртане, мащабиране и задаване на начално мащабиране са налични в Premium версията"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Mouse control does not work in Editor (Backend)."
+msgstr "Управлението с мишка не работи в редактора (административната част)."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Copy Shortcode"
+msgstr "Копиране на краткия код"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D file is not valid"
+msgstr "3D файлът не е валиден"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Add Your 3D Model"
+msgstr "Добавете своя 3D модел"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Paste a model URL or upload a file to get started."
+msgstr "Поставете адреса на модел или качете файл, за да започнете."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Upload 3D model"
+msgstr "Качване на 3D модел"
+
+#: build/dashboard.js:1
+msgid "Page width"
+msgstr "Ширина на страницата"
+
+#: build/dashboard.js:1
+msgid "Drag to resize · double-click to reset"
+msgstr "Плъзнете, за да преоразмерите · натиснете двукратно, за да нулирате"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Welcome"
+msgstr "Добре дошли"
+
+#: build/dashboard.js:1
+msgid "Demos"
+msgstr "Демонстрации"
+
+#: build/dashboard.js:1
+msgid "Pricing"
+msgstr "Цени"
+
+#: build/dashboard.js:1
+msgid "Feature Comparison"
+msgstr "Сравнение на функциите"
+
+#: build/dashboard.js:1
+msgid "Our Plugins"
+msgstr "Нашите разширения"
+
+#: build/dashboard.js:1
+msgid "Extensions"
+msgstr "Разширения"
+
+#: build/dashboard.js:1
+msgid "3D Viewer dashboard"
+msgstr "Табло на 3D Viewer"
+
+#: build/dashboard.js:1
+msgid "NEW"
+msgstr "НОВО"
+
+#: build/dashboard.js:1
+msgid "Upgrade"
+msgstr "Надграждане"
+
+#: build/dashboard.js:1
+msgid "Plugin Active"
+msgstr "Разширението е активно"
+
+#: build/dashboard.js:1
+msgid "Pro Plan"
+msgstr "План Pro"
+
+#: build/dashboard.js:1
+msgid "Free Plan"
+msgstr "Безплатен план"
+
+#: build/dashboard.js:1
+msgid "Analytics"
+msgstr "Анализ"
+
+#: build/dashboard.js:1
+msgid "Plugin"
+msgstr "Разширение"
+
+#: build/dashboard.js:1
+msgid "Hotspots"
+msgstr "Горещи точки"
+
+#: build/dashboard.js:1
+msgid "Welcome to 3D Viewer 👋"
+msgstr "Добре дошли в 3D Viewer 👋"
+
+#: build/dashboard.js:1
+msgid "Display interactive 3D models on your website with beautiful controls and smooth performance."
+msgstr "Показвайте интерактивни 3D модели в сайта си с красиви контроли и плавна работа."
+
+#: build/dashboard.js:1
+msgid "Create 3D Viewer"
+msgstr "Създаване на 3D визуализатор"
+
+#: build/dashboard.js:1
+msgid "View Demos"
+msgstr "Вижте демонстрациите"
+
+#: build/dashboard.js:1
+msgid "Easy to use"
+msgstr "Лесно за използване"
+
+#: build/dashboard.js:1
+msgid "No coding required"
+msgstr "Не е нужно програмиране"
+
+#: build/dashboard.js:1
+msgid "Works with any theme"
+msgstr "Работи с всяка тема"
+
+#: build/dashboard.js:1
+msgid "Build a new 3D viewer for your product or model."
+msgstr "Създайте нов 3D визуализатор за своя продукт или модел."
+
+#: build/dashboard.js:1
+msgid "Explore ready-made demos and templates."
+msgstr "Разгледайте готови демонстрации и шаблони."
+
+#: build/dashboard.js:1
+msgid "Shortcodes"
+msgstr "Кратки кодове"
+
+#: build/dashboard.js:1
+msgid "Copy any viewer's shortcode from the 3D Viewer list."
+msgstr "Копирайте краткия код на всеки визуализатор от списъка на 3D Viewer."
+
+#: build/dashboard.js:1
+msgid "Configure general settings and preferences."
+msgstr "Настройване на общите настройки и предпочитания."
+
+#: build/dashboard.js:1
+msgid "Help & Documentation"
+msgstr "Помощ и документация"
+
+#: build/dashboard.js:1
+msgid "Get support and find helpful guides."
+msgstr "Получете поддръжка и намерете полезни ръководства."
+
+#: build/dashboard.js:1
+msgid "Explore more features with premium extensions."
+msgstr "Открийте още функции с Premium разширения."
+
+#: build/dashboard.js:1
+msgid "Quick Access"
+msgstr "Бърз достъп"
+
+#: build/dashboard.js:1
+msgid "Jump into the most used features and start creating your 3D viewer."
+msgstr "Преминете към най-използваните функции и започнете да създавате своя 3D визуализатор."
+
+#: build/dashboard.js:1
+msgid "Latest Updates & Changelog"
+msgstr "Последни обновления и списък с промени"
+
+#: build/dashboard.js:1
+msgid "View All Updates →"
+msgstr "Всички обновления →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Version %s"
+msgstr "Версия %s"
+
+#: build/dashboard.js:1
+msgid "Getting Started"
+msgstr "Първи стъпки"
+
+#: build/dashboard.js:1
+msgid "Follow these simple setup steps."
+msgstr "Следвайте тези прости стъпки за настройка."
+
+#: build/dashboard.js:1
+msgid "Editor"
+msgstr "Редактор"
+
+#: build/dashboard.js:1
+msgid "Read the Full Documentation"
+msgstr "Прочетете цялата документация"
+
+#: build/dashboard.js:1
+msgid "Browse through our guides, settings reference, and examples for every single feature."
+msgstr "Разгледайте нашите ръководства, справочника за настройките и примерите за всяка функция."
+
+#: build/dashboard.js:1
+msgid "Open Documentation →"
+msgstr "Отваряне на документацията →"
+
+#: build/dashboard.js:1
+msgid "Go 3D Viewer Pro!"
+msgstr "Преминете към 3D Viewer Pro!"
+
+#: build/dashboard.js:1
+msgid "Unlock advanced rendering & custom features."
+msgstr "Отключете разширено изобразяване и допълнителни функции."
+
+#: build/dashboard.js:1
+msgid "View Pricing Plan →"
+msgstr "Вижте ценовите планове →"
+
+#: build/dashboard.js:1
+msgid "Need Any Assistance?"
+msgstr "Нуждаете се от съдействие?"
+
+#: build/dashboard.js:1
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr "Нашият експертен екип по поддръжката винаги е готов да ви помогне бързо."
+
+#: build/dashboard.js:1
+msgid "Contact Support"
+msgstr "Връзка с поддръжката"
+
+#: build/dashboard.js:1
+msgid "Join Our Community"
+msgstr "Присъединете се към общността ни"
+
+#: build/dashboard.js:1
+msgid "Get tutorials, plugin updates, and share thoughts with other creators."
+msgstr "Получавайте ръководства и новини за разширението и споделяйте мисли с други създатели."
+
+#: build/dashboard.js:1
+msgid "Join Community"
+msgstr "Присъединяване към общността"
+
+#: build/dashboard.js:1
+msgid "Request a Feature"
+msgstr "Предложете функция"
+
+#: build/dashboard.js:1
+msgid "Have an idea that would make this plugin better? Let us know!"
+msgstr "Имате идея, която би направила това разширение по-добро? Кажете ни!"
+
+#: build/dashboard.js:1
+msgid "Submit Idea"
+msgstr "Изпращане на идея"
+
+#: build/dashboard.js:1
+msgid "Loving This Plugin?"
+msgstr "Харесвате ли това разширение?"
+
+#: build/dashboard.js:1
+msgid "We're a small team pouring our heart and soul into this plugin."
+msgstr "Ние сме малък екип, който влага цялото си сърце в това разширение."
+
+#: build/dashboard.js:1
+msgid "Leave a Review"
+msgstr "Оставете отзив"
+
+#: build/dashboard.js:1
+msgid "All"
+msgstr "Всички"
+
+#: build/dashboard.js:1
+msgid "Camera & Controls"
+msgstr "Камера и управление"
+
+#: build/dashboard.js:1
+msgid "Lighting"
+msgstr "Осветление"
+
+#: build/dashboard.js:1
+msgid "Variants & Textures"
+msgstr "Варианти и текстури"
+
+#: build/dashboard.js:1
+msgid "Performance & Mobile"
+msgstr "Производителност и мобилни устройства"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See the %s in action"
+msgstr "Вижте %s в действие"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Demo Example"
+msgid_plural "%d Demo Examples"
+msgstr[0] "%d демонстрационен пример"
+msgstr[1] "%d демонстрационни примера"
+
+#: build/dashboard.js:1
+msgid "Browse ready-made demos - click any card to open a live, interactive preview."
+msgstr "Разгледайте готови демонстрации – натиснете някоя карта, за да отворите интерактивен преглед на живо."
+
+#: build/dashboard.js:1
+msgid "Fully Interactive"
+msgstr "Напълно интерактивно"
+
+#: build/dashboard.js:1
+msgid "Works with Any Theme"
+msgstr "Работи с всяка тема"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Pro"
+msgstr "Pro"
+
+#: build/dashboard.js:1
+msgid "Need Help?"
+msgstr "Нуждаете се от помощ?"
+
+#: build/dashboard.js:1
+msgid "Check our documentation or get support from our team."
+msgstr "Разгледайте нашата документация или получете поддръжка от екипа ни."
+
+#: build/dashboard.js:1
+msgid "View Docs"
+msgstr "Към документацията"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%1$d of %2$d"
+msgstr "%1$d от %2$d"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s demo"
+msgstr "Демонстрация: %s"
+
+#: build/dashboard.js:1
+msgid "Open in new tab"
+msgstr "Отваряне в нов прозорец"
+
+#: build/dashboard.js:1
+msgid "Close demo"
+msgstr "Затваряне на демонстрацията"
+
+#: build/dashboard.js:1
+msgid "Loading demo…"
+msgstr "Зареждане на демонстрацията…"
+
+#: build/dashboard.js:1
+msgid "Previous demo"
+msgstr "Предишна демонстрация"
+
+#: build/dashboard.js:1
+msgid "Next demo"
+msgstr "Следваща демонстрация"
+
+#: build/dashboard.js:1
+msgid "Search demos..."
+msgstr "Търсене на демонстрации..."
+
+#: build/dashboard.js:1
+msgid "Search demos"
+msgstr "Търсене на демонстрации"
+
+#: build/dashboard.js:1
+msgid "Filter demos"
+msgstr "Филтриране на демонстрациите"
+
+#: build/dashboard.js:1
+msgid "More Filters"
+msgstr "Още филтри"
+
+#: build/dashboard.js:1
+msgid "No demos match your search."
+msgstr "Няма демонстрации, които да съответстват на търсенето ви."
+
+#: build/dashboard.js:1
+msgid "Gutenberg Block"
+msgstr "Блок за Gutenberg"
+
+#: build/dashboard.js:1
+msgid "Add the 3D viewer using Gutenberg block."
+msgstr "Добавяне на 3D визуализатора чрез блок за Gutenberg."
+
+#: build/dashboard.js:1
+msgid "Supports Popular 3D Formats (GLB, GLTF, OBJ, STL, and more)"
+msgstr "Поддържа популярни 3D формати (GLB, GLTF, OBJ, STL и други)"
+
+#: build/dashboard.js:1
+msgid "Works with all major 3D model formats."
+msgstr "Работи с всички основни формати на 3D модели."
+
+#: build/dashboard.js:1
+msgid "Support for external model URLs"
+msgstr "Поддръжка на външни адреси на модели"
+
+#: build/dashboard.js:1
+msgid "Load models from any external source."
+msgstr "Зареждане на модели от всеки външен източник."
+
+#: build/dashboard.js:1
+msgid "Show 3D product on your WooCommerce product pages"
+msgstr "Показване на 3D продукт на страниците на продуктите в WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Display 3D models on product pages."
+msgstr "Показване на 3D модели на страниците на продуктите."
+
+#: build/dashboard.js:1
+msgid "Touch, Pan, Zoom & Rotate controls"
+msgstr "Контроли за докосване, отместване, мащабиране и завъртане"
+
+#: build/dashboard.js:1
+msgid "Interactive 3D viewing controls."
+msgstr "Интерактивни контроли за 3D преглед."
+
+#: build/dashboard.js:1
+msgid "Lazy Loading for Performance"
+msgstr "Отложено зареждане за по-добра производителност"
+
+#: build/dashboard.js:1
+msgid "Load models only when needed."
+msgstr "Зареждане на моделите само когато е необходимо."
+
+#: build/dashboard.js:1
+msgid "Add a poster image to show while the model is loading (Lite View)"
+msgstr "Добавяне на обложка, която да се показва, докато моделът се зарежда (визуализатор Lite)"
+
+#: build/dashboard.js:1
+msgid "Show a preview image before the 3D model loads."
+msgstr "Показване на изображение за преглед, преди 3D моделът да се зареди."
+
+#: build/dashboard.js:1
+msgid "Display a progress bar until the 3D file is fully loaded"
+msgstr "Показване на лента за напредък, докато 3D файлът се зареди напълно"
+
+#: build/dashboard.js:1
+msgid "Keep users informed during loading."
+msgstr "Информирайте потребителите по време на зареждането."
+
+#: build/dashboard.js:1
+msgid "Display loading progress as a percentage"
+msgstr "Показване на напредъка на зареждането в проценти"
+
+#: build/dashboard.js:1
+msgid "Show exact loading percentage."
+msgstr "Показване на точния процент на зареждане."
+
+#: build/dashboard.js:1
+msgid "Enable/Disable moving control"
+msgstr "Включване/изключване на контрола за движение"
+
+#: build/dashboard.js:1
+msgid "Turn on or off model movement."
+msgstr "Включване или изключване на движението на модела."
+
+#: build/dashboard.js:1
+msgid "Elementor Widget/Addons"
+msgstr "Джаджа/добавки за Elementor"
+
+#: build/dashboard.js:1
+msgid "Use with Elementor and more add-ons."
+msgstr "Използване с Elementor и други добавки."
+
+#: build/dashboard.js:1
+msgid "Show/Hide Fullscreen Button on the Viewer"
+msgstr "Показване/скриване на бутона за цял екран във визуализатора"
+
+#: build/dashboard.js:1
+msgid "Toggle fullscreen button visibility."
+msgstr "Превключване на видимостта на бутона за цял екран."
+
+#: build/dashboard.js:1
+msgid "Preset to save your preferred viewer configurations"
+msgstr "Предварителни настройки за запазване на предпочитаните конфигурации на визуализатора"
+
+#: build/dashboard.js:1
+msgid "Save and reuse your settings."
+msgstr "Запазване и повторно използване на настройките."
+
+#: build/dashboard.js:1
+msgid "Auto-Rotation to view in 360° without interaction"
+msgstr "Автоматично завъртане за преглед на 360° без намеса"
+
+#: build/dashboard.js:1
+msgid "Enable automatic rotation."
+msgstr "Включване на автоматичното завъртане."
+
+#: build/dashboard.js:1
+msgid "Full viewer settings on Elementor widget/addons"
+msgstr "Всички настройки на визуализатора в джаджата/добавките за Elementor"
+
+#: build/dashboard.js:1
+msgid "Advanced viewer settings in Elementor."
+msgstr "Разширени настройки на визуализатора в Elementor."
+
+#: build/dashboard.js:1
+msgid "Add multiple 3D models into a single viewer gallery"
+msgstr "Добавяне на няколко 3D модела в една галерия на визуализатора"
+
+#: build/dashboard.js:1
+msgid "Create galleries with multiple models."
+msgstr "Създаване на галерии с няколко модела."
+
+#: build/dashboard.js:1
+msgid "Add 3D models for each variant for the WooCommerce product"
+msgstr "Добавяне на 3D модели за всеки вариант на продукта в WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Show different models for each variant."
+msgstr "Показване на различни модели за всеки вариант."
+
+#: build/dashboard.js:1
+msgid "Adjust lighting, shadow intensity, and exposure"
+msgstr "Настройване на осветлението, интензивността на сянката и експонацията"
+
+#: build/dashboard.js:1
+msgid "Control lighting and visual effects."
+msgstr "Управление на осветлението и визуалните ефекти."
+
+#: build/dashboard.js:1
+msgid "Enable or disable auto-rotate, and autoplay"
+msgstr "Включване или изключване на автоматичното завъртане и автоматичното възпроизвеждане"
+
+#: build/dashboard.js:1
+msgid "More control over viewer behavior."
+msgstr "Повече контрол върху поведението на визуализатора."
+
+#: build/dashboard.js:1
+msgid "Set a custom camera angle for the perfect first impression"
+msgstr "Задайте собствен ъгъл на камерата за перфектно първо впечатление"
+
+#: build/dashboard.js:1
+msgid "Create the best initial view for your audience."
+msgstr "Създайте най-добрия начален изглед за своята аудитория."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions"
+msgstr "Включва всички Premium разширения"
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WooCommerce"
+msgstr "3D конфигуратор на продукти за WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Cloud storage extension"
+msgstr "Разширение за облачно съхранение"
+
+#: build/dashboard.js:1
+msgid "Hotspots and annotations"
+msgstr "Горещи точки и анотации"
+
+#: build/dashboard.js:1
+msgid "Point out product details."
+msgstr "Посочете детайлите на продукта."
+
+#: build/dashboard.js:1
+msgid "Several 3D models in one viewer gallery"
+msgstr "Няколко 3D модела в една галерия на визуализатора"
+
+#: build/dashboard.js:1
+msgid "A different 3D model for each WooCommerce variation"
+msgstr "Различен 3D модел за всяка вариация в WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Auto-rotate and autoplay"
+msgstr "Автоматично завъртане и автоматично възпроизвеждане"
+
+#: build/dashboard.js:1
+msgid "A custom camera angle for the first view"
+msgstr "Собствен ъгъл на камерата за първоначалния изглед"
+
+#: build/dashboard.js:1
+msgid "Full viewer settings in the Elementor widget"
+msgstr "Всички настройки на визуализатора в джаджата за Elementor"
+
+#: build/dashboard.js:1
+msgid "Tone mapping and textures"
+msgstr "Тонално картографиране и текстури"
+
+#: build/dashboard.js:1
+msgid "Saved viewer presets"
+msgstr "Запазени предварителни настройки на визуализатора"
+
+#: build/dashboard.js:1
+msgid "Visitors on supported phones place the model in their own room, and desktop visitors scan a QR code to open it on their phone."
+msgstr "Посетителите с поддържани телефони поставят модела в собствената си стая, а посетителите от компютър сканират QR код, за да го отворят на телефона си."
+
+#: build/dashboard.js:1
+msgid "3D models on WooCommerce product pages"
+msgstr "3D модели на страниците на продуктите в WooCommerce"
+
+#: build/dashboard.js:1
+msgid "3D models on FluentCart product pages"
+msgstr "3D модели на страниците на продуктите във FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan marketplaces"
+msgstr "Онлайн пазари с Dokan"
+
+#: build/dashboard.js:1
+msgid "Vendors add 3D models to their own products."
+msgstr "Продавачите добавят 3D модели към собствените си продукти."
+
+#: build/dashboard.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX and more"
+msgstr "GLB, GLTF, OBJ, STL, FBX и други"
+
+#: build/dashboard.js:1
+msgid "Gutenberg block, shortcode and Elementor widget"
+msgstr "Блок за Gutenberg, кратък код и джаджа за Elementor"
+
+#: build/dashboard.js:1
+msgid "Rotate, pan and zoom by mouse or touch"
+msgstr "Завъртане, отместване и мащабиране с мишка или докосване"
+
+#: build/dashboard.js:1
+msgid "Lighting, shadow intensity and exposure controls"
+msgstr "Управление на осветлението, интензивността на сянката и експонацията"
+
+#: build/dashboard.js:1
+msgid "Lazy loading"
+msgstr "Отложено зареждане"
+
+#: build/dashboard.js:1
+msgid "Models load only when they scroll into view."
+msgstr "Моделите се зареждат едва когато при превъртане се появят на екрана."
+
+#: build/dashboard.js:1
+msgid "Load models from an external URL"
+msgstr "Зареждане на модели от външен адрес"
+
+#: build/dashboard.js:1
+msgid "A poster image while the model loads"
+msgstr "Обложка, докато моделът се зарежда"
+
+#: build/dashboard.js:1
+msgid "Loading progress as a percentage"
+msgstr "Напредък на зареждането в проценти"
+
+#: build/dashboard.js:1
+msgid "In the Gutenberg block and Elementor widget."
+msgstr "В блока за Gutenberg и джаджата за Elementor."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %d%%"
+msgstr "Спестете %d%%"
+
+#: build/dashboard.js:1
+msgid "Billing period"
+msgstr "Период на таксуване"
+
+#: build/dashboard.js:1
+msgid "Monthly"
+msgstr "Месечно"
+
+#: build/dashboard.js:1
+msgid "Yearly"
+msgstr "Годишно"
+
+#: build/dashboard.js:1
+msgid "Lifetime"
+msgstr "Доживотно"
+
+#: build/dashboard.js:1
+msgid "/ mo"
+msgstr "/ мес."
+
+#: build/dashboard.js:1
+msgid "/ yr"
+msgstr "/ год."
+
+#: build/dashboard.js:1
+msgid "one-time"
+msgstr "еднократно"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %s"
+msgstr "Спестете %s"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Billed yearly • %s/mo"
+msgstr "Годишно таксуване • %s/мес."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "≈ %s per site"
+msgstr "≈ %s на сайт"
+
+#: build/dashboard.js:1
+msgid "Billed monthly, cancel anytime."
+msgstr "Месечно таксуване, отказ по всяко време."
+
+#: build/dashboard.js:1
+msgid "One-time payment, pay once forever."
+msgstr "Еднократно плащане – плащате веднъж завинаги."
+
+#: build/dashboard.js:1
+msgid "Most Popular"
+msgstr "Най-популярен"
+
+#: build/dashboard.js:1
+msgid "Includes some awesome premium features."
+msgstr "Включва някои страхотни Premium функции."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions."
+msgstr "Включва всички Premium разширения."
+
+#: build/dashboard.js:1
+msgid "Number of sites"
+msgstr "Брой сайтове"
+
+#: build/dashboard.js:1
+msgid "Single Site"
+msgstr "Един сайт"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] "%d сайт"
+msgstr[1] "%d сайта"
+
+#: build/dashboard.js:1
+msgid "Unlimited Sites"
+msgstr "Неограничен брой сайтове"
+
+#: build/dashboard.js:1
+msgid "if paid monthly"
+msgstr "при месечно плащане"
+
+#: build/dashboard.js:1
+msgid "Buy Now"
+msgstr "Купуване сега"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Absolutely. Every plan is backed by a %d days no-questions-asked money-back guarantee."
+msgstr "Разбира се. Всеки план е с %d-дневна гаранция за връщане на парите без въпроси."
+
+#: build/dashboard.js:1
+msgid "Can I upgrade my plan later?"
+msgstr "Мога ли да надградя плана си по-късно?"
+
+#: build/dashboard.js:1
+msgid "Yes — you can upgrade any time from your account. We prorate the difference automatically."
+msgstr "Да – можете да надградите по всяко време от профила си. Разликата се изчислява пропорционално автоматично."
+
+#: build/dashboard.js:1
+msgid "What happens after my license expires?"
+msgstr "Какво се случва, след като лицензът ми изтече?"
+
+#: build/dashboard.js:1
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
+msgstr "Разширението продължава да работи завинаги. Без подновяване губите само достъпа до Premium функциите, обновяванията и Premium поддръжката."
+
+#: build/dashboard.js:1
+msgid "Do you offer refunds?"
+msgstr "Възстановявате ли парите?"
+
+#: build/dashboard.js:1
+msgid "Frequently asked questions"
+msgstr "Често задавани въпроси"
+
+#: build/dashboard.js:1
+msgid "Find quick answers to common questions about our pricing and plans."
+msgstr "Намерете бързи отговори на често задавани въпроси за нашите цени и планове."
+
+#: build/dashboard.js:1
+msgid "Loading the latest pricing…"
+msgstr "Зареждане на актуалните цени…"
+
+#: build/dashboard.js:1
+msgid "Pricing could not be loaded. Check your connection and reload this page."
+msgstr "Цените не могат да бъдат заредени. Проверете връзката си и презаредете страницата."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d days money back"
+msgstr "%d дни гаранция за връщане на парите"
+
+#: build/dashboard.js:1
+msgid "Risk-free purchase"
+msgstr "Покупка без риск"
+
+#: build/dashboard.js:1
+msgid "Plugin updates"
+msgstr "Обновявания на разширението"
+
+#: build/dashboard.js:1
+msgid "On every plan"
+msgstr "Във всеки план"
+
+#: build/dashboard.js:1
+msgid "Priority support"
+msgstr "Приоритетна поддръжка"
+
+#: build/dashboard.js:1
+msgid "Get help when you need it"
+msgstr "Получете помощ, когато ви потрябва"
+
+#: build/dashboard.js:1
+msgid "Secure checkout"
+msgstr "Защитено плащане"
+
+#: build/dashboard.js:1
+msgid "Powered by Freemius"
+msgstr "Задвижвано от Freemius"
+
+#: build/dashboard.js:1
+msgid "Pick the plan that fits your project"
+msgstr "Изберете плана, който подхожда на проекта ви"
+
+#: build/dashboard.js:1
+msgid "Unlock more features, get better control and take your 3D viewer experience to the next level. Choose a plan that works for you."
+msgstr "Отключете повече функции, получете по-добър контрол и изведете работата си с 3D визуализатора на следващо ниво. Изберете плана, който ви подхожда."
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Included"
+msgstr "Включено"
+
+#: build/dashboard.js:1
+msgid "Not included"
+msgstr "Не е включено"
+
+#: build/dashboard.js:1
+msgid "Free"
+msgstr "Безплатно"
+
+#: build/dashboard.js:1
+msgid "Essential features to get you started."
+msgstr "Основни функции, с които да започнете."
+
+#: build/dashboard.js:1
+msgid "/ forever"
+msgstr "/ завинаги"
+
+#: build/dashboard.js:1
+msgid "Includes core 3D viewer mechanics"
+msgstr "Включва основните възможности на 3D визуализатора"
+
+#: build/dashboard.js:1
+msgid "You Already Have It"
+msgstr "Вече го имате"
+
+#: build/dashboard.js:1
+msgid "Advanced features and priority support for professionals."
+msgstr "Разширени функции и приоритетна поддръжка за професионалисти."
+
+#: build/dashboard.js:1
+msgid "Unlocks all Pro features instantly"
+msgstr "Отключва всички Pro функции веднага"
+
+#: build/dashboard.js:1
+msgid "Get Pro Now →"
+msgstr "Вземете Pro сега →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See exactly what unlocks when you upgrade. %d feature is exclusive to Pro."
+msgid_plural "See exactly what unlocks when you upgrade. %d features are exclusive to Pro."
+msgstr[0] "Вижте точно какво се отключва при надграждане. %d функция е само в Pro."
+msgstr[1] "Вижте точно какво се отключва при надграждане. %d функции са само в Pro."
+
+#: build/dashboard.js:1
+msgid "Free vs Pro at a glance"
+msgstr "Безплатна версия срещу Pro накратко"
+
+#: build/dashboard.js:1
+msgid "See exactly what unlocks when you upgrade."
+msgstr "Вижте точно какво се отключва при надграждане."
+
+#: build/dashboard.js:1
+msgid "Feature Breakdown"
+msgstr "Подробно сравнение на функциите"
+
+#: build/dashboard.js:1
+msgid "Compare what's included in Free and Pro plans."
+msgstr "Сравнете какво включват безплатният план и планът Pro."
+
+#: build/dashboard.js:1
+msgid "Search features..."
+msgstr "Търсене на функции..."
+
+#: build/dashboard.js:1
+msgid "Search features"
+msgstr "Търсене на функции"
+
+#: build/dashboard.js:1
+msgid "Free vs Pro features"
+msgstr "Функции: безплатна версия срещу Pro"
+
+#: build/dashboard.js:1
+msgid "FEATURE"
+msgstr "ФУНКЦИЯ"
+
+#: build/dashboard.js:1
+msgid "FREE"
+msgstr "БЕЗПЛАТНО"
+
+#: build/dashboard.js:1
+msgid "PRO"
+msgstr "PRO"
+
+#: build/dashboard.js:1
+msgid "Pro only"
+msgstr "Само в Pro"
+
+#: build/dashboard.js:1
+msgid "No features match your search."
+msgstr "Няма функции, които да съответстват на търсенето ви."
+
+#: build/dashboard.js:1
+msgid "Activated"
+msgstr "Активирано"
+
+#: build/dashboard.js:1
+msgid "Activate"
+msgstr "Активиране"
+
+#: build/dashboard.js:1
+msgid "Activating…"
+msgstr "Активиране…"
+
+#: build/dashboard.js:1
+msgid "Installing…"
+msgstr "Инсталиране..."
+
+#: build/dashboard.js:1
+msgid "Failed"
+msgstr "Неуспешно"
+
+#: build/dashboard.js:1
+msgid "Install & Activate"
+msgstr "Инсталиране и активиране"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Rated %s out of 5"
+msgstr "Оценено с %s от 5"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s downloads"
+msgstr "%s изтегляния"
+
+#: build/dashboard.js:1
+msgid "Active"
+msgstr "Активно"
+
+#: build/dashboard.js:1
+msgid "Learn More"
+msgstr "Научете повече"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d free plugin"
+msgid_plural "%d free plugins"
+msgstr[0] "%d безплатно разширение"
+msgstr[1] "%d безплатни разширения"
+
+#: build/dashboard.js:1
+msgid "Inactive"
+msgstr "Неактивно"
+
+#: build/dashboard.js:1
+msgid "Available"
+msgstr "Налично"
+
+#: build/dashboard.js:1
+msgid "Popular"
+msgstr "Популярни"
+
+#: build/dashboard.js:1
+msgid "Top Rated"
+msgstr "С най-висока оценка"
+
+#: build/dashboard.js:1
+msgid "A–Z"
+msgstr "A–Z"
+
+#: build/dashboard.js:1
+msgid "Made by bPlugins"
+msgstr "Създадено от bPlugins"
+
+#: build/dashboard.js:1
+msgid "Discover more plugins from our team"
+msgstr "Открийте още разширения от нашия екип"
+
+#: build/dashboard.js:1
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Install any of them with a single click."
+msgstr "Ръчно изработени разширения за WordPress, създадени със същата грижа и качество. Инсталирайте всяко от тях с едно натискане."
+
+#: build/dashboard.js:1
+msgid "One-Click Install"
+msgstr "Инсталиране с едно натискане"
+
+#: build/dashboard.js:1
+msgid "On WordPress.org"
+msgstr "В WordPress.org"
+
+#: build/dashboard.js:1
+msgid "Sort plugins"
+msgstr "Подреждане на разширенията"
+
+#: build/dashboard.js:1
+msgid "Search plugins..."
+msgstr "Търсене на разширения..."
+
+#: build/dashboard.js:1
+msgid "Search plugins"
+msgstr "Търсене на разширения"
+
+#: build/dashboard.js:1
+msgid "Filter plugins"
+msgstr "Филтриране на разширенията"
+
+#: build/dashboard.js:1
+msgid "Fetching plugins from the WordPress directory…"
+msgstr "Извличане на разширения от директорията на WordPress…"
+
+#: build/dashboard.js:1
+msgid "No plugins match. Try a different keyword."
+msgstr "Няма съвпадащи разширения. Опитайте с друга ключова дума."
+
+#: build/dashboard.js:1
+msgid "Looking for 3D Viewer extensions?"
+msgstr "Търсите разширения за 3D Viewer?"
+
+#: build/dashboard.js:1
+msgid "Premium add-ons for 3D Viewer, each with its own license."
+msgstr "Premium добавки за 3D Viewer, всяка със собствен лиценз."
+
+#: build/dashboard.js:1
+msgid "Read the documentation"
+msgstr "Прочетете документацията"
+
+#: build/dashboard.js:1
+msgid "Open Extensions"
+msgstr "Отваряне на разширенията"
+
+#: build/dashboard.js:1
+msgid "Uploading…"
+msgstr "Качване…"
+
+#: build/dashboard.js:1
+msgid "Upload Module"
+msgstr "Качване на модул"
+
+#: build/dashboard.js:1
+msgid "Install a module from a .zip file."
+msgstr "Инсталиране на модул от файл .zip."
+
+#: build/dashboard.js:1
+msgid "Reload required"
+msgstr "Необходимо е презареждане"
+
+#: build/dashboard.js:1
+msgid "Later"
+msgstr "По-късно"
+
+#: build/dashboard.js:1
+msgid "Reload now"
+msgstr "Презареждане сега"
+
+#: build/dashboard.js:1
+msgid "Incompatible"
+msgstr "Несъвместимо"
+
+#: build/dashboard.js:1
+msgid "Missing dependency"
+msgstr "Липсваща зависимост"
+
+#: build/dashboard.js:1
+msgid "Unlicensed"
+msgstr "Без лиценз"
+
+#: build/dashboard.js:1
+msgid "Error"
+msgstr "Грешка"
+
+#: build/dashboard.js:1
+msgid "Installed"
+msgstr "Инсталирано"
+
+#: build/dashboard.js:1
+msgid "Premium"
+msgstr "Premium"
+
+#: build/dashboard.js:1
+msgid "Requires a Pro license."
+msgstr "Изисква лиценз за Pro."
+
+#: build/dashboard.js:1
+msgid "Premium add-on."
+msgstr "Premium добавка."
+
+#: build/dashboard.js:1
+msgid "Free add-on."
+msgstr "Безплатна добавка."
+
+#: build/dashboard.js:1
+msgid "Manage in Plugins"
+msgstr "Управление в „Разширения“"
+
+#: build/dashboard.js:1
+msgid "Processing…"
+msgstr "Обработка…"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Buy Now · %s"
+msgstr "Купуване сега · %s"
+
+#: build/dashboard.js:1
+msgid "Install"
+msgstr "Инсталиране"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "by %s"
+msgstr "от %s"
+
+#: build/dashboard.js:1
+msgid "Requires:"
+msgstr "Изисква:"
+
+#: build/dashboard.js:1
+msgid "Available with a 3D Viewer Pro license."
+msgstr "Налично с лиценз за 3D Viewer Pro."
+
+#: build/dashboard.js:1
+msgid "Enabled"
+msgstr "Включено"
+
+#: build/dashboard.js:1
+msgid "Disabled"
+msgstr "Изключено"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Enable %s"
+msgstr "Включване на %s"
+
+#: build/dashboard.js:1
+msgid "Deactivate license"
+msgstr "Деактивиране на лиценза"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "License key for %s"
+msgstr "Лицензионен ключ за %s"
+
+#: build/dashboard.js:1
+msgid "Enter license key"
+msgstr "Въведете лицензионен ключ"
+
+#: build/dashboard.js:1
+msgid "Buy license"
+msgstr "Купуване на лиценз"
+
+#: build/dashboard.js:1
+msgid "Bundled with the plugin, so it cannot be deleted."
+msgstr "Включен е в разширението, затова не може да бъде изтрит."
+
+#: build/dashboard.js:1
+msgid "Bundled"
+msgstr "Вграден"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Delete %s?"
+msgstr "Да се изтрие ли %s?"
+
+#: build/dashboard.js:1
+msgid "Deleting…"
+msgstr "Изтриване…"
+
+#: build/dashboard.js:1
+msgid "Delete"
+msgstr "Изтриване"
+
+#: build/dashboard.js:1
+msgid "Cancel"
+msgstr "Отказ"
+
+#: build/dashboard.js:1
+msgid "Included in your Max plan."
+msgstr "Включено в плана ви Max."
+
+#: build/dashboard.js:1
+msgid "Could not load the extensions list."
+msgstr "Списъкът с разширения не може да бъде зареден."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s enabled. Reload the page for this to take effect."
+msgstr "%s е включено. Презаредете страницата, за да влезе промяната в сила."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s disabled. Reload the page for this to take effect."
+msgstr "%s е изключено. Презаредете страницата, за да влезе промяната в сила."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed and active."
+msgstr "%s е инсталирано и активно."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Enable it to use it."
+msgstr "%s е инсталиран. Включете го, за да го използвате."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Activate it to use it."
+msgstr "%s е инсталирано. Активирайте го, за да го използвате."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be installed."
+msgstr "%s не може да бъде инсталирано."
+
+#: build/dashboard.js:1
+msgid "The license request failed."
+msgstr "Заявката за лиценз е неуспешна."
+
+#: build/dashboard.js:1
+msgid "License deactivated."
+msgstr "Лицензът е деактивиран."
+
+#: build/dashboard.js:1
+msgid "License activated."
+msgstr "Лицензът е активиран."
+
+#: build/dashboard.js:1
+msgid "This license has expired. Renew it to activate the extension."
+msgstr "Този лиценз е изтекъл. Подновете го, за да активирате разширението."
+
+#: build/dashboard.js:1
+msgid "That key could not be activated. Check it and try again."
+msgstr "Този ключ не може да бъде активиран. Проверете го и опитайте отново."
+
+#: build/dashboard.js:1
+msgid "The license is not active yet. Reload if it does not appear."
+msgstr "Лицензът все още не е активен. Презаредете, ако не се появи."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Module"
+msgid_plural "%d Modules"
+msgstr[0] "%d модул"
+msgstr[1] "%d модула"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Extension"
+msgid_plural "%d Extensions"
+msgstr[0] "%d разширение"
+msgstr[1] "%d разширения"
+
+#: build/dashboard.js:1
+msgid "Modules"
+msgstr "Модули"
+
+#: build/dashboard.js:1
+msgid "Supercharge Your 3D Viewer"
+msgstr "Направете своя 3D Viewer още по-мощен"
+
+#: build/dashboard.js:1
+msgid "Add features to 3D Viewer without installing another plugin. Modules use your 3D Viewer license."
+msgstr "Добавете функции към 3D Viewer, без да инсталирате друго разширение. Модулите използват лиценза ви за 3D Viewer."
+
+#: build/dashboard.js:1
+msgid "Extend 3D Viewer with powerful add-ons. Each extension manages its own license independently."
+msgstr "Разширете 3D Viewer с мощни добавки. Всяко разширение управлява собствения си лиценз независимо."
+
+#: build/dashboard.js:1
+msgid "Included in Max"
+msgstr "Включени в Max"
+
+#: build/dashboard.js:1
+msgid "Plugin License"
+msgstr "Лиценз на разширението"
+
+#: build/dashboard.js:1
+msgid "Own License Each"
+msgstr "Всяко със собствен лиценз"
+
+#: build/dashboard.js:1
+msgid "Extensions and modules"
+msgstr "Разширения и модули"
+
+#: build/dashboard.js:1
+msgid "Refresh"
+msgstr "Презареждане"
+
+#: build/dashboard.js:1
+msgid "Search modules..."
+msgstr "Търсене на модули..."
+
+#: build/dashboard.js:1
+msgid "Search extensions..."
+msgstr "Търсене на разширения..."
+
+#: build/dashboard.js:1
+msgid "Search modules"
+msgstr "Търсене на модули"
+
+#: build/dashboard.js:1
+msgid "Search extensions"
+msgstr "Търсене на разширения"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is uploaded."
+msgstr "%s е качен."
+
+#: build/dashboard.js:1
+msgid "Module uploaded."
+msgstr "Модулът е качен."
+
+#: build/dashboard.js:1
+msgid "The module could not be uploaded."
+msgstr "Модулът не може да бъде качен."
+
+#: build/dashboard.js:1
+msgid "Filter modules"
+msgstr "Филтриране на модулите"
+
+#: build/dashboard.js:1
+msgid "Filter extensions"
+msgstr "Филтриране на разширенията"
+
+#: build/dashboard.js:1
+msgid "No modules match. Try a different filter or keyword."
+msgstr "Няма съвпадащи модули. Опитайте с друг филтър или ключова дума."
+
+#: build/dashboard.js:1
+msgid "No modules are available yet."
+msgstr "Все още няма налични модули."
+
+#: build/dashboard.js:1
+msgid "No extensions match. Try a different filter or keyword."
+msgstr "Няма съвпадащи разширения. Опитайте с друг филтър или ключова дума."
+
+#: build/dashboard.js:1
+msgid "No extensions are available yet."
+msgstr "Все още няма налични разширения."
+
+#: build/dashboard.js:1
+msgid "The change could not be saved."
+msgstr "Промяната не може да бъде запазена."
+
+#: build/dashboard.js:1
+msgid "Checkout is unavailable."
+msgstr "Плащането не е налично."
+
+#: build/dashboard.js:1
+msgid "Checkout failed to open."
+msgstr "Прозорецът за плащане не успя да се отвори."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is deleted."
+msgstr "%s е изтрит."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be deleted."
+msgstr "%s не може да бъде изтрит."
+
+#: build/dashboard.js:1
+msgid "Need help with extensions?"
+msgstr "Нуждаете се от помощ с разширенията?"
+
+#: build/dashboard.js:1
+msgid "Check out our <a>documentation</a> or contact our support team for assistance."
+msgstr "Разгледайте нашата <a>документация</a> или се свържете с екипа ни за поддръжка за съдействие."
+
+#: build/dashboard.js:1
+msgid "Add a 3D Model Viewer to WordPress with One Block"
+msgstr "Добавете 3D визуализатор на модели в WordPress с един блок"
+
+#: build/dashboard.js:1
+msgid "Add one block, pick one model file, and visitors can spin it right away."
+msgstr "Добавете един блок, изберете един файл на модел и посетителите веднага могат да го завъртат."
+
+#: build/dashboard.js:1
+msgid "Getting started"
+msgstr "Първи стъпки"
+
+#: build/dashboard.js:1
+msgid "Camera Controls: Starting View, Reset and Lock"
+msgstr "Контроли на камерата: начален изглед, нулиране и заключване"
+
+#: build/dashboard.js:1
+msgid "Choose the angle a model opens on and stop visitors flipping it upside down."
+msgstr "Изберете ъгъла, под който се отваря моделът, и не позволявайте на посетителите да го обръщат с главата надолу."
+
+#: build/dashboard.js:1
+msgid "Camera & controls"
+msgstr "Камера и контроли"
+
+#: build/dashboard.js:1
+msgid "Customise Your 3D Viewer Control Layout"
+msgstr "Персонализирайте подредбата на контролите на своя 3D визуализатор"
+
+#: build/dashboard.js:1
+msgid "Rename, resize, reorder and move all seven viewer buttons."
+msgstr "Преименувайте, преоразмерявайте, пренареждайте и премествайте всичките седем бутона на визуализатора."
+
+#: build/dashboard.js:1
+msgid "HDR Lighting for 3D Models: Compare Four Setups"
+msgstr "HDR осветление за 3D модели: сравнение на четири варианта"
+
+#: build/dashboard.js:1
+msgid "See one toy car under four lighting setups, from default light to studio HDR."
+msgstr "Вижте една играчка-кола при четири варианта на осветление – от осветлението по подразбиране до студийно HDR."
+
+#: build/dashboard.js:1
+msgid "Choose a Style for Your 3D Model Hotspots"
+msgstr "Изберете стил за горещите точки на своя 3D модел"
+
+#: build/dashboard.js:1
+msgid "Compare four hotspot styles on the same chair, from plain text tags to hover cards."
+msgstr "Сравнете четири стила на горещи точки върху един и същ стол – от обикновени текстови етикети до карти при посочване."
+
+#: build/dashboard.js:1
+msgid "Show Image and Video Hotspots on a 3D Model"
+msgstr "Горещи точки с изображения и видео върху 3D модел"
+
+#: build/dashboard.js:1
+msgid "Click pins on a watch to open a close-up photo, play a video or follow a link."
+msgstr "Натискайте маркерите върху часовник, за да отворите снимка в близък план, да пуснете видео или да последвате връзка."
+
+#: build/dashboard.js:1
+msgid "Create an Interactive 3D Product Tour in WordPress"
+msgstr "Създайте интерактивна 3D обиколка на продукт в WordPress"
+
+#: build/dashboard.js:1
+msgid "Click numbered stops and the camera glides to each close-up in the order you set."
+msgstr "Натискайте номерираните спирки и камерата плавно преминава към всеки близък план в зададения от вас ред."
+
+#: build/dashboard.js:1
+msgid "AR Product Viewer for WordPress: See It in Your Room"
+msgstr "AR визуализатор на продукти за WordPress: вижте го в стаята си"
+
+#: build/dashboard.js:1
+msgid "Check the sofa’s size with a ruler, then place it true to size on your floor."
+msgstr "Проверете размера на дивана с линийка, след което го поставете в реален размер на пода си."
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WordPress With 5 Colourways"
+msgstr "3D конфигуратор на продукти за WordPress с 5 цветови варианта"
+
+#: build/dashboard.js:1
+msgid "Switch a sofa between five colourways with no page reloads, all from one 3.1 MB file."
+msgstr "Превключвайте диван между пет цветови варианта без презареждане на страницата – всичко от един файл от 3,1 MB."
+
+#: build/dashboard.js:1
+msgid "Variants & textures"
+msgstr "Варианти и текстури"
+
+#: build/dashboard.js:1
+msgid "Play Animated 3D Models With Clickable Pins"
+msgstr "Възпроизвеждане на анимирани 3D модели с интерактивни маркери"
+
+#: build/dashboard.js:1
+msgid "Watch a bee animate, switch its animations from a dropdown, or click a pin to play one."
+msgstr "Вижте как пчела се анимира, превключвайте анимациите ѝ от падащо меню или натиснете маркер, за да пуснете някоя от тях."
+
+#: build/dashboard.js:1
+msgid "Change 3D Model Colours Without Re-exporting the File"
+msgstr "Промяна на цветовете на 3D модел без повторно експортиране на файла"
+
+#: build/dashboard.js:1
+msgid "Give one model three different colours from inside WordPress, with no Blender needed."
+msgstr "Задайте на един модел три различни цвята от WordPress, без нужда от Blender."
+
+#: build/dashboard.js:1
+msgid "3D Model Gallery for WordPress: Many Models, One Viewer"
+msgstr "Галерия с 3D модели за WordPress: много модели, един визуализатор"
+
+#: build/dashboard.js:1
+msgid "Browse a lamp, a chair and a sofa in one viewer using thumbnails or arrows."
+msgstr "Разгледайте лампа, стол и диван в един визуализатор чрез умалени картинки или стрелки."
+
+#: build/dashboard.js:1
+msgid "Galleries"
+msgstr "Галерии"
+
+#: build/dashboard.js:1
+msgid "Fast-Loading 3D Models on Mobile With a Poster Image"
+msgstr "Бързо зареждащи се 3D модели на мобилни устройства с обложка"
+
+#: build/dashboard.js:1
+msgid "Phones get a light 322 KB poster image instead of a 9.6 MB 3D model."
+msgstr "Телефоните получават лека обложка от 322 KB вместо 3D модел от 9,6 MB."
+
+#: build/dashboard.js:1
+msgid "Performance & mobile"
+msgstr "Производителност и мобилни устройства"
+
+#: build/dashboard.js:1
+msgid "Show Real-World 3D Model Dimensions in WordPress"
+msgstr "Показване на реалните размери на 3D модели в WordPress"
+
+#: build/dashboard.js:1
+msgid "See width, height and depth measured live, and how to fix a file made off-scale."
+msgstr "Вижте ширината, височината и дълбочината, измерени на живо, и как да поправите файл, създаден в грешен мащаб."
+
+#: build/dashboard.js:1
+msgid "A WordPress STL Viewer for CAD and 3D Printing Files"
+msgstr "STL визуализатор за WordPress за CAD файлове и файлове за 3D печат"
+
+#: build/dashboard.js:1
+msgid "Show STL, STEP, OBJ and FBX files for free, with no conversion, in the Advanced viewer."
+msgstr "Показвайте файлове STL, STEP, OBJ и FBX безплатно и без преобразуване в разширения визуализатор."
+
+#: build/dashboard.js:1
+msgid "Formats"
+msgstr "Формати"
+
+#: build/dashboard.js:1
+msgid "Build a Full-Width 3D Hero Section for WordPress"
+msgstr "Създайте 3D секция в цяла ширина за горната част на страница в WordPress"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Fill the top of a page at %1$s of the screen height, or sit at %2$s beside text."
+msgstr "Заема горната част на страницата с %1$s от височината на екрана или стои до текста с височина %2$s."
+
+#: build/dashboard.js:1
+msgid "Styling & embedding"
+msgstr "Стилове и вграждане"
+
+#: build/dashboard.js:1
+msgid "Environment & Skybox Images for 3D Models in WordPress"
+msgstr "Изображения на средата и скайбокс за 3D модели в WordPress"
+
+#: build/dashboard.js:1
+msgid "Light a model with an HDR photo, then show it as the background. Both settings are in the free plugin."
+msgstr "Осветете модел с HDR снимка, след което я покажете като фон. И двете настройки са в безплатното разширение."
+
+#: build/dashboard.js:1
+msgid "Add the Block"
+msgstr "Добавете блока"
+
+#: build/dashboard.js:1
+msgid "In the block editor, click <strong>+</strong> or type <strong>/3D Model Viewer</strong> to insert the block."
+msgstr "В блоковия редактор натиснете <strong>+</strong> или напишете <strong>/3D визуализатор на модели</strong>, за да вмъкнете блока."
+
+#: build/dashboard.js:1
+msgid "Open Editor"
+msgstr "Отваряне на редактора"
+
+#: build/dashboard.js:1
+msgid "Upload & Configure"
+msgstr "Качване и настройка"
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, auto-rotate, and lighting right in the block sidebar."
+msgstr "Добавете своя 3D файл (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> и други) и настройте размера, контролите на камерата, автоматичното завъртане и осветлението направо в страничната лента на блока."
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Publish"
+msgstr "Публикуване"
+
+#: build/dashboard.js:1
+msgid "Preview the interactive model, then publish your post or page."
+msgstr "Прегледайте интерактивния модел, след което публикувайте публикацията или страницата си."
+
+#: build/dashboard.js:1
+msgid "Add the Widget"
+msgstr "Добавете джаджата"
+
+#: build/dashboard.js:1
+msgid "Edit any page with Elementor, search the widget panel for <strong>Model Viewer</strong>, and drag it onto your layout."
+msgstr "Редактирайте някоя страница с Elementor, потърсете <strong>Визуализатор на модели</strong> в панела с джаджи и го плъзнете в оформлението."
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, and auto-rotate in the widget settings."
+msgstr "Добавете своя 3D файл (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> и други) и настройте размера, контролите на камерата и автоматичното завъртане в настройките на джаджата."
+
+#: build/dashboard.js:1
+msgid "Fine-tune the layout, then click <strong>Publish</strong>."
+msgstr "Донастройте оформлението, след което натиснете <strong>Публикуване</strong>."
+
+#: build/dashboard.js:1
+msgid "Create a 3D Model"
+msgstr "Създайте 3D модел"
+
+#: build/dashboard.js:1
+msgid "Go to <strong>3D Viewer &rsaquo; Add New</strong>, upload your file, and publish the model."
+msgstr "Отидете в <strong>3D Viewer &rsaquo; Добавяне на нов</strong>, качете файла си и публикувайте модела."
+
+#: build/dashboard.js:1
+msgid "Add New Model"
+msgstr "Добавяне на нов модел"
+
+#: build/dashboard.js:1
+msgid "Copy the Shortcode"
+msgstr "Копирайте краткия код"
+
+#: build/dashboard.js:1
+msgid "Use the <strong>Copy Shortcode</strong> button on the model edit screen (or the <strong>ShortCode</strong> column in the models list) to grab its <code>[3d_viewer id=\"…\"]</code> code."
+msgstr "Използвайте бутона <strong>Копиране на краткия код</strong> на екрана за редактиране на модела (или колоната <strong>Кратък код</strong> в списъка с модели), за да вземете неговия код <code>[3d_viewer id=\"…\"]</code>."
+
+#: build/dashboard.js:1
+msgid "Paste & Publish"
+msgstr "Поставяне и публикуване"
+
+#: build/dashboard.js:1
+msgid "Paste the shortcode into any post, page, or widget, then update to view your interactive 3D model."
+msgstr "Поставете краткия код в публикация, страница или джаджа, след което обновете, за да видите интерактивния си 3D модел."
+
+#: build/dashboard.js:1
+msgid "Round viewer buttons with outline icons and a larger touch area"
+msgstr "Кръгли бутони на визуализатора с контурни икони и по-голяма зона за докосване"
+
+#: build/dashboard.js:1
+msgid "Larger AR QR code card, titled View in AR"
+msgstr "По-голяма карта с QR код за AR със заглавие „Преглед в AR“"
+
+#: build/dashboard.js:1
+msgid "FluentCart integration: show 3D models on FluentCart product pages"
+msgstr "Интеграция с FluentCart: показване на 3D модели на страниците на продуктите във FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan integration: vendors can add 3D models to their own products"
+msgstr "Интеграция с Dokan: продавачите могат да добавят 3D модели към собствените си продукти"
+
+#: build/dashboard.js:1
+msgid "New admin interface, with a switch back to Classic in Settings"
+msgstr "Нов административен интерфейс с възможност за връщане към класическия в „Настройки“"
+
+#: build/dashboard.js:1
+msgid "Redesigned Help & Demos dashboard"
+msgstr "Обновено табло „Помощ и демонстрации“"
+
+#: build/dashboard.js:1
+msgid "Interactive hotspots and annotations"
+msgstr "Интерактивни горещи точки и анотации"
+
+#: build/dashboard.js:1
+msgid "Multiple models in one viewer gallery"
+msgstr "Няколко модела в една галерия на визуализатора"
+
+#: build/dashboard.js:1
+msgid "A 3D model for each WooCommerce variation"
+msgstr "3D модел за всяка вариация в WooCommerce"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "%1$s is larger than %2$s MB, the maximum size for 3D files."
+msgstr "%1$s е по-голям от %2$s MB – максималния размер за 3D файлове."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Maximum upload file size: %s MB."
+msgstr "Максимален размер на файл за качване: %s MB."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Only %s files can be used here."
+msgstr "Тук могат да се използват само файлове %s."
+
+#: build/dokan-vendor.js:1
+msgid "Select a 3D model (GLB)"
+msgstr "Избор на 3D модел (GLB)"
+
+#: build/dokan-vendor.js:1
+msgid "Select a poster image"
+msgstr "Избор на обложка"
+
+#: build/dokan-vendor.js:1
+msgid "Select a USDZ model for iOS AR"
+msgstr "Избор на USDZ модел за AR на iOS"
+
+#: build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Use this file"
+msgstr "Използване на този файл"
+
+#: build/dokan-vendor.js:1
+msgid "The media library is not available on this page. Please reload and try again."
+msgstr "Файловата библиотека не е достъпна на тази страница. Презаредете и опитайте отново."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Please choose a %s file."
+msgstr "Изберете файл %s."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "This file is %1$s MB. The maximum size is %2$s MB."
+msgstr "Този файл е %1$s MB. Максималният размер е %2$s MB."
+
+#: build/dokan-vendor.js:1
+msgid "The 3D settings of this product are managed by the marketplace admin."
+msgstr "3D настройките на този продукт се управляват от администратора на онлайн пазара."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Upload %s"
+msgstr "Качване на %s"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "GLB file, up to %s MB."
+msgstr "GLB файл, до %s MB."
+
+#: build/dokan-vendor.js:1
+msgid "GLB file."
+msgstr "GLB файл."
+
+#: build/dokan-vendor.js:1
+msgid "Add a 3D model first."
+msgstr "Първо добавете 3D модел."
+
+#: build/dokan-vendor.js:1
+msgid "Shown while the model loads."
+msgstr "Показва се, докато моделът се зарежда."
+
+#: build/dokan-vendor.js:1
+msgid "Let shoppers view the model in their space."
+msgstr "Позволете на купувачите да разгледат модела в своето пространство."
+
+#: build/fluentcart-admin.js:1
+msgid "Loading the 3D settings…"
+msgstr "Зареждане на 3D настройките…"
+
+#: build/fluentcart-admin.js:1
+msgid "Unsaved Changes"
+msgstr "Незапазени промени"
+
+#: build/fluentcart-admin.js:1
+msgid "Discard"
+msgstr "Отхвърляне"
+
+#: build/fluentcart-admin.js:1
+msgid "Updating…"
+msgstr "Обновяване…"
+
+#: build/fluentcart-admin.js:1
+msgid "Update"
+msgstr "Обновяване"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a 3D model"
+msgstr "Избор на 3D модел"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a poster image"
+msgstr "Избор на обложка"
+
+#: build/fluentcart-admin.js:1
+msgid "The Advanced viewer has no preview here. Save, then open the product page."
+msgstr "Разширеният визуализатор няма преглед тук. Запазете, след което отворете страницата на продукта."
+
+#: build/fluentcart-admin.js:1
+msgid "Pick a model file to see it here."
+msgstr "Изберете файл на модел, за да го видите тук."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "Request failed (HTTP %d)."
+msgstr "Заявката е неуспешна (HTTP %d)."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "This does not look like a 3D model file. Accepted: %s."
+msgstr "Това не прилича на файл с 3D модел. Приемат се: %s."
+
+#: build/fluentcart-admin.js:1
+msgid "Saved."
+msgstr "Успешен запис."
+
+#: build/fluentcart-admin.js:1
+msgid "Lite viewer (GLB, glTF)"
+msgstr "Визуализатор Lite (GLB, glTF)"
+
+#: build/fluentcart-admin.js:1
+msgid "Advanced viewer (OBJ, STL, FBX and more)"
+msgstr "Разширен визуализатор (OBJ, STL, FBX и други)"
+
+#: build/fluentcart-admin.js:1
+msgid "Model file"
+msgstr "Файл на модела"
+
+#: build/fluentcart-admin.js:1
+msgid "A link to the file, or pick one from the Media Library."
+msgstr "Връзка към файла или изберете файл от файловата библиотека."
+
+#: build/fluentcart-admin.js:1
+msgid "Media Library"
+msgstr "Файлова библиотека"
+
+#: build/fluentcart-admin.js:1
+msgid "Shown while the model loads, and as the gallery thumbnail."
+msgstr "Показва се, докато моделът се зарежда, и като умалена картинка в галерията."
+
+#: build/fluentcart-admin.js:1
+msgid "Shown as the gallery thumbnail."
+msgstr "Показва се като умалена картинка в галерията."
+
+#: build/fluentcart-admin.js:1
+msgid "Position"
+msgstr "Позиция"
+
+#: build/fluentcart-admin.js:1
+msgid "Where the viewer sits on the product page."
+msgstr "Къде се разполага визуализаторът на страницата на продукта."
+
+#: build/fluentcart-admin.js:1
+msgid "Open on the 3D model"
+msgstr "Отваряне с 3D модела"
+
+#: build/fluentcart-admin.js:1
+msgid "The model shows first; the product photos stay one thumbnail away."
+msgstr "Първо се показва моделът; снимките на продукта остават достъпни чрез умалените картинки."
+
+#: build/fluentcart-admin.js:1
+msgid "transparent, a hex colour such as #f4f4f4, or rgb()."
+msgstr "transparent, шестнадесетичен цвят, например #f4f4f4, или rgb()."
+
+#: build/fluentcart-admin.js:1
+msgid "Height (px)"
+msgstr "Височина (px)"
+
+#: build/fluentcart-admin.js:1
+msgid "Above, below or instead of the gallery. The thumbnail slot fills the gallery box."
+msgstr "Над, под или вместо галерията. В позицията на умалена картинка визуализаторът заема цялото поле на галерията."
+
+#: build/fluentcart-admin.js:1
+msgid "Changes save with the Update bar that appears after an edit (or Ctrl+S / ⌘S)."
+msgstr "Промените се запазват чрез лентата „Обновяване“, която се появява след редакция (или Ctrl+S / ⌘S)."
+
+#: build/fluentcart-admin.js:1
+msgid "You have unsaved changes. Leave anyway?"
+msgstr "Имате незапазени промени. Искате ли да излезете въпреки това?"
+
+#: build/onboarding.js:1
+msgid "What's included"
+msgstr "Какво е включено"
+
+#: build/onboarding.js:1
+msgid "How you'll add models"
+msgstr "Как ще добавяте модели"
+
+#: build/onboarding.js:1
+msgid "Setup progress"
+msgstr "Напредък на настройката"
+
+#: build/onboarding.js:1
+msgid "Exit Setup"
+msgstr "Изход от настройката"
+
+#: build/onboarding.js:1
+msgid "Easy Setup"
+msgstr "Лесна настройка"
+
+#: build/onboarding.js:1
+msgid "Upload your 3D model and configure in minutes."
+msgstr "Качете своя 3D модел и го настройте за минути."
+
+#: build/onboarding.js:1
+msgid "Interactive Experience"
+msgstr "Интерактивно изживяване"
+
+#: build/onboarding.js:1
+msgid "Let your visitors rotate, zoom and explore."
+msgstr "Позволете на посетителите да завъртат, мащабират и разглеждат."
+
+#: build/onboarding.js:1
+msgid "Works Everywhere"
+msgstr "Работи навсякъде"
+
+#: build/onboarding.js:1
+msgid "Built for WordPress, works on all devices."
+msgstr "Създадено за WordPress, работи на всички устройства."
+
+#: build/onboarding.js:1
+msgid "3D Viewer tutorial video"
+msgstr "Видеоръководство за 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Close video"
+msgstr "Затваряне на видеото"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Hello %s 👋"
+msgstr "Здравейте, %s 👋"
+
+#: build/onboarding.js:1
+msgid "Welcome to 3D Viewer"
+msgstr "Добре дошли в 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Bring your products to life with interactive 3D models. Let's set up your first model and get started in just a few steps."
+msgstr "Вдъхнете живот на продуктите си с интерактивни 3D модели. Нека настроим първия ви модел и да започнем само с няколко стъпки."
+
+#: build/onboarding.js:1
+msgid "A 3D model of a lounge chair with rotate, zoom, pan and AR view controls"
+msgstr "3D модел на шезлонг с контроли за завъртане, мащабиране, отместване и преглед в AR"
+
+#: build/onboarding.js:1
+msgid "Need help?"
+msgstr "Нуждаете се от помощ?"
+
+#: build/onboarding.js:1
+msgid "Watch the 2-minute tutorial"
+msgstr "Гледайте 2-минутното видеоръководство"
+
+#: build/onboarding.js:1
+msgid "Let's Get Started"
+msgstr "Да започваме"
+
+#: build/onboarding.js:1
+msgid "2nd step"
+msgstr "Стъпка 2"
+
+#: build/onboarding.js:1
+msgid "What's included with 3D Viewer?"
+msgstr "Какво е включено в 3D Viewer?"
+
+#: build/onboarding.js:1
+msgid "Everything you need to create interactive 3D experiences on your WordPress site. Your licence is active, so every feature below is unlocked."
+msgstr "Всичко необходимо, за да създавате интерактивни 3D изживявания в своя сайт с WordPress. Лицензът ви е активен, затова всички функции по-долу са отключени."
+
+#: build/onboarding.js:1
+msgid "Everything marked Included works right now on the free version. Pro unlocks the rest whenever you need it."
+msgstr "Всичко, отбелязано като „Включено“, работи още сега в безплатната версия. Pro отключва останалото, когато ви потрябва."
+
+#: build/onboarding.js:1
+msgid "Wide Format Support"
+msgstr "Широка поддръжка на формати"
+
+#: build/onboarding.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS, and more — upload the file you already have."
+msgstr "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS и други – качете файла, който вече имате."
+
+#: build/onboarding.js:1
+msgid "Gutenberg & Elementor"
+msgstr "Gutenberg и Elementor"
+
+#: build/onboarding.js:1
+msgid "Place a model with a block, the Elementor widget, or a shortcode anywhere."
+msgstr "Поставете модел навсякъде с блок, джаджата за Elementor или кратък код."
+
+#: build/onboarding.js:1
+msgid "WooCommerce Viewers"
+msgstr "Визуализатори за WooCommerce"
+
+#: build/onboarding.js:1
+msgid "Show a rotatable 3D model above, below, or instead of the product gallery."
+msgstr "Показване на 3D модел, който може да се завърта, над, под или вместо галерията на продукта."
+
+#: build/onboarding.js:1
+msgid "Responsive & Mobile Ready"
+msgstr "Адаптивен и готов за мобилни устройства"
+
+#: build/onboarding.js:1
+msgid "Adapts to any screen, with touch controls and a poster image while loading."
+msgstr "Приспособява се към всеки екран, с контроли за докосване и обложка по време на зареждане."
+
+#: build/onboarding.js:1
+msgid "Augmented Reality"
+msgstr "Обогатена реалност"
+
+#: build/onboarding.js:1
+msgid "View models in the room with WebXR, Scene Viewer, and iOS Quick Look."
+msgstr "Разглеждайте моделите в стаята с WebXR, Scene Viewer и iOS Quick Look."
+
+#: build/onboarding.js:1
+msgid "Hotspots & Initial View"
+msgstr "Горещи точки и начален изглед"
+
+#: build/onboarding.js:1
+msgid "Annotate parts of the model and choose the exact camera angle it opens on."
+msgstr "Добавяйте анотации към части от модела и изберете точния ъгъл на камерата, под който той се отваря."
+
+#: build/onboarding.js:1
+msgid "And much more"
+msgstr "И още много"
+
+#: build/onboarding.js:1
+msgid "Lighting, shadow and exposure control, axis locking, auto-rotate and fullscreen options."
+msgstr "Управление на осветлението, сянката и експонацията, заключване на осите, автоматично завъртане и опции за цял екран."
+
+#: build/onboarding.js:1
+msgid "Axis locking, auto-rotate, custom camera angle and hotspot annotations."
+msgstr "Заключване на осите, автоматично завъртане, собствен ъгъл на камерата и анотации с горещи точки."
+
+#: build/onboarding.js:1
+msgid "Back"
+msgstr "Назад"
+
+#: build/onboarding.js:1
+msgid "Upgrade to Pro"
+msgstr "Надграждане до Pro"
+
+#: build/onboarding.js:1
+msgid "Next"
+msgstr "Напред"
+
+#: build/onboarding.js:1
+msgid "Paste [3d_viewer id=\"…\"] into any post or widget"
+msgstr "Поставете [3d_viewer id=\"…\"] в публикация или джаджа"
+
+#: build/onboarding.js:1
+msgid "Gutenberg"
+msgstr "Gutenberg"
+
+#: build/onboarding.js:1
+msgid "Insert the 3D Model Viewer block in the editor"
+msgstr "Вмъкнете блока „3D визуализатор на модели“ в редактора"
+
+#: build/onboarding.js:1
+msgid "Elementor"
+msgstr "Elementor"
+
+#: build/onboarding.js:1
+msgid "Drag the Model Viewer widget into a section"
+msgstr "Плъзнете джаджата „Визуализатор на модели“ в секция"
+
+#: build/onboarding.js:1
+msgid "Last step"
+msgstr "Последна стъпка"
+
+#: build/onboarding.js:1
+msgid "How will you add models?"
+msgstr "Как ще добавяте модели?"
+
+#: build/onboarding.js:1
+msgid "Pick how you usually build pages and the steps below will match. You can still use any of the other methods later."
+msgstr "Изберете как обикновено създавате страници и стъпките по-долу ще съответстват. По-късно пак можете да използвате всеки от другите начини."
+
+#: build/onboarding.js:1
+msgid "Preferred method"
+msgstr "Предпочитан начин"
+
+#: build/onboarding.js:1
+msgid "Three ways to add a model — pick one above for step-by-step instructions:"
+msgstr "Три начина да добавите модел – изберете един по-горе за инструкции стъпка по стъпка:"
+
+#: build/onboarding.js:1
+msgid "Edit with Elementor"
+msgstr "Редактиране в Elementor"
+
+#: build/onboarding.js:1
+msgid "Open any page in the editor."
+msgstr "Отворете някоя страница в редактора."
+
+#: build/onboarding.js:1
+msgid "Drag the widget"
+msgstr "Плъзнете джаджата"
+
+#: build/onboarding.js:1
+msgid "Find Model Viewer in the widget panel."
+msgstr "Намерете „Визуализатор на модели“ в панела с джаджи."
+
+#: build/onboarding.js:1
+msgid "Set the model file"
+msgstr "Задайте файла на модела"
+
+#: build/onboarding.js:1
+msgid "Pick a model and publish."
+msgstr "Изберете модел и публикувайте."
+
+#: build/onboarding.js:1
+msgid "Add a 3D model"
+msgstr "Добавете 3D модел"
+
+#: build/onboarding.js:1
+msgid "3D Viewer → Add New, then save."
+msgstr "3D Viewer → Добавяне на нов, след това запазете."
+
+#: build/onboarding.js:1
+msgid "Copy the shortcode"
+msgstr "Копирайте краткия код"
+
+#: build/onboarding.js:1
+msgid "Shown after saving the model."
+msgstr "Показва се след запазване на модела."
+
+#: build/onboarding.js:1
+msgid "Paste it anywhere"
+msgstr "Поставете го навсякъде"
+
+#: build/onboarding.js:1
+msgid "Any post, page, widget or builder."
+msgstr "Всяка публикация, страница, джаджа или конструктор."
+
+#: build/onboarding.js:1
+msgid "Add the block"
+msgstr "Добавете блока"
+
+#: build/onboarding.js:1
+msgid "Search for \"3D Model Viewer\" in the editor."
+msgstr "Потърсете „3D визуализатор на модели“ в редактора."
+
+#: build/onboarding.js:1
+msgid "Paste the model URL"
+msgstr "Поставете адреса на модела"
+
+#: build/onboarding.js:1
+msgid "Or upload a file from the Media Library."
+msgstr "Или качете файл от файловата библиотека."
+
+#: build/onboarding.js:1
+msgid "The viewer renders on the page."
+msgstr "Визуализаторът се показва на страницата."
+
+#: build/onboarding.js:1
+msgid "Go to Dashboard"
+msgstr "Към таблото"
+
+#: build/onboarding.js:1
+msgid "Add Your First 3D Model"
+msgstr "Добавете първия си 3D модел"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "Стъпка %1$d от %2$d: %3$s"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block title"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block description"
+msgid "Display interactive 3D models on the web."
+msgstr "Показване на интерактивни 3D модели в уеб."
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr "3d"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d model"
+msgstr "3d модел"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d viewer"
+msgstr "3d визуализатор"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block title"
+msgid "3D Model Viewer"
+msgstr "3D визуализатор на модели"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block description"
+msgid "Easily embed 3D models in your WordPress site with this intuitive block."
+msgstr "Лесно вграждайте 3D модели в сайта си с WordPress с този интуитивен блок."
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Embedder"
+msgstr "3D вграждане"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Model Viewer"
+msgstr "3D визуализатор на модели"

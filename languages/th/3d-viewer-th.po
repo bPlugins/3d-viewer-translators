@@ -1,0 +1,3981 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce 2.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/3d-viewer\n"
+"POT-Creation-Date: 2026-11-29T08:44:36+00:00\n"
+"PO-Revision-Date: 2026-11-30 11:05+0000\n"
+"Last-Translator: bPlugins\n"
+"Language-Team: Thai\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: 3d-viewer\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: 3d-viewer.php
+msgid "3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce"
+msgstr "3D Viewer - โปรแกรมดูโมเดล 3 มิติและโปรแกรมดูสินค้า 3 มิติพร้อม AR สำหรับ WooCommerce"
+
+#. Plugin URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com/"
+msgstr "https://bplugins.com/"
+
+#. Description of the plugin
+#: 3d-viewer.php
+msgid "Display interactive 3D models. Upload GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF and STEP (.step, .stp); the Advanced viewer also opens PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD and BIM from a URL."
+msgstr "แสดงโมเดล 3 มิติแบบอินเทอร์แอกทีฟ อัปโหลด GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF และ STEP (.step, .stp) ได้ ส่วนโปรแกรมดูขั้นสูงยังเปิด PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD และ BIM จาก URL ได้ด้วย"
+
+#. Author of the plugin
+#: 3d-viewer.php
+msgid "bPlugins"
+msgstr "bPlugins"
+
+#. Author URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com"
+msgstr "https://bplugins.com"
+
+#: inc/Addons/BP3DProductModel.php:32
+msgid "3D Product Model"
+msgstr "โมเดลสินค้า 3 มิติ"
+
+#: inc/Addons/BP3DProductModel.php:90 inc/Addons/ModelViewer.php:99
+msgid "Model Viewer"
+msgstr "โปรแกรมดูโมเดล"
+
+#: inc/Addons/BP3DProductModel.php:97 inc/Addons/ModelViewer.php:381 inc/Field/Viewer.php:344 build/blocks/3d-viewer/index.js:1
+msgid "Model"
+msgstr "โมเดล"
+
+#: inc/Addons/BP3DProductModel.php:102 inc/Addons/ModelViewer.php:387 inc/Field/Viewer.php:558
+msgid "Width"
+msgstr "ความกว้าง"
+
+#: inc/Addons/BP3DProductModel.php:117 inc/Addons/ModelViewer.php:404 inc/Field/Viewer.php:570
+msgid "Height"
+msgstr "ความสูง"
+
+#: inc/Addons/Controls/b-select-file.php:114
+msgid "No file selected"
+msgstr "ยังไม่มีการเลือกไฟล์"
+
+#: inc/Addons/Controls/b-select-file.php:122 inc/Addons/Controls/b-select-file.php:124
+msgid "Choose File"
+msgstr "เลือกไฟล์"
+
+#: inc/Addons/Controls/b-select-file.php:123 inc/Integrations/Dokan/ClassicForm.php:225 build/dokan-vendor.js:1
+msgid "Replace"
+msgstr "แทนที่"
+
+#: inc/Addons/Controls/b-select-file.php:129 inc/Addons/Controls/b-select-file.php:130
+msgid "Remove"
+msgstr "ลบออก"
+
+#: inc/Addons/ModelViewer.php:33 inc/Addons/ModelViewer.php:567
+msgid "3D Model Viewer"
+msgstr "โปรแกรมดูโมเดล 3 มิติ"
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:110 inc/Field/Viewer.php:194 inc/Woocommerce/ProductMeta.php:102
+#, php-format
+msgid "<strong>Notice:</strong> All 3D file formats are currently disabled for upload. Please enable the formats you need in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "<strong>หมายเหตุ:</strong> รูปแบบไฟล์ 3 มิติทั้งหมดถูกปิดการอัปโหลดอยู่ในขณะนี้ โปรดเปิดใช้งานรูปแบบที่คุณต้องการใน<a href=\"%s\" target=\"_blank\">การตั้งค่า 3D Viewer</a>"
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:117 inc/Field/Viewer.php:223
+#, php-format
+msgid "All supported 3D formats (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) are enabled for upload by default. You can turn any of them off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "รูปแบบ 3 มิติที่รองรับทั้งหมด (GLB, GLTF, OBJ, STL, FBX, HDR ฯลฯ) เปิดให้อัปโหลดโดยค่าเริ่มต้น คุณสามารถปิดรูปแบบใดก็ได้ใน<a href=\"%s\" target=\"_blank\">การตั้งค่า 3D Viewer</a>"
+
+#: inc/Addons/ModelViewer.php:131 inc/Base/ViewerListModern.php:154 inc/Field/Viewer.php:236 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Viewer"
+msgstr "โปรแกรมดู"
+
+#: inc/Addons/ModelViewer.php:135 inc/Base/ViewerListModern.php:218
+msgid "Lite"
+msgstr "Lite"
+
+#: inc/Addons/ModelViewer.php:136 inc/Base/ViewerListModern.php:218
+msgid "Advanced"
+msgstr "ขั้นสูง"
+
+#: inc/Addons/ModelViewer.php:142
+msgid "Select Model"
+msgstr "เลือกโมเดล"
+
+#: inc/Addons/ModelViewer.php:146
+msgid "Paste Model URL"
+msgstr "วาง URL ของโมเดล"
+
+#: inc/Addons/ModelViewer.php:150 build/blocks/3d-viewer/index.js:1
+msgid "Use Decoder"
+msgstr "ใช้ตัวถอดรหัส"
+
+#: inc/Addons/ModelViewer.php:154 inc/Field/Viewer.php:267 inc/Integrations/Dokan/VendorPolicy.php:130 inc/Woocommerce/ProductMeta.php:196
+msgid "None"
+msgstr "ไม่มี"
+
+#: inc/Addons/ModelViewer.php:155 inc/Field/Viewer.php:268
+msgid "Draco"
+msgstr "Draco"
+
+#: inc/Addons/ModelViewer.php:161
+msgid "Upload bin file"
+msgstr "อัปโหลดไฟล์ bin"
+
+#: inc/Addons/ModelViewer.php:164
+msgid "Paste bin file URL"
+msgstr "วาง URL ของไฟล์ bin"
+
+#: inc/Addons/ModelViewer.php:169
+msgid "Select Poster"
+msgstr "เลือกใบปิด"
+
+#: inc/Addons/ModelViewer.php:171
+msgid "Paste Poster URL"
+msgstr "วาง URL ของใบปิด"
+
+#: inc/Addons/ModelViewer.php:176 inc/Field/Viewer.php:306 build/blocks/3d-viewer/index.js:1
+msgid "Environment Image"
+msgstr "รูปสภาพแวดล้อม"
+
+#: inc/Addons/ModelViewer.php:177
+msgid "Improves lighting and reflections on the model."
+msgstr "ปรับปรุงแสงและการสะท้อนบนโมเดล"
+
+#: inc/Addons/ModelViewer.php:181 inc/Field/Viewer.php:310
+msgid "Neutral"
+msgstr "เป็นกลาง"
+
+#: inc/Addons/ModelViewer.php:182 inc/Field/Viewer.php:311
+msgid "Legacy"
+msgstr "แบบเดิม"
+
+#: inc/Addons/ModelViewer.php:183 inc/Field/Viewer.php:312 build/blocks/3d-viewer/index.js:1
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+#: inc/Addons/ModelViewer.php:189 inc/Field/Viewer.php:322 build/blocks/3d-viewer/index.js:1
+msgid "Custom Environment Image"
+msgstr "รูปสภาพแวดล้อมที่กำหนดเอง"
+
+#: inc/Addons/ModelViewer.php:191
+msgid "Paste Image URL"
+msgstr "วาง URL ของรูป"
+
+#: inc/Addons/ModelViewer.php:196 inc/Field/Viewer.php:332 build/blocks/3d-viewer/index.js:1
+msgid "HDR Skybox Image"
+msgstr "รูป Skybox แบบ HDR"
+
+#: inc/Addons/ModelViewer.php:197
+msgid "Shown as the background and used for environmental lighting. Accepts .hdr as well as JPG and PNG."
+msgstr "แสดงเป็นพื้นหลังและใช้สำหรับแสงจากสภาพแวดล้อม รองรับ .hdr รวมถึง JPG และ PNG"
+
+#: inc/Addons/ModelViewer.php:199
+msgid "Paste Skybox Image URL"
+msgstr "วาง URL ของรูป Skybox"
+
+#: inc/Addons/ModelViewer.php:210
+msgid "Fullscreen Button"
+msgstr "ปุ่มเต็มจอ"
+
+#: inc/Addons/ModelViewer.php:217 build/blocks/3d-viewer/index.js:1
+msgid "Mouse Control"
+msgstr "การควบคุมด้วยเมาส์"
+
+#: inc/Addons/ModelViewer.php:219 inc/Addons/ModelViewer.php:228 inc/Addons/ModelViewer.php:246 inc/Addons/ModelViewer.php:294 inc/Addons/ModelViewer.php:326
+msgid "Enable"
+msgstr "เปิดใช้งาน"
+
+#: inc/Addons/ModelViewer.php:220 inc/Addons/ModelViewer.php:229 inc/Addons/ModelViewer.php:247 inc/Addons/ModelViewer.php:295 inc/Addons/ModelViewer.php:327
+msgid "Disable"
+msgstr "ปิดการใช้งาน"
+
+#: inc/Addons/ModelViewer.php:226 build/blocks/3d-viewer/index.js:1
+msgid "Lazy Load"
+msgstr "โหลด Lazy"
+
+#: inc/Addons/ModelViewer.php:236 build/blocks/3d-viewer/index.js:1
+msgid "Show progress bar"
+msgstr "แสดงแถบความคืบหน้า"
+
+#: inc/Addons/ModelViewer.php:244 inc/Field/Settings.php:163 inc/Field/Viewer.php:407
+msgid "Enable Zoom"
+msgstr "เปิดใช้งานการซูม"
+
+#: inc/Addons/ModelViewer.php:254 inc/Field/Viewer.php:432 build/blocks/3d-viewer/index.js:1
+msgid "Zoom In/Out Button"
+msgstr "ปุ่มซูมเข้า/ซูมออก"
+
+#: inc/Addons/ModelViewer.php:256 inc/Addons/ModelViewer.php:265 inc/Addons/ModelViewer.php:275 inc/Addons/ModelViewer.php:284
+msgid "Show"
+msgstr "แสดง"
+
+#: inc/Addons/ModelViewer.php:257 inc/Addons/ModelViewer.php:266 inc/Addons/ModelViewer.php:276 inc/Addons/ModelViewer.php:285
+msgid "Hide"
+msgstr "ซ่อน"
+
+#: inc/Addons/ModelViewer.php:263 inc/Field/Viewer.php:444 build/blocks/3d-viewer/index.js:1
+msgid "Capture image"
+msgstr "จับภาพ"
+
+#: inc/Addons/ModelViewer.php:273 inc/Field/Viewer.php:457 build/blocks/3d-viewer/index.js:1
+msgid "3D File Download Button"
+msgstr "ปุ่มดาวน์โหลดไฟล์ 3 มิติ"
+
+#: inc/Addons/ModelViewer.php:282 build/blocks/3d-viewer/index.js:1
+msgid "Show Loading Percentage"
+msgstr "แสดงเปอร์เซ็นต์การโหลด"
+
+#: inc/Addons/ModelViewer.php:292 build/blocks/3d-viewer/index.js:1
+msgid "Enable Shadow"
+msgstr "เปิดใช้งานเงา"
+
+#: inc/Addons/ModelViewer.php:302 inc/Field/Viewer.php:363 build/blocks/3d-viewer/index.js:1
+msgid "Exposure"
+msgstr "ค่าการรับแสง"
+
+#: inc/Addons/ModelViewer.php:324 inc/Field/Viewer.php:499 inc/Woocommerce/ProductMeta.php:179 build/blocks/3d-viewer/index.js:1 build/dokan-vendor.js:1
+msgid "Enable AR"
+msgstr "เปิดใช้งาน AR"
+
+#: inc/Addons/ModelViewer.php:334 inc/Field/Viewer.php:510
+msgid "3D Source for iOS (Optional)"
+msgstr "แหล่งไฟล์ 3 มิติสำหรับ iOS (ไม่บังคับ)"
+
+#: inc/Addons/ModelViewer.php:336
+msgid "Paste USDZ Model URL"
+msgstr "วาง URL ของโมเดล USDZ"
+
+#: inc/Addons/ModelViewer.php:344 inc/Field/Viewer.php:521 build/blocks/3d-viewer/index.js:1
+msgid "AR Placement"
+msgstr "การวางใน AR"
+
+#: inc/Addons/ModelViewer.php:348
+msgid "Floor"
+msgstr "พื้น"
+
+#: inc/Addons/ModelViewer.php:349
+msgid "Wall"
+msgstr "ผนัง"
+
+#: inc/Addons/ModelViewer.php:358 inc/Field/Viewer.php:534 build/blocks/3d-viewer/index.js:1
+msgid "AR Mode"
+msgstr "โหมด AR"
+
+#: inc/Addons/ModelViewer.php:362
+msgid "WebXR"
+msgstr "WebXR"
+
+#: inc/Addons/ModelViewer.php:363
+msgid "Scene Viewer"
+msgstr "Scene Viewer"
+
+#: inc/Addons/ModelViewer.php:364
+msgid "Quick Look"
+msgstr "Quick Look"
+
+#: inc/Addons/ModelViewer.php:420 inc/Field/Viewer.php:597 build/blocks/3d-viewer/index.js:1
+msgid "Background Color"
+msgstr "สีพื้นหลัง"
+
+#: inc/Addons/ModelViewer.php:570
+msgid "Select a model to preview it here."
+msgstr "เลือกโมเดลเพื่อดูตัวอย่างที่นี่"
+
+#: inc/admin.php:206
+msgid "Help & Demos - 3D Viewer"
+msgstr "ความช่วยเหลือและเดโม - 3D Viewer"
+
+#: inc/admin.php:207
+msgid "Help & Demos"
+msgstr "ความช่วยเหลือและเดโม"
+
+#: inc/admin.php:223 inc/admin.php:237
+msgid "Guided Setup - 3D Viewer"
+msgstr "การตั้งค่าแบบแนะนำ - 3D Viewer"
+
+#: inc/admin.php:224 build/dashboard.js:1
+msgid "Guided Setup"
+msgstr "การตั้งค่าแบบแนะนำ"
+
+#: inc/Base/AdminUi.php:195
+msgid "Recommended"
+msgstr "แนะนำ"
+
+#: inc/Base/AdminUi.php:195
+msgid "GLB and glTF"
+msgstr "GLB และ glTF"
+
+#: inc/Base/AdminUi.php:195 build/dashboard.js:1
+msgid "Augmented reality"
+msgstr "ความจริงเสริม"
+
+#: inc/Base/AdminUi.php:196
+msgid "OBJ, STL, FBX, STEP and more"
+msgstr "OBJ, STL, FBX, STEP และอื่น ๆ"
+
+#: inc/Base/AdminUi.php:217
+msgid "You do not have permission to change the admin interface."
+msgstr "คุณไม่มีสิทธิ์เปลี่ยนอินเทอร์เฟซผู้ควบคุม"
+
+#: inc/Base/AdminUi.php:223
+msgid "Unknown admin interface."
+msgstr "ไม่รู้จักอินเทอร์เฟซผู้ควบคุมนี้"
+
+#: inc/Base/AdminUi.php:243
+msgid "Only changes how the screens look. Settings and viewers stay the same."
+msgstr "เปลี่ยนเฉพาะหน้าตาของหน้าจอเท่านั้น การตั้งค่าและโปรแกรมดูยังคงเหมือนเดิม"
+
+#: inc/Base/AdminUi.php:247
+msgid "The interface is set by the BP3D_ADMIN_UI constant in wp-config.php."
+msgstr "อินเทอร์เฟซถูกกำหนดโดยค่าคงที่ BP3D_ADMIN_UI ใน wp-config.php"
+
+#: inc/Base/AdminUi.php:248
+msgid "The interface is set by the bp3d_admin_ui filter."
+msgstr "อินเทอร์เฟซถูกกำหนดโดยตัวกรอง bp3d_admin_ui"
+
+#: inc/Base/AdminUi.php:251
+msgid "The new interface could not be loaded on this site, so the classic one is used."
+msgstr "ไม่สามารถโหลดอินเทอร์เฟซใหม่บนเว็บนี้ได้ จึงใช้อินเทอร์เฟซแบบดั้งเดิมแทน"
+
+#: inc/Base/AdminUi.php:256 inc/Base/AdminUi.php:317 build/dashboard.js:1
+msgid "New"
+msgstr "ใหม่"
+
+#: inc/Base/AdminUi.php:256
+msgid "Switch to the new interface"
+msgstr "สลับเป็นอินเทอร์เฟซใหม่"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:317
+msgid "Classic (legacy)"
+msgstr "แบบดั้งเดิม (รุ่นเก่า)"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:359
+msgid "Switch to the classic interface"
+msgstr "สลับเป็นอินเทอร์เฟซแบบดั้งเดิม"
+
+#: inc/Base/AdminUi.php:260
+msgid "Classic is the older form, kept as a fallback. It lacks the newer tools: the preview beside the form, the redesigned viewer list and saving without a reload. New features come to New only."
+msgstr "แบบดั้งเดิม คือฟอร์มเก่าที่เก็บไว้เป็นทางเลือกสำรอง ซึ่งไม่มีเครื่องมือใหม่ ๆ ได้แก่ ตัวอย่างข้างฟอร์ม รายการโปรแกรมดูที่ออกแบบใหม่ และการบันทึกโดยไม่ต้องโหลดหน้าใหม่ คุณสมบัติใหม่ ๆ จะมีเฉพาะในอินเทอร์เฟซ ใหม่ เท่านั้น"
+
+#: inc/Base/AdminUi.php:277 inc/Base/AdminUi.php:280
+msgid "Admin interface"
+msgstr "อินเทอร์เฟซผู้ควบคุม"
+
+#: inc/Base/AdminUi.php:305
+msgid "Switch to classic"
+msgstr "สลับเป็นแบบดั้งเดิม"
+
+#: inc/Base/AdminUi.php:305
+msgid "Try the new interface"
+msgstr "ลองใช้อินเทอร์เฟซใหม่"
+
+#: inc/Base/AdminUi.php:311
+msgid "No preview beside the form in Classic: use Live Preview or the Preview tab."
+msgstr "ไม่มีตัวอย่างข้างฟอร์มในแบบดั้งเดิม: ใช้ ตัวอย่างแบบสด หรือแท็บ ตัวอย่าง"
+
+#: inc/Base/AdminUi.php:316
+msgid "3D Viewer interface:"
+msgstr "อินเทอร์เฟซของ 3D Viewer:"
+
+#: inc/Base/AdminUi.php:352
+msgid "3D Viewer has a new interface."
+msgstr "3D Viewer มีอินเทอร์เฟซใหม่"
+
+#: inc/Base/AdminUi.php:353
+msgid "Your settings and viewers have not changed. If you prefer the previous screens, you can switch back now or at any time from 3D Viewer → Settings."
+msgstr "การตั้งค่าและโปรแกรมดูของคุณไม่มีการเปลี่ยนแปลง หากคุณชอบหน้าจอแบบเดิมมากกว่า คุณสามารถสลับกลับได้ตอนนี้หรือเมื่อใดก็ได้จาก 3D Viewer → การตั้งค่า"
+
+#: inc/Base/AdminUi.php:355
+msgid "Learn more"
+msgstr "เรียนรู้เพิ่มเติม"
+
+#: inc/Base/AdminUi.php:357
+msgid "Keep the new interface"
+msgstr "ใช้อินเทอร์เฟซใหม่ต่อไป"
+
+#: inc/Base/AdminUi.php:408
+msgid "The 3D Viewer settings on this page were not saved: the admin interface was switched while the page was open. Make those changes again."
+msgstr "การตั้งค่า 3D Viewer ในหน้านี้ไม่ได้รับการบันทึก: มีการสลับอินเทอร์เฟซผู้ควบคุมขณะที่หน้านี้เปิดอยู่ โปรดทำการเปลี่ยนแปลงเหล่านั้นอีกครั้ง"
+
+#: inc/Base/EnqueueAssets.php:112 inc/Base/PostTypeModelViewer.php:300
+msgid "Copy and paste this shortcode into your posts, pages and widget"
+msgstr "คัดลอกและวาง shortcode นี้ลงในเรื่อง หน้า และวิดเจ็ตของคุณ"
+
+#. translators: %s: file extension in capitals, e.g. "IGES"
+#: inc/Base/ExtendMimeType.php:71
+#, php-format
+msgid "%s files can be uploaded with 3D Viewer Pro."
+msgstr "ไฟล์ %s สามารถอัปโหลดได้ด้วย 3D Viewer Pro"
+
+#: inc/Base/ExtendMimeType.php:73
+msgid "In the free plugin, the Advanced viewer can still open one from its URL."
+msgstr "ในปลั๊กอินฟรี โปรแกรมดูขั้นสูงยังคงเปิดไฟล์นี้จาก URL ได้"
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:87
+#, php-format
+msgid "%s uploads are turned off. Tick it under 3D Viewer › Settings › General › Allowed Mime Types, then upload again."
+msgstr "การอัปโหลด %s ถูกปิดอยู่ ให้เลือกที่ 3D Viewer › การตั้งค่า › ทั่วไป › ประเภท MIME ที่อนุญาต แล้วอัปโหลดอีกครั้ง"
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:91
+#, php-format
+msgid "%s uploads are turned off on this site. Ask a site administrator to allow it in 3D Viewer Settings."
+msgstr "การอัปโหลด %s ถูกปิดอยู่บนเว็บนี้ โปรดขอให้ผู้ควบคุมเว็บอนุญาตในการตั้งค่า 3D Viewer"
+
+#: inc/Base/ExtendMimeType.php:107
+msgid "3D models"
+msgstr "โมเดล 3 มิติ"
+
+#. translators: %s: comma-separated list of 3D model file extensions.
+#: inc/Base/ExtendMimeType.php:109
+#, php-format
+msgid "This is not a 3D model file. Upload one of: %s."
+msgstr "นี่ไม่ใช่ไฟล์โมเดล 3 มิติ โปรดอัปโหลดไฟล์ประเภทใดประเภทหนึ่งต่อไปนี้: %s"
+
+#: inc/Base/OnboardingNotice.php:75
+msgid "New to 3D Viewer? Take the 1-minute guided setup — it walks you through the file formats you can upload, your viewer defaults, and adding your first 3D model."
+msgstr "เพิ่งเริ่มใช้ 3D Viewer ใช่ไหม? ลองใช้การตั้งค่าแบบแนะนำ 1 นาที — จะพาคุณไปดูรูปแบบไฟล์ที่อัปโหลดได้ ค่าเริ่มต้นของโปรแกรมดู และการเพิ่มโมเดล 3 มิติแรกของคุณ"
+
+#: inc/Base/OnboardingNotice.php:77
+msgid "Start Guided Setup"
+msgstr "เริ่มการตั้งค่าแบบแนะนำ"
+
+#: inc/Base/PostTypeModelViewer.php:148
+msgid "Model Updated"
+msgstr "อัปเดตโมเดลแล้ว"
+
+#: inc/Base/PostTypeModelViewer.php:160
+msgid "Date"
+msgstr "วันที่"
+
+#: inc/Base/PostTypeModelViewer.php:162 build/dashboard.js:1 build/onboarding.js:1
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#. translators: %s: the viewer's shortcode.
+#: inc/Base/PostTypeModelViewer.php:187
+#, php-format
+msgid "Copy shortcode: %s"
+msgstr "คัดลอก shortcode: %s"
+
+#: inc/Base/PostTypeModelViewer.php:188
+msgid "Copy To Clipboard"
+msgstr "คัดลอกไปยังคลิปบอร์ด"
+
+#: inc/Base/PostTypeModelViewer.php:200 inc/Base/PostTypeModelViewer.php:201 inc/Base/PostTypeModelViewer.php:202 build/blocks/3d-viewer/index.js:1 build/onboarding.js:1
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: inc/Base/PostTypeModelViewer.php:203
+msgid "Add New"
+msgstr "เพิ่มใหม่"
+
+#: inc/Base/PostTypeModelViewer.php:204
+msgid " Add New"
+msgstr " เพิ่มใหม่"
+
+#: inc/Base/PostTypeModelViewer.php:205
+msgid "New 3D Viewer"
+msgstr "โปรแกรมดู 3 มิติใหม่"
+
+#: inc/Base/PostTypeModelViewer.php:206
+msgid "Edit 3D Viewer"
+msgstr "แก้ไขโปรแกรมดู 3 มิติ"
+
+#: inc/Base/PostTypeModelViewer.php:207
+msgid "Search Viewers"
+msgstr "ค้นหาโปรแกรมดู"
+
+#: inc/Base/PostTypeModelViewer.php:208
+msgid "View 3D Viewer"
+msgstr "ดูโปรแกรมดู 3 มิติ"
+
+#: inc/Base/PostTypeModelViewer.php:209
+msgid "All 3D Viewers"
+msgstr "โปรแกรมดู 3 มิติทั้งหมด"
+
+#: inc/Base/PostTypeModelViewer.php:210
+msgid "Sorry, we couldn't find the Feed you are looking for."
+msgstr "ขออภัย เราไม่พบฟีดที่คุณกำลังค้นหา"
+
+#: inc/Base/PostTypeModelViewer.php:212
+msgid "3D Viewer Options."
+msgstr "ตัวเลือกของ 3D Viewer"
+
+#: inc/Base/PostTypeModelViewer.php:336 build/admin-preview.js:1
+msgid "Live Preview"
+msgstr "ตัวอย่างแบบสด"
+
+#: inc/Base/VendorUploadGuard.php:70 inc/Base/VendorUploadGuard.php:291
+msgid "This file type is not allowed for vendors."
+msgstr "ไม่อนุญาตให้ผู้ขายใช้ไฟล์ประเภทนี้"
+
+#: inc/Base/VendorUploadGuard.php:74 inc/Base/VendorUploadGuard.php:79 inc/Base/VendorUploadGuard.php:261 inc/Base/VendorUploadGuard.php:267
+msgid "The uploaded file could not be read."
+msgstr "ไม่สามารถอ่านไฟล์ที่อัปโหลดได้"
+
+#: inc/Base/VendorUploadGuard.php:88
+msgid "This file contains HTML or script content and cannot be uploaded."
+msgstr "ไฟล์นี้มีเนื้อหา HTML หรือสคริปต์ จึงไม่สามารถอัปโหลดได้"
+
+#: inc/Base/VendorUploadGuard.php:95
+msgid "This file is not a valid USDZ model."
+msgstr "ไฟล์นี้ไม่ใช่โมเดล USDZ ที่ถูกต้อง"
+
+#: inc/Base/VendorUploadGuard.php:109
+msgid "This file is not a valid GLB model."
+msgstr "ไฟล์นี้ไม่ใช่โมเดล GLB ที่ถูกต้อง"
+
+#: inc/Base/VendorUploadGuard.php:129
+msgid "The GLB model header is too large to check."
+msgstr "ส่วนหัวของโมเดล GLB มีขนาดใหญ่เกินกว่าจะตรวจสอบได้"
+
+#: inc/Base/VendorUploadGuard.php:169
+msgid "This GLB model links to external files. Upload a self-contained GLB instead."
+msgstr "โมเดล GLB นี้ลิงก์ไปยังไฟล์ภายนอก โปรดอัปโหลดไฟล์ GLB ที่รวมทุกอย่างไว้ในตัวแทน"
+
+#. translators: %s: maximum file size in megabytes
+#: inc/Base/VendorUploadGuard.php:304
+#, php-format
+msgid "This file is larger than the %s MB limit for vendor uploads."
+msgstr "ไฟล์นี้มีขนาดใหญ่กว่าขีดจำกัด %s MB สำหรับการอัปโหลดของผู้ขาย"
+
+#: inc/Base/ViewerListModern.php:150 inc/Field/Viewer.php:609 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Preview"
+msgstr "ตัวอย่าง"
+
+#: inc/Base/ViewerListModern.php:155
+msgid "Status"
+msgstr "สถานะ"
+
+#: inc/Base/ViewerListModern.php:203
+msgid "No poster"
+msgstr "ไม่มีใบปิด"
+
+#. translators: %s: number of 3D models in the viewer.
+#: inc/Base/ViewerListModern.php:227
+#, php-format
+msgid "%s model"
+msgid_plural "%s models"
+msgstr[0] "%s โมเดล"
+
+#: inc/Base/ViewerListModern.php:252
+msgid "Password protected"
+msgstr "ถูกปกป้องด้วยรหัสผ่าน"
+
+#: inc/Base/ViewerListModern.php:338
+msgid "List view"
+msgstr "มุมมองรายการ"
+
+#: inc/Base/ViewerListModern.php:339
+msgid "Grid view"
+msgstr "มุมมองตาราง"
+
+#: inc/Base/ViewerListModern.php:342
+msgid "Layout"
+msgstr "เค้าโครง"
+
+#: inc/Field/Settings.php:79 inc/Field/Viewer.php:160
+msgid "3D Viewer Settings"
+msgstr "การตั้งค่า 3D Viewer"
+
+#: inc/Field/Settings.php:93
+msgid "General"
+msgstr "ทั่วไป"
+
+#: inc/Field/Settings.php:93
+msgid "General Settings"
+msgstr "ตั้งค่าทั่วไป"
+
+#: inc/Field/Settings.php:100
+msgid "Allowed Mime Types"
+msgstr "ประเภท MIME ที่อนุญาต"
+
+#: inc/Field/Settings.php:101
+msgid "Select which 3D model and HDR file types can be uploaded to the media library. All supported formats are enabled by default; uncheck any you want to block."
+msgstr "เลือกประเภทไฟล์โมเดล 3 มิติและ HDR ที่สามารถอัปโหลดไปยังคลังไฟล์สื่อได้ รูปแบบที่รองรับทั้งหมดเปิดใช้งานโดยค่าเริ่มต้น ยกเลิกการเลือกรูปแบบที่คุณต้องการปิดกั้น"
+
+#: inc/Field/Settings.php:110
+msgid "Delete data on uninstall"
+msgstr "ลบข้อมูลเมื่อถอนการติดตั้ง"
+
+#: inc/Field/Settings.php:112
+msgid "When you delete the plugin from the Plugins screen, this removes all 3D Viewer settings and viewers. Deactivating keeps everything. Nothing is removed while the Pro version is installed."
+msgstr "เมื่อคุณลบปลั๊กอินจากหน้าจอปลั๊กอิน การตั้งค่าและโปรแกรมดูทั้งหมดของ 3D Viewer จะถูกลบออก การปิดการใช้งานจะเก็บทุกอย่างไว้ จะไม่มีการลบสิ่งใดในขณะที่ติดตั้งรุ่น Pro อยู่"
+
+#: inc/Field/Settings.php:113 inc/Field/Settings.php:155 inc/Field/Settings.php:165 inc/Field/Viewer.php:410 inc/Field/Viewer.php:424 inc/Field/Viewer.php:435 inc/Field/Viewer.php:447 inc/Field/Viewer.php:460 inc/Field/Viewer.php:488 inc/Integrations/Dokan/Settings.php:108 inc/Integrations/Dokan/Settings.php:141 inc/Integrations/FluentCart/Settings.php:40
+msgid "Yes"
+msgstr "ใช่"
+
+#: inc/Field/Settings.php:114 inc/Field/Settings.php:156 inc/Field/Settings.php:166 inc/Field/Viewer.php:411 inc/Field/Viewer.php:425 inc/Field/Viewer.php:436 inc/Field/Viewer.php:448 inc/Field/Viewer.php:461 inc/Field/Viewer.php:489 inc/Integrations/Dokan/Settings.php:109 inc/Integrations/Dokan/Settings.php:142 inc/Integrations/FluentCart/Settings.php:41
+msgid "No"
+msgstr "ไม่"
+
+#: inc/Field/Settings.php:130
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:130
+msgid "Woocommerce Settings"
+msgstr "การตั้งค่า WooCommerce"
+
+#: inc/Field/Settings.php:137
+msgid "Woocommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:138
+msgid "Adds 3D models to products and shows them on product pages."
+msgstr "เพิ่มโมเดล 3 มิติให้กับสินค้าและแสดงบนหน้าสินค้า"
+
+#: inc/Field/Settings.php:145
+msgid "Theme Compatibility Mode"
+msgstr "โหมดความเข้ากันได้กับธีม"
+
+#: inc/Field/Settings.php:146
+msgid "Enable if 3D Viewer is not compatible with this theme"
+msgstr "เปิดใช้งานหาก 3D Viewer ไม่สามารถใช้ร่วมกับธีมนี้ได้"
+
+#: inc/Field/Settings.php:153 inc/Field/Viewer.php:395
+msgid "Moving Controls"
+msgstr "การควบคุมการเคลื่อนไหว"
+
+#: inc/Field/Settings.php:154
+msgid "Lets visitors rotate and pan the model with the mouse or a finger."
+msgstr "ให้ผู้เข้าชมหมุนและเลื่อนโมเดลด้วยเมาส์หรือนิ้ว"
+
+#: inc/Field/Settings.php:164
+msgid "Lets visitors zoom with the scroll wheel or a pinch. Needs Moving Controls."
+msgstr "ให้ผู้เข้าชมซูมด้วยล้อเลื่อนของเมาส์หรือการบีบนิ้ว ต้องเปิด การควบคุมการเคลื่อนไหว"
+
+#: inc/Field/Settings.php:176 inc/Field/Viewer.php:470
+msgid "Loading Type"
+msgstr "ประเภทการโหลด"
+
+#: inc/Field/Settings.php:177
+msgid "When the model file starts downloading: Auto lets the browser decide, Lazy waits until the viewer scrolls into view, Eager starts with the page."
+msgstr "เวลาที่ไฟล์โมเดลเริ่มดาวน์โหลด: อัตโนมัติ ให้เบราว์เซอร์ตัดสินใจ, Lazy รอจนกว่าโปรแกรมดูจะเลื่อนมาถึง, ทันที เริ่มพร้อมกับหน้าเว็บ"
+
+#: inc/Field/Settings.php:179 inc/Field/Viewer.php:473 3d-viewer-block/build/index.js:1
+msgid "Auto"
+msgstr "อัตโนมัติ"
+
+#: inc/Field/Settings.php:180 inc/Field/Viewer.php:474 3d-viewer-block/build/index.js:1
+msgid "Lazy"
+msgstr "Lazy"
+
+#: inc/Field/Settings.php:181 inc/Field/Viewer.php:475 3d-viewer-block/build/index.js:1
+msgid "Eager"
+msgstr "ทันที"
+
+#: inc/Field/Settings.php:195
+msgid "Woo Selectors"
+msgstr "ตัวเลือก (Selector) ของ Woo"
+
+#: inc/Field/Settings.php:195
+msgid "WooCommerce Selectors"
+msgstr "Selector ของ WooCommerce"
+
+#: inc/Field/Settings.php:204
+msgid "Gallery Selector"
+msgstr "Selector ของแกลเลอรี่"
+
+#: inc/Field/Settings.php:205
+msgid "Write here the gallery selector"
+msgstr "เขียน Selector ของแกลเลอรี่ที่นี่"
+
+#: inc/Field/Settings.php:213
+msgid "Gallery Item Selector"
+msgstr "Selector ของรายการในแกลเลอรี่"
+
+#: inc/Field/Settings.php:214
+msgid "Write here the gallery item selector"
+msgstr "เขียน Selector ของรายการในแกลเลอรี่ที่นี่"
+
+#: inc/Field/Settings.php:222
+msgid "Gallery Item Active Selector"
+msgstr "Selector ของรายการที่ใช้งานอยู่ในแกลเลอรี่"
+
+#: inc/Field/Settings.php:223
+msgid "Write here the gallery item active selector"
+msgstr "เขียน Selector ของรายการที่ใช้งานอยู่ในแกลเลอรี่ที่นี่"
+
+#: inc/Field/Settings.php:231
+msgid "Gallery Thumbnail Item Selector"
+msgstr "Selector ของรายการรูปขนาดเล็กในแกลเลอรี่"
+
+#: inc/Field/Settings.php:232
+msgid "Write here the gallery thumbnail item selector"
+msgstr "เขียน Selector ของรายการรูปขนาดเล็กในแกลเลอรี่ที่นี่"
+
+#: inc/Field/Settings.php:240
+msgid "Gallery Trigger Selector"
+msgstr "Selector ของตัวเปิดแกลเลอรี่"
+
+#: inc/Field/Settings.php:241
+msgid "Write here the gallery trigger selector"
+msgstr "เขียน Selector ของตัวเปิดแกลเลอรี่ที่นี่"
+
+#: inc/Field/Settings.php:252
+msgid "Shortcode Generator"
+msgstr "ตัวสร้าง Shortcode"
+
+#: inc/Field/Settings.php:260
+msgid "Enable Gutenberg"
+msgstr "เปิดใช้งาน Gutenberg"
+
+#: inc/Field/Settings.php:261
+msgid "New viewers open in the block editor. Off uses the 3D Viewer form. Existing viewers keep the editor they were made with."
+msgstr "โปรแกรมดูใหม่จะเปิดในตัวแก้ไขบล็อก หากปิดจะใช้ฟอร์มของ 3D Viewer โปรแกรมดูที่มีอยู่แล้วจะใช้ตัวแก้ไขเดิมที่ใช้สร้าง"
+
+#. translators: 1: 3D file extension, 2: URL to the settings page.
+#: inc/Field/Viewer.php:204 inc/Woocommerce/ProductMeta.php:112
+#, php-format
+msgid "<strong>Warning:</strong> The uploaded 3D model format (.%1$s) is currently disabled. Please enable it in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a> to ensure it loads properly."
+msgstr "<strong>คำเตือน:</strong> รูปแบบโมเดล 3 มิติที่อัปโหลด (.%1$s) ถูกปิดการใช้งานอยู่ในขณะนี้ โปรดเปิดใช้งานใน<a href=\"%2$s\" target=\"_blank\">การตั้งค่า 3D Viewer</a> เพื่อให้โหลดได้อย่างถูกต้อง"
+
+#: inc/Field/Viewer.php:237
+msgid "Choose Viewer"
+msgstr "เลือกโปรแกรมดู"
+
+#: inc/Field/Viewer.php:238 build/blocks/3d-viewer/index.js:1
+msgid "Choose between Lite and Advanced viewer modes. Lite is optimized for GLB and GLTF files with strong performance and essential features. Advanced supports almost all 3D file types but offers a more streamlined feature set."
+msgstr "เลือกระหว่างโหมดโปรแกรมดู Lite และขั้นสูง Lite ได้รับการปรับให้เหมาะกับไฟล์ GLB และ GLTF โดยมีประสิทธิภาพสูงและคุณสมบัติที่จำเป็น ส่วนขั้นสูงรองรับไฟล์ 3 มิติเกือบทุกประเภท แต่มีชุดคุณสมบัติที่กระชับกว่า"
+
+#: inc/Field/Viewer.php:251
+msgid "Upload Source"
+msgstr "อัปโหลดไฟล์"
+
+#: inc/Field/Viewer.php:254 inc/Woocommerce/ProductMeta.php:154
+msgid "3D Source"
+msgstr "แหล่งไฟล์ 3 มิติ"
+
+#: inc/Field/Viewer.php:255
+msgid "Choose 3D Model"
+msgstr "เลือกโมเดล 3 มิติ"
+
+#: inc/Field/Viewer.php:256 build/blocks/3d-viewer/index.js:1
+msgid "Specifies the URL of the 3D model file to be displayed in the viewer."
+msgstr "ระบุ URL ของไฟล์โมเดล 3 มิติที่จะแสดงในโปรแกรมดู"
+
+#: inc/Field/Viewer.php:263
+msgid "Decoder"
+msgstr "ตัวถอดรหัส"
+
+#: inc/Field/Viewer.php:264
+msgid "Choose Decoder"
+msgstr "เลือกตัวถอดรหัส"
+
+#: inc/Field/Viewer.php:265
+msgid "Choose Decoder to decode the 3D model."
+msgstr "เลือกตัวถอดรหัสเพื่อถอดรหัสโมเดล 3 มิติ"
+
+#: inc/Field/Viewer.php:278 inc/Field/Viewer.php:280
+msgid "Upload Decoder File"
+msgstr "อัปโหลดไฟล์ตัวถอดรหัส"
+
+#: inc/Field/Viewer.php:279
+msgid "Draco File"
+msgstr "ไฟล์ Draco"
+
+#: inc/Field/Viewer.php:281
+msgid "Upload Decoder File to decode the 3D model."
+msgstr "อัปโหลดไฟล์ตัวถอดรหัสเพื่อถอดรหัสโมเดล 3 มิติ"
+
+#: inc/Field/Viewer.php:288
+msgid "Upload Poster"
+msgstr "อัปโหลดใบปิด"
+
+#: inc/Field/Viewer.php:290
+msgid "3D Poster Image"
+msgstr "รูปใบปิด 3 มิติ"
+
+#: inc/Field/Viewer.php:291
+msgid "Display a poster until loaded"
+msgstr "แสดงใบปิดจนกว่าจะโหลดเสร็จ"
+
+#: inc/Field/Viewer.php:292
+msgid "Upload or Select 3d Poster Image.  if you don't want to use just leave it empty"
+msgstr "อัปโหลดหรือเลือกรูปใบปิด 3 มิติ หากไม่ต้องการใช้ให้เว้นว่างไว้"
+
+#: inc/Field/Viewer.php:298
+msgid "Lighting & Environment"
+msgstr "การจัดแสงและสภาพแวดล้อม"
+
+#: inc/Field/Viewer.php:307
+msgid "Lighting and reflections"
+msgstr "แสงและการสะท้อน"
+
+#: inc/Field/Viewer.php:308 build/blocks/3d-viewer/index.js:1
+msgid "Sets an environment image to improve lighting and reflections on the model."
+msgstr "กำหนดรูปสภาพแวดล้อมเพื่อปรับปรุงแสงและการสะท้อนบนโมเดล"
+
+#: inc/Field/Viewer.php:321 inc/Field/Viewer.php:331 3d-viewer-block/build/index.js:1 build/dokan-vendor.js:1
+msgid "Upload"
+msgstr "อัปโหลด"
+
+#: inc/Field/Viewer.php:323
+msgid "Your own image"
+msgstr "รูปของคุณเอง"
+
+#: inc/Field/Viewer.php:324
+msgid "Upload or paste the URL of the image to use for lighting and reflections."
+msgstr "อัปโหลดหรือวาง URL ของรูปที่จะใช้สำหรับแสงและการสะท้อน"
+
+#: inc/Field/Viewer.php:333
+msgid "Background and environmental lighting"
+msgstr "พื้นหลังและแสงจากสภาพแวดล้อม"
+
+#: inc/Field/Viewer.php:334 build/blocks/3d-viewer/index.js:1
+msgid "Sets a skybox image that appears as the background and provides environmental lighting for the model. Accepts .hdr as well as JPG and PNG."
+msgstr "กำหนดรูป Skybox ที่แสดงเป็นพื้นหลังและให้แสงจากสภาพแวดล้อมแก่โมเดล รองรับ .hdr รวมถึง JPG และ PNG"
+
+#: inc/Field/Viewer.php:364
+msgid "Brightness for Model"
+msgstr "ความสว่างของโมเดล"
+
+#: inc/Field/Viewer.php:365 build/blocks/3d-viewer/index.js:1
+msgid "Adjusts the brightness of the model scene. Higher values make the model brighter."
+msgstr "ปรับความสว่างของฉากโมเดล ค่าที่สูงขึ้นจะทำให้โมเดลสว่างขึ้น"
+
+#: inc/Field/Viewer.php:373
+msgid "Shadow Intensity"
+msgstr "ความเข้มของเงา"
+
+#: inc/Field/Viewer.php:374
+msgid "Shadow Intensity for Model"
+msgstr "ความเข้มของเงาโมเดล"
+
+#: inc/Field/Viewer.php:375
+msgid "Controls how dark or light the model’s shadow appears. Higher values create darker, more visible shadows."
+msgstr "ควบคุมความเข้มหรือความอ่อนของเงาโมเดล ค่าที่สูงขึ้นจะทำให้เงาเข้มขึ้นและมองเห็นได้ชัดขึ้น"
+
+#: inc/Field/Viewer.php:388 build/blocks/3d-viewer/index.js:1 build/dashboard.js:1
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+#: inc/Field/Viewer.php:396 build/blocks/3d-viewer/index.js:1
+msgid "Allows users to rotate, pan, and interact with the model using a mouse or touch input."
+msgstr "ให้ผู้ใช้หมุน เลื่อน และโต้ตอบกับโมเดลโดยใช้เมาส์หรือการสัมผัส"
+
+#: inc/Field/Viewer.php:408
+msgid "Enable or Disable Zooming Behaviour"
+msgstr "เปิดหรือปิดการซูม"
+
+#: inc/Field/Viewer.php:409
+msgid "Enables zooming in and out of the 3D model using mouse scroll or touch gestures."
+msgstr "เปิดใช้งานการซูมเข้าและออกจากโมเดล 3 มิติโดยใช้ล้อเลื่อนเมาส์หรือท่าทางการสัมผัส"
+
+#: inc/Field/Viewer.php:421
+msgid "Full Screen Button"
+msgstr "ปุ่มเต็มจอ"
+
+#: inc/Field/Viewer.php:422
+msgid "Show/Hide Full Screen Button"
+msgstr "แสดง/ซ่อนปุ่มเต็มจอ"
+
+#: inc/Field/Viewer.php:423
+msgid "Show/Hide Full Screen Button in the 3D model viewer."
+msgstr "แสดง/ซ่อนปุ่มเต็มจอในโปรแกรมดูโมเดล 3 มิติ"
+
+#: inc/Field/Viewer.php:433
+msgid "Show/Hide Zoom In/Out Button"
+msgstr "แสดง/ซ่อนปุ่มซูมเข้า/ซูมออก"
+
+#: inc/Field/Viewer.php:434
+msgid "Show/Hide Zoom In/Out Button in the 3D model viewer."
+msgstr "แสดง/ซ่อนปุ่มซูมเข้า/ซูมออกในโปรแกรมดูโมเดล 3 มิติ"
+
+#: inc/Field/Viewer.php:445
+msgid "Show a button that saves an image of the model"
+msgstr "แสดงปุ่มที่บันทึกรูปของโมเดล"
+
+#: inc/Field/Viewer.php:446
+msgid "Show/Hide Camera Button in the 3D model viewer."
+msgstr "แสดง/ซ่อนปุ่มกล้องในโปรแกรมดูโมเดล 3 มิติ"
+
+#: inc/Field/Viewer.php:458
+msgid "Show/Hide 3D File Download Button"
+msgstr "แสดง/ซ่อนปุ่มดาวน์โหลดไฟล์ 3 มิติ"
+
+#: inc/Field/Viewer.php:459
+msgid "Show/Hide 3D File Download Button in the 3D model viewer."
+msgstr "แสดง/ซ่อนปุ่มดาวน์โหลดไฟล์ 3 มิติในโปรแกรมดูโมเดล 3 มิติ"
+
+#: inc/Field/Viewer.php:471
+msgid "Choose Loading type, default:  'Auto' "
+msgstr "เลือกประเภทการโหลด ค่าเริ่มต้น: 'อัตโนมัติ' "
+
+#: inc/Field/Viewer.php:485
+msgid "Progress bar"
+msgstr "แถบความคืบหน้า"
+
+#: inc/Field/Viewer.php:486
+msgid "Show or hide the progress bar"
+msgstr "แสดงหรือซ่อนแถบความคืบหน้า"
+
+#: inc/Field/Viewer.php:487 build/blocks/3d-viewer/index.js:1
+msgid "Displays a progress bar during model loading to indicate loading status."
+msgstr "แสดงแถบความคืบหน้าระหว่างการโหลดโมเดลเพื่อบอกสถานะการโหลด"
+
+#: inc/Field/Viewer.php:500
+msgid "Enables AR (Augmented Reality) so visitors can view the 3D model in their real environment on supported devices."
+msgstr "เปิดใช้งาน AR (ความจริงเสริม) เพื่อให้ผู้เข้าชมดูโมเดล 3 มิติในสภาพแวดล้อมจริงของตนเองได้บนอุปกรณ์ที่รองรับ"
+
+#: inc/Field/Viewer.php:511 inc/Woocommerce/ProductMeta.php:155
+msgid "Upload Model Or Input Valid Model url"
+msgstr "อัปโหลดโมเดล หรือใส่ URL โมเดลที่ถูกต้อง"
+
+#: inc/Field/Viewer.php:512
+msgid "Specifies the iOS-specific model file (.usdz) used for viewing the 3D model in AR on Apple devices."
+msgstr "ระบุไฟล์โมเดลเฉพาะสำหรับ iOS (.usdz) ที่ใช้ดูโมเดล 3 มิติใน AR บนอุปกรณ์ Apple"
+
+#: inc/Field/Viewer.php:513 inc/Woocommerce/ProductMeta.php:157
+msgid "Paste a URL or upload a file"
+msgstr "วาง URL หรืออัปโหลดไฟล์"
+
+#: inc/Field/Viewer.php:522
+msgid "Defines how the model is placed in AR. Choose 'floor' to place the model on the ground or 'wall' to attach it to a vertical surface."
+msgstr "กำหนดวิธีวางโมเดลใน AR เลือก 'พื้น' เพื่อวางโมเดลบนพื้น หรือ 'ผนัง' เพื่อติดโมเดลกับพื้นผิวแนวตั้ง"
+
+#: inc/Field/Viewer.php:535
+msgid "Selects the AR viewing mode. 'Quick Look' is used for iOS devices, while other modes enable AR on supported Android devices."
+msgstr "เลือกโหมดการดูแบบ AR โดย 'Quick Look' ใช้สำหรับอุปกรณ์ iOS ส่วนโหมดอื่นจะเปิดใช้งาน AR บนอุปกรณ์ Android ที่รองรับ"
+
+#: inc/Field/Viewer.php:551 build/blocks/3d-viewer/index.js:1
+msgid "Style"
+msgstr "สไตล์"
+
+#: inc/Field/Viewer.php:559
+msgid "Sets the width of the 3D viewer. Use % for a width that follows its container, or a fixed unit such as px. Note: Width does not apply to the right-side live preview"
+msgstr "กำหนดความกว้างของโปรแกรมดู 3 มิติ ใช้ % สำหรับความกว้างที่ปรับตามองค์ประกอบที่บรรจุอยู่ หรือใช้หน่วยคงที่ เช่น px หมายเหตุ: ความกว้างไม่มีผลกับตัวอย่างแบบสดทางด้านขวา"
+
+#: inc/Field/Viewer.php:571
+msgid "Sets the height of the 3D viewer. Adjust this to control how much vertical space the model occupies."
+msgstr "กำหนดความสูงของโปรแกรมดู 3 มิติ ปรับค่านี้เพื่อควบคุมพื้นที่แนวตั้งที่โมเดลใช้"
+
+#: inc/Field/Viewer.php:583
+msgid "Align"
+msgstr "จัดตำแหน่ง"
+
+#: inc/Field/Viewer.php:584
+msgid "Controls the alignment of the 3D viewer within its container, such as left, center, or right."
+msgstr "ควบคุมการจัดตำแหน่งของโปรแกรมดู 3 มิติภายในองค์ประกอบที่บรรจุอยู่ เช่น ซ้าย ตรงกลาง หรือขวา"
+
+#: inc/Field/Viewer.php:598
+msgid "Set Background Color For 3d Model.If You don't need just leave blank. Default : 'transparent color'"
+msgstr "กำหนดสีพื้นหลังสำหรับโมเดล 3 มิติ หากไม่ต้องการให้เว้นว่างไว้ ค่าเริ่มต้น: 'สีโปร่งใส'"
+
+#: inc/Field/Viewer.php:599
+msgid "Sets the background color of the 3D viewer. Use transparent or any valid CSS color value."
+msgstr "กำหนดสีพื้นหลังของโปรแกรมดู 3 มิติ ใช้ transparent หรือค่าสี CSS ที่ถูกต้องใดก็ได้"
+
+#. translators: 1: comma-separated file extensions, 2: URL to the settings page.
+#: inc/Helper/Utils.php:291
+#, php-format
+msgid "Enabled for upload: %1$s. You can change this in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "เปิดให้อัปโหลด: %1$s คุณสามารถเปลี่ยนแปลงได้ใน<a href=\"%2$s\" target=\"_blank\">การตั้งค่า 3D Viewer</a>"
+
+#: inc/Integrations/Dokan/ClassicForm.php:54 inc/Integrations/Dokan/ProductEditor.php:84 inc/Integrations/Dokan/VendorModel.php:633 inc/Integrations/FluentCart/AdminPage.php:52 build/fluentcart-admin.js:1
+msgid "3D Model"
+msgstr "โมเดล 3 มิติ"
+
+#: inc/Integrations/Dokan/ClassicForm.php:55 inc/Integrations/Dokan/ProductEditor.php:85
+msgid "Show an interactive 3D model on the product page."
+msgstr "แสดงโมเดล 3 มิติแบบอินเทอร์แอกทีฟบนหน้าสินค้า"
+
+#: inc/Integrations/Dokan/ClassicForm.php:79
+msgid "Enable AR (view in your space)"
+msgstr "เปิดใช้งาน AR (ดูในพื้นที่ของคุณ)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:166
+msgid "3D model (GLB)"
+msgstr "โมเดล 3 มิติ (GLB)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:167
+msgid "Upload / select GLB"
+msgstr "อัปโหลด / เลือก GLB"
+
+#: inc/Integrations/Dokan/ClassicForm.php:168
+msgid "A .glb file. It is shown in an interactive viewer on the product page."
+msgstr "ไฟล์ .glb ซึ่งจะแสดงในโปรแกรมดูแบบอินเทอร์แอกทีฟบนหน้าสินค้า"
+
+#: inc/Integrations/Dokan/ClassicForm.php:174 inc/Integrations/Dokan/Settings.php:211 inc/Integrations/Dokan/VendorModel.php:630 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Poster image"
+msgstr "รูปใบปิด"
+
+#: inc/Integrations/Dokan/ClassicForm.php:175
+msgid "Upload / select image"
+msgstr "อัปโหลด / เลือกรูป"
+
+#: inc/Integrations/Dokan/ClassicForm.php:176
+msgid "Shown while the 3D model loads."
+msgstr "แสดงขณะโหลดโมเดล 3 มิติ"
+
+#: inc/Integrations/Dokan/ClassicForm.php:182 inc/Woocommerce/ProductMeta.php:187 build/dokan-vendor.js:1
+msgid "USDZ model (iOS AR)"
+msgstr "โมเดล USDZ (AR บน iOS)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:183
+msgid "Upload / select USDZ"
+msgstr "อัปโหลด / เลือก USDZ"
+
+#: inc/Integrations/Dokan/ClassicForm.php:184 build/dokan-vendor.js:1
+msgid "Optional. Used for AR on iPhone and iPad."
+msgstr "ไม่บังคับ ใช้สำหรับ AR บน iPhone และ iPad"
+
+#. translators: %s: maximum file size in MB.
+#: inc/Integrations/Dokan/ClassicForm.php:207
+#, php-format
+msgid "(max %s MB)"
+msgstr "(สูงสุด %s MB)"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:224 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Replace %s"
+msgstr "แทนที่ %s"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:228 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Remove %s"
+msgstr "ลบ %s ออก"
+
+#: inc/Integrations/Dokan/ClassicForm.php:248 inc/Integrations/Dokan/Settings.php:214 build/dokan-vendor.js:1
+msgid "Viewer position"
+msgstr "ตำแหน่งโปรแกรมดู"
+
+#: inc/Integrations/Dokan/ClassicForm.php:250 inc/Integrations/Dokan/ClassicForm.php:275 build/dokan-vendor.js:1
+msgid "Set by the marketplace admin"
+msgstr "กำหนดโดยผู้ควบคุมตลาดสินค้า"
+
+#: inc/Integrations/Dokan/ClassicForm.php:273 inc/Integrations/Dokan/Settings.php:215 inc/Woocommerce/ProductMeta.php:229 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Background"
+msgstr "พื้นหลัง"
+
+#: inc/Integrations/Dokan/ClassicForm.php:281 build/dokan-vendor.js:1
+msgid "Transparent"
+msgstr "โปร่งใส"
+
+#: inc/Integrations/Dokan/ClassicForm.php:284 build/dokan-vendor.js:1
+msgid "Shown behind the 3D model."
+msgstr "แสดงอยู่ด้านหลังโมเดล 3 มิติ"
+
+#: inc/Integrations/Dokan/ProductEditor.php:94
+msgid "3D viewer"
+msgstr "โปรแกรมดู 3 มิติ"
+
+#: inc/Integrations/Dokan/Settings.php:54
+msgid "Marketplace (Dokan)"
+msgstr "ตลาดสินค้า (Dokan)"
+
+#: inc/Integrations/Dokan/Settings.php:61
+msgid "3D Viewer for Dokan marketplaces"
+msgstr "3D Viewer สำหรับตลาดสินค้า Dokan"
+
+#: inc/Integrations/Dokan/Settings.php:72
+msgid "Vendors"
+msgstr "ผู้ขาย"
+
+#: inc/Integrations/Dokan/Settings.php:105
+msgid "Allow vendors to add 3D models"
+msgstr "อนุญาตให้ผู้ขายเพิ่มโมเดล 3 มิติ"
+
+#: inc/Integrations/Dokan/Settings.php:107
+msgid "Vendors can add a GLB model, a poster image, an optional USDZ file for iOS AR, a viewer position and a background color to their own products in the Dokan dashboard. Off by default."
+msgstr "ผู้ขายสามารถเพิ่มโมเดล GLB, รูปใบปิด, ไฟล์ USDZ (ไม่บังคับ) สำหรับ AR บน iOS, ตำแหน่งโปรแกรมดู และสีพื้นหลัง ให้กับสินค้าของตนเองได้ในหน้าควบคุมของ Dokan ปิดอยู่โดยค่าเริ่มต้น"
+
+#: inc/Integrations/Dokan/Settings.php:114
+msgid "GLB and USDZ files only."
+msgstr "เฉพาะไฟล์ GLB และ USDZ เท่านั้น"
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:116
+#, php-format
+msgid "Maximum file size: %s MB."
+msgstr "ขนาดไฟล์สูงสุด: %s MB"
+
+#: inc/Integrations/Dokan/Settings.php:117
+msgid "Vendors can only use files they uploaded themselves."
+msgstr "ผู้ขายใช้ได้เฉพาะไฟล์ที่ตนเองอัปโหลดเท่านั้น"
+
+#: inc/Integrations/Dokan/Settings.php:118
+msgid "One 3D model per product."
+msgstr "หนึ่งโมเดล 3 มิติต่อสินค้า"
+
+#: inc/Integrations/Dokan/Settings.php:119
+msgid "Products with advanced 3D settings stay read-only for vendors."
+msgstr "สินค้าที่มีการตั้งค่า 3 มิติขั้นสูงยังคงเป็นแบบอ่านอย่างเดียวสำหรับผู้ขาย"
+
+#: inc/Integrations/Dokan/Settings.php:124
+msgid "Safety limits"
+msgstr "ขีดจำกัดเพื่อความปลอดภัย"
+
+#: inc/Integrations/Dokan/Settings.php:132
+msgid "Saved restrictions"
+msgstr "ข้อจำกัดที่บันทึกไว้"
+
+#: inc/Integrations/Dokan/Settings.php:133
+msgid "These vendor restrictions were saved earlier and still apply:"
+msgstr "ข้อจำกัดผู้ขายเหล่านี้ถูกบันทึกไว้ก่อนหน้านี้และยังคงมีผลอยู่:"
+
+#: inc/Integrations/Dokan/Settings.php:139
+msgid "Use free defaults"
+msgstr "ใช้ค่าเริ่มต้นแบบฟรี"
+
+#: inc/Integrations/Dokan/Settings.php:140
+msgid "Ignore the saved restrictions above and use the free defaults for every enabled vendor. This deletes nothing."
+msgstr "ละเว้นข้อจำกัดที่บันทึกไว้ด้านบน และใช้ค่าเริ่มต้นแบบฟรีสำหรับผู้ขายทุกรายที่เปิดใช้งาน การดำเนินการนี้ไม่ลบข้อมูลใด ๆ"
+
+#: inc/Integrations/Dokan/Settings.php:149
+msgid "More vendor controls are available in 3D Viewer Pro."
+msgstr "มีการควบคุมผู้ขายเพิ่มเติมใน 3D Viewer Pro"
+
+#. translators: %s: file types, e.g. "GLB, USDZ".
+#: inc/Integrations/Dokan/Settings.php:171
+#, php-format
+msgid "%s uploads are turned off in 3D Viewer Settings (Allowed Mime Types), so vendors cannot upload them."
+msgstr "การอัปโหลด %s ถูกปิดไว้ในการตั้งค่า 3D Viewer (ประเภท MIME ที่อนุญาต) ดังนั้นผู้ขายจึงอัปโหลดไฟล์เหล่านี้ไม่ได้"
+
+#. translators: %s: Dokan version number.
+#: inc/Integrations/Dokan/Settings.php:184
+#, php-format
+msgid "The 3D Model field needs Dokan %s or newer in the new product editor. Vendors can still use it in the classic editor."
+msgstr "ช่อง โมเดล 3 มิติ ในตัวแก้ไขสินค้าแบบใหม่ต้องใช้ Dokan %s ขึ้นไป ผู้ขายยังคงใช้ช่องนี้ในตัวแก้ไขแบบดั้งเดิมได้"
+
+#: inc/Integrations/Dokan/Settings.php:195
+msgid "Dokan did not show the 3D Model field in its new product editor recently. Vendors can still use the classic editor. Updating 3D Viewer and Dokan usually fixes this."
+msgstr "เมื่อเร็ว ๆ นี้ Dokan ไม่แสดงช่อง โมเดล 3 มิติ ในตัวแก้ไขสินค้าแบบใหม่ ผู้ขายยังคงใช้ตัวแก้ไขแบบดั้งเดิมได้ การอัปเดต 3D Viewer และ Dokan มักจะแก้ปัญหานี้ได้"
+
+#: inc/Integrations/Dokan/Settings.php:210 inc/Integrations/Dokan/VendorModel.php:629 build/dokan-vendor.js:1
+msgid "3D model"
+msgstr "โมเดล 3 มิติ"
+
+#: inc/Integrations/Dokan/Settings.php:212 inc/Integrations/Dokan/VendorModel.php:631
+msgid "USDZ model"
+msgstr "โมเดล USDZ"
+
+#: inc/Integrations/Dokan/Settings.php:213
+msgid "AR"
+msgstr "AR"
+
+#. translators: %d: number of vendors.
+#: inc/Integrations/Dokan/Settings.php:222
+#, php-format
+msgid "Only %d selected vendor may add 3D models."
+msgid_plural "Only %d selected vendors may add 3D models."
+msgstr[0] "เฉพาะผู้ขายที่เลือกไว้ %d รายเท่านั้นที่เพิ่มโมเดล 3 มิติได้"
+
+#: inc/Integrations/Dokan/Settings.php:224
+msgid "Vendor access uses a rule this version cannot apply, so no vendor can add 3D models."
+msgstr "การเข้าถึงของผู้ขายใช้กฎที่รุ่นนี้ไม่สามารถใช้ได้ ดังนั้นไม่มีผู้ขายรายใดเพิ่มโมเดล 3 มิติได้"
+
+#. translators: %s: comma-separated field names.
+#: inc/Integrations/Dokan/Settings.php:234
+#, php-format
+msgid "Vendors may edit only: %s."
+msgstr "ผู้ขายแก้ไขได้เฉพาะ: %s"
+
+#: inc/Integrations/Dokan/Settings.php:235
+msgid "Vendors may not edit any 3D field."
+msgstr "ผู้ขายไม่สามารถแก้ไขช่อง 3 มิติใด ๆ ได้"
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:241
+#, php-format
+msgid "Lower maximum file size: %s MB."
+msgstr "ขนาดไฟล์สูงสุดที่ลดลง: %s MB"
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:246
+#, php-format
+msgid "Storage limit per vendor: %s MB."
+msgstr "ขีดจำกัดพื้นที่เก็บข้อมูลต่อผู้ขาย: %s MB"
+
+#: inc/Integrations/Dokan/Settings.php:250
+msgid "Published products are read-only for vendors."
+msgstr "สินค้าที่เผยแพร่แล้วเป็นแบบอ่านอย่างเดียวสำหรับผู้ขาย"
+
+#. translators: %s: viewer position name.
+#: inc/Integrations/Dokan/Settings.php:261
+#, php-format
+msgid "Default viewer position for a first model: %s."
+msgstr "ตำแหน่งโปรแกรมดูเริ่มต้นสำหรับโมเดลแรก: %s"
+
+#: inc/Integrations/Dokan/Settings.php:265
+msgid "Free defaults are on, so these restrictions are currently ignored."
+msgstr "ค่าเริ่มต้นแบบฟรีเปิดอยู่ ดังนั้นข้อจำกัดเหล่านี้จึงถูกละเว้นในขณะนี้"
+
+#: inc/Integrations/Dokan/VendorModel.php:271
+msgid "3D Model: this viewer position is not available."
+msgstr "โมเดล 3 มิติ: ตำแหน่งโปรแกรมดูนี้ใช้งานไม่ได้"
+
+#: inc/Integrations/Dokan/VendorModel.php:280
+msgid "3D Model: please choose a valid background color."
+msgstr "โมเดล 3 มิติ: โปรดเลือกสีพื้นหลังที่ถูกต้อง"
+
+#: inc/Integrations/Dokan/VendorModel.php:496
+msgid "3D Model: these 3D settings are too large to save."
+msgstr "โมเดล 3 มิติ: การตั้งค่า 3 มิติเหล่านี้มีขนาดใหญ่เกินกว่าจะบันทึกได้"
+
+#: inc/Integrations/Dokan/VendorModel.php:601
+msgid "An earlier change is awaiting review."
+msgstr "มีการเปลี่ยนแปลงก่อนหน้านี้ที่รอตรวจสอบอยู่"
+
+#: inc/Integrations/Dokan/VendorModel.php:603
+msgid "The 3D settings of published products are managed by the marketplace admin."
+msgstr "การตั้งค่า 3 มิติของสินค้าที่เผยแพร่แล้วจัดการโดยผู้ควบคุมตลาดสินค้า"
+
+#: inc/Integrations/Dokan/VendorModel.php:605
+msgid "This product's 3D settings are managed by the marketplace admin."
+msgstr "การตั้งค่า 3 มิติของสินค้านี้จัดการโดยผู้ควบคุมตลาดสินค้า"
+
+#. translators: 1: field name, e.g. "3D model", 2: reason.
+#: inc/Integrations/Dokan/VendorModel.php:636
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/Integrations/Dokan/VendorModel.php:640
+msgid "this file is not one of your uploads."
+msgstr "ไฟล์นี้ไม่ใช่ไฟล์ที่คุณอัปโหลด"
+
+#: inc/Integrations/Dokan/VendorModel.php:645 inc/Integrations/Dokan/VendorModel.php:683
+msgid "the file could not be found."
+msgstr "ไม่พบไฟล์"
+
+#: inc/Integrations/Dokan/VendorModel.php:652
+msgid "please choose a JPG, PNG, WebP or GIF image."
+msgstr "โปรดเลือกรูป JPG, PNG, WebP หรือ GIF"
+
+#. translators: %s: file extension, e.g. GLB.
+#: inc/Integrations/Dokan/VendorModel.php:657
+#, php-format
+msgid "please choose a .%s file."
+msgstr "โปรดเลือกไฟล์ .%s"
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/VendorModel.php:672
+#, php-format
+msgid "the file is larger than %s MB."
+msgstr "ไฟล์มีขนาดใหญ่กว่า %s MB"
+
+#: inc/Integrations/Dokan/VendorModel.php:677
+msgid "your storage space for 3D files is full."
+msgstr "พื้นที่เก็บไฟล์ 3 มิติของคุณเต็มแล้ว"
+
+#: inc/Integrations/Dokan/VendorModel.php:832
+msgid "This 3D model has extra settings from the marketplace admin, so only the admin can remove it."
+msgstr "โมเดล 3 มิตินี้มีการตั้งค่าเพิ่มเติมจากผู้ควบคุมตลาดสินค้า ดังนั้นมีเพียงผู้ควบคุมเท่านั้นที่ลบออกได้"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:131 inc/Woocommerce/ProductMeta.php:197
+msgid "Top of the product image"
+msgstr "ด้านบนของรูปสินค้า"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:132 inc/Woocommerce/ProductMeta.php:198
+msgid "Bottom of the product image"
+msgstr "ด้านล่างของรูปสินค้า"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:133
+msgid "Replace the product image with 3D"
+msgstr "แทนที่รูปสินค้าด้วย 3 มิติ"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:134
+msgid "Show 3D on the first gallery image"
+msgstr "แสดง 3 มิติบนรูปแรกของแกลเลอรี่"
+
+#: inc/Integrations/FluentCart/ProductModel.php:102
+msgid "In the gallery, as a thumbnail (recommended)"
+msgstr "ในแกลเลอรี่ เป็นรูปขนาดเล็ก (แนะนำ)"
+
+#: inc/Integrations/FluentCart/ProductModel.php:103
+msgid "Above the gallery"
+msgstr "เหนือแกลเลอรี่"
+
+#: inc/Integrations/FluentCart/ProductModel.php:104
+msgid "Below the gallery"
+msgstr "ใต้แกลเลอรี่"
+
+#: inc/Integrations/FluentCart/ProductModel.php:105
+msgid "Instead of the gallery"
+msgstr "แทนที่แกลเลอรี่"
+
+#: inc/Integrations/FluentCart/ProductModel.php:106
+msgid "Nowhere (shortcode only)"
+msgstr "ไม่แสดง (ใช้ shortcode เท่านั้น)"
+
+#: inc/Integrations/FluentCart/Rest.php:48
+msgid "That is not a FluentCart product."
+msgstr "นั่นไม่ใช่สินค้าของ FluentCart"
+
+#: inc/Integrations/FluentCart/Rest.php:51
+msgid "You are not allowed to edit this product."
+msgstr "คุณไม่ได้รับอนุญาตให้แก้ไขสินค้านี้"
+
+#: inc/Integrations/FluentCart/Rest.php:76
+msgid "Choose a 3D model file, for example a .glb."
+msgstr "เลือกไฟล์โมเดล 3 มิติ เช่น ไฟล์ .glb"
+
+#: inc/Integrations/FluentCart/Settings.php:32 inc/Integrations/FluentCart/Settings.php:39
+msgid "FluentCart"
+msgstr "FluentCart"
+
+#: inc/Integrations/FluentCart/Settings.php:42
+msgid "Show 3D models on FluentCart product pages."
+msgstr "แสดงโมเดล 3 มิติบนหน้าสินค้าของ FluentCart"
+
+#: inc/Integrations/FluentCart/Settings.php:43
+msgid "Each product picks its model under 3D Model in the FluentCart product editor. Default is Enable."
+msgstr "สินค้าแต่ละรายการเลือกโมเดลของตนเองได้ที่ โมเดล 3 มิติ ในตัวแก้ไขสินค้าของ FluentCart ค่าเริ่มต้นคือ เปิดใช้งาน"
+
+#: inc/Integrations/FluentCart/Storefront.php:182
+msgid "View the 3D model"
+msgstr "ดูโมเดล 3 มิติ"
+
+#: inc/Promo.php:130
+msgid "Upgrade to Pro & Save 45% This Black Friday!"
+msgstr "อัปเกรดเป็น Pro และประหยัด 45% ในช่วง Black Friday นี้!"
+
+#: inc/Promo.php:417
+msgid "FLAT 45% OFF!"
+msgstr "ลดทันที 45%!"
+
+#. translators: %s: discount badge, e.g. "FLAT 45% OFF!"
+#: inc/Promo.php:435
+#, php-format
+msgid "3D Viewer's Biggest Black Friday Sale is Live – %s"
+msgstr "ลดราคา Black Friday ครั้งใหญ่ที่สุดของ 3D Viewer เริ่มแล้ว – %s"
+
+#: inc/Promo.php:438
+msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to 3D Viewer Premium at an exclusive price."
+msgstr "ดีลที่ใหญ่ที่สุดแห่งปีมาถึงก่อนเวลาแล้ว! นี่คือโอกาสเพียงปีละครั้งที่จะอัปเกรดเป็น 3D Viewer Premium ในราคาพิเศษเฉพาะ"
+
+#: inc/Promo.php:441
+msgid "Hotspots & Annotations"
+msgstr "ฮอตสปอตและคำอธิบายเพิ่มเติม"
+
+#: inc/Promo.php:442
+msgid "Real-Time 3D Product Configuration"
+msgstr "การปรับแต่งสินค้า 3 มิติแบบเรียลไทม์"
+
+#: inc/Promo.php:443
+msgid "WooCommerce 3D Gallery"
+msgstr "แกลเลอรี่ 3 มิติสำหรับ WooCommerce"
+
+#: inc/Promo.php:444
+msgid "More 3D Formats"
+msgstr "รูปแบบ 3 มิติเพิ่มเติม"
+
+#: inc/Promo.php:445
+msgid "AR on Product Pages"
+msgstr "AR บนหน้าสินค้า"
+
+#: inc/Promo.php:451
+msgid "Unlock PRO Features →"
+msgstr "ปลดล็อกคุณสมบัติ PRO →"
+
+#: inc/Promo.php:456 build/dashboard.js:1
+msgid "Dismiss"
+msgstr "ปิด"
+
+#: inc/Shortcode/Shortcode.php:44
+msgid "This 3D viewer has no model yet."
+msgstr "โปรแกรมดู 3 มิตินี้ยังไม่มีโมเดล"
+
+#: inc/Woocommerce/ProductMeta.php:46
+msgid "3D Product Settings"
+msgstr "การตั้งค่าสินค้า 3 มิติ"
+
+#. translators: %s: URL to the settings page.
+#: inc/Woocommerce/ProductMeta.php:131
+#, php-format
+msgid "Uploading 3D files (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) is allowed by default. You can turn any format off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "การอัปโหลดไฟล์ 3 มิติ (GLB, GLTF, OBJ, STL, FBX, HDR ฯลฯ) ได้รับอนุญาตโดยค่าเริ่มต้น คุณสามารถปิดรูปแบบใดก็ได้ใน<a href=\"%s\" target=\"_blank\">การตั้งค่า 3D Viewer</a>"
+
+#: inc/Woocommerce/ProductMeta.php:143
+msgid "Support"
+msgstr "สนับสนุน"
+
+#: inc/Woocommerce/ProductMeta.php:144
+msgid "Please leave a message if you encounter any issues on the product page."
+msgstr "โปรดฝากข้อความไว้หากคุณพบปัญหาใด ๆ บนหน้าสินค้า"
+
+#: inc/Woocommerce/ProductMeta.php:145
+msgid "Support Center"
+msgstr "ศูนย์สนับสนุน"
+
+#: inc/Woocommerce/ProductMeta.php:146
+msgid "The free product viewer displays GLB and GLTF models. Premium adds OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY and WRL."
+msgstr "โปรแกรมดูสินค้าแบบฟรีแสดงโมเดล GLB และ GLTF ส่วน Premium รองรับเพิ่ม OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY และ WRL"
+
+#: inc/Woocommerce/ProductMeta.php:156
+msgid "Upload or paste a model URL. GLB and GLTF are supported; other formats need Premium."
+msgstr "อัปโหลดหรือวาง URL ของโมเดล รองรับ GLB และ GLTF ส่วนรูปแบบอื่นต้องใช้ Premium"
+
+#: inc/Woocommerce/ProductMeta.php:164
+msgid "3D Poster"
+msgstr "ใบปิด 3 มิติ"
+
+#: inc/Woocommerce/ProductMeta.php:165
+msgid "Upload Poster Or Input Valid poster/image url"
+msgstr "อัปโหลดใบปิด หรือใส่ URL ใบปิด/รูปที่ถูกต้อง"
+
+#: inc/Woocommerce/ProductMeta.php:166
+msgid "Paste a URL or upload an image"
+msgstr "วาง URL หรืออัปโหลดรูป"
+
+#: inc/Woocommerce/ProductMeta.php:167
+msgid "This image will display until the model is either loaded or fails to load."
+msgstr "รูปนี้จะแสดงจนกว่าโมเดลจะโหลดเสร็จหรือโหลดไม่สำเร็จ"
+
+#: inc/Woocommerce/ProductMeta.php:180
+msgid "Let visitors view the model in their own space on supported devices."
+msgstr "ให้ผู้เข้าชมดูโมเดลในพื้นที่ของตนเองบนอุปกรณ์ที่รองรับ"
+
+#: inc/Woocommerce/ProductMeta.php:188
+msgid "Optional .usdz file used for AR on iPhone and iPad."
+msgstr "ไฟล์ .usdz (ไม่บังคับ) ที่ใช้สำหรับ AR บน iPhone และ iPad"
+
+#: inc/Woocommerce/ProductMeta.php:199
+msgid "Replace Product Image with 3D"
+msgstr "แทนที่รูปสินค้าด้วย 3 มิติ"
+
+#: inc/Woocommerce/ProductMeta.php:200
+msgid "Show 3D on First Image of Woocommerce Gallery"
+msgstr "แสดง 3 มิติบนรูปแรกของแกลเลอรี่ WooCommerce"
+
+#. translators: %s: stored viewer position key.
+#: inc/Woocommerce/ProductMeta.php:207
+#, php-format
+msgid "%s (Premium)"
+msgstr "%s (Premium)"
+
+#: inc/Woocommerce/ProductMeta.php:216
+msgid "3D Viewer Position"
+msgstr "ตำแหน่งโปรแกรมดู 3 มิติ"
+
+#: inc/Woocommerce/ProductMeta.php:217
+msgid "Select the position of the viewer"
+msgstr "เลือกตำแหน่งของโปรแกรมดู"
+
+#: inc/Woocommerce/ProductMeta.php:230
+msgid "Set Background color"
+msgstr "กำหนดสีพื้นหลัง"
+
+#: inc/Woocommerce/SingleProduct.php:183
+msgid "Awaiting product image"
+msgstr "กำลังรอรูปภาพสินค้า"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Link"
+msgstr "ลิงก์"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model Settings"
+msgstr "การตั้งค่าโมเดล 3 มิติ"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Model Source (.glb or .gltf)"
+msgstr "แหล่งไฟล์โมเดล (.glb หรือ .gltf)"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enter Model URL"
+msgstr "ใส่ URL ของโมเดล"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Width:"
+msgstr "ความกว้าง:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep width 0, to auto width."
+msgstr "ใส่ความกว้างเป็น 0 เพื่อใช้ความกว้างอัตโนมัติ"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Height:"
+msgstr "ความสูง:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep height 0, to 350px height."
+msgstr "ใส่ความสูงเป็น 0 เพื่อใช้ความสูง 350px"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Controls via mouse/touch"
+msgstr "การควบคุมด้วยเมาส์/การสัมผัส"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Zoom"
+msgstr "ซูม"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enable 'Controls via mouse/touch' to work Zoom!"
+msgstr "เปิดใช้งาน 'การควบคุมด้วยเมาส์/การสัมผัส' เพื่อให้ซูมทำงานได้!"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Loading Type:"
+msgstr "ประเภทการโหลด:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Edit 3D Model:"
+msgstr "แก้ไขโมเดล 3 มิติ:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in left"
+msgstr "โมเดล 3 มิติชิดซ้าย"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in center"
+msgstr "โมเดล 3 มิติตรงกลาง"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in right"
+msgstr "โมเดล 3 มิติชิดขวา"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Please, upload Model or enter Model Link first!"
+msgstr "โปรดอัปโหลดโมเดลหรือใส่ลิงก์โมเดลก่อน!"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in 3D"
+msgstr "ดูแบบ 3 มิติ"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View image"
+msgstr "ดูรูป"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "The 3D model could not be loaded."
+msgstr "ไม่สามารถโหลดโมเดล 3 มิติได้"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in AR"
+msgstr "ดูใน AR"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Close QR code"
+msgstr "ปิดรหัส QR"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Point your phone camera at the code"
+msgstr "หันกล้องโทรศัพท์ไปที่รหัส"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "QR code to view in AR"
+msgstr "รหัส QR สำหรับดูใน AR"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Exit fullscreen"
+msgstr "ออกจากโหมดเต็มหน้าจอ"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom in"
+msgstr "ซูมเข้า"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom out"
+msgstr "ซูมออก"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Enter fullscreen"
+msgstr "เข้าสู่โหมดเต็มจอ"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Take screenshot"
+msgstr "จับภาพหน้าจอ"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Download 3D model"
+msgstr "ดาวน์โหลดโมเดล 3 มิติ"
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+#, js-format
+msgid "The Lite viewer opens only .glb and .gltf files, not %s."
+msgstr "โปรแกรมดู Lite เปิดได้เฉพาะไฟล์ .glb และ .gltf ไม่สามารถเปิด %s ได้"
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+msgid "Switch the 3D Viewer to Advanced."
+msgstr "เปลี่ยนโปรแกรมดู 3 มิติเป็น ขั้นสูง"
+
+#: build/admin-preview.js:1
+msgid "No model selected"
+msgstr "ยังไม่ได้เลือกโมเดล"
+
+#: build/admin-preview.js:1
+msgid "Loading your 3D model…"
+msgstr "กำลังโหลดโมเดล 3 มิติของคุณ…"
+
+#: build/admin-preview.js:1
+msgid "Your 3D model is ready to preview. Make sure all settings are configured correctly for the best experience."
+msgstr "โมเดล 3 มิติของคุณพร้อมสำหรับดูตัวอย่างแล้ว ตรวจสอบให้แน่ใจว่ากำหนดการตั้งค่าทั้งหมดถูกต้องเพื่อประสบการณ์ที่ดีที่สุด"
+
+#: build/admin-preview.js:1
+msgid "The 3D model could not be loaded. Check its file or URL on the Model tab."
+msgstr "ไม่สามารถโหลดโมเดล 3 มิติได้ โปรดตรวจสอบไฟล์หรือ URL ในแท็บ โมเดล"
+
+#: build/admin-preview.js:1
+msgid "The browser stopped drawing 3D (WebGL context lost). Reload the page to restore the preview."
+msgstr "เบราว์เซอร์หยุดวาดภาพ 3 มิติ (WebGL context lost) โปรดโหลดหน้าใหม่เพื่อกู้คืนตัวอย่าง"
+
+#: build/admin-preview.js:1
+msgid "Live"
+msgstr "สด"
+
+#: build/admin-preview.js:1
+msgid "Refresh Preview"
+msgstr "รีเฟรชตัวอย่าง"
+
+#: build/admin-preview.js:1
+msgid "Expand Preview"
+msgstr "ขยายตัวอย่าง"
+
+#: build/admin-preview.js:1
+msgid "Collapse Preview"
+msgstr "ย่อตัวอย่าง"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see a live preview here."
+msgstr "อัปโหลดโมเดล 3 มิติในแท็บ โมเดล เพื่อดูตัวอย่างแบบสดที่นี่"
+
+#: build/admin-preview.js:1
+msgid "Desktop"
+msgstr "เดสก์ท็อป"
+
+#: build/admin-preview.js:1
+msgid "Tablet"
+msgstr "แท็บเล็ต"
+
+#: build/admin-preview.js:1
+msgid "Mobile"
+msgstr "มือถือ"
+
+#: build/admin-preview.js:1
+msgid "Preview device"
+msgstr "อุปกรณ์สำหรับดูตัวอย่าง"
+
+#: build/admin-preview.js:1
+msgid "Close preview"
+msgstr "ปิดตัวอย่าง"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see the preview."
+msgstr "อัปโหลดโมเดล 3 มิติในแท็บ โมเดล เพื่อดูตัวอย่าง"
+
+#: build/admin-preview.js:1
+msgid "Model Live Preview"
+msgstr "ตัวอย่างแบบสดของโมเดล"
+
+#: build/admin-preview.js:1
+msgid "Copy shortcode"
+msgstr "คัดลอก shortcode"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Copied"
+msgstr "คัดลอกแล้ว"
+
+#: build/admin-preview.js:1
+msgid "Open a larger preview"
+msgstr "เปิดตัวอย่างขนาดใหญ่ขึ้น"
+
+#: build/admin-preview.js:1
+msgid "Add a 3D model on the Model tab to preview it here."
+msgstr "เพิ่มโมเดล 3 มิติในแท็บ โมเดล เพื่อดูตัวอย่างที่นี่"
+
+#: build/admin-preview.js:1
+msgid "Reset view"
+msgstr "ล้างค่ามุมมอง"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Fullscreen"
+msgstr "เต็มจอ"
+
+#: build/admin-preview.js:1
+msgid "Model preview failed to load. See the browser console for details."
+msgstr "โหลดตัวอย่างโมเดลไม่สำเร็จ ดูรายละเอียดได้ที่คอนโซลของเบราว์เซอร์"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "GLB and glTF, every feature"
+msgstr "GLB และ glTF ครบทุกคุณสมบัติ"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "OBJ, STL, FBX, STEP and 14 more, fewer features"
+msgstr "OBJ, STL, FBX, STEP และอีก 14 รูปแบบ คุณสมบัติน้อยกว่า"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets a placeholder image that is shown before the 3D model finishes loading."
+msgstr "กำหนดรูปที่แสดงแทนก่อนที่โมเดล 3 มิติจะโหลดเสร็จ"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Selects which decoder to use for loading the model. Choose Draco if your model is compressed, or None for standard models."
+msgstr "เลือกตัวถอดรหัสที่จะใช้โหลดโมเดล เลือก Draco หากโมเดลของคุณถูกบีบอัด หรือเลือก ไม่มี สำหรับโมเดลมาตรฐาน"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays zoom in and zoom out buttons on the viewer interface."
+msgstr "แสดงปุ่มซูมเข้าและซูมออกบนอินเทอร์เฟซของโปรแกรมดู"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows a fullscreen button so users can view the model in fullscreen mode."
+msgstr "แสดงปุ่มเต็มจอเพื่อให้ผู้ใช้ดูโมเดลในโหมดเต็มจอ"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a camera button that lets users capture the current view of the model."
+msgstr "แสดงปุ่มกล้องที่ให้ผู้ใช้จับภาพมุมมองปัจจุบันของโมเดล"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a download button that allows users to download the 3D model file."
+msgstr "แสดงปุ่มดาวน์โหลดที่ให้ผู้ใช้ดาวน์โหลดไฟล์โมเดล 3 มิติได้"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows the loading percentage while the 3D model is being loaded."
+msgstr "แสดงเปอร์เซ็นต์การโหลดขณะกำลังโหลดโมเดล 3 มิติ"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Delays loading the 3D model until it becomes visible on the screen, improving performance."
+msgstr "หน่วงการโหลดโมเดล 3 มิติจนกว่าจะปรากฏบนหน้าจอ เพื่อเพิ่มประสิทธิภาพ"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All 3D file formats are currently disabled for upload. Please enable them in settings."
+msgstr "รูปแบบไฟล์ 3 มิติทั้งหมดถูกปิดการอัปโหลดอยู่ในขณะนี้ โปรดเปิดใช้งานในการตั้งค่า"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Notice: "
+msgstr "หมายเหตุ: "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Enable in settings"
+msgstr "เปิดใช้งานในการตั้งค่า"
+
+#: build/blocks/3d-viewer/index.js:1
+#, js-format
+msgid "Enabled for upload: %s. You can change this in "
+msgstr "เปิดให้อัปโหลด: %s คุณสามารถเปลี่ยนแปลงได้ใน "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All supported 3D formats are enabled for upload by default. You can turn any of them off in "
+msgstr "รูปแบบ 3 มิติที่รองรับทั้งหมดเปิดให้อัปโหลดโดยค่าเริ่มต้น คุณสามารถปิดรูปแบบใดก็ได้ใน "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model URL"
+msgstr "URL ของโมเดล"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model Poster"
+msgstr "ใบปิดโมเดล"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Environment Image URL"
+msgstr "URL ของรูปสภาพแวดล้อม"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "HDR Image URL"
+msgstr "URL ของรูป HDR"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Bin File"
+msgstr "ไฟล์ bin"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model for iOS (Optional)"
+msgstr "โมเดล 3 มิติสำหรับ iOS (ไม่บังคับ)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model (iOS)"
+msgstr "โมเดล 3 มิติ (iOS)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Premium Features"
+msgstr "คุณสมบัติ Premium"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Multiple models, tone mapping and applying textures are available in the premium version"
+msgstr "หลายโมเดล Tone mapping และการใส่พื้นผิว มีให้ใช้งานในรุ่น Premium"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Width "
+msgstr "ความกว้าง "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Height "
+msgstr "ความสูง "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Options"
+msgstr "ตัวเลือก"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "autoplay, variant selector, animation selector, lock left-right, up-down rotation, auto rotate, zoom, set initial zoom available in premium version"
+msgstr "การเล่นอัตโนมัติ ตัวเลือกรูปแบบ ตัวเลือกภาพเคลื่อนไหว การล็อกการหมุนซ้าย-ขวา และขึ้น-ลง การหมุนอัตโนมัติ การซูม และการกำหนดการซูมเริ่มต้น มีให้ใช้งานในรุ่น Premium"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Mouse control does not work in Editor (Backend)."
+msgstr "การควบคุมด้วยเมาส์ใช้งานไม่ได้ในตัวแก้ไข (หลังบ้าน)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Copy Shortcode"
+msgstr "คัดลอก Shortcode"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D file is not valid"
+msgstr "ไฟล์ 3 มิติไม่ถูกต้อง"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Add Your 3D Model"
+msgstr "เพิ่มโมเดล 3 มิติของคุณ"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Paste a model URL or upload a file to get started."
+msgstr "วาง URL ของโมเดลหรืออัปโหลดไฟล์เพื่อเริ่มต้น"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Upload 3D model"
+msgstr "อัปโหลดโมเดล 3 มิติ"
+
+#: build/dashboard.js:1
+msgid "Page width"
+msgstr "ความกว้างหน้า"
+
+#: build/dashboard.js:1
+msgid "Drag to resize · double-click to reset"
+msgstr "ลากเพื่อปรับขนาด · ดับเบิลคลิกเพื่อล้างค่า"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Welcome"
+msgstr "ยินดีต้อนรับ"
+
+#: build/dashboard.js:1
+msgid "Demos"
+msgstr "เดโม"
+
+#: build/dashboard.js:1
+msgid "Pricing"
+msgstr "ราคา"
+
+#: build/dashboard.js:1
+msgid "Feature Comparison"
+msgstr "เปรียบเทียบคุณสมบัติ"
+
+#: build/dashboard.js:1
+msgid "Our Plugins"
+msgstr "ปลั๊กอินของเรา"
+
+#: build/dashboard.js:1
+msgid "Extensions"
+msgstr "ส่วนขยาย"
+
+#: build/dashboard.js:1
+msgid "3D Viewer dashboard"
+msgstr "หน้าควบคุม 3D Viewer"
+
+#: build/dashboard.js:1
+msgid "NEW"
+msgstr "ใหม่"
+
+#: build/dashboard.js:1
+msgid "Upgrade"
+msgstr "อัปเกรด"
+
+#: build/dashboard.js:1
+msgid "Plugin Active"
+msgstr "ปลั๊กอินเปิดใช้งานอยู่"
+
+#: build/dashboard.js:1
+msgid "Pro Plan"
+msgstr "แผน Pro"
+
+#: build/dashboard.js:1
+msgid "Free Plan"
+msgstr "แผนฟรี"
+
+#: build/dashboard.js:1
+msgid "Analytics"
+msgstr "การวิเคราะห์"
+
+#: build/dashboard.js:1
+msgid "Plugin"
+msgstr "ปลั๊กอิน"
+
+#: build/dashboard.js:1
+msgid "Hotspots"
+msgstr "ฮอตสปอต"
+
+#: build/dashboard.js:1
+msgid "Welcome to 3D Viewer 👋"
+msgstr "ยินดีต้อนรับสู่ 3D Viewer 👋"
+
+#: build/dashboard.js:1
+msgid "Display interactive 3D models on your website with beautiful controls and smooth performance."
+msgstr "แสดงโมเดล 3 มิติแบบอินเทอร์แอกทีฟบนเว็บไซต์ของคุณ พร้อมปุ่มควบคุมที่สวยงามและประสิทธิภาพที่ลื่นไหล"
+
+#: build/dashboard.js:1
+msgid "Create 3D Viewer"
+msgstr "สร้างโปรแกรมดู 3 มิติ"
+
+#: build/dashboard.js:1
+msgid "View Demos"
+msgstr "ดูเดโม"
+
+#: build/dashboard.js:1
+msgid "Easy to use"
+msgstr "ใช้งานง่าย"
+
+#: build/dashboard.js:1
+msgid "No coding required"
+msgstr "ไม่ต้องเขียนโค้ด"
+
+#: build/dashboard.js:1
+msgid "Works with any theme"
+msgstr "ใช้งานได้กับทุกธีม"
+
+#: build/dashboard.js:1
+msgid "Build a new 3D viewer for your product or model."
+msgstr "สร้างโปรแกรมดู 3 มิติใหม่สำหรับสินค้าหรือโมเดลของคุณ"
+
+#: build/dashboard.js:1
+msgid "Explore ready-made demos and templates."
+msgstr "สำรวจเดโมและเทมเพลตสำเร็จรูป"
+
+#: build/dashboard.js:1
+msgid "Shortcodes"
+msgstr "Shortcode"
+
+#: build/dashboard.js:1
+msgid "Copy any viewer's shortcode from the 3D Viewer list."
+msgstr "คัดลอก shortcode ของโปรแกรมดูใดก็ได้จากรายการ 3D Viewer"
+
+#: build/dashboard.js:1
+msgid "Configure general settings and preferences."
+msgstr "กำหนดการตั้งค่าทั่วไปและค่าที่ต้องการ"
+
+#: build/dashboard.js:1
+msgid "Help & Documentation"
+msgstr "ความช่วยเหลือและเอกสารประกอบ"
+
+#: build/dashboard.js:1
+msgid "Get support and find helpful guides."
+msgstr "รับการสนับสนุนและค้นหาคู่มือที่เป็นประโยชน์"
+
+#: build/dashboard.js:1
+msgid "Explore more features with premium extensions."
+msgstr "สำรวจคุณสมบัติเพิ่มเติมด้วยส่วนขยาย Premium"
+
+#: build/dashboard.js:1
+msgid "Quick Access"
+msgstr "เข้าถึงด่วน"
+
+#: build/dashboard.js:1
+msgid "Jump into the most used features and start creating your 3D viewer."
+msgstr "เข้าถึงคุณสมบัติที่ใช้บ่อยที่สุดและเริ่มสร้างโปรแกรมดู 3 มิติของคุณ"
+
+#: build/dashboard.js:1
+msgid "Latest Updates & Changelog"
+msgstr "การอัปเดตล่าสุดและบันทึกการเปลี่ยนแปลง"
+
+#: build/dashboard.js:1
+msgid "View All Updates →"
+msgstr "ดูการอัปเดตทั้งหมด →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Version %s"
+msgstr "รุ่น %s"
+
+#: build/dashboard.js:1
+msgid "Getting Started"
+msgstr "เริ่มต้นใช้งาน"
+
+#: build/dashboard.js:1
+msgid "Follow these simple setup steps."
+msgstr "ทำตามขั้นตอนการตั้งค่าง่าย ๆ เหล่านี้"
+
+#: build/dashboard.js:1
+msgid "Editor"
+msgstr "ตัวแก้ไข"
+
+#: build/dashboard.js:1
+msgid "Read the Full Documentation"
+msgstr "อ่านเอกสารประกอบฉบับเต็ม"
+
+#: build/dashboard.js:1
+msgid "Browse through our guides, settings reference, and examples for every single feature."
+msgstr "ดูคู่มือ ข้อมูลอ้างอิงการตั้งค่า และตัวอย่างสำหรับทุกคุณสมบัติ"
+
+#: build/dashboard.js:1
+msgid "Open Documentation →"
+msgstr "เปิดเอกสารประกอบ →"
+
+#: build/dashboard.js:1
+msgid "Go 3D Viewer Pro!"
+msgstr "อัปเกรดเป็น 3D Viewer Pro!"
+
+#: build/dashboard.js:1
+msgid "Unlock advanced rendering & custom features."
+msgstr "ปลดล็อกการเรนเดอร์ขั้นสูงและคุณสมบัติที่กำหนดเอง"
+
+#: build/dashboard.js:1
+msgid "View Pricing Plan →"
+msgstr "ดูแผนราคา →"
+
+#: build/dashboard.js:1
+msgid "Need Any Assistance?"
+msgstr "ต้องการความช่วยเหลือหรือไม่?"
+
+#: build/dashboard.js:1
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr "ทีมสนับสนุนผู้เชี่ยวชาญของเราพร้อมช่วยเหลือคุณอย่างรวดเร็วเสมอ"
+
+#: build/dashboard.js:1
+msgid "Contact Support"
+msgstr "ติดต่อฝ่ายสนับสนุน"
+
+#: build/dashboard.js:1
+msgid "Join Our Community"
+msgstr "เข้าร่วมชุมชนของเรา"
+
+#: build/dashboard.js:1
+msgid "Get tutorials, plugin updates, and share thoughts with other creators."
+msgstr "รับบทเรียน ข่าวสารการอัปเดตปลั๊กอิน และแบ่งปันความคิดกับผู้สร้างสรรค์คนอื่น ๆ"
+
+#: build/dashboard.js:1
+msgid "Join Community"
+msgstr "เข้าร่วมชุมชน"
+
+#: build/dashboard.js:1
+msgid "Request a Feature"
+msgstr "ขอคุณสมบัติใหม่"
+
+#: build/dashboard.js:1
+msgid "Have an idea that would make this plugin better? Let us know!"
+msgstr "มีไอเดียที่จะทำให้ปลั๊กอินนี้ดีขึ้นหรือไม่? บอกเราได้เลย!"
+
+#: build/dashboard.js:1
+msgid "Submit Idea"
+msgstr "ส่งไอเดีย"
+
+#: build/dashboard.js:1
+msgid "Loving This Plugin?"
+msgstr "ชอบปลั๊กอินนี้ไหม?"
+
+#: build/dashboard.js:1
+msgid "We're a small team pouring our heart and soul into this plugin."
+msgstr "เราเป็นทีมเล็ก ๆ ที่ทุ่มเทหัวใจและจิตวิญญาณให้กับปลั๊กอินนี้"
+
+#: build/dashboard.js:1
+msgid "Leave a Review"
+msgstr "เขียนรีวิว"
+
+#: build/dashboard.js:1
+msgid "All"
+msgstr "ทั้งหมด"
+
+#: build/dashboard.js:1
+msgid "Camera & Controls"
+msgstr "กล้องและการควบคุม"
+
+#: build/dashboard.js:1
+msgid "Lighting"
+msgstr "การจัดแสง"
+
+#: build/dashboard.js:1
+msgid "Variants & Textures"
+msgstr "รูปแบบต่าง ๆ และพื้นผิว"
+
+#: build/dashboard.js:1
+msgid "Performance & Mobile"
+msgstr "ประสิทธิภาพและมือถือ"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See the %s in action"
+msgstr "ดู %s ขณะทำงานจริง"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Demo Example"
+msgid_plural "%d Demo Examples"
+msgstr[0] "เดโม %d รายการ"
+
+#: build/dashboard.js:1
+msgid "Browse ready-made demos - click any card to open a live, interactive preview."
+msgstr "ดูเดโมสำเร็จรูป - กดที่การ์ดใดก็ได้เพื่อเปิดตัวอย่างแบบสดที่โต้ตอบได้"
+
+#: build/dashboard.js:1
+msgid "Fully Interactive"
+msgstr "อินเทอร์แอกทีฟเต็มรูปแบบ"
+
+#: build/dashboard.js:1
+msgid "Works with Any Theme"
+msgstr "ใช้งานได้กับทุกธีม"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Pro"
+msgstr "Pro"
+
+#: build/dashboard.js:1
+msgid "Need Help?"
+msgstr "ต้องการความช่วยเหลือ?"
+
+#: build/dashboard.js:1
+msgid "Check our documentation or get support from our team."
+msgstr "ดูเอกสารประกอบของเรา หรือรับการสนับสนุนจากทีมของเรา"
+
+#: build/dashboard.js:1
+msgid "View Docs"
+msgstr "ดูเอกสาร"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%1$d of %2$d"
+msgstr "%1$d จาก %2$d"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s demo"
+msgstr "เดโม %s"
+
+#: build/dashboard.js:1
+msgid "Open in new tab"
+msgstr "เปิดในแท็บใหม่"
+
+#: build/dashboard.js:1
+msgid "Close demo"
+msgstr "ปิดเดโม"
+
+#: build/dashboard.js:1
+msgid "Loading demo…"
+msgstr "กำลังโหลดเดโม…"
+
+#: build/dashboard.js:1
+msgid "Previous demo"
+msgstr "เดโมก่อนหน้า"
+
+#: build/dashboard.js:1
+msgid "Next demo"
+msgstr "เดโมถัดไป"
+
+#: build/dashboard.js:1
+msgid "Search demos..."
+msgstr "ค้นหาเดโม..."
+
+#: build/dashboard.js:1
+msgid "Search demos"
+msgstr "ค้นหาเดโม"
+
+#: build/dashboard.js:1
+msgid "Filter demos"
+msgstr "กรองเดโม"
+
+#: build/dashboard.js:1
+msgid "More Filters"
+msgstr "ตัวกรองเพิ่มเติม"
+
+#: build/dashboard.js:1
+msgid "No demos match your search."
+msgstr "ไม่มีเดโมที่ตรงกับการค้นหาของคุณ"
+
+#: build/dashboard.js:1
+msgid "Gutenberg Block"
+msgstr "บล็อก Gutenberg"
+
+#: build/dashboard.js:1
+msgid "Add the 3D viewer using Gutenberg block."
+msgstr "เพิ่มโปรแกรมดู 3 มิติโดยใช้บล็อก Gutenberg"
+
+#: build/dashboard.js:1
+msgid "Supports Popular 3D Formats (GLB, GLTF, OBJ, STL, and more)"
+msgstr "รองรับรูปแบบ 3 มิติยอดนิยม (GLB, GLTF, OBJ, STL และอื่น ๆ)"
+
+#: build/dashboard.js:1
+msgid "Works with all major 3D model formats."
+msgstr "ใช้งานได้กับรูปแบบโมเดล 3 มิติหลักทั้งหมด"
+
+#: build/dashboard.js:1
+msgid "Support for external model URLs"
+msgstr "รองรับ URL ของโมเดลจากภายนอก"
+
+#: build/dashboard.js:1
+msgid "Load models from any external source."
+msgstr "โหลดโมเดลจากแหล่งภายนอกใดก็ได้"
+
+#: build/dashboard.js:1
+msgid "Show 3D product on your WooCommerce product pages"
+msgstr "แสดงสินค้า 3 มิติบนหน้าสินค้า WooCommerce ของคุณ"
+
+#: build/dashboard.js:1
+msgid "Display 3D models on product pages."
+msgstr "แสดงโมเดล 3 มิติบนหน้าสินค้า"
+
+#: build/dashboard.js:1
+msgid "Touch, Pan, Zoom & Rotate controls"
+msgstr "การควบคุมด้วยการสัมผัส เลื่อน ซูม และหมุน"
+
+#: build/dashboard.js:1
+msgid "Interactive 3D viewing controls."
+msgstr "การควบคุมการดู 3 มิติแบบอินเทอร์แอกทีฟ"
+
+#: build/dashboard.js:1
+msgid "Lazy Loading for Performance"
+msgstr "การโหลดแบบ Lazy เพื่อประสิทธิภาพ"
+
+#: build/dashboard.js:1
+msgid "Load models only when needed."
+msgstr "โหลดโมเดลเฉพาะเมื่อจำเป็น"
+
+#: build/dashboard.js:1
+msgid "Add a poster image to show while the model is loading (Lite View)"
+msgstr "เพิ่มรูปใบปิดเพื่อแสดงขณะกำลังโหลดโมเดล (โปรแกรมดู Lite)"
+
+#: build/dashboard.js:1
+msgid "Show a preview image before the 3D model loads."
+msgstr "แสดงรูปตัวอย่างก่อนที่โมเดล 3 มิติจะโหลด"
+
+#: build/dashboard.js:1
+msgid "Display a progress bar until the 3D file is fully loaded"
+msgstr "แสดงแถบความคืบหน้าจนกว่าไฟล์ 3 มิติจะโหลดเสร็จสมบูรณ์"
+
+#: build/dashboard.js:1
+msgid "Keep users informed during loading."
+msgstr "แจ้งให้ผู้ใช้ทราบระหว่างการโหลด"
+
+#: build/dashboard.js:1
+msgid "Display loading progress as a percentage"
+msgstr "แสดงความคืบหน้าการโหลดเป็นเปอร์เซ็นต์"
+
+#: build/dashboard.js:1
+msgid "Show exact loading percentage."
+msgstr "แสดงเปอร์เซ็นต์การโหลดที่แน่นอน"
+
+#: build/dashboard.js:1
+msgid "Enable/Disable moving control"
+msgstr "เปิด/ปิดการควบคุมการเคลื่อนไหว"
+
+#: build/dashboard.js:1
+msgid "Turn on or off model movement."
+msgstr "เปิดหรือปิดการเคลื่อนไหวของโมเดล"
+
+#: build/dashboard.js:1
+msgid "Elementor Widget/Addons"
+msgstr "วิดเจ็ต/ส่วนเสริมของ Elementor"
+
+#: build/dashboard.js:1
+msgid "Use with Elementor and more add-ons."
+msgstr "ใช้กับ Elementor และส่วนเสริมอื่น ๆ"
+
+#: build/dashboard.js:1
+msgid "Show/Hide Fullscreen Button on the Viewer"
+msgstr "แสดง/ซ่อนปุ่มเต็มจอบนโปรแกรมดู"
+
+#: build/dashboard.js:1
+msgid "Toggle fullscreen button visibility."
+msgstr "สลับการแสดงปุ่มเต็มจอ"
+
+#: build/dashboard.js:1
+msgid "Preset to save your preferred viewer configurations"
+msgstr "ค่าตั้งล่วงหน้าสำหรับบันทึกการกำหนดค่าโปรแกรมดูที่คุณต้องการ"
+
+#: build/dashboard.js:1
+msgid "Save and reuse your settings."
+msgstr "บันทึกและนำการตั้งค่าของคุณกลับมาใช้ซ้ำ"
+
+#: build/dashboard.js:1
+msgid "Auto-Rotation to view in 360° without interaction"
+msgstr "หมุนอัตโนมัติเพื่อดูแบบ 360° โดยไม่ต้องโต้ตอบ"
+
+#: build/dashboard.js:1
+msgid "Enable automatic rotation."
+msgstr "เปิดใช้งานการหมุนอัตโนมัติ"
+
+#: build/dashboard.js:1
+msgid "Full viewer settings on Elementor widget/addons"
+msgstr "การตั้งค่าโปรแกรมดูแบบครบถ้วนในวิดเจ็ต/ส่วนเสริมของ Elementor"
+
+#: build/dashboard.js:1
+msgid "Advanced viewer settings in Elementor."
+msgstr "การตั้งค่าโปรแกรมดูขั้นสูงใน Elementor"
+
+#: build/dashboard.js:1
+msgid "Add multiple 3D models into a single viewer gallery"
+msgstr "เพิ่มโมเดล 3 มิติหลายรายการลงในแกลเลอรี่โปรแกรมดูเดียว"
+
+#: build/dashboard.js:1
+msgid "Create galleries with multiple models."
+msgstr "สร้างแกลเลอรี่ที่มีหลายโมเดล"
+
+#: build/dashboard.js:1
+msgid "Add 3D models for each variant for the WooCommerce product"
+msgstr "เพิ่มโมเดล 3 มิติสำหรับแต่ละรูปแบบของสินค้า WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Show different models for each variant."
+msgstr "แสดงโมเดลที่แตกต่างกันสำหรับแต่ละรูปแบบสินค้า"
+
+#: build/dashboard.js:1
+msgid "Adjust lighting, shadow intensity, and exposure"
+msgstr "ปรับแสง ความเข้มของเงา และค่าการรับแสง"
+
+#: build/dashboard.js:1
+msgid "Control lighting and visual effects."
+msgstr "ควบคุมแสงและเอฟเฟกต์ภาพ"
+
+#: build/dashboard.js:1
+msgid "Enable or disable auto-rotate, and autoplay"
+msgstr "เปิดหรือปิดการหมุนอัตโนมัติและการเล่นอัตโนมัติ"
+
+#: build/dashboard.js:1
+msgid "More control over viewer behavior."
+msgstr "ควบคุมการทำงานของโปรแกรมดูได้มากขึ้น"
+
+#: build/dashboard.js:1
+msgid "Set a custom camera angle for the perfect first impression"
+msgstr "ตั้งค่ามุมกล้องที่กำหนดเองเพื่อความประทับใจแรกที่สมบูรณ์แบบ"
+
+#: build/dashboard.js:1
+msgid "Create the best initial view for your audience."
+msgstr "สร้างมุมมองเริ่มต้นที่ดีที่สุดสำหรับผู้ชมของคุณ"
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions"
+msgstr "รวมส่วนขยาย Premium ทั้งหมด"
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WooCommerce"
+msgstr "ตัวปรับแต่งสินค้า 3 มิติสำหรับ WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Cloud storage extension"
+msgstr "ส่วนขยายพื้นที่เก็บข้อมูลบนคลาวด์"
+
+#: build/dashboard.js:1
+msgid "Hotspots and annotations"
+msgstr "ฮอตสปอตและคำอธิบายเพิ่มเติม"
+
+#: build/dashboard.js:1
+msgid "Point out product details."
+msgstr "ชี้จุดรายละเอียดของสินค้า"
+
+#: build/dashboard.js:1
+msgid "Several 3D models in one viewer gallery"
+msgstr "โมเดล 3 มิติหลายรายการในแกลเลอรี่โปรแกรมดูเดียว"
+
+#: build/dashboard.js:1
+msgid "A different 3D model for each WooCommerce variation"
+msgstr "โมเดล 3 มิติที่แตกต่างกันสำหรับแต่ละรูปแบบสินค้าของ WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Auto-rotate and autoplay"
+msgstr "หมุนอัตโนมัติและเล่นอัตโนมัติ"
+
+#: build/dashboard.js:1
+msgid "A custom camera angle for the first view"
+msgstr "มุมกล้องที่กำหนดเองสำหรับมุมมองแรก"
+
+#: build/dashboard.js:1
+msgid "Full viewer settings in the Elementor widget"
+msgstr "การตั้งค่าโปรแกรมดูแบบครบถ้วนในวิดเจ็ต Elementor"
+
+#: build/dashboard.js:1
+msgid "Tone mapping and textures"
+msgstr "Tone mapping และพื้นผิว"
+
+#: build/dashboard.js:1
+msgid "Saved viewer presets"
+msgstr "ค่าตั้งล่วงหน้าของโปรแกรมดูที่บันทึกไว้"
+
+#: build/dashboard.js:1
+msgid "Visitors on supported phones place the model in their own room, and desktop visitors scan a QR code to open it on their phone."
+msgstr "ผู้เข้าชมที่ใช้โทรศัพท์ที่รองรับสามารถวางโมเดลในห้องของตนเองได้ ส่วนผู้เข้าชมบนคอมพิวเตอร์สามารถสแกนรหัส QR เพื่อเปิดบนโทรศัพท์"
+
+#: build/dashboard.js:1
+msgid "3D models on WooCommerce product pages"
+msgstr "โมเดล 3 มิติบนหน้าสินค้าของ WooCommerce"
+
+#: build/dashboard.js:1
+msgid "3D models on FluentCart product pages"
+msgstr "โมเดล 3 มิติบนหน้าสินค้าของ FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan marketplaces"
+msgstr "ตลาดสินค้า Dokan"
+
+#: build/dashboard.js:1
+msgid "Vendors add 3D models to their own products."
+msgstr "ผู้ขายเพิ่มโมเดล 3 มิติให้กับสินค้าของตนเอง"
+
+#: build/dashboard.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX and more"
+msgstr "GLB, GLTF, OBJ, STL, FBX และอื่น ๆ"
+
+#: build/dashboard.js:1
+msgid "Gutenberg block, shortcode and Elementor widget"
+msgstr "บล็อก Gutenberg, shortcode และวิดเจ็ต Elementor"
+
+#: build/dashboard.js:1
+msgid "Rotate, pan and zoom by mouse or touch"
+msgstr "หมุน เลื่อน และซูมด้วยเมาส์หรือการสัมผัส"
+
+#: build/dashboard.js:1
+msgid "Lighting, shadow intensity and exposure controls"
+msgstr "การควบคุมแสง ความเข้มของเงา และค่าการรับแสง"
+
+#: build/dashboard.js:1
+msgid "Lazy loading"
+msgstr "การโหลดแบบ Lazy"
+
+#: build/dashboard.js:1
+msgid "Models load only when they scroll into view."
+msgstr "โมเดลจะโหลดเมื่อเลื่อนมาถึงเท่านั้น"
+
+#: build/dashboard.js:1
+msgid "Load models from an external URL"
+msgstr "โหลดโมเดลจาก URL ภายนอก"
+
+#: build/dashboard.js:1
+msgid "A poster image while the model loads"
+msgstr "รูปใบปิดขณะโหลดโมเดล"
+
+#: build/dashboard.js:1
+msgid "Loading progress as a percentage"
+msgstr "ความคืบหน้าการโหลดเป็นเปอร์เซ็นต์"
+
+#: build/dashboard.js:1
+msgid "In the Gutenberg block and Elementor widget."
+msgstr "ในบล็อก Gutenberg และวิดเจ็ต Elementor"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %d%%"
+msgstr "ประหยัด %d%%"
+
+#: build/dashboard.js:1
+msgid "Billing period"
+msgstr "รอบการเรียกเก็บเงิน"
+
+#: build/dashboard.js:1
+msgid "Monthly"
+msgstr "รายเดือน"
+
+#: build/dashboard.js:1
+msgid "Yearly"
+msgstr "รายปี"
+
+#: build/dashboard.js:1
+msgid "Lifetime"
+msgstr "ตลอดชีพ"
+
+#: build/dashboard.js:1
+msgid "/ mo"
+msgstr "/ เดือน"
+
+#: build/dashboard.js:1
+msgid "/ yr"
+msgstr "/ ปี"
+
+#: build/dashboard.js:1
+msgid "one-time"
+msgstr "ครั้งเดียว"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %s"
+msgstr "ประหยัด %s"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Billed yearly • %s/mo"
+msgstr "เรียกเก็บเงินรายปี • %s/เดือน"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "≈ %s per site"
+msgstr "≈ %s ต่อเว็บ"
+
+#: build/dashboard.js:1
+msgid "Billed monthly, cancel anytime."
+msgstr "เรียกเก็บเงินรายเดือน ยกเลิกได้ทุกเมื่อ"
+
+#: build/dashboard.js:1
+msgid "One-time payment, pay once forever."
+msgstr "ชำระครั้งเดียว ใช้ได้ตลอดไป"
+
+#: build/dashboard.js:1
+msgid "Most Popular"
+msgstr "ยอดนิยมที่สุด"
+
+#: build/dashboard.js:1
+msgid "Includes some awesome premium features."
+msgstr "รวมคุณสมบัติ Premium ที่ยอดเยี่ยมบางส่วน"
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions."
+msgstr "รวมส่วนขยาย Premium ทั้งหมด"
+
+#: build/dashboard.js:1
+msgid "Number of sites"
+msgstr "จำนวนเว็บ"
+
+#: build/dashboard.js:1
+msgid "Single Site"
+msgstr "เว็บเดียว"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] "%d เว็บ"
+
+#: build/dashboard.js:1
+msgid "Unlimited Sites"
+msgstr "ไม่จำกัดจำนวนเว็บ"
+
+#: build/dashboard.js:1
+msgid "if paid monthly"
+msgstr "หากชำระรายเดือน"
+
+#: build/dashboard.js:1
+msgid "Buy Now"
+msgstr "ซื้อเลย"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Absolutely. Every plan is backed by a %d days no-questions-asked money-back guarantee."
+msgstr "แน่นอน ทุกแผนมาพร้อมการรับประกันคืนเงินภายใน %d วัน โดยไม่มีคำถามใด ๆ"
+
+#: build/dashboard.js:1
+msgid "Can I upgrade my plan later?"
+msgstr "ฉันสามารถอัปเกรดแผนในภายหลังได้หรือไม่?"
+
+#: build/dashboard.js:1
+msgid "Yes — you can upgrade any time from your account. We prorate the difference automatically."
+msgstr "ได้ — คุณสามารถอัปเกรดได้ทุกเมื่อจากบัญชีของคุณ เราจะคำนวณส่วนต่างตามสัดส่วนให้โดยอัตโนมัติ"
+
+#: build/dashboard.js:1
+msgid "What happens after my license expires?"
+msgstr "จะเกิดอะไรขึ้นหลังจากใบอนุญาตของฉันหมดอายุ?"
+
+#: build/dashboard.js:1
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
+msgstr "ปลั๊กอินยังคงใช้งานได้ตลอดไป คุณจะเสียสิทธิ์เข้าถึงเฉพาะคุณสมบัติ Premium การอัปเดต และการสนับสนุนแบบ Premium เท่านั้น เว้นแต่คุณจะต่ออายุ"
+
+#: build/dashboard.js:1
+msgid "Do you offer refunds?"
+msgstr "มีการคืนเงินหรือไม่?"
+
+#: build/dashboard.js:1
+msgid "Frequently asked questions"
+msgstr "คำถามที่พบบ่อย"
+
+#: build/dashboard.js:1
+msgid "Find quick answers to common questions about our pricing and plans."
+msgstr "ค้นหาคำตอบอย่างรวดเร็วสำหรับคำถามที่พบบ่อยเกี่ยวกับราคาและแผนของเรา"
+
+#: build/dashboard.js:1
+msgid "Loading the latest pricing…"
+msgstr "กำลังโหลดราคาล่าสุด…"
+
+#: build/dashboard.js:1
+msgid "Pricing could not be loaded. Check your connection and reload this page."
+msgstr "ไม่สามารถโหลดราคาได้ โปรดตรวจสอบการเชื่อมต่อของคุณแล้วโหลดหน้านี้ใหม่"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d days money back"
+msgstr "คืนเงินภายใน %d วัน"
+
+#: build/dashboard.js:1
+msgid "Risk-free purchase"
+msgstr "ซื้อได้อย่างไร้ความเสี่ยง"
+
+#: build/dashboard.js:1
+msgid "Plugin updates"
+msgstr "การอัปเดตปลั๊กอิน"
+
+#: build/dashboard.js:1
+msgid "On every plan"
+msgstr "ในทุกแผน"
+
+#: build/dashboard.js:1
+msgid "Priority support"
+msgstr "การสนับสนุนแบบให้ความสำคัญก่อน"
+
+#: build/dashboard.js:1
+msgid "Get help when you need it"
+msgstr "รับความช่วยเหลือเมื่อคุณต้องการ"
+
+#: build/dashboard.js:1
+msgid "Secure checkout"
+msgstr "ชำระเงินอย่างปลอดภัย"
+
+#: build/dashboard.js:1
+msgid "Powered by Freemius"
+msgstr "ขับเคลื่อนโดย Freemius"
+
+#: build/dashboard.js:1
+msgid "Pick the plan that fits your project"
+msgstr "เลือกแผนที่เหมาะกับโปรเจกต์ของคุณ"
+
+#: build/dashboard.js:1
+msgid "Unlock more features, get better control and take your 3D viewer experience to the next level. Choose a plan that works for you."
+msgstr "ปลดล็อกคุณสมบัติเพิ่มเติม ควบคุมได้ดียิ่งขึ้น และยกระดับประสบการณ์การใช้โปรแกรมดู 3 มิติของคุณ เลือกแผนที่เหมาะกับคุณ"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Included"
+msgstr "รวมอยู่แล้ว"
+
+#: build/dashboard.js:1
+msgid "Not included"
+msgstr "ไม่รวม"
+
+#: build/dashboard.js:1
+msgid "Free"
+msgstr "ฟรี"
+
+#: build/dashboard.js:1
+msgid "Essential features to get you started."
+msgstr "คุณสมบัติที่จำเป็นสำหรับการเริ่มต้น"
+
+#: build/dashboard.js:1
+msgid "/ forever"
+msgstr "/ ตลอดไป"
+
+#: build/dashboard.js:1
+msgid "Includes core 3D viewer mechanics"
+msgstr "รวมความสามารถพื้นฐานของโปรแกรมดู 3 มิติ"
+
+#: build/dashboard.js:1
+msgid "You Already Have It"
+msgstr "คุณมีอยู่แล้ว"
+
+#: build/dashboard.js:1
+msgid "Advanced features and priority support for professionals."
+msgstr "คุณสมบัติขั้นสูงและการสนับสนุนแบบให้ความสำคัญก่อนสำหรับมืออาชีพ"
+
+#: build/dashboard.js:1
+msgid "Unlocks all Pro features instantly"
+msgstr "ปลดล็อกคุณสมบัติ Pro ทั้งหมดทันที"
+
+#: build/dashboard.js:1
+msgid "Get Pro Now →"
+msgstr "รับ Pro เลย →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See exactly what unlocks when you upgrade. %d feature is exclusive to Pro."
+msgid_plural "See exactly what unlocks when you upgrade. %d features are exclusive to Pro."
+msgstr[0] "ดูว่ามีอะไรถูกปลดล็อกบ้างเมื่อคุณอัปเกรด มี %d คุณสมบัติที่มีเฉพาะใน Pro"
+
+#: build/dashboard.js:1
+msgid "Free vs Pro at a glance"
+msgstr "เปรียบเทียบรุ่นฟรีกับ Pro แบบรวดเร็ว"
+
+#: build/dashboard.js:1
+msgid "See exactly what unlocks when you upgrade."
+msgstr "ดูว่ามีอะไรถูกปลดล็อกบ้างเมื่อคุณอัปเกรด"
+
+#: build/dashboard.js:1
+msgid "Feature Breakdown"
+msgstr "รายละเอียดคุณสมบัติ"
+
+#: build/dashboard.js:1
+msgid "Compare what's included in Free and Pro plans."
+msgstr "เปรียบเทียบสิ่งที่รวมอยู่ในแผนฟรีและแผน Pro"
+
+#: build/dashboard.js:1
+msgid "Search features..."
+msgstr "ค้นหาคุณสมบัติ..."
+
+#: build/dashboard.js:1
+msgid "Search features"
+msgstr "ค้นหาคุณสมบัติ"
+
+#: build/dashboard.js:1
+msgid "Free vs Pro features"
+msgstr "คุณสมบัติของรุ่นฟรีเทียบกับ Pro"
+
+#: build/dashboard.js:1
+msgid "FEATURE"
+msgstr "คุณสมบัติ"
+
+#: build/dashboard.js:1
+msgid "FREE"
+msgstr "ฟรี"
+
+#: build/dashboard.js:1
+msgid "PRO"
+msgstr "PRO"
+
+#: build/dashboard.js:1
+msgid "Pro only"
+msgstr "เฉพาะ Pro"
+
+#: build/dashboard.js:1
+msgid "No features match your search."
+msgstr "ไม่มีคุณสมบัติที่ตรงกับการค้นหาของคุณ"
+
+#: build/dashboard.js:1
+msgid "Activated"
+msgstr "เปิดใช้งานแล้ว"
+
+#: build/dashboard.js:1
+msgid "Activate"
+msgstr "เปิดใช้งาน"
+
+#: build/dashboard.js:1
+msgid "Activating…"
+msgstr "กำลังเปิดใช้งาน…"
+
+#: build/dashboard.js:1
+msgid "Installing…"
+msgstr "กำลังติดตั้ง…"
+
+#: build/dashboard.js:1
+msgid "Failed"
+msgstr "ล้มเหลว"
+
+#: build/dashboard.js:1
+msgid "Install & Activate"
+msgstr "ติดตั้งและเปิดใช้งาน"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Rated %s out of 5"
+msgstr "ให้คะแนน %s ตั้งแต่ 1-5 คะแนน"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s downloads"
+msgstr "ดาวน์โหลด %s ครั้ง"
+
+#: build/dashboard.js:1
+msgid "Active"
+msgstr "เปิดใช้งาน"
+
+#: build/dashboard.js:1
+msgid "Learn More"
+msgstr "ศึกษาเพิ่มเติม"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d free plugin"
+msgid_plural "%d free plugins"
+msgstr[0] "ปลั๊กอินฟรี %d ตัว"
+
+#: build/dashboard.js:1
+msgid "Inactive"
+msgstr "ไม่ทำงาน"
+
+#: build/dashboard.js:1
+msgid "Available"
+msgstr "พร้อมใช้งาน"
+
+#: build/dashboard.js:1
+msgid "Popular"
+msgstr "ยอดนิยม"
+
+#: build/dashboard.js:1
+msgid "Top Rated"
+msgstr "คะแนนสูงสุด"
+
+#: build/dashboard.js:1
+msgid "A–Z"
+msgstr "A–Z"
+
+#: build/dashboard.js:1
+msgid "Made by bPlugins"
+msgstr "สร้างโดย bPlugins"
+
+#: build/dashboard.js:1
+msgid "Discover more plugins from our team"
+msgstr "ค้นพบปลั๊กอินอื่น ๆ จากทีมของเรา"
+
+#: build/dashboard.js:1
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Install any of them with a single click."
+msgstr "ปลั๊กอิน WordPress ที่สร้างสรรค์อย่างพิถีพิถันด้วยความใส่ใจและคุณภาพระดับเดียวกัน ติดตั้งปลั๊กอินใดก็ได้ในคลิกเดียว"
+
+#: build/dashboard.js:1
+msgid "One-Click Install"
+msgstr "ติดตั้งในคลิกเดียว"
+
+#: build/dashboard.js:1
+msgid "On WordPress.org"
+msgstr "บน WordPress.org"
+
+#: build/dashboard.js:1
+msgid "Sort plugins"
+msgstr "เรียงปลั๊กอิน"
+
+#: build/dashboard.js:1
+msgid "Search plugins..."
+msgstr "ค้นหาปลั๊กอิน..."
+
+#: build/dashboard.js:1
+msgid "Search plugins"
+msgstr "ค้นหาปลั๊กอิน"
+
+#: build/dashboard.js:1
+msgid "Filter plugins"
+msgstr "กรองปลั๊กอิน"
+
+#: build/dashboard.js:1
+msgid "Fetching plugins from the WordPress directory…"
+msgstr "กำลังดึงข้อมูลปลั๊กอินจากไดเรกทอรีของ WordPress…"
+
+#: build/dashboard.js:1
+msgid "No plugins match. Try a different keyword."
+msgstr "ไม่มีปลั๊กอินที่ตรงกัน ลองใช้คำค้นอื่น"
+
+#: build/dashboard.js:1
+msgid "Looking for 3D Viewer extensions?"
+msgstr "กำลังมองหาส่วนขยายของ 3D Viewer อยู่หรือไม่?"
+
+#: build/dashboard.js:1
+msgid "Premium add-ons for 3D Viewer, each with its own license."
+msgstr "ส่วนเสริม Premium สำหรับ 3D Viewer แต่ละรายการมีใบอนุญาตของตัวเอง"
+
+#: build/dashboard.js:1
+msgid "Read the documentation"
+msgstr "อ่านเอกสารประกอบ"
+
+#: build/dashboard.js:1
+msgid "Open Extensions"
+msgstr "เปิดส่วนขยาย"
+
+#: build/dashboard.js:1
+msgid "Uploading…"
+msgstr "กำลังอัปโหลด…"
+
+#: build/dashboard.js:1
+msgid "Upload Module"
+msgstr "อัปโหลดโมดูล"
+
+#: build/dashboard.js:1
+msgid "Install a module from a .zip file."
+msgstr "ติดตั้งโมดูลจากไฟล์ .zip"
+
+#: build/dashboard.js:1
+msgid "Reload required"
+msgstr "ต้องโหลดหน้าใหม่"
+
+#: build/dashboard.js:1
+msgid "Later"
+msgstr "ภายหลัง"
+
+#: build/dashboard.js:1
+msgid "Reload now"
+msgstr "โหลดใหม่ตอนนี้"
+
+#: build/dashboard.js:1
+msgid "Incompatible"
+msgstr "เข้ากันไม่ได้"
+
+#: build/dashboard.js:1
+msgid "Missing dependency"
+msgstr "ขาดส่วนประกอบที่จำเป็น"
+
+#: build/dashboard.js:1
+msgid "Unlicensed"
+msgstr "ไม่มีใบอนุญาต"
+
+#: build/dashboard.js:1
+msgid "Error"
+msgstr "ผิดพลาด"
+
+#: build/dashboard.js:1
+msgid "Installed"
+msgstr "ติดตั้งแล้ว"
+
+#: build/dashboard.js:1
+msgid "Premium"
+msgstr "Premium"
+
+#: build/dashboard.js:1
+msgid "Requires a Pro license."
+msgstr "ต้องใช้ใบอนุญาต Pro"
+
+#: build/dashboard.js:1
+msgid "Premium add-on."
+msgstr "ส่วนเสริม Premium"
+
+#: build/dashboard.js:1
+msgid "Free add-on."
+msgstr "ส่วนเสริมฟรี"
+
+#: build/dashboard.js:1
+msgid "Manage in Plugins"
+msgstr "จัดการในหน้าปลั๊กอิน"
+
+#: build/dashboard.js:1
+msgid "Processing…"
+msgstr "กำลังดำเนินการ…"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Buy Now · %s"
+msgstr "ซื้อเลย · %s"
+
+#: build/dashboard.js:1
+msgid "Install"
+msgstr "ติดตั้ง"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "by %s"
+msgstr "โดย %s"
+
+#: build/dashboard.js:1
+msgid "Requires:"
+msgstr "ต้องการ:"
+
+#: build/dashboard.js:1
+msgid "Available with a 3D Viewer Pro license."
+msgstr "ใช้งานได้ด้วยใบอนุญาต 3D Viewer Pro"
+
+#: build/dashboard.js:1
+msgid "Enabled"
+msgstr "เปิดใช้งาน"
+
+#: build/dashboard.js:1
+msgid "Disabled"
+msgstr "ปิดการใช้งาน"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Enable %s"
+msgstr "เปิดใช้งาน %s"
+
+#: build/dashboard.js:1
+msgid "Deactivate license"
+msgstr "ปิดการใช้งานใบอนุญาต"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "License key for %s"
+msgstr "คีย์ใบอนุญาตสำหรับ %s"
+
+#: build/dashboard.js:1
+msgid "Enter license key"
+msgstr "ใส่คีย์ใบอนุญาต"
+
+#: build/dashboard.js:1
+msgid "Buy license"
+msgstr "ซื้อใบอนุญาต"
+
+#: build/dashboard.js:1
+msgid "Bundled with the plugin, so it cannot be deleted."
+msgstr "มาพร้อมกับปลั๊กอิน จึงไม่สามารถลบได้"
+
+#: build/dashboard.js:1
+msgid "Bundled"
+msgstr "มาพร้อมปลั๊กอิน"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Delete %s?"
+msgstr "ลบ %s หรือไม่?"
+
+#: build/dashboard.js:1
+msgid "Deleting…"
+msgstr "กำลังลบ…"
+
+#: build/dashboard.js:1
+msgid "Delete"
+msgstr "ลบ"
+
+#: build/dashboard.js:1
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+#: build/dashboard.js:1
+msgid "Included in your Max plan."
+msgstr "รวมอยู่ในแผน Max ของคุณ"
+
+#: build/dashboard.js:1
+msgid "Could not load the extensions list."
+msgstr "ไม่สามารถโหลดรายการส่วนขยายได้"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s enabled. Reload the page for this to take effect."
+msgstr "เปิดใช้งาน %s แล้ว โปรดโหลดหน้าใหม่เพื่อให้มีผล"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s disabled. Reload the page for this to take effect."
+msgstr "ปิดการใช้งาน %s แล้ว โปรดโหลดหน้าใหม่เพื่อให้มีผล"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed and active."
+msgstr "ติดตั้งและเปิดใช้งาน %s แล้ว"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Enable it to use it."
+msgstr "ติดตั้ง %s แล้ว โปรดเปิดใช้งานเพื่อใช้งาน"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Activate it to use it."
+msgstr "ติดตั้ง %s แล้ว โปรดเปิดใช้งานเพื่อใช้งาน"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be installed."
+msgstr "ไม่สามารถติดตั้ง %s ได้"
+
+#: build/dashboard.js:1
+msgid "The license request failed."
+msgstr "การร้องขอใบอนุญาตล้มเหลว"
+
+#: build/dashboard.js:1
+msgid "License deactivated."
+msgstr "ปิดการใช้งานใบอนุญาตแล้ว"
+
+#: build/dashboard.js:1
+msgid "License activated."
+msgstr "เปิดใช้งานใบอนุญาตแล้ว"
+
+#: build/dashboard.js:1
+msgid "This license has expired. Renew it to activate the extension."
+msgstr "ใบอนุญาตนี้หมดอายุแล้ว โปรดต่ออายุเพื่อเปิดใช้งานส่วนขยาย"
+
+#: build/dashboard.js:1
+msgid "That key could not be activated. Check it and try again."
+msgstr "ไม่สามารถเปิดใช้งานคีย์นั้นได้ โปรดตรวจสอบแล้วลองอีกครั้ง"
+
+#: build/dashboard.js:1
+msgid "The license is not active yet. Reload if it does not appear."
+msgstr "ใบอนุญาตยังไม่เปิดใช้งาน โปรดโหลดหน้าใหม่หากยังไม่ปรากฏ"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Module"
+msgid_plural "%d Modules"
+msgstr[0] "%d โมดูล"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Extension"
+msgid_plural "%d Extensions"
+msgstr[0] "%d ส่วนขยาย"
+
+#: build/dashboard.js:1
+msgid "Modules"
+msgstr "โมดูล"
+
+#: build/dashboard.js:1
+msgid "Supercharge Your 3D Viewer"
+msgstr "เพิ่มพลังให้ 3D Viewer ของคุณ"
+
+#: build/dashboard.js:1
+msgid "Add features to 3D Viewer without installing another plugin. Modules use your 3D Viewer license."
+msgstr "เพิ่มคุณสมบัติให้กับ 3D Viewer โดยไม่ต้องติดตั้งปลั๊กอินอื่น โมดูลใช้ใบอนุญาต 3D Viewer ของคุณ"
+
+#: build/dashboard.js:1
+msgid "Extend 3D Viewer with powerful add-ons. Each extension manages its own license independently."
+msgstr "ขยายความสามารถของ 3D Viewer ด้วยส่วนเสริมที่ทรงพลัง ส่วนขยายแต่ละรายการจัดการใบอนุญาตของตัวเองแยกกัน"
+
+#: build/dashboard.js:1
+msgid "Included in Max"
+msgstr "รวมอยู่ในแผน Max"
+
+#: build/dashboard.js:1
+msgid "Plugin License"
+msgstr "ใบอนุญาตปลั๊กอิน"
+
+#: build/dashboard.js:1
+msgid "Own License Each"
+msgstr "แต่ละรายการมีใบอนุญาตของตัวเอง"
+
+#: build/dashboard.js:1
+msgid "Extensions and modules"
+msgstr "ส่วนขยายและโมดูล"
+
+#: build/dashboard.js:1
+msgid "Refresh"
+msgstr "รีเฟรช"
+
+#: build/dashboard.js:1
+msgid "Search modules..."
+msgstr "ค้นหาโมดูล..."
+
+#: build/dashboard.js:1
+msgid "Search extensions..."
+msgstr "ค้นหาส่วนขยาย..."
+
+#: build/dashboard.js:1
+msgid "Search modules"
+msgstr "ค้นหาโมดูล"
+
+#: build/dashboard.js:1
+msgid "Search extensions"
+msgstr "ค้นหาส่วนขยาย"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is uploaded."
+msgstr "อัปโหลด %s แล้ว"
+
+#: build/dashboard.js:1
+msgid "Module uploaded."
+msgstr "อัปโหลดโมดูลแล้ว"
+
+#: build/dashboard.js:1
+msgid "The module could not be uploaded."
+msgstr "ไม่สามารถอัปโหลดโมดูลได้"
+
+#: build/dashboard.js:1
+msgid "Filter modules"
+msgstr "กรองโมดูล"
+
+#: build/dashboard.js:1
+msgid "Filter extensions"
+msgstr "กรองส่วนขยาย"
+
+#: build/dashboard.js:1
+msgid "No modules match. Try a different filter or keyword."
+msgstr "ไม่มีโมดูลที่ตรงกัน ลองใช้ตัวกรองหรือคำค้นอื่น"
+
+#: build/dashboard.js:1
+msgid "No modules are available yet."
+msgstr "ยังไม่มีโมดูลที่พร้อมใช้งาน"
+
+#: build/dashboard.js:1
+msgid "No extensions match. Try a different filter or keyword."
+msgstr "ไม่มีส่วนขยายที่ตรงกัน ลองใช้ตัวกรองหรือคำค้นอื่น"
+
+#: build/dashboard.js:1
+msgid "No extensions are available yet."
+msgstr "ยังไม่มีส่วนขยายที่พร้อมใช้งาน"
+
+#: build/dashboard.js:1
+msgid "The change could not be saved."
+msgstr "ไม่สามารถบันทึกการเปลี่ยนแปลงได้"
+
+#: build/dashboard.js:1
+msgid "Checkout is unavailable."
+msgstr "การชำระเงินไม่พร้อมใช้งาน"
+
+#: build/dashboard.js:1
+msgid "Checkout failed to open."
+msgstr "ไม่สามารถเปิดหน้าชำระเงินได้"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is deleted."
+msgstr "ลบ %s แล้ว"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be deleted."
+msgstr "ไม่สามารถลบ %s ได้"
+
+#: build/dashboard.js:1
+msgid "Need help with extensions?"
+msgstr "ต้องการความช่วยเหลือเกี่ยวกับส่วนขยาย?"
+
+#: build/dashboard.js:1
+msgid "Check out our <a>documentation</a> or contact our support team for assistance."
+msgstr "ดู<a>เอกสารประกอบ</a>ของเรา หรือติดต่อทีมสนับสนุนของเราเพื่อขอความช่วยเหลือ"
+
+#: build/dashboard.js:1
+msgid "Add a 3D Model Viewer to WordPress with One Block"
+msgstr "เพิ่มโปรแกรมดูโมเดล 3 มิติใน WordPress ด้วยบล็อกเดียว"
+
+#: build/dashboard.js:1
+msgid "Add one block, pick one model file, and visitors can spin it right away."
+msgstr "เพิ่มบล็อกหนึ่งบล็อก เลือกไฟล์โมเดลหนึ่งไฟล์ แล้วผู้เข้าชมก็หมุนดูได้ทันที"
+
+#: build/dashboard.js:1
+msgid "Getting started"
+msgstr "เริ่มต้นใช้งาน"
+
+#: build/dashboard.js:1
+msgid "Camera Controls: Starting View, Reset and Lock"
+msgstr "การควบคุมกล้อง: มุมมองเริ่มต้น การล้างค่า และการล็อก"
+
+#: build/dashboard.js:1
+msgid "Choose the angle a model opens on and stop visitors flipping it upside down."
+msgstr "เลือกมุมที่โมเดลจะเปิดขึ้นมา และป้องกันไม่ให้ผู้เข้าชมพลิกโมเดลกลับหัว"
+
+#: build/dashboard.js:1
+msgid "Camera & controls"
+msgstr "กล้องและการควบคุม"
+
+#: build/dashboard.js:1
+msgid "Customise Your 3D Viewer Control Layout"
+msgstr "ปรับแต่งเค้าโครงปุ่มควบคุมของโปรแกรมดู 3 มิติของคุณ"
+
+#: build/dashboard.js:1
+msgid "Rename, resize, reorder and move all seven viewer buttons."
+msgstr "เปลี่ยนชื่อ ปรับขนาด เรียงลำดับใหม่ และย้ายปุ่มทั้งเจ็ดของโปรแกรมดู"
+
+#: build/dashboard.js:1
+msgid "HDR Lighting for 3D Models: Compare Four Setups"
+msgstr "การจัดแสง HDR สำหรับโมเดล 3 มิติ: เปรียบเทียบสี่แบบ"
+
+#: build/dashboard.js:1
+msgid "See one toy car under four lighting setups, from default light to studio HDR."
+msgstr "ดูรถของเล่นคันเดียวภายใต้การจัดแสงสี่แบบ ตั้งแต่แสงเริ่มต้นไปจนถึง HDR แบบสตูดิโอ"
+
+#: build/dashboard.js:1
+msgid "Choose a Style for Your 3D Model Hotspots"
+msgstr "เลือกสไตล์สำหรับฮอตสปอตของโมเดล 3 มิติของคุณ"
+
+#: build/dashboard.js:1
+msgid "Compare four hotspot styles on the same chair, from plain text tags to hover cards."
+msgstr "เปรียบเทียบสไตล์ฮอตสปอตสี่แบบบนเก้าอี้ตัวเดียวกัน ตั้งแต่ป้ายข้อความธรรมดาไปจนถึงการ์ดที่แสดงเมื่อวางเมาส์"
+
+#: build/dashboard.js:1
+msgid "Show Image and Video Hotspots on a 3D Model"
+msgstr "แสดงฮอตสปอตรูปภาพและวิดีโอบนโมเดล 3 มิติ"
+
+#: build/dashboard.js:1
+msgid "Click pins on a watch to open a close-up photo, play a video or follow a link."
+msgstr "กดหมุดบนนาฬิกาเพื่อเปิดภาพถ่ายระยะใกล้ เล่นวิดีโอ หรือไปยังลิงก์"
+
+#: build/dashboard.js:1
+msgid "Create an Interactive 3D Product Tour in WordPress"
+msgstr "สร้างทัวร์สินค้า 3 มิติแบบอินเทอร์แอกทีฟใน WordPress"
+
+#: build/dashboard.js:1
+msgid "Click numbered stops and the camera glides to each close-up in the order you set."
+msgstr "กดจุดหยุดที่มีหมายเลข แล้วกล้องจะเคลื่อนไปยังภาพระยะใกล้แต่ละจุดตามลำดับที่คุณกำหนด"
+
+#: build/dashboard.js:1
+msgid "AR Product Viewer for WordPress: See It in Your Room"
+msgstr "โปรแกรมดูสินค้า AR สำหรับ WordPress: ดูในห้องของคุณ"
+
+#: build/dashboard.js:1
+msgid "Check the sofa’s size with a ruler, then place it true to size on your floor."
+msgstr "ตรวจสอบขนาดของโซฟาด้วยไม้บรรทัด แล้ววางตามขนาดจริงบนพื้นของคุณ"
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WordPress With 5 Colourways"
+msgstr "ตัวปรับแต่งสินค้า 3 มิติสำหรับ WordPress พร้อม 5 ชุดสี"
+
+#: build/dashboard.js:1
+msgid "Switch a sofa between five colourways with no page reloads, all from one 3.1 MB file."
+msgstr "สลับโซฟาระหว่างห้าชุดสีโดยไม่ต้องโหลดหน้าใหม่ ทั้งหมดจากไฟล์เดียวขนาด 3.1 MB"
+
+#: build/dashboard.js:1
+msgid "Variants & textures"
+msgstr "รูปแบบต่าง ๆ และพื้นผิว"
+
+#: build/dashboard.js:1
+msgid "Play Animated 3D Models With Clickable Pins"
+msgstr "เล่นโมเดล 3 มิติที่มีภาพเคลื่อนไหวด้วยหมุดที่กดได้"
+
+#: build/dashboard.js:1
+msgid "Watch a bee animate, switch its animations from a dropdown, or click a pin to play one."
+msgstr "ดูผึ้งเคลื่อนไหว สลับภาพเคลื่อนไหวจากเมนูดรอปดาวน์ หรือกดหมุดเพื่อเล่นภาพเคลื่อนไหว"
+
+#: build/dashboard.js:1
+msgid "Change 3D Model Colours Without Re-exporting the File"
+msgstr "เปลี่ยนสีโมเดล 3 มิติโดยไม่ต้องส่งออกไฟล์ใหม่"
+
+#: build/dashboard.js:1
+msgid "Give one model three different colours from inside WordPress, with no Blender needed."
+msgstr "ให้โมเดลเดียวมีสามสีที่แตกต่างกันจากภายใน WordPress โดยไม่ต้องใช้ Blender"
+
+#: build/dashboard.js:1
+msgid "3D Model Gallery for WordPress: Many Models, One Viewer"
+msgstr "แกลเลอรี่โมเดล 3 มิติสำหรับ WordPress: หลายโมเดล โปรแกรมดูเดียว"
+
+#: build/dashboard.js:1
+msgid "Browse a lamp, a chair and a sofa in one viewer using thumbnails or arrows."
+msgstr "ดูโคมไฟ เก้าอี้ และโซฟาในโปรแกรมดูเดียวโดยใช้รูปขนาดเล็กหรือลูกศร"
+
+#: build/dashboard.js:1
+msgid "Galleries"
+msgstr "แกลเลอรี่"
+
+#: build/dashboard.js:1
+msgid "Fast-Loading 3D Models on Mobile With a Poster Image"
+msgstr "โมเดล 3 มิติที่โหลดเร็วบนมือถือด้วยรูปใบปิด"
+
+#: build/dashboard.js:1
+msgid "Phones get a light 322 KB poster image instead of a 9.6 MB 3D model."
+msgstr "โทรศัพท์จะได้รับรูปใบปิดขนาดเบาเพียง 322 KB แทนโมเดล 3 มิติขนาด 9.6 MB"
+
+#: build/dashboard.js:1
+msgid "Performance & mobile"
+msgstr "ประสิทธิภาพและมือถือ"
+
+#: build/dashboard.js:1
+msgid "Show Real-World 3D Model Dimensions in WordPress"
+msgstr "แสดงขนาดจริงของโมเดล 3 มิติใน WordPress"
+
+#: build/dashboard.js:1
+msgid "See width, height and depth measured live, and how to fix a file made off-scale."
+msgstr "ดูความกว้าง ความสูง และความลึกที่วัดได้แบบสด และวิธีแก้ไขไฟล์ที่สร้างผิดสเกล"
+
+#: build/dashboard.js:1
+msgid "A WordPress STL Viewer for CAD and 3D Printing Files"
+msgstr "โปรแกรมดู STL สำหรับ WordPress สำหรับไฟล์ CAD และไฟล์งานพิมพ์ 3 มิติ"
+
+#: build/dashboard.js:1
+msgid "Show STL, STEP, OBJ and FBX files for free, with no conversion, in the Advanced viewer."
+msgstr "แสดงไฟล์ STL, STEP, OBJ และ FBX ได้ฟรี โดยไม่ต้องแปลงไฟล์ ในโปรแกรมดูขั้นสูง"
+
+#: build/dashboard.js:1
+msgid "Formats"
+msgstr "รูปแบบ"
+
+#: build/dashboard.js:1
+msgid "Build a Full-Width 3D Hero Section for WordPress"
+msgstr "สร้างส่วน Hero 3 มิติแบบเต็มความกว้างสำหรับ WordPress"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Fill the top of a page at %1$s of the screen height, or sit at %2$s beside text."
+msgstr "เต็มส่วนบนของหน้าที่ความสูง %1$s ของหน้าจอ หรือวางไว้ข้างข้อความที่ %2$s"
+
+#: build/dashboard.js:1
+msgid "Styling & embedding"
+msgstr "การจัดรูปแบบและการฝัง"
+
+#: build/dashboard.js:1
+msgid "Environment & Skybox Images for 3D Models in WordPress"
+msgstr "รูปสภาพแวดล้อมและ Skybox สำหรับโมเดล 3 มิติใน WordPress"
+
+#: build/dashboard.js:1
+msgid "Light a model with an HDR photo, then show it as the background. Both settings are in the free plugin."
+msgstr "ให้แสงกับโมเดลด้วยภาพถ่าย HDR แล้วแสดงภาพนั้นเป็นพื้นหลัง การตั้งค่าทั้งสองอย่างมีอยู่ในปลั๊กอินฟรี"
+
+#: build/dashboard.js:1
+msgid "Add the Block"
+msgstr "เพิ่มบล็อก"
+
+#: build/dashboard.js:1
+msgid "In the block editor, click <strong>+</strong> or type <strong>/3D Model Viewer</strong> to insert the block."
+msgstr "ในตัวแก้ไขบล็อก กด <strong>+</strong> หรือพิมพ์ <strong>/โปรแกรมดูโมเดล 3 มิติ</strong> เพื่อแทรกบล็อก"
+
+#: build/dashboard.js:1
+msgid "Open Editor"
+msgstr "เปิดตัวแก้ไข"
+
+#: build/dashboard.js:1
+msgid "Upload & Configure"
+msgstr "อัปโหลดและตั้งค่า"
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, auto-rotate, and lighting right in the block sidebar."
+msgstr "เพิ่มไฟล์ 3 มิติของคุณ (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> และอื่น ๆ) และปรับขนาด การควบคุมกล้อง การหมุนอัตโนมัติ และแสง ได้โดยตรงในแถบด้านข้างของบล็อก"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Publish"
+msgstr "เผยแพร่"
+
+#: build/dashboard.js:1
+msgid "Preview the interactive model, then publish your post or page."
+msgstr "ดูตัวอย่างโมเดลแบบอินเทอร์แอกทีฟ แล้วเผยแพร่เรื่องหรือหน้าของคุณ"
+
+#: build/dashboard.js:1
+msgid "Add the Widget"
+msgstr "เพิ่มวิดเจ็ต"
+
+#: build/dashboard.js:1
+msgid "Edit any page with Elementor, search the widget panel for <strong>Model Viewer</strong>, and drag it onto your layout."
+msgstr "แก้ไขหน้าใดก็ได้ด้วย Elementor ค้นหา <strong>โปรแกรมดูโมเดล</strong> ในแผงวิดเจ็ต แล้วลากไปวางบนเค้าโครงของคุณ"
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, and auto-rotate in the widget settings."
+msgstr "เพิ่มไฟล์ 3 มิติของคุณ (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> และอื่น ๆ) และปรับขนาด การควบคุมกล้อง และการหมุนอัตโนมัติในการตั้งค่าวิดเจ็ต"
+
+#: build/dashboard.js:1
+msgid "Fine-tune the layout, then click <strong>Publish</strong>."
+msgstr "ปรับแต่งเค้าโครงให้เรียบร้อย แล้วกด <strong>เผยแพร่</strong>"
+
+#: build/dashboard.js:1
+msgid "Create a 3D Model"
+msgstr "สร้างโมเดล 3 มิติ"
+
+#: build/dashboard.js:1
+msgid "Go to <strong>3D Viewer &rsaquo; Add New</strong>, upload your file, and publish the model."
+msgstr "ไปที่ <strong>3D Viewer &rsaquo; เพิ่มใหม่</strong> อัปโหลดไฟล์ของคุณ แล้วเผยแพร่โมเดล"
+
+#: build/dashboard.js:1
+msgid "Add New Model"
+msgstr "เพิ่มโมเดลใหม่"
+
+#: build/dashboard.js:1
+msgid "Copy the Shortcode"
+msgstr "คัดลอก Shortcode"
+
+#: build/dashboard.js:1
+msgid "Use the <strong>Copy Shortcode</strong> button on the model edit screen (or the <strong>ShortCode</strong> column in the models list) to grab its <code>[3d_viewer id=\"…\"]</code> code."
+msgstr "ใช้ปุ่ม <strong>คัดลอก Shortcode</strong> บนหน้าจอแก้ไขโมเดล (หรือคอลัมน์ <strong>ShortCode</strong> ในรายการโมเดล) เพื่อนำโค้ด <code>[3d_viewer id=\"…\"]</code> ไปใช้"
+
+#: build/dashboard.js:1
+msgid "Paste & Publish"
+msgstr "วางและเผยแพร่"
+
+#: build/dashboard.js:1
+msgid "Paste the shortcode into any post, page, or widget, then update to view your interactive 3D model."
+msgstr "วาง shortcode ลงในเรื่อง หน้า หรือวิดเจ็ตใดก็ได้ แล้วอัปเดตเพื่อดูโมเดล 3 มิติแบบอินเทอร์แอกทีฟของคุณ"
+
+#: build/dashboard.js:1
+msgid "Round viewer buttons with outline icons and a larger touch area"
+msgstr "ปุ่มโปรแกรมดูทรงกลม พร้อมไอคอนแบบเส้นขอบและพื้นที่แตะที่ใหญ่ขึ้น"
+
+#: build/dashboard.js:1
+msgid "Larger AR QR code card, titled View in AR"
+msgstr "การ์ดรหัส QR สำหรับ AR ที่ใหญ่ขึ้น พร้อมหัวข้อ ดูใน AR"
+
+#: build/dashboard.js:1
+msgid "FluentCart integration: show 3D models on FluentCart product pages"
+msgstr "การเชื่อมต่อกับ FluentCart: แสดงโมเดล 3 มิติบนหน้าสินค้าของ FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan integration: vendors can add 3D models to their own products"
+msgstr "การเชื่อมต่อกับ Dokan: ผู้ขายสามารถเพิ่มโมเดล 3 มิติให้กับสินค้าของตนเองได้"
+
+#: build/dashboard.js:1
+msgid "New admin interface, with a switch back to Classic in Settings"
+msgstr "อินเทอร์เฟซผู้ควบคุมแบบใหม่ พร้อมตัวเลือกสลับกลับไปเป็นแบบดั้งเดิมในการตั้งค่า"
+
+#: build/dashboard.js:1
+msgid "Redesigned Help & Demos dashboard"
+msgstr "หน้าควบคุม ความช่วยเหลือและเดโม ที่ออกแบบใหม่"
+
+#: build/dashboard.js:1
+msgid "Interactive hotspots and annotations"
+msgstr "ฮอตสปอตแบบอินเทอร์แอกทีฟและคำอธิบายเพิ่มเติม"
+
+#: build/dashboard.js:1
+msgid "Multiple models in one viewer gallery"
+msgstr "หลายโมเดลในแกลเลอรี่โปรแกรมดูเดียว"
+
+#: build/dashboard.js:1
+msgid "A 3D model for each WooCommerce variation"
+msgstr "โมเดล 3 มิติสำหรับแต่ละรูปแบบสินค้าของ WooCommerce"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "%1$s is larger than %2$s MB, the maximum size for 3D files."
+msgstr "%1$s มีขนาดใหญ่กว่า %2$s MB ซึ่งเป็นขนาดสูงสุดสำหรับไฟล์ 3 มิติ"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Maximum upload file size: %s MB."
+msgstr "ขนาดไฟล์อัปโหลดสูงสุด: %s MB"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Only %s files can be used here."
+msgstr "ใช้ได้เฉพาะไฟล์ %s ที่นี่"
+
+#: build/dokan-vendor.js:1
+msgid "Select a 3D model (GLB)"
+msgstr "เลือกโมเดล 3 มิติ (GLB)"
+
+#: build/dokan-vendor.js:1
+msgid "Select a poster image"
+msgstr "เลือกรูปใบปิด"
+
+#: build/dokan-vendor.js:1
+msgid "Select a USDZ model for iOS AR"
+msgstr "เลือกโมเดล USDZ สำหรับ AR บน iOS"
+
+#: build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Use this file"
+msgstr "ใช้ไฟล์นี้"
+
+#: build/dokan-vendor.js:1
+msgid "The media library is not available on this page. Please reload and try again."
+msgstr "คลังไฟล์สื่อใช้งานไม่ได้ในหน้านี้ โปรดโหลดหน้าใหม่แล้วลองอีกครั้ง"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Please choose a %s file."
+msgstr "โปรดเลือกไฟล์ %s"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "This file is %1$s MB. The maximum size is %2$s MB."
+msgstr "ไฟล์นี้มีขนาด %1$s MB ขนาดสูงสุดคือ %2$s MB"
+
+#: build/dokan-vendor.js:1
+msgid "The 3D settings of this product are managed by the marketplace admin."
+msgstr "การตั้งค่า 3 มิติของสินค้านี้จัดการโดยผู้ควบคุมตลาดสินค้า"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Upload %s"
+msgstr "อัปโหลด %s"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "GLB file, up to %s MB."
+msgstr "ไฟล์ GLB ขนาดไม่เกิน %s MB"
+
+#: build/dokan-vendor.js:1
+msgid "GLB file."
+msgstr "ไฟล์ GLB"
+
+#: build/dokan-vendor.js:1
+msgid "Add a 3D model first."
+msgstr "โปรดเพิ่มโมเดล 3 มิติก่อน"
+
+#: build/dokan-vendor.js:1
+msgid "Shown while the model loads."
+msgstr "แสดงขณะโหลดโมเดล"
+
+#: build/dokan-vendor.js:1
+msgid "Let shoppers view the model in their space."
+msgstr "ให้ผู้ซื้อดูโมเดลในพื้นที่ของตนเอง"
+
+#: build/fluentcart-admin.js:1
+msgid "Loading the 3D settings…"
+msgstr "กำลังโหลดการตั้งค่า 3 มิติ…"
+
+#: build/fluentcart-admin.js:1
+msgid "Unsaved Changes"
+msgstr "การเปลี่ยนแปลงที่ยังไม่ได้บันทึก"
+
+#: build/fluentcart-admin.js:1
+msgid "Discard"
+msgstr "ละทิ้ง"
+
+#: build/fluentcart-admin.js:1
+msgid "Updating…"
+msgstr "กำลังอัปเดต…"
+
+#: build/fluentcart-admin.js:1
+msgid "Update"
+msgstr "อัปเดต"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a 3D model"
+msgstr "เลือกโมเดล 3 มิติ"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a poster image"
+msgstr "เลือกรูปใบปิด"
+
+#: build/fluentcart-admin.js:1
+msgid "The Advanced viewer has no preview here. Save, then open the product page."
+msgstr "โปรแกรมดูขั้นสูงไม่มีตัวอย่างที่นี่ โปรดบันทึก แล้วเปิดหน้าสินค้า"
+
+#: build/fluentcart-admin.js:1
+msgid "Pick a model file to see it here."
+msgstr "เลือกไฟล์โมเดลเพื่อดูที่นี่"
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "Request failed (HTTP %d)."
+msgstr "การร้องขอล้มเหลว (HTTP %d)"
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "This does not look like a 3D model file. Accepted: %s."
+msgstr "ไฟล์นี้ดูไม่เหมือนไฟล์โมเดล 3 มิติ รูปแบบที่รองรับ: %s"
+
+#: build/fluentcart-admin.js:1
+msgid "Saved."
+msgstr "บันทึกแล้ว"
+
+#: build/fluentcart-admin.js:1
+msgid "Lite viewer (GLB, glTF)"
+msgstr "โปรแกรมดู Lite (GLB, glTF)"
+
+#: build/fluentcart-admin.js:1
+msgid "Advanced viewer (OBJ, STL, FBX and more)"
+msgstr "โปรแกรมดูขั้นสูง (OBJ, STL, FBX และอื่น ๆ)"
+
+#: build/fluentcart-admin.js:1
+msgid "Model file"
+msgstr "ไฟล์โมเดล"
+
+#: build/fluentcart-admin.js:1
+msgid "A link to the file, or pick one from the Media Library."
+msgstr "ลิงก์ไปยังไฟล์ หรือเลือกไฟล์จากคลังไฟล์สื่อ"
+
+#: build/fluentcart-admin.js:1
+msgid "Media Library"
+msgstr "คลังไฟล์สื่อ"
+
+#: build/fluentcart-admin.js:1
+msgid "Shown while the model loads, and as the gallery thumbnail."
+msgstr "แสดงขณะโหลดโมเดล และเป็นรูปขนาดเล็กในแกลเลอรี่"
+
+#: build/fluentcart-admin.js:1
+msgid "Shown as the gallery thumbnail."
+msgstr "แสดงเป็นรูปขนาดเล็กในแกลเลอรี่"
+
+#: build/fluentcart-admin.js:1
+msgid "Position"
+msgstr "ตำแหน่ง"
+
+#: build/fluentcart-admin.js:1
+msgid "Where the viewer sits on the product page."
+msgstr "ตำแหน่งของโปรแกรมดูบนหน้าสินค้า"
+
+#: build/fluentcart-admin.js:1
+msgid "Open on the 3D model"
+msgstr "แสดงโมเดล 3 มิติก่อน"
+
+#: build/fluentcart-admin.js:1
+msgid "The model shows first; the product photos stay one thumbnail away."
+msgstr "แสดงโมเดลก่อน ส่วนรูปสินค้ายังเปิดดูได้จากรูปขนาดเล็ก"
+
+#: build/fluentcart-admin.js:1
+msgid "transparent, a hex colour such as #f4f4f4, or rgb()."
+msgstr "transparent, รหัสสี hex เช่น #f4f4f4 หรือ rgb()"
+
+#: build/fluentcart-admin.js:1
+msgid "Height (px)"
+msgstr "ความสูง (px)"
+
+#: build/fluentcart-admin.js:1
+msgid "Above, below or instead of the gallery. The thumbnail slot fills the gallery box."
+msgstr "ด้านบน ด้านล่าง หรือแทนที่แกลเลอรี่ ในตำแหน่งรูปขนาดเล็ก โปรแกรมดูจะเต็มกรอบแกลเลอรี่"
+
+#: build/fluentcart-admin.js:1
+msgid "Changes save with the Update bar that appears after an edit (or Ctrl+S / ⌘S)."
+msgstr "การเปลี่ยนแปลงจะบันทึกด้วยแถบอัปเดตที่ปรากฏขึ้นหลังการแก้ไข (หรือกด Ctrl+S / ⌘S)"
+
+#: build/fluentcart-admin.js:1
+msgid "You have unsaved changes. Leave anyway?"
+msgstr "คุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก ต้องการออกจากหน้านี้หรือไม่?"
+
+#: build/onboarding.js:1
+msgid "What's included"
+msgstr "สิ่งที่รวมอยู่"
+
+#: build/onboarding.js:1
+msgid "How you'll add models"
+msgstr "วิธีที่คุณจะเพิ่มโมเดล"
+
+#: build/onboarding.js:1
+msgid "Setup progress"
+msgstr "ความคืบหน้าการตั้งค่า"
+
+#: build/onboarding.js:1
+msgid "Exit Setup"
+msgstr "ออกจากการตั้งค่า"
+
+#: build/onboarding.js:1
+msgid "Easy Setup"
+msgstr "ตั้งค่าง่าย"
+
+#: build/onboarding.js:1
+msgid "Upload your 3D model and configure in minutes."
+msgstr "อัปโหลดโมเดล 3 มิติของคุณและตั้งค่าได้ในไม่กี่นาที"
+
+#: build/onboarding.js:1
+msgid "Interactive Experience"
+msgstr "ประสบการณ์แบบอินเทอร์แอกทีฟ"
+
+#: build/onboarding.js:1
+msgid "Let your visitors rotate, zoom and explore."
+msgstr "ให้ผู้เข้าชมของคุณหมุน ซูม และสำรวจได้"
+
+#: build/onboarding.js:1
+msgid "Works Everywhere"
+msgstr "ใช้งานได้ทุกที่"
+
+#: build/onboarding.js:1
+msgid "Built for WordPress, works on all devices."
+msgstr "สร้างขึ้นสำหรับ WordPress ใช้งานได้บนทุกอุปกรณ์"
+
+#: build/onboarding.js:1
+msgid "3D Viewer tutorial video"
+msgstr "วิดีโอสอนการใช้งาน 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Close video"
+msgstr "ปิดวิดีโอ"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Hello %s 👋"
+msgstr "สวัสดี %s 👋"
+
+#: build/onboarding.js:1
+msgid "Welcome to 3D Viewer"
+msgstr "ยินดีต้อนรับสู่ 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Bring your products to life with interactive 3D models. Let's set up your first model and get started in just a few steps."
+msgstr "ทำให้สินค้าของคุณมีชีวิตชีวาด้วยโมเดล 3 มิติแบบอินเทอร์แอกทีฟ มาตั้งค่าโมเดลแรกของคุณและเริ่มต้นใช้งานในไม่กี่ขั้นตอน"
+
+#: build/onboarding.js:1
+msgid "A 3D model of a lounge chair with rotate, zoom, pan and AR view controls"
+msgstr "โมเดล 3 มิติของเก้าอี้พักผ่อน พร้อมปุ่มควบคุมการหมุน ซูม เลื่อน และดูใน AR"
+
+#: build/onboarding.js:1
+msgid "Need help?"
+msgstr "ต้องการความช่วยเหลือ?"
+
+#: build/onboarding.js:1
+msgid "Watch the 2-minute tutorial"
+msgstr "ดูวิดีโอสอนการใช้งาน 2 นาที"
+
+#: build/onboarding.js:1
+msgid "Let's Get Started"
+msgstr "มาเริ่มกันเลย"
+
+#: build/onboarding.js:1
+msgid "2nd step"
+msgstr "ขั้นตอนที่ 2"
+
+#: build/onboarding.js:1
+msgid "What's included with 3D Viewer?"
+msgstr "3D Viewer มีอะไรให้บ้าง?"
+
+#: build/onboarding.js:1
+msgid "Everything you need to create interactive 3D experiences on your WordPress site. Your licence is active, so every feature below is unlocked."
+msgstr "ทุกสิ่งที่คุณต้องการเพื่อสร้างประสบการณ์ 3 มิติแบบอินเทอร์แอกทีฟบนเว็บ WordPress ของคุณ ใบอนุญาตของคุณเปิดใช้งานอยู่ ดังนั้นคุณสมบัติทั้งหมดด้านล่างจึงถูกปลดล็อกแล้ว"
+
+#: build/onboarding.js:1
+msgid "Everything marked Included works right now on the free version. Pro unlocks the rest whenever you need it."
+msgstr "ทุกรายการที่มีเครื่องหมาย รวมอยู่แล้ว ใช้งานได้ทันทีในรุ่นฟรี Pro จะปลดล็อกส่วนที่เหลือเมื่อคุณต้องการ"
+
+#: build/onboarding.js:1
+msgid "Wide Format Support"
+msgstr "รองรับรูปแบบไฟล์ที่หลากหลาย"
+
+#: build/onboarding.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS, and more — upload the file you already have."
+msgstr "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS และอื่น ๆ — อัปโหลดไฟล์ที่คุณมีอยู่แล้วได้เลย"
+
+#: build/onboarding.js:1
+msgid "Gutenberg & Elementor"
+msgstr "Gutenberg และ Elementor"
+
+#: build/onboarding.js:1
+msgid "Place a model with a block, the Elementor widget, or a shortcode anywhere."
+msgstr "วางโมเดลไว้ที่ใดก็ได้ด้วยบล็อก วิดเจ็ต Elementor หรือ shortcode"
+
+#: build/onboarding.js:1
+msgid "WooCommerce Viewers"
+msgstr "โปรแกรมดูสำหรับ WooCommerce"
+
+#: build/onboarding.js:1
+msgid "Show a rotatable 3D model above, below, or instead of the product gallery."
+msgstr "แสดงโมเดล 3 มิติที่หมุนได้ เหนือ ใต้ หรือแทนที่แกลเลอรี่สินค้า"
+
+#: build/onboarding.js:1
+msgid "Responsive & Mobile Ready"
+msgstr "เรสปอนซิฟและพร้อมสำหรับมือถือ"
+
+#: build/onboarding.js:1
+msgid "Adapts to any screen, with touch controls and a poster image while loading."
+msgstr "ปรับให้เข้ากับทุกหน้าจอ พร้อมการควบคุมแบบสัมผัสและรูปใบปิดขณะโหลด"
+
+#: build/onboarding.js:1
+msgid "Augmented Reality"
+msgstr "ความจริงเสริม"
+
+#: build/onboarding.js:1
+msgid "View models in the room with WebXR, Scene Viewer, and iOS Quick Look."
+msgstr "ดูโมเดลในห้องด้วย WebXR, Scene Viewer และ iOS Quick Look"
+
+#: build/onboarding.js:1
+msgid "Hotspots & Initial View"
+msgstr "ฮอตสปอตและมุมมองเริ่มต้น"
+
+#: build/onboarding.js:1
+msgid "Annotate parts of the model and choose the exact camera angle it opens on."
+msgstr "ใส่คำอธิบายเพิ่มเติมให้ส่วนต่าง ๆ ของโมเดล และเลือกมุมกล้องที่แน่นอนที่โมเดลจะเปิดขึ้นมา"
+
+#: build/onboarding.js:1
+msgid "And much more"
+msgstr "และอื่น ๆ อีกมากมาย"
+
+#: build/onboarding.js:1
+msgid "Lighting, shadow and exposure control, axis locking, auto-rotate and fullscreen options."
+msgstr "การควบคุมแสง เงา และค่าการรับแสง การล็อกแกน การหมุนอัตโนมัติ และตัวเลือกเต็มจอ"
+
+#: build/onboarding.js:1
+msgid "Axis locking, auto-rotate, custom camera angle and hotspot annotations."
+msgstr "การล็อกแกน การหมุนอัตโนมัติ มุมกล้องที่กำหนดเอง และคำอธิบายเพิ่มเติมแบบฮอตสปอต"
+
+#: build/onboarding.js:1
+msgid "Back"
+msgstr "กลับไป"
+
+#: build/onboarding.js:1
+msgid "Upgrade to Pro"
+msgstr "อัปเกรดเป็น Pro"
+
+#: build/onboarding.js:1
+msgid "Next"
+msgstr "ถัดไป"
+
+#: build/onboarding.js:1
+msgid "Paste [3d_viewer id=\"…\"] into any post or widget"
+msgstr "วาง [3d_viewer id=\"…\"] ลงในเรื่องหรือวิดเจ็ตใดก็ได้"
+
+#: build/onboarding.js:1
+msgid "Gutenberg"
+msgstr "Gutenberg"
+
+#: build/onboarding.js:1
+msgid "Insert the 3D Model Viewer block in the editor"
+msgstr "แทรกบล็อก โปรแกรมดูโมเดล 3 มิติ ในตัวแก้ไข"
+
+#: build/onboarding.js:1
+msgid "Elementor"
+msgstr "Elementor"
+
+#: build/onboarding.js:1
+msgid "Drag the Model Viewer widget into a section"
+msgstr "ลากวิดเจ็ต โปรแกรมดูโมเดล ไปไว้ในส่วน (Section)"
+
+#: build/onboarding.js:1
+msgid "Last step"
+msgstr "ขั้นตอนสุดท้าย"
+
+#: build/onboarding.js:1
+msgid "How will you add models?"
+msgstr "คุณจะเพิ่มโมเดลอย่างไร?"
+
+#: build/onboarding.js:1
+msgid "Pick how you usually build pages and the steps below will match. You can still use any of the other methods later."
+msgstr "เลือกวิธีที่คุณใช้สร้างหน้าเป็นประจำ แล้วขั้นตอนด้านล่างจะปรับให้ตรงกัน คุณยังคงใช้วิธีอื่นได้ในภายหลัง"
+
+#: build/onboarding.js:1
+msgid "Preferred method"
+msgstr "วิธีที่ต้องการ"
+
+#: build/onboarding.js:1
+msgid "Three ways to add a model — pick one above for step-by-step instructions:"
+msgstr "สามวิธีในการเพิ่มโมเดล — เลือกหนึ่งวิธีด้านบนเพื่อดูคำแนะนำทีละขั้นตอน:"
+
+#: build/onboarding.js:1
+msgid "Edit with Elementor"
+msgstr "แก้ไขด้วย Elementor"
+
+#: build/onboarding.js:1
+msgid "Open any page in the editor."
+msgstr "เปิดหน้าใดก็ได้ในตัวแก้ไข"
+
+#: build/onboarding.js:1
+msgid "Drag the widget"
+msgstr "ลากวิดเจ็ต"
+
+#: build/onboarding.js:1
+msgid "Find Model Viewer in the widget panel."
+msgstr "ค้นหา โปรแกรมดูโมเดล ในแผงวิดเจ็ต"
+
+#: build/onboarding.js:1
+msgid "Set the model file"
+msgstr "กำหนดไฟล์โมเดล"
+
+#: build/onboarding.js:1
+msgid "Pick a model and publish."
+msgstr "เลือกโมเดลแล้วเผยแพร่"
+
+#: build/onboarding.js:1
+msgid "Add a 3D model"
+msgstr "เพิ่มโมเดล 3 มิติ"
+
+#: build/onboarding.js:1
+msgid "3D Viewer → Add New, then save."
+msgstr "3D Viewer → เพิ่มใหม่ แล้วบันทึก"
+
+#: build/onboarding.js:1
+msgid "Copy the shortcode"
+msgstr "คัดลอก shortcode"
+
+#: build/onboarding.js:1
+msgid "Shown after saving the model."
+msgstr "แสดงหลังจากบันทึกโมเดล"
+
+#: build/onboarding.js:1
+msgid "Paste it anywhere"
+msgstr "วางไว้ที่ใดก็ได้"
+
+#: build/onboarding.js:1
+msgid "Any post, page, widget or builder."
+msgstr "เรื่อง หน้า วิดเจ็ต หรือตัวสร้างหน้าเว็บใดก็ได้"
+
+#: build/onboarding.js:1
+msgid "Add the block"
+msgstr "เพิ่มบล็อก"
+
+#: build/onboarding.js:1
+msgid "Search for \"3D Model Viewer\" in the editor."
+msgstr "ค้นหา \"โปรแกรมดูโมเดล 3 มิติ\" ในตัวแก้ไข"
+
+#: build/onboarding.js:1
+msgid "Paste the model URL"
+msgstr "วาง URL ของโมเดล"
+
+#: build/onboarding.js:1
+msgid "Or upload a file from the Media Library."
+msgstr "หรืออัปโหลดไฟล์จากคลังไฟล์สื่อ"
+
+#: build/onboarding.js:1
+msgid "The viewer renders on the page."
+msgstr "โปรแกรมดูจะแสดงบนหน้าเว็บ"
+
+#: build/onboarding.js:1
+msgid "Go to Dashboard"
+msgstr "ไปที่หน้าควบคุม"
+
+#: build/onboarding.js:1
+msgid "Add Your First 3D Model"
+msgstr "เพิ่มโมเดล 3 มิติแรกของคุณ"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "ขั้นตอนที่ %1$d จาก %2$d: %3$s"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block title"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block description"
+msgid "Display interactive 3D models on the web."
+msgstr "แสดงโมเดล 3 มิติแบบอินเทอร์แอกทีฟบนเว็บ"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr "สามมิติ"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d model"
+msgstr "โมเดล 3 มิติ"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d viewer"
+msgstr "โปรแกรมดู 3 มิติ"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block title"
+msgid "3D Model Viewer"
+msgstr "โปรแกรมดูโมเดล 3 มิติ"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block description"
+msgid "Easily embed 3D models in your WordPress site with this intuitive block."
+msgstr "ฝังโมเดล 3 มิติในเว็บ WordPress ของคุณได้อย่างง่ายดายด้วยบล็อกที่ใช้งานง่ายนี้"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Embedder"
+msgstr "ฝัง 3 มิติ"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Model Viewer"
+msgstr "โปรแกรมดูโมเดล 3 มิติ"

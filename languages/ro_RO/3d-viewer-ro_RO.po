@@ -1,0 +1,3997 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce 2.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/3d-viewer\n"
+"POT-Creation-Date: 2026-11-29T08:44:36+00:00\n"
+"PO-Revision-Date: 2026-11-30 11:01+0000\n"
+"Last-Translator: bPlugins\n"
+"Language-Team: Romanian\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n == 0 || n % 100 >= 2 && n % 100 <= 19) ? 1 : 2);\n"
+"X-Domain: 3d-viewer\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: 3d-viewer.php
+msgid "3D Viewer - 3D Model Viewer & 3D Product Viewer with AR for WooCommerce"
+msgstr "3D Viewer - Vizualizator de modele 3D și vizualizator de produse 3D cu AR pentru WooCommerce"
+
+#. Plugin URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com/"
+msgstr "https://bplugins.com/"
+
+#. Description of the plugin
+#: 3d-viewer.php
+msgid "Display interactive 3D models. Upload GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF and STEP (.step, .stp); the Advanced viewer also opens PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD and BIM from a URL."
+msgstr "Afișează modele 3D interactive. Încarcă GLB, glTF, OBJ, 3DS, STL, FBX, DAE, WRL, 3MF și STEP (.step, .stp); vizualizatorul avansat deschide și PLY, OFF, 3DM, AMF, IFC, BREP, IGES, FCSTD și BIM de la un URL."
+
+#. Author of the plugin
+#: 3d-viewer.php
+msgid "bPlugins"
+msgstr "bPlugins"
+
+#. Author URI of the plugin
+#: 3d-viewer.php
+msgid "https://bplugins.com"
+msgstr "https://bplugins.com"
+
+#: inc/Addons/BP3DProductModel.php:32
+msgid "3D Product Model"
+msgstr "Model 3D al produsului"
+
+#: inc/Addons/BP3DProductModel.php:90 inc/Addons/ModelViewer.php:99
+msgid "Model Viewer"
+msgstr "Vizualizator de modele"
+
+#: inc/Addons/BP3DProductModel.php:97 inc/Addons/ModelViewer.php:381 inc/Field/Viewer.php:344 build/blocks/3d-viewer/index.js:1
+msgid "Model"
+msgstr "Model"
+
+#: inc/Addons/BP3DProductModel.php:102 inc/Addons/ModelViewer.php:387 inc/Field/Viewer.php:558
+msgid "Width"
+msgstr "Lățime"
+
+#: inc/Addons/BP3DProductModel.php:117 inc/Addons/ModelViewer.php:404 inc/Field/Viewer.php:570
+msgid "Height"
+msgstr "Înălțime"
+
+#: inc/Addons/Controls/b-select-file.php:114
+msgid "No file selected"
+msgstr "Nu ai selectat niciun fișier"
+
+#: inc/Addons/Controls/b-select-file.php:122 inc/Addons/Controls/b-select-file.php:124
+msgid "Choose File"
+msgstr "Alege fișierul"
+
+#: inc/Addons/Controls/b-select-file.php:123 inc/Integrations/Dokan/ClassicForm.php:225 build/dokan-vendor.js:1
+msgid "Replace"
+msgstr "Înlocuiește"
+
+#: inc/Addons/Controls/b-select-file.php:129 inc/Addons/Controls/b-select-file.php:130
+msgid "Remove"
+msgstr "Înlătură"
+
+#: inc/Addons/ModelViewer.php:33 inc/Addons/ModelViewer.php:567
+msgid "3D Model Viewer"
+msgstr "Vizualizator de modele 3D"
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:110 inc/Field/Viewer.php:194 inc/Woocommerce/ProductMeta.php:102
+#, php-format
+msgid "<strong>Notice:</strong> All 3D file formats are currently disabled for upload. Please enable the formats you need in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "<strong>Notă:</strong> Toate formatele de fișiere 3D sunt dezactivate pentru încărcare. Te rog activează formatele de care ai nevoie în <a href=\"%s\" target=\"_blank\">Setări 3D Viewer</a>."
+
+#. translators: %s: URL to the settings page.
+#: inc/Addons/ModelViewer.php:117 inc/Field/Viewer.php:223
+#, php-format
+msgid "All supported 3D formats (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) are enabled for upload by default. You can turn any of them off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Toate formatele 3D acceptate (GLB, GLTF, OBJ, STL, FBX, HDR etc.) sunt activate implicit pentru încărcare. Poți dezactiva oricare dintre ele în <a href=\"%s\" target=\"_blank\">Setări 3D Viewer</a>."
+
+#: inc/Addons/ModelViewer.php:131 inc/Base/ViewerListModern.php:154 inc/Field/Viewer.php:236 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Viewer"
+msgstr "Vizualizator"
+
+#: inc/Addons/ModelViewer.php:135 inc/Base/ViewerListModern.php:218
+msgid "Lite"
+msgstr "Lite"
+
+#: inc/Addons/ModelViewer.php:136 inc/Base/ViewerListModern.php:218
+msgid "Advanced"
+msgstr "Avansat"
+
+#: inc/Addons/ModelViewer.php:142
+msgid "Select Model"
+msgstr "Selectează modelul"
+
+#: inc/Addons/ModelViewer.php:146
+msgid "Paste Model URL"
+msgstr "Plasează URL-ul modelului"
+
+#: inc/Addons/ModelViewer.php:150 build/blocks/3d-viewer/index.js:1
+msgid "Use Decoder"
+msgstr "Folosește decodorul"
+
+#: inc/Addons/ModelViewer.php:154 inc/Field/Viewer.php:267 inc/Integrations/Dokan/VendorPolicy.php:130 inc/Woocommerce/ProductMeta.php:196
+msgid "None"
+msgstr "Niciunul"
+
+#: inc/Addons/ModelViewer.php:155 inc/Field/Viewer.php:268
+msgid "Draco"
+msgstr "Draco"
+
+#: inc/Addons/ModelViewer.php:161
+msgid "Upload bin file"
+msgstr "Încarcă fișierul bin"
+
+#: inc/Addons/ModelViewer.php:164
+msgid "Paste bin file URL"
+msgstr "Plasează URL-ul fișierului bin"
+
+#: inc/Addons/ModelViewer.php:169
+msgid "Select Poster"
+msgstr "Selectează posterul"
+
+#: inc/Addons/ModelViewer.php:171
+msgid "Paste Poster URL"
+msgstr "Plasează URL-ul posterului"
+
+#: inc/Addons/ModelViewer.php:176 inc/Field/Viewer.php:306 build/blocks/3d-viewer/index.js:1
+msgid "Environment Image"
+msgstr "Imagine de mediu"
+
+#: inc/Addons/ModelViewer.php:177
+msgid "Improves lighting and reflections on the model."
+msgstr "Îmbunătățește iluminarea și reflexiile de pe model."
+
+#: inc/Addons/ModelViewer.php:181 inc/Field/Viewer.php:310
+msgid "Neutral"
+msgstr "Neutră"
+
+#: inc/Addons/ModelViewer.php:182 inc/Field/Viewer.php:311
+msgid "Legacy"
+msgstr "Tradițională"
+
+#: inc/Addons/ModelViewer.php:183 inc/Field/Viewer.php:312 build/blocks/3d-viewer/index.js:1
+msgid "Custom"
+msgstr "Personalizată"
+
+#: inc/Addons/ModelViewer.php:189 inc/Field/Viewer.php:322 build/blocks/3d-viewer/index.js:1
+msgid "Custom Environment Image"
+msgstr "Imagine de mediu personalizată"
+
+#: inc/Addons/ModelViewer.php:191
+msgid "Paste Image URL"
+msgstr "Plasează URL-ul imaginii"
+
+#: inc/Addons/ModelViewer.php:196 inc/Field/Viewer.php:332 build/blocks/3d-viewer/index.js:1
+msgid "HDR Skybox Image"
+msgstr "Imagine skybox HDR"
+
+#: inc/Addons/ModelViewer.php:197
+msgid "Shown as the background and used for environmental lighting. Accepts .hdr as well as JPG and PNG."
+msgstr "Afișată ca fundal și folosită pentru iluminarea de mediu. Acceptă .hdr, precum și JPG și PNG."
+
+#: inc/Addons/ModelViewer.php:199
+msgid "Paste Skybox Image URL"
+msgstr "Plasează URL-ul imaginii skybox"
+
+#: inc/Addons/ModelViewer.php:210
+msgid "Fullscreen Button"
+msgstr "Buton ecran întreg"
+
+#: inc/Addons/ModelViewer.php:217 build/blocks/3d-viewer/index.js:1
+msgid "Mouse Control"
+msgstr "Control cu mausul"
+
+#: inc/Addons/ModelViewer.php:219 inc/Addons/ModelViewer.php:228 inc/Addons/ModelViewer.php:246 inc/Addons/ModelViewer.php:294 inc/Addons/ModelViewer.php:326
+msgid "Enable"
+msgstr "Activează"
+
+#: inc/Addons/ModelViewer.php:220 inc/Addons/ModelViewer.php:229 inc/Addons/ModelViewer.php:247 inc/Addons/ModelViewer.php:295 inc/Addons/ModelViewer.php:327
+msgid "Disable"
+msgstr "Dezactivează"
+
+#: inc/Addons/ModelViewer.php:226 build/blocks/3d-viewer/index.js:1
+msgid "Lazy Load"
+msgstr "Încărcare lentă"
+
+#: inc/Addons/ModelViewer.php:236 build/blocks/3d-viewer/index.js:1
+msgid "Show progress bar"
+msgstr "Arată bara de progres"
+
+#: inc/Addons/ModelViewer.php:244 inc/Field/Settings.php:163 inc/Field/Viewer.php:407
+msgid "Enable Zoom"
+msgstr "Activează mărirea"
+
+#: inc/Addons/ModelViewer.php:254 inc/Field/Viewer.php:432 build/blocks/3d-viewer/index.js:1
+msgid "Zoom In/Out Button"
+msgstr "Buton de mărire/micșorare"
+
+#: inc/Addons/ModelViewer.php:256 inc/Addons/ModelViewer.php:265 inc/Addons/ModelViewer.php:275 inc/Addons/ModelViewer.php:284
+msgid "Show"
+msgstr "Arată"
+
+#: inc/Addons/ModelViewer.php:257 inc/Addons/ModelViewer.php:266 inc/Addons/ModelViewer.php:276 inc/Addons/ModelViewer.php:285
+msgid "Hide"
+msgstr "Ascunde"
+
+#: inc/Addons/ModelViewer.php:263 inc/Field/Viewer.php:444 build/blocks/3d-viewer/index.js:1
+msgid "Capture image"
+msgstr "Capturează imaginea"
+
+#: inc/Addons/ModelViewer.php:273 inc/Field/Viewer.php:457 build/blocks/3d-viewer/index.js:1
+msgid "3D File Download Button"
+msgstr "Buton de descărcare a fișierului 3D"
+
+#: inc/Addons/ModelViewer.php:282 build/blocks/3d-viewer/index.js:1
+msgid "Show Loading Percentage"
+msgstr "Arată procentul de încărcare"
+
+#: inc/Addons/ModelViewer.php:292 build/blocks/3d-viewer/index.js:1
+msgid "Enable Shadow"
+msgstr "Activează umbra"
+
+#: inc/Addons/ModelViewer.php:302 inc/Field/Viewer.php:363 build/blocks/3d-viewer/index.js:1
+msgid "Exposure"
+msgstr "Expunere"
+
+#: inc/Addons/ModelViewer.php:324 inc/Field/Viewer.php:499 inc/Woocommerce/ProductMeta.php:179 build/blocks/3d-viewer/index.js:1 build/dokan-vendor.js:1
+msgid "Enable AR"
+msgstr "Activează AR"
+
+#: inc/Addons/ModelViewer.php:334 inc/Field/Viewer.php:510
+msgid "3D Source for iOS (Optional)"
+msgstr "Sursă 3D pentru iOS (opțional)"
+
+#: inc/Addons/ModelViewer.php:336
+msgid "Paste USDZ Model URL"
+msgstr "Plasează URL-ul modelului USDZ"
+
+#: inc/Addons/ModelViewer.php:344 inc/Field/Viewer.php:521 build/blocks/3d-viewer/index.js:1
+msgid "AR Placement"
+msgstr "Plasare AR"
+
+#: inc/Addons/ModelViewer.php:348
+msgid "Floor"
+msgstr "Podea"
+
+#: inc/Addons/ModelViewer.php:349
+msgid "Wall"
+msgstr "Perete"
+
+#: inc/Addons/ModelViewer.php:358 inc/Field/Viewer.php:534 build/blocks/3d-viewer/index.js:1
+msgid "AR Mode"
+msgstr "Mod AR"
+
+#: inc/Addons/ModelViewer.php:362
+msgid "WebXR"
+msgstr "WebXR"
+
+#: inc/Addons/ModelViewer.php:363
+msgid "Scene Viewer"
+msgstr "Scene Viewer"
+
+#: inc/Addons/ModelViewer.php:364
+msgid "Quick Look"
+msgstr "Quick Look"
+
+#: inc/Addons/ModelViewer.php:420 inc/Field/Viewer.php:597 build/blocks/3d-viewer/index.js:1
+msgid "Background Color"
+msgstr "Culoare fundal"
+
+#: inc/Addons/ModelViewer.php:570
+msgid "Select a model to preview it here."
+msgstr "Selectează un model ca să-l previzualizezi aici."
+
+#: inc/admin.php:206
+msgid "Help & Demos - 3D Viewer"
+msgstr "Ajutor și demonstrații - 3D Viewer"
+
+#: inc/admin.php:207
+msgid "Help & Demos"
+msgstr "Ajutor și demonstrații"
+
+#: inc/admin.php:223 inc/admin.php:237
+msgid "Guided Setup - 3D Viewer"
+msgstr "Configurare ghidată - 3D Viewer"
+
+#: inc/admin.php:224 build/dashboard.js:1
+msgid "Guided Setup"
+msgstr "Configurare ghidată"
+
+#: inc/Base/AdminUi.php:195
+msgid "Recommended"
+msgstr "Recomandat"
+
+#: inc/Base/AdminUi.php:195
+msgid "GLB and glTF"
+msgstr "GLB și glTF"
+
+#: inc/Base/AdminUi.php:195 build/dashboard.js:1
+msgid "Augmented reality"
+msgstr "Realitate augmentată"
+
+#: inc/Base/AdminUi.php:196
+msgid "OBJ, STL, FBX, STEP and more"
+msgstr "OBJ, STL, FBX, STEP și altele"
+
+#: inc/Base/AdminUi.php:217
+msgid "You do not have permission to change the admin interface."
+msgstr "Nu ai permisiunea să modifici interfața de administrare."
+
+#: inc/Base/AdminUi.php:223
+msgid "Unknown admin interface."
+msgstr "Interfață de administrare necunoscută."
+
+#: inc/Base/AdminUi.php:243
+msgid "Only changes how the screens look. Settings and viewers stay the same."
+msgstr "Modifică doar aspectul ecranelor. Setările și vizualizatoarele rămân la fel."
+
+#: inc/Base/AdminUi.php:247
+msgid "The interface is set by the BP3D_ADMIN_UI constant in wp-config.php."
+msgstr "Interfața este setată de constanta BP3D_ADMIN_UI din wp-config.php."
+
+#: inc/Base/AdminUi.php:248
+msgid "The interface is set by the bp3d_admin_ui filter."
+msgstr "Interfața este setată de filtrul bp3d_admin_ui."
+
+#: inc/Base/AdminUi.php:251
+msgid "The new interface could not be loaded on this site, so the classic one is used."
+msgstr "Interfața nouă nu a putut fi încărcată pe acest site, așa că este folosită cea clasică."
+
+#: inc/Base/AdminUi.php:256 inc/Base/AdminUi.php:317 build/dashboard.js:1
+msgid "New"
+msgstr "Nouă"
+
+#: inc/Base/AdminUi.php:256
+msgid "Switch to the new interface"
+msgstr "Comută la interfața nouă"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:317
+msgid "Classic (legacy)"
+msgstr "Clasică (tradițională)"
+
+#: inc/Base/AdminUi.php:257 inc/Base/AdminUi.php:359
+msgid "Switch to the classic interface"
+msgstr "Comută la interfața clasică"
+
+#: inc/Base/AdminUi.php:260
+msgid "Classic is the older form, kept as a fallback. It lacks the newer tools: the preview beside the form, the redesigned viewer list and saving without a reload. New features come to New only."
+msgstr "Clasică este formularul mai vechi, păstrat ca soluție de rezervă. Nu are uneltele mai noi: previzualizarea de lângă formular, lista de vizualizatoare reproiectată și salvarea fără reîncărcare. Funcționalitățile noi apar numai în Nouă."
+
+#: inc/Base/AdminUi.php:277 inc/Base/AdminUi.php:280
+msgid "Admin interface"
+msgstr "Interfață de administrare"
+
+#: inc/Base/AdminUi.php:305
+msgid "Switch to classic"
+msgstr "Comută la clasică"
+
+#: inc/Base/AdminUi.php:305
+msgid "Try the new interface"
+msgstr "Încearcă interfața nouă"
+
+#: inc/Base/AdminUi.php:311
+msgid "No preview beside the form in Classic: use Live Preview or the Preview tab."
+msgstr "În interfața Clasică nu există previzualizare lângă formular: folosește Previzualizare live sau fila Previzualizare."
+
+#: inc/Base/AdminUi.php:316
+msgid "3D Viewer interface:"
+msgstr "Interfața 3D Viewer:"
+
+#: inc/Base/AdminUi.php:352
+msgid "3D Viewer has a new interface."
+msgstr "3D Viewer are o interfață nouă."
+
+#: inc/Base/AdminUi.php:353
+msgid "Your settings and viewers have not changed. If you prefer the previous screens, you can switch back now or at any time from 3D Viewer → Settings."
+msgstr "Setările și vizualizatoarele tale nu s-au modificat. Dacă preferi ecranele anterioare, poți reveni la ele acum sau oricând din 3D Viewer → Setări."
+
+#: inc/Base/AdminUi.php:355
+msgid "Learn more"
+msgstr "Învață mai multe"
+
+#: inc/Base/AdminUi.php:357
+msgid "Keep the new interface"
+msgstr "Păstrează interfața nouă"
+
+#: inc/Base/AdminUi.php:408
+msgid "The 3D Viewer settings on this page were not saved: the admin interface was switched while the page was open. Make those changes again."
+msgstr "Setările 3D Viewer de pe această pagină nu au fost salvate: interfața de administrare a fost comutată cât timp pagina era deschisă. Fă din nou acele modificări."
+
+#: inc/Base/EnqueueAssets.php:112 inc/Base/PostTypeModelViewer.php:300
+msgid "Copy and paste this shortcode into your posts, pages and widget"
+msgstr "Copiază și plasează acest scurtcod în articolele, paginile și piesele tale"
+
+#. translators: %s: file extension in capitals, e.g. "IGES"
+#: inc/Base/ExtendMimeType.php:71
+#, php-format
+msgid "%s files can be uploaded with 3D Viewer Pro."
+msgstr "Fișierele %s pot fi încărcate cu 3D Viewer Pro."
+
+#: inc/Base/ExtendMimeType.php:73
+msgid "In the free plugin, the Advanced viewer can still open one from its URL."
+msgstr "În modulul gratuit, vizualizatorul avansat poate deschide totuși unul de la URL-ul lui."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:87
+#, php-format
+msgid "%s uploads are turned off. Tick it under 3D Viewer › Settings › General › Allowed Mime Types, then upload again."
+msgstr "Încărcările %s sunt dezactivate. Bifează-l în 3D Viewer › Setări › Generale › Tipuri MIME permise, apoi încarcă din nou."
+
+#. translators: %s: file type label, e.g. "STP (.stp)"
+#: inc/Base/ExtendMimeType.php:91
+#, php-format
+msgid "%s uploads are turned off on this site. Ask a site administrator to allow it in 3D Viewer Settings."
+msgstr "Încărcările %s sunt dezactivate pe acest site. Cere unui administrator al site-ului să le permită în Setări 3D Viewer."
+
+#: inc/Base/ExtendMimeType.php:107
+msgid "3D models"
+msgstr "Modele 3D"
+
+#. translators: %s: comma-separated list of 3D model file extensions.
+#: inc/Base/ExtendMimeType.php:109
+#, php-format
+msgid "This is not a 3D model file. Upload one of: %s."
+msgstr "Acesta nu este un fișier de model 3D. Încarcă unul dintre: %s."
+
+#: inc/Base/OnboardingNotice.php:75
+msgid "New to 3D Viewer? Take the 1-minute guided setup — it walks you through the file formats you can upload, your viewer defaults, and adding your first 3D model."
+msgstr "Ești nou în 3D Viewer? Parcurge configurarea ghidată de 1 minut — te conduce prin formatele de fișiere pe care le poți încărca, valorile implicite ale vizualizatorului și adăugarea primului tău model 3D."
+
+#: inc/Base/OnboardingNotice.php:77
+msgid "Start Guided Setup"
+msgstr "Pornește configurarea ghidată"
+
+#: inc/Base/PostTypeModelViewer.php:148
+msgid "Model Updated"
+msgstr "Am actualizat modelul"
+
+#: inc/Base/PostTypeModelViewer.php:160
+msgid "Date"
+msgstr "Dată"
+
+#: inc/Base/PostTypeModelViewer.php:162 build/dashboard.js:1 build/onboarding.js:1
+msgid "Shortcode"
+msgstr "Scurtcod"
+
+#. translators: %s: the viewer's shortcode.
+#: inc/Base/PostTypeModelViewer.php:187
+#, php-format
+msgid "Copy shortcode: %s"
+msgstr "Copiază scurtcodul: %s"
+
+#: inc/Base/PostTypeModelViewer.php:188
+msgid "Copy To Clipboard"
+msgstr "Copiază în clipbord"
+
+#: inc/Base/PostTypeModelViewer.php:200 inc/Base/PostTypeModelViewer.php:201 inc/Base/PostTypeModelViewer.php:202 build/blocks/3d-viewer/index.js:1 build/onboarding.js:1
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: inc/Base/PostTypeModelViewer.php:203
+msgid "Add New"
+msgstr "Adaugă nou"
+
+#: inc/Base/PostTypeModelViewer.php:204
+msgid " Add New"
+msgstr " Adaugă nou"
+
+#: inc/Base/PostTypeModelViewer.php:205
+msgid "New 3D Viewer"
+msgstr "Vizualizator 3D nou"
+
+#: inc/Base/PostTypeModelViewer.php:206
+msgid "Edit 3D Viewer"
+msgstr "Editează vizualizatorul 3D"
+
+#: inc/Base/PostTypeModelViewer.php:207
+msgid "Search Viewers"
+msgstr "Caută vizualizatoare"
+
+#: inc/Base/PostTypeModelViewer.php:208
+msgid "View 3D Viewer"
+msgstr "Vezi vizualizatorul 3D"
+
+#: inc/Base/PostTypeModelViewer.php:209
+msgid "All 3D Viewers"
+msgstr "Toate vizualizatoarele 3D"
+
+#: inc/Base/PostTypeModelViewer.php:210
+msgid "Sorry, we couldn't find the Feed you are looking for."
+msgstr "Regret, nu am putut găsi fluxul pe care îl cauți."
+
+#: inc/Base/PostTypeModelViewer.php:212
+msgid "3D Viewer Options."
+msgstr "Opțiuni 3D Viewer."
+
+#: inc/Base/PostTypeModelViewer.php:336 build/admin-preview.js:1
+msgid "Live Preview"
+msgstr "Previzualizare live"
+
+#: inc/Base/VendorUploadGuard.php:70 inc/Base/VendorUploadGuard.php:291
+msgid "This file type is not allowed for vendors."
+msgstr "Acest tip de fișier nu este permis pentru vânzători."
+
+#: inc/Base/VendorUploadGuard.php:74 inc/Base/VendorUploadGuard.php:79 inc/Base/VendorUploadGuard.php:261 inc/Base/VendorUploadGuard.php:267
+msgid "The uploaded file could not be read."
+msgstr "Fișierul încărcat nu a putut fi citit."
+
+#: inc/Base/VendorUploadGuard.php:88
+msgid "This file contains HTML or script content and cannot be uploaded."
+msgstr "Acest fișier conține HTML sau cod script și nu poate fi încărcat."
+
+#: inc/Base/VendorUploadGuard.php:95
+msgid "This file is not a valid USDZ model."
+msgstr "Acest fișier nu este un model USDZ valid."
+
+#: inc/Base/VendorUploadGuard.php:109
+msgid "This file is not a valid GLB model."
+msgstr "Acest fișier nu este un model GLB valid."
+
+#: inc/Base/VendorUploadGuard.php:129
+msgid "The GLB model header is too large to check."
+msgstr "Antetul modelului GLB este prea mare pentru a fi verificat."
+
+#: inc/Base/VendorUploadGuard.php:169
+msgid "This GLB model links to external files. Upload a self-contained GLB instead."
+msgstr "Acest model GLB are legături la fișiere externe. Încarcă în locul lui un GLB care conține toate resursele."
+
+#. translators: %s: maximum file size in megabytes
+#: inc/Base/VendorUploadGuard.php:304
+#, php-format
+msgid "This file is larger than the %s MB limit for vendor uploads."
+msgstr "Acest fișier depășește limita de %s MB pentru încărcările vânzătorilor."
+
+#: inc/Base/ViewerListModern.php:150 inc/Field/Viewer.php:609 build/dashboard.js:1 build/fluentcart-admin.js:1
+msgid "Preview"
+msgstr "Previzualizare"
+
+#: inc/Base/ViewerListModern.php:155
+msgid "Status"
+msgstr "Stare"
+
+#: inc/Base/ViewerListModern.php:203
+msgid "No poster"
+msgstr "Fără poster"
+
+#. translators: %s: number of 3D models in the viewer.
+#: inc/Base/ViewerListModern.php:227
+#, php-format
+msgid "%s model"
+msgid_plural "%s models"
+msgstr[0] "%s model"
+msgstr[1] "%s modele"
+msgstr[2] "%s de modele"
+
+#: inc/Base/ViewerListModern.php:252
+msgid "Password protected"
+msgstr "Protejat cu parolă"
+
+#: inc/Base/ViewerListModern.php:338
+msgid "List view"
+msgstr "Vizualizare ca listă"
+
+#: inc/Base/ViewerListModern.php:339
+msgid "Grid view"
+msgstr "Vizualizare ca grilă"
+
+#: inc/Base/ViewerListModern.php:342
+msgid "Layout"
+msgstr "Aranjament"
+
+#: inc/Field/Settings.php:79 inc/Field/Viewer.php:160
+msgid "3D Viewer Settings"
+msgstr "Setări 3D Viewer"
+
+#: inc/Field/Settings.php:93
+msgid "General"
+msgstr "Generale"
+
+#: inc/Field/Settings.php:93
+msgid "General Settings"
+msgstr "Setări generale"
+
+#: inc/Field/Settings.php:100
+msgid "Allowed Mime Types"
+msgstr "Tipuri MIME permise"
+
+#: inc/Field/Settings.php:101
+msgid "Select which 3D model and HDR file types can be uploaded to the media library. All supported formats are enabled by default; uncheck any you want to block."
+msgstr "Selectează ce tipuri de fișiere de model 3D și HDR pot fi încărcate în Biblioteca Media. Toate formatele acceptate sunt activate implicit; debifează-le pe cele pe care vrei să le blochezi."
+
+#: inc/Field/Settings.php:110
+msgid "Delete data on uninstall"
+msgstr "Șterge datele la dezinstalare"
+
+#: inc/Field/Settings.php:112
+msgid "When you delete the plugin from the Plugins screen, this removes all 3D Viewer settings and viewers. Deactivating keeps everything. Nothing is removed while the Pro version is installed."
+msgstr "Când ștergi modulul din ecranul Module, se înlătură toate setările și vizualizatoarele 3D Viewer. Dezactivarea păstrează totul. Nu se înlătură nimic cât timp versiunea Pro este instalată."
+
+#: inc/Field/Settings.php:113 inc/Field/Settings.php:155 inc/Field/Settings.php:165 inc/Field/Viewer.php:410 inc/Field/Viewer.php:424 inc/Field/Viewer.php:435 inc/Field/Viewer.php:447 inc/Field/Viewer.php:460 inc/Field/Viewer.php:488 inc/Integrations/Dokan/Settings.php:108 inc/Integrations/Dokan/Settings.php:141 inc/Integrations/FluentCart/Settings.php:40
+msgid "Yes"
+msgstr "Da"
+
+#: inc/Field/Settings.php:114 inc/Field/Settings.php:156 inc/Field/Settings.php:166 inc/Field/Viewer.php:411 inc/Field/Viewer.php:425 inc/Field/Viewer.php:436 inc/Field/Viewer.php:448 inc/Field/Viewer.php:461 inc/Field/Viewer.php:489 inc/Integrations/Dokan/Settings.php:109 inc/Integrations/Dokan/Settings.php:142 inc/Integrations/FluentCart/Settings.php:41
+msgid "No"
+msgstr "Nu"
+
+#: inc/Field/Settings.php:130
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:130
+msgid "Woocommerce Settings"
+msgstr "Setări WooCommerce"
+
+#: inc/Field/Settings.php:137
+msgid "Woocommerce"
+msgstr "WooCommerce"
+
+#: inc/Field/Settings.php:138
+msgid "Adds 3D models to products and shows them on product pages."
+msgstr "Adaugă modele 3D la produse și le arată pe paginile de produs."
+
+#: inc/Field/Settings.php:145
+msgid "Theme Compatibility Mode"
+msgstr "Mod de compatibilitate cu tema"
+
+#: inc/Field/Settings.php:146
+msgid "Enable if 3D Viewer is not compatible with this theme"
+msgstr "Activează dacă 3D Viewer nu este compatibil cu această temă"
+
+#: inc/Field/Settings.php:153 inc/Field/Viewer.php:395
+msgid "Moving Controls"
+msgstr "Controale de mișcare"
+
+#: inc/Field/Settings.php:154
+msgid "Lets visitors rotate and pan the model with the mouse or a finger."
+msgstr "Permite vizitatorilor să rotească și să panoramaze modelul cu mausul sau cu degetul."
+
+#: inc/Field/Settings.php:164
+msgid "Lets visitors zoom with the scroll wheel or a pinch. Needs Moving Controls."
+msgstr "Permite vizitatorilor să mărească sau să micșoreze cu rotița mausului sau prin ciupire. Necesită Controale de mișcare."
+
+#: inc/Field/Settings.php:176 inc/Field/Viewer.php:470
+msgid "Loading Type"
+msgstr "Tip de încărcare"
+
+#: inc/Field/Settings.php:177
+msgid "When the model file starts downloading: Auto lets the browser decide, Lazy waits until the viewer scrolls into view, Eager starts with the page."
+msgstr "Când începe descărcarea fișierului model: Automat lasă navigatorul să decidă, Lent așteaptă până când vizualizatorul ajunge în zona vizibilă prin derulare, Imediat începe odată cu pagina."
+
+#: inc/Field/Settings.php:179 inc/Field/Viewer.php:473 3d-viewer-block/build/index.js:1
+msgid "Auto"
+msgstr "Automat"
+
+#: inc/Field/Settings.php:180 inc/Field/Viewer.php:474 3d-viewer-block/build/index.js:1
+msgid "Lazy"
+msgstr "Lent"
+
+#: inc/Field/Settings.php:181 inc/Field/Viewer.php:475 3d-viewer-block/build/index.js:1
+msgid "Eager"
+msgstr "Imediat"
+
+#: inc/Field/Settings.php:195
+msgid "Woo Selectors"
+msgstr "Selectori Woo"
+
+#: inc/Field/Settings.php:195
+msgid "WooCommerce Selectors"
+msgstr "Selectori WooCommerce"
+
+#: inc/Field/Settings.php:204
+msgid "Gallery Selector"
+msgstr "Selector galerie"
+
+#: inc/Field/Settings.php:205
+msgid "Write here the gallery selector"
+msgstr "Scrie aici selectorul galeriei"
+
+#: inc/Field/Settings.php:213
+msgid "Gallery Item Selector"
+msgstr "Selector element galerie"
+
+#: inc/Field/Settings.php:214
+msgid "Write here the gallery item selector"
+msgstr "Scrie aici selectorul elementelor din galerie"
+
+#: inc/Field/Settings.php:222
+msgid "Gallery Item Active Selector"
+msgstr "Selector element activ galerie"
+
+#: inc/Field/Settings.php:223
+msgid "Write here the gallery item active selector"
+msgstr "Scrie aici selectorul elementului activ din galerie"
+
+#: inc/Field/Settings.php:231
+msgid "Gallery Thumbnail Item Selector"
+msgstr "Selector element miniatură galerie"
+
+#: inc/Field/Settings.php:232
+msgid "Write here the gallery thumbnail item selector"
+msgstr "Scrie aici selectorul elementelor miniatură din galerie"
+
+#: inc/Field/Settings.php:240
+msgid "Gallery Trigger Selector"
+msgstr "Selector declanșator galerie"
+
+#: inc/Field/Settings.php:241
+msgid "Write here the gallery trigger selector"
+msgstr "Scrie aici selectorul declanșatorului galeriei"
+
+#: inc/Field/Settings.php:252
+msgid "Shortcode Generator"
+msgstr "Generator de scurtcoduri"
+
+#: inc/Field/Settings.php:260
+msgid "Enable Gutenberg"
+msgstr "Activează Gutenberg"
+
+#: inc/Field/Settings.php:261
+msgid "New viewers open in the block editor. Off uses the 3D Viewer form. Existing viewers keep the editor they were made with."
+msgstr "Vizualizatoarele noi se deschid în editorul de blocuri. Oprit înseamnă formularul 3D Viewer. Vizualizatoarele existente păstrează editorul cu care au fost create."
+
+#. translators: 1: 3D file extension, 2: URL to the settings page.
+#: inc/Field/Viewer.php:204 inc/Woocommerce/ProductMeta.php:112
+#, php-format
+msgid "<strong>Warning:</strong> The uploaded 3D model format (.%1$s) is currently disabled. Please enable it in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a> to ensure it loads properly."
+msgstr "<strong>Avertizare:</strong> Formatul modelului 3D încărcat (.%1$s) este dezactivat. Te rog activează-l în <a href=\"%2$s\" target=\"_blank\">Setări 3D Viewer</a> ca să se încarce corect."
+
+#: inc/Field/Viewer.php:237
+msgid "Choose Viewer"
+msgstr "Alege vizualizatorul"
+
+#: inc/Field/Viewer.php:238 build/blocks/3d-viewer/index.js:1
+msgid "Choose between Lite and Advanced viewer modes. Lite is optimized for GLB and GLTF files with strong performance and essential features. Advanced supports almost all 3D file types but offers a more streamlined feature set."
+msgstr "Alege între modurile de vizualizator Lite și Avansat. Lite este optimizat pentru fișiere GLB și GLTF, cu performanță ridicată și funcționalitățile esențiale. Avansat acceptă aproape toate tipurile de fișiere 3D, dar oferă un set de funcționalități mai restrâns."
+
+#: inc/Field/Viewer.php:251
+msgid "Upload Source"
+msgstr "Încarcă sursa"
+
+#: inc/Field/Viewer.php:254 inc/Woocommerce/ProductMeta.php:154
+msgid "3D Source"
+msgstr "Sursă 3D"
+
+#: inc/Field/Viewer.php:255
+msgid "Choose 3D Model"
+msgstr "Alege modelul 3D"
+
+#: inc/Field/Viewer.php:256 build/blocks/3d-viewer/index.js:1
+msgid "Specifies the URL of the 3D model file to be displayed in the viewer."
+msgstr "Specifică URL-ul fișierului modelului 3D care va fi afișat în vizualizator."
+
+#: inc/Field/Viewer.php:263
+msgid "Decoder"
+msgstr "Decodor"
+
+#: inc/Field/Viewer.php:264
+msgid "Choose Decoder"
+msgstr "Alege decodorul"
+
+#: inc/Field/Viewer.php:265
+msgid "Choose Decoder to decode the 3D model."
+msgstr "Alege decodorul pentru a decoda modelul 3D."
+
+#: inc/Field/Viewer.php:278 inc/Field/Viewer.php:280
+msgid "Upload Decoder File"
+msgstr "Încarcă fișierul decodorului"
+
+#: inc/Field/Viewer.php:279
+msgid "Draco File"
+msgstr "Fișier Draco"
+
+#: inc/Field/Viewer.php:281
+msgid "Upload Decoder File to decode the 3D model."
+msgstr "Încarcă fișierul decodorului pentru a decoda modelul 3D."
+
+#: inc/Field/Viewer.php:288
+msgid "Upload Poster"
+msgstr "Încarcă posterul"
+
+#: inc/Field/Viewer.php:290
+msgid "3D Poster Image"
+msgstr "Imagine poster 3D"
+
+#: inc/Field/Viewer.php:291
+msgid "Display a poster until loaded"
+msgstr "Afișează un poster până la încărcare"
+
+#: inc/Field/Viewer.php:292
+msgid "Upload or Select 3d Poster Image.  if you don't want to use just leave it empty"
+msgstr "Încarcă sau selectează imaginea poster 3D. Dacă nu vrei s-o folosești, las-o goală"
+
+#: inc/Field/Viewer.php:298
+msgid "Lighting & Environment"
+msgstr "Iluminare și mediu"
+
+#: inc/Field/Viewer.php:307
+msgid "Lighting and reflections"
+msgstr "Iluminare și reflexii"
+
+#: inc/Field/Viewer.php:308 build/blocks/3d-viewer/index.js:1
+msgid "Sets an environment image to improve lighting and reflections on the model."
+msgstr "Setează o imagine de mediu pentru a îmbunătăți iluminarea și reflexiile de pe model."
+
+#: inc/Field/Viewer.php:321 inc/Field/Viewer.php:331 3d-viewer-block/build/index.js:1 build/dokan-vendor.js:1
+msgid "Upload"
+msgstr "Încarcă"
+
+#: inc/Field/Viewer.php:323
+msgid "Your own image"
+msgstr "Imaginea ta"
+
+#: inc/Field/Viewer.php:324
+msgid "Upload or paste the URL of the image to use for lighting and reflections."
+msgstr "Încarcă sau plasează URL-ul imaginii folosite pentru iluminare și reflexii."
+
+#: inc/Field/Viewer.php:333
+msgid "Background and environmental lighting"
+msgstr "Fundal și iluminare de mediu"
+
+#: inc/Field/Viewer.php:334 build/blocks/3d-viewer/index.js:1
+msgid "Sets a skybox image that appears as the background and provides environmental lighting for the model. Accepts .hdr as well as JPG and PNG."
+msgstr "Setează o imagine skybox care apare ca fundal și oferă iluminare de mediu pentru model. Acceptă .hdr, precum și JPG și PNG."
+
+#: inc/Field/Viewer.php:364
+msgid "Brightness for Model"
+msgstr "Luminozitatea modelului"
+
+#: inc/Field/Viewer.php:365 build/blocks/3d-viewer/index.js:1
+msgid "Adjusts the brightness of the model scene. Higher values make the model brighter."
+msgstr "Ajustează luminozitatea scenei modelului. Valorile mai mari fac modelul mai luminos."
+
+#: inc/Field/Viewer.php:373
+msgid "Shadow Intensity"
+msgstr "Intensitatea umbrei"
+
+#: inc/Field/Viewer.php:374
+msgid "Shadow Intensity for Model"
+msgstr "Intensitatea umbrei modelului"
+
+#: inc/Field/Viewer.php:375
+msgid "Controls how dark or light the model’s shadow appears. Higher values create darker, more visible shadows."
+msgstr "Controlează cât de întunecată sau de deschisă apare umbra modelului. Valorile mai mari creează umbre mai întunecate și mai vizibile."
+
+#: inc/Field/Viewer.php:388 build/blocks/3d-viewer/index.js:1 build/dashboard.js:1
+msgid "Settings"
+msgstr "Setări"
+
+#: inc/Field/Viewer.php:396 build/blocks/3d-viewer/index.js:1
+msgid "Allows users to rotate, pan, and interact with the model using a mouse or touch input."
+msgstr "Permite utilizatorilor să rotească, să panoramaze și să interacționeze cu modelul folosind mausul sau atingerea."
+
+#: inc/Field/Viewer.php:408
+msgid "Enable or Disable Zooming Behaviour"
+msgstr "Activează sau dezactivează comportamentul de mărire"
+
+#: inc/Field/Viewer.php:409
+msgid "Enables zooming in and out of the 3D model using mouse scroll or touch gestures."
+msgstr "Permite mărirea și micșorarea modelului 3D cu rotița mausului sau prin gesturi tactile."
+
+#: inc/Field/Viewer.php:421
+msgid "Full Screen Button"
+msgstr "Buton ecran întreg"
+
+#: inc/Field/Viewer.php:422
+msgid "Show/Hide Full Screen Button"
+msgstr "Arată/ascunde butonul de ecran întreg"
+
+#: inc/Field/Viewer.php:423
+msgid "Show/Hide Full Screen Button in the 3D model viewer."
+msgstr "Arată/ascunde butonul de ecran întreg în vizualizatorul de modele 3D."
+
+#: inc/Field/Viewer.php:433
+msgid "Show/Hide Zoom In/Out Button"
+msgstr "Arată/ascunde butonul de mărire/micșorare"
+
+#: inc/Field/Viewer.php:434
+msgid "Show/Hide Zoom In/Out Button in the 3D model viewer."
+msgstr "Arată/ascunde butonul de mărire/micșorare în vizualizatorul de modele 3D."
+
+#: inc/Field/Viewer.php:445
+msgid "Show a button that saves an image of the model"
+msgstr "Arată un buton care salvează o imagine a modelului"
+
+#: inc/Field/Viewer.php:446
+msgid "Show/Hide Camera Button in the 3D model viewer."
+msgstr "Arată/ascunde butonul cameră în vizualizatorul de modele 3D."
+
+#: inc/Field/Viewer.php:458
+msgid "Show/Hide 3D File Download Button"
+msgstr "Arată/ascunde butonul de descărcare a fișierului 3D"
+
+#: inc/Field/Viewer.php:459
+msgid "Show/Hide 3D File Download Button in the 3D model viewer."
+msgstr "Arată/ascunde butonul de descărcare a fișierului 3D în vizualizatorul de modele 3D."
+
+#: inc/Field/Viewer.php:471
+msgid "Choose Loading type, default:  'Auto' "
+msgstr "Alege tipul de încărcare, implicit: „Automat” "
+
+#: inc/Field/Viewer.php:485
+msgid "Progress bar"
+msgstr "Bară de progres"
+
+#: inc/Field/Viewer.php:486
+msgid "Show or hide the progress bar"
+msgstr "Arată sau ascunde bara de progres"
+
+#: inc/Field/Viewer.php:487 build/blocks/3d-viewer/index.js:1
+msgid "Displays a progress bar during model loading to indicate loading status."
+msgstr "Afișează o bară de progres în timpul încărcării modelului, pentru a indica starea încărcării."
+
+#: inc/Field/Viewer.php:500
+msgid "Enables AR (Augmented Reality) so visitors can view the 3D model in their real environment on supported devices."
+msgstr "Activează AR (realitate augmentată), astfel încât vizitatorii să poată vedea modelul 3D în mediul lor real pe dispozitivele compatibile."
+
+#: inc/Field/Viewer.php:511 inc/Woocommerce/ProductMeta.php:155
+msgid "Upload Model Or Input Valid Model url"
+msgstr "Încarcă un model sau introdu un URL valid al modelului"
+
+#: inc/Field/Viewer.php:512
+msgid "Specifies the iOS-specific model file (.usdz) used for viewing the 3D model in AR on Apple devices."
+msgstr "Specifică fișierul de model specific iOS (.usdz) folosit pentru vizualizarea modelului 3D în AR pe dispozitivele Apple."
+
+#: inc/Field/Viewer.php:513 inc/Woocommerce/ProductMeta.php:157
+msgid "Paste a URL or upload a file"
+msgstr "Plasează un URL sau încarcă un fișier"
+
+#: inc/Field/Viewer.php:522
+msgid "Defines how the model is placed in AR. Choose 'floor' to place the model on the ground or 'wall' to attach it to a vertical surface."
+msgstr "Definește cum este plasat modelul în AR. Alege „podea” ca să plasezi modelul pe sol sau „perete” ca să-l atașezi de o suprafață verticală."
+
+#: inc/Field/Viewer.php:535
+msgid "Selects the AR viewing mode. 'Quick Look' is used for iOS devices, while other modes enable AR on supported Android devices."
+msgstr "Selectează modul de vizualizare AR. „Quick Look” este folosit pentru dispozitivele iOS, iar celelalte moduri activează AR pe dispozitivele Android compatibile."
+
+#: inc/Field/Viewer.php:551 build/blocks/3d-viewer/index.js:1
+msgid "Style"
+msgstr "Stil"
+
+#: inc/Field/Viewer.php:559
+msgid "Sets the width of the 3D viewer. Use % for a width that follows its container, or a fixed unit such as px. Note: Width does not apply to the right-side live preview"
+msgstr "Setează lățimea vizualizatorului 3D. Folosește % pentru o lățime care urmează containerul sau o unitate fixă, precum px. Notă: lățimea nu se aplică previzualizării live din dreapta"
+
+#: inc/Field/Viewer.php:571
+msgid "Sets the height of the 3D viewer. Adjust this to control how much vertical space the model occupies."
+msgstr "Setează înălțimea vizualizatorului 3D. Ajusteaz-o ca să controlezi cât spațiu vertical ocupă modelul."
+
+#: inc/Field/Viewer.php:583
+msgid "Align"
+msgstr "Aliniere"
+
+#: inc/Field/Viewer.php:584
+msgid "Controls the alignment of the 3D viewer within its container, such as left, center, or right."
+msgstr "Controlează alinierea vizualizatorului 3D în containerul său, de exemplu stânga, centru sau dreapta."
+
+#: inc/Field/Viewer.php:598
+msgid "Set Background Color For 3d Model.If You don't need just leave blank. Default : 'transparent color'"
+msgstr "Setează culoarea de fundal pentru modelul 3D. Dacă nu ai nevoie, las-o goală. Implicit: „culoare transparentă”"
+
+#: inc/Field/Viewer.php:599
+msgid "Sets the background color of the 3D viewer. Use transparent or any valid CSS color value."
+msgstr "Setează culoarea de fundal a vizualizatorului 3D. Folosește transparent sau orice valoare de culoare CSS validă."
+
+#. translators: 1: comma-separated file extensions, 2: URL to the settings page.
+#: inc/Helper/Utils.php:291
+#, php-format
+msgid "Enabled for upload: %1$s. You can change this in the <a href=\"%2$s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Activate pentru încărcare: %1$s. Poți modifica asta în <a href=\"%2$s\" target=\"_blank\">Setări 3D Viewer</a>."
+
+#: inc/Integrations/Dokan/ClassicForm.php:54 inc/Integrations/Dokan/ProductEditor.php:84 inc/Integrations/Dokan/VendorModel.php:633 inc/Integrations/FluentCart/AdminPage.php:52 build/fluentcart-admin.js:1
+msgid "3D Model"
+msgstr "Model 3D"
+
+#: inc/Integrations/Dokan/ClassicForm.php:55 inc/Integrations/Dokan/ProductEditor.php:85
+msgid "Show an interactive 3D model on the product page."
+msgstr "Arată un model 3D interactiv pe pagina produsului."
+
+#: inc/Integrations/Dokan/ClassicForm.php:79
+msgid "Enable AR (view in your space)"
+msgstr "Activează AR (vezi în spațiul tău)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:166
+msgid "3D model (GLB)"
+msgstr "Model 3D (GLB)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:167
+msgid "Upload / select GLB"
+msgstr "Încarcă / selectează GLB"
+
+#: inc/Integrations/Dokan/ClassicForm.php:168
+msgid "A .glb file. It is shown in an interactive viewer on the product page."
+msgstr "Un fișier .glb. Este afișat într-un vizualizator interactiv pe pagina produsului."
+
+#: inc/Integrations/Dokan/ClassicForm.php:174 inc/Integrations/Dokan/Settings.php:211 inc/Integrations/Dokan/VendorModel.php:630 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Poster image"
+msgstr "Imagine poster"
+
+#: inc/Integrations/Dokan/ClassicForm.php:175
+msgid "Upload / select image"
+msgstr "Încarcă / selectează imaginea"
+
+#: inc/Integrations/Dokan/ClassicForm.php:176
+msgid "Shown while the 3D model loads."
+msgstr "Afișată cât timp se încarcă modelul 3D."
+
+#: inc/Integrations/Dokan/ClassicForm.php:182 inc/Woocommerce/ProductMeta.php:187 build/dokan-vendor.js:1
+msgid "USDZ model (iOS AR)"
+msgstr "Model USDZ (AR pe iOS)"
+
+#: inc/Integrations/Dokan/ClassicForm.php:183
+msgid "Upload / select USDZ"
+msgstr "Încarcă / selectează USDZ"
+
+#: inc/Integrations/Dokan/ClassicForm.php:184 build/dokan-vendor.js:1
+msgid "Optional. Used for AR on iPhone and iPad."
+msgstr "Opțional. Folosit pentru AR pe iPhone și iPad."
+
+#. translators: %s: maximum file size in MB.
+#: inc/Integrations/Dokan/ClassicForm.php:207
+#, php-format
+msgid "(max %s MB)"
+msgstr "(maximum %s MB)"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:224 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Replace %s"
+msgstr "Înlocuiește %s"
+
+#. translators: %s: file field label, e.g. "Poster image".
+#: inc/Integrations/Dokan/ClassicForm.php:228 build/dokan-vendor.js:1
+#, php-format, js-format
+msgid "Remove %s"
+msgstr "Înlătură %s"
+
+#: inc/Integrations/Dokan/ClassicForm.php:248 inc/Integrations/Dokan/Settings.php:214 build/dokan-vendor.js:1
+msgid "Viewer position"
+msgstr "Poziția vizualizatorului"
+
+#: inc/Integrations/Dokan/ClassicForm.php:250 inc/Integrations/Dokan/ClassicForm.php:275 build/dokan-vendor.js:1
+msgid "Set by the marketplace admin"
+msgstr "Stabilit de administratorul pieței de desfacere"
+
+#: inc/Integrations/Dokan/ClassicForm.php:273 inc/Integrations/Dokan/Settings.php:215 inc/Woocommerce/ProductMeta.php:229 build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Background"
+msgstr "Fundal"
+
+#: inc/Integrations/Dokan/ClassicForm.php:281 build/dokan-vendor.js:1
+msgid "Transparent"
+msgstr "Transparent"
+
+#: inc/Integrations/Dokan/ClassicForm.php:284 build/dokan-vendor.js:1
+msgid "Shown behind the 3D model."
+msgstr "Afișată în spatele modelului 3D."
+
+#: inc/Integrations/Dokan/ProductEditor.php:94
+msgid "3D viewer"
+msgstr "Vizualizator 3D"
+
+#: inc/Integrations/Dokan/Settings.php:54
+msgid "Marketplace (Dokan)"
+msgstr "Piață de desfacere (Dokan)"
+
+#: inc/Integrations/Dokan/Settings.php:61
+msgid "3D Viewer for Dokan marketplaces"
+msgstr "3D Viewer pentru piețele de desfacere Dokan"
+
+#: inc/Integrations/Dokan/Settings.php:72
+msgid "Vendors"
+msgstr "Vânzători"
+
+#: inc/Integrations/Dokan/Settings.php:105
+msgid "Allow vendors to add 3D models"
+msgstr "Permite vânzătorilor să adauge modele 3D"
+
+#: inc/Integrations/Dokan/Settings.php:107
+msgid "Vendors can add a GLB model, a poster image, an optional USDZ file for iOS AR, a viewer position and a background color to their own products in the Dokan dashboard. Off by default."
+msgstr "Vânzătorii pot adăuga la propriile produse, în panoul de control Dokan, un model GLB, o imagine poster, un fișier USDZ opțional pentru AR pe iOS, o poziție a vizualizatorului și o culoare de fundal. Dezactivat implicit."
+
+#: inc/Integrations/Dokan/Settings.php:114
+msgid "GLB and USDZ files only."
+msgstr "Numai fișiere GLB și USDZ."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:116
+#, php-format
+msgid "Maximum file size: %s MB."
+msgstr "Dimensiunea maximă a fișierului: %s MB."
+
+#: inc/Integrations/Dokan/Settings.php:117
+msgid "Vendors can only use files they uploaded themselves."
+msgstr "Vânzătorii pot folosi numai fișierele pe care le-au încărcat ei înșiși."
+
+#: inc/Integrations/Dokan/Settings.php:118
+msgid "One 3D model per product."
+msgstr "Un singur model 3D per produs."
+
+#: inc/Integrations/Dokan/Settings.php:119
+msgid "Products with advanced 3D settings stay read-only for vendors."
+msgstr "Produsele cu setări 3D avansate rămân doar în citire pentru vânzători."
+
+#: inc/Integrations/Dokan/Settings.php:124
+msgid "Safety limits"
+msgstr "Limite de siguranță"
+
+#: inc/Integrations/Dokan/Settings.php:132
+msgid "Saved restrictions"
+msgstr "Restricții salvate"
+
+#: inc/Integrations/Dokan/Settings.php:133
+msgid "These vendor restrictions were saved earlier and still apply:"
+msgstr "Aceste restricții pentru vânzători au fost salvate mai devreme și încă se aplică:"
+
+#: inc/Integrations/Dokan/Settings.php:139
+msgid "Use free defaults"
+msgstr "Folosește valorile implicite gratuite"
+
+#: inc/Integrations/Dokan/Settings.php:140
+msgid "Ignore the saved restrictions above and use the free defaults for every enabled vendor. This deletes nothing."
+msgstr "Ignoră restricțiile salvate de mai sus și folosește valorile implicite gratuite pentru fiecare vânzător activat. Nu se șterge nimic."
+
+#: inc/Integrations/Dokan/Settings.php:149
+msgid "More vendor controls are available in 3D Viewer Pro."
+msgstr "Mai multe controale pentru vânzători sunt disponibile în 3D Viewer Pro."
+
+#. translators: %s: file types, e.g. "GLB, USDZ".
+#: inc/Integrations/Dokan/Settings.php:171
+#, php-format
+msgid "%s uploads are turned off in 3D Viewer Settings (Allowed Mime Types), so vendors cannot upload them."
+msgstr "Încărcările %s sunt dezactivate în Setări 3D Viewer (Tipuri MIME permise), așa că vânzătorii nu le pot încărca."
+
+#. translators: %s: Dokan version number.
+#: inc/Integrations/Dokan/Settings.php:184
+#, php-format
+msgid "The 3D Model field needs Dokan %s or newer in the new product editor. Vendors can still use it in the classic editor."
+msgstr "Câmpul Model 3D are nevoie de Dokan %s sau mai nou în noul editor de produse. Vânzătorii îl pot folosi în continuare în editorul clasic."
+
+#: inc/Integrations/Dokan/Settings.php:195
+msgid "Dokan did not show the 3D Model field in its new product editor recently. Vendors can still use the classic editor. Updating 3D Viewer and Dokan usually fixes this."
+msgstr "Recent, Dokan nu a afișat câmpul Model 3D în noul său editor de produse. Vânzătorii pot folosi în continuare editorul clasic. De obicei, actualizarea 3D Viewer și Dokan rezolvă problema."
+
+#: inc/Integrations/Dokan/Settings.php:210 inc/Integrations/Dokan/VendorModel.php:629 build/dokan-vendor.js:1
+msgid "3D model"
+msgstr "Model 3D"
+
+#: inc/Integrations/Dokan/Settings.php:212 inc/Integrations/Dokan/VendorModel.php:631
+msgid "USDZ model"
+msgstr "Model USDZ"
+
+#: inc/Integrations/Dokan/Settings.php:213
+msgid "AR"
+msgstr "AR"
+
+#. translators: %d: number of vendors.
+#: inc/Integrations/Dokan/Settings.php:222
+#, php-format
+msgid "Only %d selected vendor may add 3D models."
+msgid_plural "Only %d selected vendors may add 3D models."
+msgstr[0] "Numai %d vânzător selectat poate adăuga modele 3D."
+msgstr[1] "Numai %d vânzători selectați pot adăuga modele 3D."
+msgstr[2] "Numai %d de vânzători selectați pot adăuga modele 3D."
+
+#: inc/Integrations/Dokan/Settings.php:224
+msgid "Vendor access uses a rule this version cannot apply, so no vendor can add 3D models."
+msgstr "Accesul vânzătorilor folosește o regulă pe care această versiune nu o poate aplica, așa că niciun vânzător nu poate adăuga modele 3D."
+
+#. translators: %s: comma-separated field names.
+#: inc/Integrations/Dokan/Settings.php:234
+#, php-format
+msgid "Vendors may edit only: %s."
+msgstr "Vânzătorii pot edita numai: %s."
+
+#: inc/Integrations/Dokan/Settings.php:235
+msgid "Vendors may not edit any 3D field."
+msgstr "Vânzătorii nu pot edita niciun câmp 3D."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:241
+#, php-format
+msgid "Lower maximum file size: %s MB."
+msgstr "Dimensiune maximă a fișierului redusă: %s MB."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/Settings.php:246
+#, php-format
+msgid "Storage limit per vendor: %s MB."
+msgstr "Limita de stocare per vânzător: %s MB."
+
+#: inc/Integrations/Dokan/Settings.php:250
+msgid "Published products are read-only for vendors."
+msgstr "Produsele publicate sunt doar în citire pentru vânzători."
+
+#. translators: %s: viewer position name.
+#: inc/Integrations/Dokan/Settings.php:261
+#, php-format
+msgid "Default viewer position for a first model: %s."
+msgstr "Poziția implicită a vizualizatorului pentru un prim model: %s."
+
+#: inc/Integrations/Dokan/Settings.php:265
+msgid "Free defaults are on, so these restrictions are currently ignored."
+msgstr "Valorile implicite gratuite sunt pornite, așa că aceste restricții sunt ignorate deocamdată."
+
+#: inc/Integrations/Dokan/VendorModel.php:271
+msgid "3D Model: this viewer position is not available."
+msgstr "Model 3D: această poziție a vizualizatorului nu este disponibilă."
+
+#: inc/Integrations/Dokan/VendorModel.php:280
+msgid "3D Model: please choose a valid background color."
+msgstr "Model 3D: te rog să alegi o culoare de fundal validă."
+
+#: inc/Integrations/Dokan/VendorModel.php:496
+msgid "3D Model: these 3D settings are too large to save."
+msgstr "Model 3D: aceste setări 3D sunt prea mari pentru a fi salvate."
+
+#: inc/Integrations/Dokan/VendorModel.php:601
+msgid "An earlier change is awaiting review."
+msgstr "O modificare anterioară așteaptă revizuirea."
+
+#: inc/Integrations/Dokan/VendorModel.php:603
+msgid "The 3D settings of published products are managed by the marketplace admin."
+msgstr "Setările 3D ale produselor publicate sunt administrate de administratorul pieței de desfacere."
+
+#: inc/Integrations/Dokan/VendorModel.php:605
+msgid "This product's 3D settings are managed by the marketplace admin."
+msgstr "Setările 3D ale acestui produs sunt administrate de administratorul pieței de desfacere."
+
+#. translators: 1: field name, e.g. "3D model", 2: reason.
+#: inc/Integrations/Dokan/VendorModel.php:636
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: inc/Integrations/Dokan/VendorModel.php:640
+msgid "this file is not one of your uploads."
+msgstr "acest fișier nu este unul dintre fișierele încărcate de tine."
+
+#: inc/Integrations/Dokan/VendorModel.php:645 inc/Integrations/Dokan/VendorModel.php:683
+msgid "the file could not be found."
+msgstr "fișierul nu a putut fi găsit."
+
+#: inc/Integrations/Dokan/VendorModel.php:652
+msgid "please choose a JPG, PNG, WebP or GIF image."
+msgstr "te rog să alegi o imagine JPG, PNG, WebP sau GIF."
+
+#. translators: %s: file extension, e.g. GLB.
+#: inc/Integrations/Dokan/VendorModel.php:657
+#, php-format
+msgid "please choose a .%s file."
+msgstr "te rog să alegi un fișier .%s."
+
+#. translators: %s: size in MB.
+#: inc/Integrations/Dokan/VendorModel.php:672
+#, php-format
+msgid "the file is larger than %s MB."
+msgstr "fișierul depășește %s MB."
+
+#: inc/Integrations/Dokan/VendorModel.php:677
+msgid "your storage space for 3D files is full."
+msgstr "spațiul tău de stocare pentru fișiere 3D este plin."
+
+#: inc/Integrations/Dokan/VendorModel.php:832
+msgid "This 3D model has extra settings from the marketplace admin, so only the admin can remove it."
+msgstr "Acest model 3D are setări suplimentare de la administratorul pieței de desfacere, așa că numai administratorul îl poate înlătura."
+
+#: inc/Integrations/Dokan/VendorPolicy.php:131 inc/Woocommerce/ProductMeta.php:197
+msgid "Top of the product image"
+msgstr "Deasupra imaginii produsului"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:132 inc/Woocommerce/ProductMeta.php:198
+msgid "Bottom of the product image"
+msgstr "Sub imaginea produsului"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:133
+msgid "Replace the product image with 3D"
+msgstr "Înlocuiește imaginea produsului cu 3D"
+
+#: inc/Integrations/Dokan/VendorPolicy.php:134
+msgid "Show 3D on the first gallery image"
+msgstr "Arată 3D pe prima imagine din galerie"
+
+#: inc/Integrations/FluentCart/ProductModel.php:102
+msgid "In the gallery, as a thumbnail (recommended)"
+msgstr "În galerie, ca miniatură (recomandat)"
+
+#: inc/Integrations/FluentCart/ProductModel.php:103
+msgid "Above the gallery"
+msgstr "Deasupra galeriei"
+
+#: inc/Integrations/FluentCart/ProductModel.php:104
+msgid "Below the gallery"
+msgstr "Sub galerie"
+
+#: inc/Integrations/FluentCart/ProductModel.php:105
+msgid "Instead of the gallery"
+msgstr "În locul galeriei"
+
+#: inc/Integrations/FluentCart/ProductModel.php:106
+msgid "Nowhere (shortcode only)"
+msgstr "Nicăieri (numai scurtcod)"
+
+#: inc/Integrations/FluentCart/Rest.php:48
+msgid "That is not a FluentCart product."
+msgstr "Acesta nu este un produs FluentCart."
+
+#: inc/Integrations/FluentCart/Rest.php:51
+msgid "You are not allowed to edit this product."
+msgstr "Nu ai voie să editezi acest produs."
+
+#: inc/Integrations/FluentCart/Rest.php:76
+msgid "Choose a 3D model file, for example a .glb."
+msgstr "Alege un fișier de model 3D, de exemplu un .glb."
+
+#: inc/Integrations/FluentCart/Settings.php:32 inc/Integrations/FluentCart/Settings.php:39
+msgid "FluentCart"
+msgstr "FluentCart"
+
+#: inc/Integrations/FluentCart/Settings.php:42
+msgid "Show 3D models on FluentCart product pages."
+msgstr "Arată modele 3D pe paginile de produs FluentCart."
+
+#: inc/Integrations/FluentCart/Settings.php:43
+msgid "Each product picks its model under 3D Model in the FluentCart product editor. Default is Enable."
+msgstr "Fiecare produs își alege modelul la Model 3D, în editorul de produse FluentCart. Implicit este Activează."
+
+#: inc/Integrations/FluentCart/Storefront.php:182
+msgid "View the 3D model"
+msgstr "Vezi modelul 3D"
+
+#: inc/Promo.php:130
+msgid "Upgrade to Pro & Save 45% This Black Friday!"
+msgstr "Actualizează la Pro și economisește 45% de Black Friday!"
+
+#: inc/Promo.php:417
+msgid "FLAT 45% OFF!"
+msgstr "REDUCERE 45%!"
+
+#. translators: %s: discount badge, e.g. "FLAT 45% OFF!"
+#: inc/Promo.php:435
+#, php-format
+msgid "3D Viewer's Biggest Black Friday Sale is Live – %s"
+msgstr "Cea mai mare reducere de Black Friday de la 3D Viewer a început – %s"
+
+#: inc/Promo.php:438
+msgid "The biggest deal of the year just arrived early! This is your once-a-year opportunity to upgrade to 3D Viewer Premium at an exclusive price."
+msgstr "Cea mai mare ofertă a anului a sosit mai devreme! Aceasta este ocazia ta, o dată pe an, să actualizezi la 3D Viewer Premium la un preț exclusiv."
+
+#: inc/Promo.php:441
+msgid "Hotspots & Annotations"
+msgstr "Hotspoturi și adnotări"
+
+#: inc/Promo.php:442
+msgid "Real-Time 3D Product Configuration"
+msgstr "Configurarea produselor 3D în timp real"
+
+#: inc/Promo.php:443
+msgid "WooCommerce 3D Gallery"
+msgstr "Galerie 3D WooCommerce"
+
+#: inc/Promo.php:444
+msgid "More 3D Formats"
+msgstr "Mai multe formate 3D"
+
+#: inc/Promo.php:445
+msgid "AR on Product Pages"
+msgstr "AR pe paginile de produs"
+
+#: inc/Promo.php:451
+msgid "Unlock PRO Features →"
+msgstr "Deblochează funcționalitățile PRO →"
+
+#: inc/Promo.php:456 build/dashboard.js:1
+msgid "Dismiss"
+msgstr "Respinge"
+
+#: inc/Shortcode/Shortcode.php:44
+msgid "This 3D viewer has no model yet."
+msgstr "Acest vizualizator 3D nu are încă niciun model."
+
+#: inc/Woocommerce/ProductMeta.php:46
+msgid "3D Product Settings"
+msgstr "Setări 3D pentru produs"
+
+#. translators: %s: URL to the settings page.
+#: inc/Woocommerce/ProductMeta.php:131
+#, php-format
+msgid "Uploading 3D files (GLB, GLTF, OBJ, STL, FBX, HDR, etc.) is allowed by default. You can turn any format off in the <a href=\"%s\" target=\"_blank\">3D Viewer Settings</a>."
+msgstr "Încărcarea fișierelor 3D (GLB, GLTF, OBJ, STL, FBX, HDR etc.) este permisă implicit. Poți dezactiva orice format în <a href=\"%s\" target=\"_blank\">Setări 3D Viewer</a>."
+
+#: inc/Woocommerce/ProductMeta.php:143
+msgid "Support"
+msgstr "Suport"
+
+#: inc/Woocommerce/ProductMeta.php:144
+msgid "Please leave a message if you encounter any issues on the product page."
+msgstr "Te rog lasă un mesaj pe pagina produsului dacă întâmpini probleme."
+
+#: inc/Woocommerce/ProductMeta.php:145
+msgid "Support Center"
+msgstr "Centru de suport"
+
+#: inc/Woocommerce/ProductMeta.php:146
+msgid "The free product viewer displays GLB and GLTF models. Premium adds OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY and WRL."
+msgstr "Vizualizatorul de produse gratuit afișează modele GLB și GLTF. Premium adaugă OBJ, STL, 3DM, 3DS, 3MF, AMF, BIM, BREP, DAE, FBX, FCSTD, IFC, IGES, STEP, OFF, PLY și WRL."
+
+#: inc/Woocommerce/ProductMeta.php:156
+msgid "Upload or paste a model URL. GLB and GLTF are supported; other formats need Premium."
+msgstr "Încarcă sau plasează URL-ul unui model. Sunt acceptate GLB și GLTF; celelalte formate necesită Premium."
+
+#: inc/Woocommerce/ProductMeta.php:164
+msgid "3D Poster"
+msgstr "Poster 3D"
+
+#: inc/Woocommerce/ProductMeta.php:165
+msgid "Upload Poster Or Input Valid poster/image url"
+msgstr "Încarcă un poster sau introdu un URL valid de poster/imagine"
+
+#: inc/Woocommerce/ProductMeta.php:166
+msgid "Paste a URL or upload an image"
+msgstr "Plasează un URL sau încarcă o imagine"
+
+#: inc/Woocommerce/ProductMeta.php:167
+msgid "This image will display until the model is either loaded or fails to load."
+msgstr "Această imagine va fi afișată până când modelul se încarcă sau nu reușește să se încarce."
+
+#: inc/Woocommerce/ProductMeta.php:180
+msgid "Let visitors view the model in their own space on supported devices."
+msgstr "Permite vizitatorilor să vadă modelul în propriul spațiu pe dispozitivele compatibile."
+
+#: inc/Woocommerce/ProductMeta.php:188
+msgid "Optional .usdz file used for AR on iPhone and iPad."
+msgstr "Fișier .usdz opțional, folosit pentru AR pe iPhone și iPad."
+
+#: inc/Woocommerce/ProductMeta.php:199
+msgid "Replace Product Image with 3D"
+msgstr "Înlocuiește imaginea produsului cu 3D"
+
+#: inc/Woocommerce/ProductMeta.php:200
+msgid "Show 3D on First Image of Woocommerce Gallery"
+msgstr "Arată 3D pe prima imagine din galeria WooCommerce"
+
+#. translators: %s: stored viewer position key.
+#: inc/Woocommerce/ProductMeta.php:207
+#, php-format
+msgid "%s (Premium)"
+msgstr "%s (Premium)"
+
+#: inc/Woocommerce/ProductMeta.php:216
+msgid "3D Viewer Position"
+msgstr "Poziția vizualizatorului 3D"
+
+#: inc/Woocommerce/ProductMeta.php:217
+msgid "Select the position of the viewer"
+msgstr "Selectează poziția vizualizatorului"
+
+#: inc/Woocommerce/ProductMeta.php:230
+msgid "Set Background color"
+msgstr "Setează culoarea de fundal"
+
+#: inc/Woocommerce/SingleProduct.php:183
+msgid "Awaiting product image"
+msgstr "Așteaptă imaginea pentru produs"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Link"
+msgstr "Legătură"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model Settings"
+msgstr "Setări model 3D"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Model Source (.glb or .gltf)"
+msgstr "Sursă model (.glb sau .gltf)"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enter Model URL"
+msgstr "Introdu URL-ul modelului"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Width:"
+msgstr "Lățime:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep width 0, to auto width."
+msgstr "Lasă lățimea 0 pentru lățime automată."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Height:"
+msgstr "Înălțime:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Keep height 0, to 350px height."
+msgstr "Lasă înălțimea 0 pentru o înălțime de 350px."
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Controls via mouse/touch"
+msgstr "Controale prin maus/atingere"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Zoom"
+msgstr "Mărire"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Enable 'Controls via mouse/touch' to work Zoom!"
+msgstr "Activează „Controale prin maus/atingere” ca să funcționeze mărirea!"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Loading Type:"
+msgstr "Tip de încărcare:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Edit 3D Model:"
+msgstr "Editează modelul 3D:"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in left"
+msgstr "Model 3D în stânga"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in center"
+msgstr "Model 3D în centru"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "3D Model in right"
+msgstr "Model 3D în dreapta"
+
+#: 3d-viewer-block/build/index.js:1
+msgid "Please, upload Model or enter Model Link first!"
+msgstr "Te rog încarcă mai întâi un model sau introdu legătura modelului!"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in 3D"
+msgstr "Vezi în 3D"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View image"
+msgstr "Vezi imaginea"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "The 3D model could not be loaded."
+msgstr "Modelul 3D nu a putut fi încărcat."
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "View in AR"
+msgstr "Vezi în AR"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Close QR code"
+msgstr "Închide codul QR"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Point your phone camera at the code"
+msgstr "Îndreaptă camera telefonului spre cod"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "QR code to view in AR"
+msgstr "Cod QR pentru vizualizare în AR"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Exit fullscreen"
+msgstr "Ieși din ecranul complet"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom in"
+msgstr "Mărește"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Zoom out"
+msgstr "Micșorează"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Enter fullscreen"
+msgstr "Folosește ecranul complet"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Take screenshot"
+msgstr "Fă o captură de ecran"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1 build/blocks/3d-viewer/view.js:1 build/frontend.js:1
+msgid "Download 3D model"
+msgstr "Descarcă modelul 3D"
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+#, js-format
+msgid "The Lite viewer opens only .glb and .gltf files, not %s."
+msgstr "Vizualizatorul Lite deschide numai fișiere .glb și .gltf, nu %s."
+
+#: build/admin-preview.js:1 build/fluentcart-admin.js:1
+msgid "Switch the 3D Viewer to Advanced."
+msgstr "Comută vizualizatorul 3D pe Avansat."
+
+#: build/admin-preview.js:1
+msgid "No model selected"
+msgstr "Niciun model selectat"
+
+#: build/admin-preview.js:1
+msgid "Loading your 3D model…"
+msgstr "Încarc modelul tău 3D..."
+
+#: build/admin-preview.js:1
+msgid "Your 3D model is ready to preview. Make sure all settings are configured correctly for the best experience."
+msgstr "Modelul tău 3D este gata de previzualizare. Asigură-te că toate setările sunt configurate corect pentru cea mai bună experiență."
+
+#: build/admin-preview.js:1
+msgid "The 3D model could not be loaded. Check its file or URL on the Model tab."
+msgstr "Modelul 3D nu a putut fi încărcat. Verifică fișierul sau URL-ul lui în fila Model."
+
+#: build/admin-preview.js:1
+msgid "The browser stopped drawing 3D (WebGL context lost). Reload the page to restore the preview."
+msgstr "Navigatorul a încetat să deseneze 3D (contextul WebGL s-a pierdut). Reîncarcă pagina ca să restaurezi previzualizarea."
+
+#: build/admin-preview.js:1
+msgid "Live"
+msgstr "Live"
+
+#: build/admin-preview.js:1
+msgid "Refresh Preview"
+msgstr "Reîmprospătează previzualizarea"
+
+#: build/admin-preview.js:1
+msgid "Expand Preview"
+msgstr "Extinde previzualizarea"
+
+#: build/admin-preview.js:1
+msgid "Collapse Preview"
+msgstr "Restrânge previzualizarea"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see a live preview here."
+msgstr "Încarcă un model 3D în fila Model ca să vezi aici o previzualizare live."
+
+#: build/admin-preview.js:1
+msgid "Desktop"
+msgstr "Desktop"
+
+#: build/admin-preview.js:1
+msgid "Tablet"
+msgstr "Tabletă"
+
+#: build/admin-preview.js:1
+msgid "Mobile"
+msgstr "Mobil"
+
+#: build/admin-preview.js:1
+msgid "Preview device"
+msgstr "Dispozitiv pentru previzualizare"
+
+#: build/admin-preview.js:1
+msgid "Close preview"
+msgstr "Închide previzualizarea"
+
+#: build/admin-preview.js:1
+msgid "Upload a 3D model in the Model tab to see the preview."
+msgstr "Încarcă un model 3D în fila Model ca să vezi previzualizarea."
+
+#: build/admin-preview.js:1
+msgid "Model Live Preview"
+msgstr "Previzualizare live a modelului"
+
+#: build/admin-preview.js:1
+msgid "Copy shortcode"
+msgstr "Copiază scurtcodul"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Copied"
+msgstr "Am copiat"
+
+#: build/admin-preview.js:1
+msgid "Open a larger preview"
+msgstr "Deschide o previzualizare mai mare"
+
+#: build/admin-preview.js:1
+msgid "Add a 3D model on the Model tab to preview it here."
+msgstr "Adaugă un model 3D în fila Model ca să-l previzualizezi aici."
+
+#: build/admin-preview.js:1
+msgid "Reset view"
+msgstr "Resetează vizualizarea"
+
+#: build/admin-preview.js:1 build/blocks/3d-viewer/index.js:1
+msgid "Fullscreen"
+msgstr "Ecran întreg"
+
+#: build/admin-preview.js:1
+msgid "Model preview failed to load. See the browser console for details."
+msgstr "Previzualizarea modelului nu s-a putut încărca. Vezi consola navigatorului pentru detalii."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "GLB and glTF, every feature"
+msgstr "GLB și glTF, toate funcționalitățile"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "OBJ, STL, FBX, STEP and 14 more, fewer features"
+msgstr "OBJ, STL, FBX, STEP și încă 14, mai puține funcționalități"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Sets a placeholder image that is shown before the 3D model finishes loading."
+msgstr "Setează o imagine substituent care este afișată înainte ca modelul 3D să termine de încărcat."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Selects which decoder to use for loading the model. Choose Draco if your model is compressed, or None for standard models."
+msgstr "Selectează ce decodor să fie folosit la încărcarea modelului. Alege Draco dacă modelul tău este comprimat sau Niciunul pentru modelele standard."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays zoom in and zoom out buttons on the viewer interface."
+msgstr "Afișează butoanele de mărire și micșorare în interfața vizualizatorului."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows a fullscreen button so users can view the model in fullscreen mode."
+msgstr "Arată un buton de ecran întreg, astfel încât utilizatorii să poată vedea modelul în modul ecran întreg."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a camera button that lets users capture the current view of the model."
+msgstr "Afișează un buton cameră care permite utilizatorilor să captureze vizualizarea curentă a modelului."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Displays a download button that allows users to download the 3D model file."
+msgstr "Afișează un buton de descărcare care permite utilizatorilor să descarce fișierul modelului 3D."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Shows the loading percentage while the 3D model is being loaded."
+msgstr "Arată procentul de încărcare cât timp se încarcă modelul 3D."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Delays loading the 3D model until it becomes visible on the screen, improving performance."
+msgstr "Amână încărcarea modelului 3D până când devine vizibil pe ecran, îmbunătățind performanța."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All 3D file formats are currently disabled for upload. Please enable them in settings."
+msgstr "Toate formatele de fișiere 3D sunt dezactivate pentru încărcare. Te rog activează-le în setări."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Notice: "
+msgstr "Notă: "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Enable in settings"
+msgstr "Activează în setări"
+
+#: build/blocks/3d-viewer/index.js:1
+#, js-format
+msgid "Enabled for upload: %s. You can change this in "
+msgstr "Activate pentru încărcare: %s. Poți modifica asta în "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "All supported 3D formats are enabled for upload by default. You can turn any of them off in "
+msgstr "Toate formatele 3D acceptate sunt activate implicit pentru încărcare. Poți dezactiva oricare dintre ele în "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model URL"
+msgstr "URL model"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Model Poster"
+msgstr "Poster model"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Environment Image URL"
+msgstr "URL imagine de mediu"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "HDR Image URL"
+msgstr "URL imagine HDR"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Bin File"
+msgstr "Fișier bin"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model for iOS (Optional)"
+msgstr "Model 3D pentru iOS (opțional)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D Model (iOS)"
+msgstr "Model 3D (iOS)"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Premium Features"
+msgstr "Funcționalități Premium"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Multiple models, tone mapping and applying textures are available in the premium version"
+msgstr "Mai multe modele, maparea tonurilor și aplicarea texturilor sunt disponibile în versiunea Premium"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Width "
+msgstr "Lățime "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Height "
+msgstr "Înălțime "
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Options"
+msgstr "Opțiuni"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "autoplay, variant selector, animation selector, lock left-right, up-down rotation, auto rotate, zoom, set initial zoom available in premium version"
+msgstr "Redare automată, selector de variante, selector de animații, blocarea rotirii stânga-dreapta și sus-jos, rotire automată, mărire și setarea măririi inițiale sunt disponibile în versiunea Premium"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Mouse control does not work in Editor (Backend)."
+msgstr "Controlul cu mausul nu funcționează în editor (partea administrativă)."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Copy Shortcode"
+msgstr "Copiază scurtcodul"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "3D file is not valid"
+msgstr "Fișierul 3D nu este valid"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Add Your 3D Model"
+msgstr "Adaugă modelul tău 3D"
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Paste a model URL or upload a file to get started."
+msgstr "Plasează URL-ul unui model sau încarcă un fișier ca să începi."
+
+#: build/blocks/3d-viewer/index.js:1
+msgid "Upload 3D model"
+msgstr "Încarcă modelul 3D"
+
+#: build/dashboard.js:1
+msgid "Page width"
+msgstr "Lățimea paginii"
+
+#: build/dashboard.js:1
+msgid "Drag to resize · double-click to reset"
+msgstr "Trage pentru a redimensiona · dublu clic pentru a reseta"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Welcome"
+msgstr "Bine ai venit"
+
+#: build/dashboard.js:1
+msgid "Demos"
+msgstr "Demonstrații"
+
+#: build/dashboard.js:1
+msgid "Pricing"
+msgstr "Prețuri"
+
+#: build/dashboard.js:1
+msgid "Feature Comparison"
+msgstr "Comparație funcționalități"
+
+#: build/dashboard.js:1
+msgid "Our Plugins"
+msgstr "Modulele noastre"
+
+#: build/dashboard.js:1
+msgid "Extensions"
+msgstr "Extensii"
+
+#: build/dashboard.js:1
+msgid "3D Viewer dashboard"
+msgstr "Panoul 3D Viewer"
+
+#: build/dashboard.js:1
+msgid "NEW"
+msgstr "NOU"
+
+#: build/dashboard.js:1
+msgid "Upgrade"
+msgstr "Actualizează"
+
+#: build/dashboard.js:1
+msgid "Plugin Active"
+msgstr "Modul activ"
+
+#: build/dashboard.js:1
+msgid "Pro Plan"
+msgstr "Plan Pro"
+
+#: build/dashboard.js:1
+msgid "Free Plan"
+msgstr "Plan gratuit"
+
+#: build/dashboard.js:1
+msgid "Analytics"
+msgstr "Analitice"
+
+#: build/dashboard.js:1
+msgid "Plugin"
+msgstr "Modul"
+
+#: build/dashboard.js:1
+msgid "Hotspots"
+msgstr "Hotspoturi"
+
+#: build/dashboard.js:1
+msgid "Welcome to 3D Viewer 👋"
+msgstr "Bine ai venit la 3D Viewer 👋"
+
+#: build/dashboard.js:1
+msgid "Display interactive 3D models on your website with beautiful controls and smooth performance."
+msgstr "Afișează modele 3D interactive pe site-ul tău, cu controale frumoase și performanță fluidă."
+
+#: build/dashboard.js:1
+msgid "Create 3D Viewer"
+msgstr "Creează un vizualizator 3D"
+
+#: build/dashboard.js:1
+msgid "View Demos"
+msgstr "Vezi demonstrațiile"
+
+#: build/dashboard.js:1
+msgid "Easy to use"
+msgstr "Ușor de folosit"
+
+#: build/dashboard.js:1
+msgid "No coding required"
+msgstr "Nu este nevoie de programare"
+
+#: build/dashboard.js:1
+msgid "Works with any theme"
+msgstr "Funcționează cu orice temă"
+
+#: build/dashboard.js:1
+msgid "Build a new 3D viewer for your product or model."
+msgstr "Construiește un vizualizator 3D nou pentru produsul sau modelul tău."
+
+#: build/dashboard.js:1
+msgid "Explore ready-made demos and templates."
+msgstr "Explorează demonstrații și șabloane gata făcute."
+
+#: build/dashboard.js:1
+msgid "Shortcodes"
+msgstr "Scurtcoduri"
+
+#: build/dashboard.js:1
+msgid "Copy any viewer's shortcode from the 3D Viewer list."
+msgstr "Copiază scurtcodul oricărui vizualizator din lista 3D Viewer."
+
+#: build/dashboard.js:1
+msgid "Configure general settings and preferences."
+msgstr "Configurează setările generale și preferințele."
+
+#: build/dashboard.js:1
+msgid "Help & Documentation"
+msgstr "Ajutor și documentație"
+
+#: build/dashboard.js:1
+msgid "Get support and find helpful guides."
+msgstr "Obține suport și găsește ghiduri utile."
+
+#: build/dashboard.js:1
+msgid "Explore more features with premium extensions."
+msgstr "Explorează mai multe funcționalități cu extensiile Premium."
+
+#: build/dashboard.js:1
+msgid "Quick Access"
+msgstr "Acces rapid"
+
+#: build/dashboard.js:1
+msgid "Jump into the most used features and start creating your 3D viewer."
+msgstr "Intră direct în funcționalitățile cele mai folosite și începe să creezi vizualizatorul 3D."
+
+#: build/dashboard.js:1
+msgid "Latest Updates & Changelog"
+msgstr "Ultimele actualizări și istoric modificări"
+
+#: build/dashboard.js:1
+msgid "View All Updates →"
+msgstr "Vezi toate actualizările →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Version %s"
+msgstr "Versiunea %s"
+
+#: build/dashboard.js:1
+msgid "Getting Started"
+msgstr "Primii pași"
+
+#: build/dashboard.js:1
+msgid "Follow these simple setup steps."
+msgstr "Urmează acești pași simpli de configurare."
+
+#: build/dashboard.js:1
+msgid "Editor"
+msgstr "Editor"
+
+#: build/dashboard.js:1
+msgid "Read the Full Documentation"
+msgstr "Citește documentația completă"
+
+#: build/dashboard.js:1
+msgid "Browse through our guides, settings reference, and examples for every single feature."
+msgstr "Răsfoiește ghidurile noastre, referința setărilor și exemplele pentru fiecare funcționalitate."
+
+#: build/dashboard.js:1
+msgid "Open Documentation →"
+msgstr "Deschide documentația →"
+
+#: build/dashboard.js:1
+msgid "Go 3D Viewer Pro!"
+msgstr "Treci la 3D Viewer Pro!"
+
+#: build/dashboard.js:1
+msgid "Unlock advanced rendering & custom features."
+msgstr "Deblochează randarea avansată și funcționalitățile personalizate."
+
+#: build/dashboard.js:1
+msgid "View Pricing Plan →"
+msgstr "Vezi planurile de prețuri →"
+
+#: build/dashboard.js:1
+msgid "Need Any Assistance?"
+msgstr "Ai nevoie de asistență?"
+
+#: build/dashboard.js:1
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr "Echipa noastră de suport, formată din experți, este mereu pregătită să te ajute prompt."
+
+#: build/dashboard.js:1
+msgid "Contact Support"
+msgstr "Contactează suportul"
+
+#: build/dashboard.js:1
+msgid "Join Our Community"
+msgstr "Alătură-te comunității noastre"
+
+#: build/dashboard.js:1
+msgid "Get tutorials, plugin updates, and share thoughts with other creators."
+msgstr "Primește tutoriale și actualizări ale modulului și împărtășește-ți părerile cu alți creatori."
+
+#: build/dashboard.js:1
+msgid "Join Community"
+msgstr "Alătură-te comunității"
+
+#: build/dashboard.js:1
+msgid "Request a Feature"
+msgstr "Cere o funcționalitate"
+
+#: build/dashboard.js:1
+msgid "Have an idea that would make this plugin better? Let us know!"
+msgstr "Ai o idee care ar face acest modul mai bun? Spune-ne!"
+
+#: build/dashboard.js:1
+msgid "Submit Idea"
+msgstr "Trimite ideea"
+
+#: build/dashboard.js:1
+msgid "Loving This Plugin?"
+msgstr "Îți place acest modul?"
+
+#: build/dashboard.js:1
+msgid "We're a small team pouring our heart and soul into this plugin."
+msgstr "Suntem o echipă mică ce își pune tot sufletul în acest modul."
+
+#: build/dashboard.js:1
+msgid "Leave a Review"
+msgstr "Scrie o recenzie"
+
+#: build/dashboard.js:1
+msgid "All"
+msgstr "Toate"
+
+#: build/dashboard.js:1
+msgid "Camera & Controls"
+msgstr "Cameră și controale"
+
+#: build/dashboard.js:1
+msgid "Lighting"
+msgstr "Iluminare"
+
+#: build/dashboard.js:1
+msgid "Variants & Textures"
+msgstr "Variante și texturi"
+
+#: build/dashboard.js:1
+msgid "Performance & Mobile"
+msgstr "Performanță și mobil"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See the %s in action"
+msgstr "Vezi %s în acțiune"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Demo Example"
+msgid_plural "%d Demo Examples"
+msgstr[0] "%d exemplu demonstrativ"
+msgstr[1] "%d exemple demonstrative"
+msgstr[2] "%d de exemple demonstrative"
+
+#: build/dashboard.js:1
+msgid "Browse ready-made demos - click any card to open a live, interactive preview."
+msgstr "Răsfoiește demonstrații gata făcute - dă clic pe orice card ca să deschizi o previzualizare live, interactivă."
+
+#: build/dashboard.js:1
+msgid "Fully Interactive"
+msgstr "Complet interactiv"
+
+#: build/dashboard.js:1
+msgid "Works with Any Theme"
+msgstr "Funcționează cu orice temă"
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Pro"
+msgstr "Pro"
+
+#: build/dashboard.js:1
+msgid "Need Help?"
+msgstr "Ai nevoie de ajutor?"
+
+#: build/dashboard.js:1
+msgid "Check our documentation or get support from our team."
+msgstr "Consultă documentația noastră sau obține suport de la echipa noastră."
+
+#: build/dashboard.js:1
+msgid "View Docs"
+msgstr "Vezi documentația"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%1$d of %2$d"
+msgstr "%1$d din %2$d"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s demo"
+msgstr "Demonstrație %s"
+
+#: build/dashboard.js:1
+msgid "Open in new tab"
+msgstr "Deschide într-o filă nouă"
+
+#: build/dashboard.js:1
+msgid "Close demo"
+msgstr "Închide demonstrația"
+
+#: build/dashboard.js:1
+msgid "Loading demo…"
+msgstr "Încarc demonstrația..."
+
+#: build/dashboard.js:1
+msgid "Previous demo"
+msgstr "Demonstrația anterioară"
+
+#: build/dashboard.js:1
+msgid "Next demo"
+msgstr "Demonstrația următoare"
+
+#: build/dashboard.js:1
+msgid "Search demos..."
+msgstr "Caută demonstrații..."
+
+#: build/dashboard.js:1
+msgid "Search demos"
+msgstr "Caută demonstrații"
+
+#: build/dashboard.js:1
+msgid "Filter demos"
+msgstr "Filtrează demonstrațiile"
+
+#: build/dashboard.js:1
+msgid "More Filters"
+msgstr "Mai multe filtre"
+
+#: build/dashboard.js:1
+msgid "No demos match your search."
+msgstr "Nicio demonstrație nu se potrivește cu căutarea ta."
+
+#: build/dashboard.js:1
+msgid "Gutenberg Block"
+msgstr "Bloc Gutenberg"
+
+#: build/dashboard.js:1
+msgid "Add the 3D viewer using Gutenberg block."
+msgstr "Adaugă vizualizatorul 3D folosind blocul Gutenberg."
+
+#: build/dashboard.js:1
+msgid "Supports Popular 3D Formats (GLB, GLTF, OBJ, STL, and more)"
+msgstr "Acceptă formatele 3D populare (GLB, GLTF, OBJ, STL și altele)"
+
+#: build/dashboard.js:1
+msgid "Works with all major 3D model formats."
+msgstr "Funcționează cu toate formatele importante de modele 3D."
+
+#: build/dashboard.js:1
+msgid "Support for external model URLs"
+msgstr "Suport pentru URL-uri de modele externe"
+
+#: build/dashboard.js:1
+msgid "Load models from any external source."
+msgstr "Încarcă modele din orice sursă externă."
+
+#: build/dashboard.js:1
+msgid "Show 3D product on your WooCommerce product pages"
+msgstr "Arată produsul 3D pe paginile de produs WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Display 3D models on product pages."
+msgstr "Afișează modele 3D pe paginile de produs."
+
+#: build/dashboard.js:1
+msgid "Touch, Pan, Zoom & Rotate controls"
+msgstr "Controale de atingere, panoramare, mărire și rotire"
+
+#: build/dashboard.js:1
+msgid "Interactive 3D viewing controls."
+msgstr "Controale interactive de vizualizare 3D."
+
+#: build/dashboard.js:1
+msgid "Lazy Loading for Performance"
+msgstr "Încărcare lentă pentru performanță"
+
+#: build/dashboard.js:1
+msgid "Load models only when needed."
+msgstr "Încarcă modelele numai când este nevoie."
+
+#: build/dashboard.js:1
+msgid "Add a poster image to show while the model is loading (Lite View)"
+msgstr "Adaugă o imagine poster care să fie afișată cât timp se încarcă modelul (vizualizare Lite)"
+
+#: build/dashboard.js:1
+msgid "Show a preview image before the 3D model loads."
+msgstr "Arată o imagine de previzualizare înainte să se încarce modelul 3D."
+
+#: build/dashboard.js:1
+msgid "Display a progress bar until the 3D file is fully loaded"
+msgstr "Afișează o bară de progres până când fișierul 3D se încarcă complet"
+
+#: build/dashboard.js:1
+msgid "Keep users informed during loading."
+msgstr "Ține utilizatorii informați în timpul încărcării."
+
+#: build/dashboard.js:1
+msgid "Display loading progress as a percentage"
+msgstr "Afișează progresul încărcării ca procent"
+
+#: build/dashboard.js:1
+msgid "Show exact loading percentage."
+msgstr "Arată procentul exact de încărcare."
+
+#: build/dashboard.js:1
+msgid "Enable/Disable moving control"
+msgstr "Activează/dezactivează controlul de mișcare"
+
+#: build/dashboard.js:1
+msgid "Turn on or off model movement."
+msgstr "Pornește sau oprește mișcarea modelului."
+
+#: build/dashboard.js:1
+msgid "Elementor Widget/Addons"
+msgstr "Piesă/suplimente Elementor"
+
+#: build/dashboard.js:1
+msgid "Use with Elementor and more add-ons."
+msgstr "Folosește-l cu Elementor și mai multe suplimente."
+
+#: build/dashboard.js:1
+msgid "Show/Hide Fullscreen Button on the Viewer"
+msgstr "Arată/ascunde butonul de ecran întreg pe vizualizator"
+
+#: build/dashboard.js:1
+msgid "Toggle fullscreen button visibility."
+msgstr "Comută vizibilitatea butonului de ecran întreg."
+
+#: build/dashboard.js:1
+msgid "Preset to save your preferred viewer configurations"
+msgstr "Presetare pentru salvarea configurațiilor preferate ale vizualizatorului"
+
+#: build/dashboard.js:1
+msgid "Save and reuse your settings."
+msgstr "Salvează și refolosește setările."
+
+#: build/dashboard.js:1
+msgid "Auto-Rotation to view in 360° without interaction"
+msgstr "Rotire automată pentru vizualizare la 360° fără interacțiune"
+
+#: build/dashboard.js:1
+msgid "Enable automatic rotation."
+msgstr "Activează rotirea automată."
+
+#: build/dashboard.js:1
+msgid "Full viewer settings on Elementor widget/addons"
+msgstr "Setări complete ale vizualizatorului în piesa/suplimentele Elementor"
+
+#: build/dashboard.js:1
+msgid "Advanced viewer settings in Elementor."
+msgstr "Setări avansate ale vizualizatorului în Elementor."
+
+#: build/dashboard.js:1
+msgid "Add multiple 3D models into a single viewer gallery"
+msgstr "Adaugă mai multe modele 3D într-o singură galerie a vizualizatorului"
+
+#: build/dashboard.js:1
+msgid "Create galleries with multiple models."
+msgstr "Creează galerii cu mai multe modele."
+
+#: build/dashboard.js:1
+msgid "Add 3D models for each variant for the WooCommerce product"
+msgstr "Adaugă modele 3D pentru fiecare variantă a produsului WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Show different models for each variant."
+msgstr "Arată modele diferite pentru fiecare variantă."
+
+#: build/dashboard.js:1
+msgid "Adjust lighting, shadow intensity, and exposure"
+msgstr "Ajustează iluminarea, intensitatea umbrei și expunerea"
+
+#: build/dashboard.js:1
+msgid "Control lighting and visual effects."
+msgstr "Controlează iluminarea și efectele vizuale."
+
+#: build/dashboard.js:1
+msgid "Enable or disable auto-rotate, and autoplay"
+msgstr "Activează sau dezactivează rotirea automată și redarea automată"
+
+#: build/dashboard.js:1
+msgid "More control over viewer behavior."
+msgstr "Mai mult control asupra comportamentului vizualizatorului."
+
+#: build/dashboard.js:1
+msgid "Set a custom camera angle for the perfect first impression"
+msgstr "Setează un unghi de cameră personalizat pentru o primă impresie perfectă"
+
+#: build/dashboard.js:1
+msgid "Create the best initial view for your audience."
+msgstr "Creează cea mai bună vizualizare inițială pentru publicul tău."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions"
+msgstr "Include toate extensiile Premium"
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WooCommerce"
+msgstr "Configurator de produse 3D pentru WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Cloud storage extension"
+msgstr "Extensie de stocare în cloud"
+
+#: build/dashboard.js:1
+msgid "Hotspots and annotations"
+msgstr "Hotspoturi și adnotări"
+
+#: build/dashboard.js:1
+msgid "Point out product details."
+msgstr "Evidențiază detaliile produsului."
+
+#: build/dashboard.js:1
+msgid "Several 3D models in one viewer gallery"
+msgstr "Mai multe modele 3D într-o singură galerie a vizualizatorului"
+
+#: build/dashboard.js:1
+msgid "A different 3D model for each WooCommerce variation"
+msgstr "Un model 3D diferit pentru fiecare variație WooCommerce"
+
+#: build/dashboard.js:1
+msgid "Auto-rotate and autoplay"
+msgstr "Rotire automată și redare automată"
+
+#: build/dashboard.js:1
+msgid "A custom camera angle for the first view"
+msgstr "Un unghi de cameră personalizat pentru prima vizualizare"
+
+#: build/dashboard.js:1
+msgid "Full viewer settings in the Elementor widget"
+msgstr "Setări complete ale vizualizatorului în piesa Elementor"
+
+#: build/dashboard.js:1
+msgid "Tone mapping and textures"
+msgstr "Maparea tonurilor și texturi"
+
+#: build/dashboard.js:1
+msgid "Saved viewer presets"
+msgstr "Presetări de vizualizator salvate"
+
+#: build/dashboard.js:1
+msgid "Visitors on supported phones place the model in their own room, and desktop visitors scan a QR code to open it on their phone."
+msgstr "Vizitatorii cu telefoane compatibile plasează modelul în propria cameră, iar vizitatorii de pe desktop scanează un cod QR ca să-l deschidă pe telefon."
+
+#: build/dashboard.js:1
+msgid "3D models on WooCommerce product pages"
+msgstr "Modele 3D pe paginile de produs WooCommerce"
+
+#: build/dashboard.js:1
+msgid "3D models on FluentCart product pages"
+msgstr "Modele 3D pe paginile de produs FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan marketplaces"
+msgstr "Piețe de desfacere Dokan"
+
+#: build/dashboard.js:1
+msgid "Vendors add 3D models to their own products."
+msgstr "Vânzătorii adaugă modele 3D la propriile produse."
+
+#: build/dashboard.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX and more"
+msgstr "GLB, GLTF, OBJ, STL, FBX și altele"
+
+#: build/dashboard.js:1
+msgid "Gutenberg block, shortcode and Elementor widget"
+msgstr "Bloc Gutenberg, scurtcod și piesă Elementor"
+
+#: build/dashboard.js:1
+msgid "Rotate, pan and zoom by mouse or touch"
+msgstr "Rotire, panoramare și mărire cu mausul sau prin atingere"
+
+#: build/dashboard.js:1
+msgid "Lighting, shadow intensity and exposure controls"
+msgstr "Controale pentru iluminare, intensitatea umbrei și expunere"
+
+#: build/dashboard.js:1
+msgid "Lazy loading"
+msgstr "Încărcare lentă"
+
+#: build/dashboard.js:1
+msgid "Models load only when they scroll into view."
+msgstr "Modelele se încarcă numai când ajung în zona vizibilă prin derulare."
+
+#: build/dashboard.js:1
+msgid "Load models from an external URL"
+msgstr "Încarcă modele de la un URL extern"
+
+#: build/dashboard.js:1
+msgid "A poster image while the model loads"
+msgstr "O imagine poster cât timp se încarcă modelul"
+
+#: build/dashboard.js:1
+msgid "Loading progress as a percentage"
+msgstr "Progresul încărcării, ca procent"
+
+#: build/dashboard.js:1
+msgid "In the Gutenberg block and Elementor widget."
+msgstr "În blocul Gutenberg și în piesa Elementor."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %d%%"
+msgstr "Economisește %d%%"
+
+#: build/dashboard.js:1
+msgid "Billing period"
+msgstr "Perioadă de facturare"
+
+#: build/dashboard.js:1
+msgid "Monthly"
+msgstr "Lunar"
+
+#: build/dashboard.js:1
+msgid "Yearly"
+msgstr "Anual"
+
+#: build/dashboard.js:1
+msgid "Lifetime"
+msgstr "Pe viață"
+
+#: build/dashboard.js:1
+msgid "/ mo"
+msgstr "/ lună"
+
+#: build/dashboard.js:1
+msgid "/ yr"
+msgstr "/ an"
+
+#: build/dashboard.js:1
+msgid "one-time"
+msgstr "plată unică"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Save %s"
+msgstr "Economisește %s"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Billed yearly • %s/mo"
+msgstr "Facturat anual • %s/lună"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "≈ %s per site"
+msgstr "≈ %s per site"
+
+#: build/dashboard.js:1
+msgid "Billed monthly, cancel anytime."
+msgstr "Facturat lunar, anulezi oricând."
+
+#: build/dashboard.js:1
+msgid "One-time payment, pay once forever."
+msgstr "Plată unică, plătești o dată pentru totdeauna."
+
+#: build/dashboard.js:1
+msgid "Most Popular"
+msgstr "Cel mai popular"
+
+#: build/dashboard.js:1
+msgid "Includes some awesome premium features."
+msgstr "Include câteva funcționalități Premium grozave."
+
+#: build/dashboard.js:1
+msgid "Includes all the premium extensions."
+msgstr "Include toate extensiile Premium."
+
+#: build/dashboard.js:1
+msgid "Number of sites"
+msgstr "Număr de site-uri"
+
+#: build/dashboard.js:1
+msgid "Single Site"
+msgstr "Un singur site"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] "%d site"
+msgstr[1] "%d site-uri"
+msgstr[2] "%d de site-uri"
+
+#: build/dashboard.js:1
+msgid "Unlimited Sites"
+msgstr "Site-uri nelimitate"
+
+#: build/dashboard.js:1
+msgid "if paid monthly"
+msgstr "dacă plătești lunar"
+
+#: build/dashboard.js:1
+msgid "Buy Now"
+msgstr "Cumpără acum"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Absolutely. Every plan is backed by a %d days no-questions-asked money-back guarantee."
+msgstr "Absolut. Fiecare plan are o garanție de returnare a banilor de %d zile, fără întrebări."
+
+#: build/dashboard.js:1
+msgid "Can I upgrade my plan later?"
+msgstr "Pot să-mi actualizez planul mai târziu?"
+
+#: build/dashboard.js:1
+msgid "Yes — you can upgrade any time from your account. We prorate the difference automatically."
+msgstr "Da — poți face actualizarea oricând din contul tău. Calculăm automat diferența proporțional."
+
+#: build/dashboard.js:1
+msgid "What happens after my license expires?"
+msgstr "Ce se întâmplă după ce licența mea expiră?"
+
+#: build/dashboard.js:1
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
+msgstr "Modulul continuă să funcționeze pentru totdeauna. Pierzi doar accesul la funcționalitățile Premium, actualizări și suportul Premium, dacă nu reînnoiești."
+
+#: build/dashboard.js:1
+msgid "Do you offer refunds?"
+msgstr "Oferiți rambursări?"
+
+#: build/dashboard.js:1
+msgid "Frequently asked questions"
+msgstr "Întrebări frecvente"
+
+#: build/dashboard.js:1
+msgid "Find quick answers to common questions about our pricing and plans."
+msgstr "Găsește răspunsuri rapide la întrebările frecvente despre prețurile și planurile noastre."
+
+#: build/dashboard.js:1
+msgid "Loading the latest pricing…"
+msgstr "Încarc cele mai recente prețuri..."
+
+#: build/dashboard.js:1
+msgid "Pricing could not be loaded. Check your connection and reload this page."
+msgstr "Prețurile nu au putut fi încărcate. Verifică-ți conexiunea și reîncarcă această pagină."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d days money back"
+msgstr "Banii înapoi în %d zile"
+
+#: build/dashboard.js:1
+msgid "Risk-free purchase"
+msgstr "Achiziție fără riscuri"
+
+#: build/dashboard.js:1
+msgid "Plugin updates"
+msgstr "Actualizări ale modulului"
+
+#: build/dashboard.js:1
+msgid "On every plan"
+msgstr "În fiecare plan"
+
+#: build/dashboard.js:1
+msgid "Priority support"
+msgstr "Suport prioritar"
+
+#: build/dashboard.js:1
+msgid "Get help when you need it"
+msgstr "Primești ajutor oricând ai nevoie"
+
+#: build/dashboard.js:1
+msgid "Secure checkout"
+msgstr "Finalizare securizată"
+
+#: build/dashboard.js:1
+msgid "Powered by Freemius"
+msgstr "Propulsat de Freemius"
+
+#: build/dashboard.js:1
+msgid "Pick the plan that fits your project"
+msgstr "Alege planul potrivit proiectului tău"
+
+#: build/dashboard.js:1
+msgid "Unlock more features, get better control and take your 3D viewer experience to the next level. Choose a plan that works for you."
+msgstr "Deblochează mai multe funcționalități, obține un control mai bun și du experiența cu vizualizatorul 3D la nivelul următor. Alege un plan potrivit pentru tine."
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Included"
+msgstr "Inclus"
+
+#: build/dashboard.js:1
+msgid "Not included"
+msgstr "Neinclus"
+
+#: build/dashboard.js:1
+msgid "Free"
+msgstr "Gratuit"
+
+#: build/dashboard.js:1
+msgid "Essential features to get you started."
+msgstr "Funcționalități esențiale ca să începi."
+
+#: build/dashboard.js:1
+msgid "/ forever"
+msgstr "/ pentru totdeauna"
+
+#: build/dashboard.js:1
+msgid "Includes core 3D viewer mechanics"
+msgstr "Include mecanismele de bază ale vizualizatorului 3D"
+
+#: build/dashboard.js:1
+msgid "You Already Have It"
+msgstr "Îl ai deja"
+
+#: build/dashboard.js:1
+msgid "Advanced features and priority support for professionals."
+msgstr "Funcționalități avansate și suport prioritar pentru profesioniști."
+
+#: build/dashboard.js:1
+msgid "Unlocks all Pro features instantly"
+msgstr "Deblochează instantaneu toate funcționalitățile Pro"
+
+#: build/dashboard.js:1
+msgid "Get Pro Now →"
+msgstr "Ia Pro acum →"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "See exactly what unlocks when you upgrade. %d feature is exclusive to Pro."
+msgid_plural "See exactly what unlocks when you upgrade. %d features are exclusive to Pro."
+msgstr[0] "Vezi exact ce se deblochează când actualizezi. %d funcționalitate este exclusivă pentru Pro."
+msgstr[1] "Vezi exact ce se deblochează când actualizezi. %d funcționalități sunt exclusive pentru Pro."
+msgstr[2] "Vezi exact ce se deblochează când actualizezi. %d de funcționalități sunt exclusive pentru Pro."
+
+#: build/dashboard.js:1
+msgid "Free vs Pro at a glance"
+msgstr "Gratuit vs. Pro, pe scurt"
+
+#: build/dashboard.js:1
+msgid "See exactly what unlocks when you upgrade."
+msgstr "Vezi exact ce se deblochează când actualizezi."
+
+#: build/dashboard.js:1
+msgid "Feature Breakdown"
+msgstr "Detalierea funcționalităților"
+
+#: build/dashboard.js:1
+msgid "Compare what's included in Free and Pro plans."
+msgstr "Compară ce este inclus în planurile Gratuit și Pro."
+
+#: build/dashboard.js:1
+msgid "Search features..."
+msgstr "Caută funcționalități..."
+
+#: build/dashboard.js:1
+msgid "Search features"
+msgstr "Caută funcționalități"
+
+#: build/dashboard.js:1
+msgid "Free vs Pro features"
+msgstr "Funcționalități gratuite vs. Pro"
+
+#: build/dashboard.js:1
+msgid "FEATURE"
+msgstr "FUNCȚIONALITATE"
+
+#: build/dashboard.js:1
+msgid "FREE"
+msgstr "GRATUIT"
+
+#: build/dashboard.js:1
+msgid "PRO"
+msgstr "PRO"
+
+#: build/dashboard.js:1
+msgid "Pro only"
+msgstr "Numai Pro"
+
+#: build/dashboard.js:1
+msgid "No features match your search."
+msgstr "Nicio funcționalitate nu se potrivește cu căutarea ta."
+
+#: build/dashboard.js:1
+msgid "Activated"
+msgstr "Activat"
+
+#: build/dashboard.js:1
+msgid "Activate"
+msgstr "Activează"
+
+#: build/dashboard.js:1
+msgid "Activating…"
+msgstr "Activez..."
+
+#: build/dashboard.js:1
+msgid "Installing…"
+msgstr "Instalez..."
+
+#: build/dashboard.js:1
+msgid "Failed"
+msgstr "Eșuat"
+
+#: build/dashboard.js:1
+msgid "Install & Activate"
+msgstr "Instalează și activează"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Rated %s out of 5"
+msgstr "Evaluat la %s din 5"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s downloads"
+msgstr "%s descărcări"
+
+#: build/dashboard.js:1
+msgid "Active"
+msgstr "Activ"
+
+#: build/dashboard.js:1
+msgid "Learn More"
+msgstr "Învață mai multe"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d free plugin"
+msgid_plural "%d free plugins"
+msgstr[0] "%d modul gratuit"
+msgstr[1] "%d module gratuite"
+msgstr[2] "%d de module gratuite"
+
+#: build/dashboard.js:1
+msgid "Inactive"
+msgstr "Inactiv"
+
+#: build/dashboard.js:1
+msgid "Available"
+msgstr "Disponibil"
+
+#: build/dashboard.js:1
+msgid "Popular"
+msgstr "Populare"
+
+#: build/dashboard.js:1
+msgid "Top Rated"
+msgstr "Cele mai bine evaluate"
+
+#: build/dashboard.js:1
+msgid "A–Z"
+msgstr "A–Z"
+
+#: build/dashboard.js:1
+msgid "Made by bPlugins"
+msgstr "Creat de bPlugins"
+
+#: build/dashboard.js:1
+msgid "Discover more plugins from our team"
+msgstr "Descoperă mai multe module de la echipa noastră"
+
+#: build/dashboard.js:1
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Install any of them with a single click."
+msgstr "Module WordPress lucrate manual, construite cu aceeași grijă și calitate. Instalează oricare dintre ele cu un singur clic."
+
+#: build/dashboard.js:1
+msgid "One-Click Install"
+msgstr "Instalare cu un clic"
+
+#: build/dashboard.js:1
+msgid "On WordPress.org"
+msgstr "Pe WordPress.org"
+
+#: build/dashboard.js:1
+msgid "Sort plugins"
+msgstr "Sortează modulele"
+
+#: build/dashboard.js:1
+msgid "Search plugins..."
+msgstr "Caută module..."
+
+#: build/dashboard.js:1
+msgid "Search plugins"
+msgstr "Caută module"
+
+#: build/dashboard.js:1
+msgid "Filter plugins"
+msgstr "Filtrează modulele"
+
+#: build/dashboard.js:1
+msgid "Fetching plugins from the WordPress directory…"
+msgstr "Aduc modulele din directorul WordPress..."
+
+#: build/dashboard.js:1
+msgid "No plugins match. Try a different keyword."
+msgstr "Niciun modul nu se potrivește. Încearcă alt cuvânt-cheie."
+
+#: build/dashboard.js:1
+msgid "Looking for 3D Viewer extensions?"
+msgstr "Cauți extensii pentru 3D Viewer?"
+
+#: build/dashboard.js:1
+msgid "Premium add-ons for 3D Viewer, each with its own license."
+msgstr "Suplimente Premium pentru 3D Viewer, fiecare cu propria licență."
+
+#: build/dashboard.js:1
+msgid "Read the documentation"
+msgstr "Citește documentația"
+
+#: build/dashboard.js:1
+msgid "Open Extensions"
+msgstr "Deschide Extensii"
+
+#: build/dashboard.js:1
+msgid "Uploading…"
+msgstr "Încarc..."
+
+#: build/dashboard.js:1
+msgid "Upload Module"
+msgstr "Încarcă o componentă"
+
+#: build/dashboard.js:1
+msgid "Install a module from a .zip file."
+msgstr "Instalează o componentă dintr-un fișier .zip."
+
+#: build/dashboard.js:1
+msgid "Reload required"
+msgstr "Este necesară reîncărcarea"
+
+#: build/dashboard.js:1
+msgid "Later"
+msgstr "Mai târziu"
+
+#: build/dashboard.js:1
+msgid "Reload now"
+msgstr "Reîncarcă acum"
+
+#: build/dashboard.js:1
+msgid "Incompatible"
+msgstr "Incompatibil"
+
+#: build/dashboard.js:1
+msgid "Missing dependency"
+msgstr "Dependență lipsă"
+
+#: build/dashboard.js:1
+msgid "Unlicensed"
+msgstr "Fără licență"
+
+#: build/dashboard.js:1
+msgid "Error"
+msgstr "Eroare"
+
+#: build/dashboard.js:1
+msgid "Installed"
+msgstr "Instalat"
+
+#: build/dashboard.js:1
+msgid "Premium"
+msgstr "Premium"
+
+#: build/dashboard.js:1
+msgid "Requires a Pro license."
+msgstr "Necesită o licență Pro."
+
+#: build/dashboard.js:1
+msgid "Premium add-on."
+msgstr "Supliment Premium."
+
+#: build/dashboard.js:1
+msgid "Free add-on."
+msgstr "Supliment gratuit."
+
+#: build/dashboard.js:1
+msgid "Manage in Plugins"
+msgstr "Administrează în Module"
+
+#: build/dashboard.js:1
+msgid "Processing…"
+msgstr "Procesez..."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Buy Now · %s"
+msgstr "Cumpără acum · %s"
+
+#: build/dashboard.js:1
+msgid "Install"
+msgstr "Instalează"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "by %s"
+msgstr "de %s"
+
+#: build/dashboard.js:1
+msgid "Requires:"
+msgstr "Necesită:"
+
+#: build/dashboard.js:1
+msgid "Available with a 3D Viewer Pro license."
+msgstr "Disponibil cu o licență 3D Viewer Pro."
+
+#: build/dashboard.js:1
+msgid "Enabled"
+msgstr "Activat"
+
+#: build/dashboard.js:1
+msgid "Disabled"
+msgstr "Dezactivat"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Enable %s"
+msgstr "Activează %s"
+
+#: build/dashboard.js:1
+msgid "Deactivate license"
+msgstr "Dezactivează licența"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "License key for %s"
+msgstr "Cheie de licență pentru %s"
+
+#: build/dashboard.js:1
+msgid "Enter license key"
+msgstr "Introdu cheia de licență"
+
+#: build/dashboard.js:1
+msgid "Buy license"
+msgstr "Cumpără licența"
+
+#: build/dashboard.js:1
+msgid "Bundled with the plugin, so it cannot be deleted."
+msgstr "Inclusă în modul, așa că nu poate fi ștearsă."
+
+#: build/dashboard.js:1
+msgid "Bundled"
+msgstr "Inclusă"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Delete %s?"
+msgstr "Ștergi %s?"
+
+#: build/dashboard.js:1
+msgid "Deleting…"
+msgstr "Șterg..."
+
+#: build/dashboard.js:1
+msgid "Delete"
+msgstr "Șterge"
+
+#: build/dashboard.js:1
+msgid "Cancel"
+msgstr "Anulează"
+
+#: build/dashboard.js:1
+msgid "Included in your Max plan."
+msgstr "Inclusă în planul tău Max."
+
+#: build/dashboard.js:1
+msgid "Could not load the extensions list."
+msgstr "Lista de extensii nu a putut fi încărcată."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s enabled. Reload the page for this to take effect."
+msgstr "Am activat %s. Reîncarcă pagina ca modificarea să aibă efect."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s disabled. Reload the page for this to take effect."
+msgstr "Am dezactivat %s. Reîncarcă pagina ca modificarea să aibă efect."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed and active."
+msgstr "%s este instalat și activ."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Enable it to use it."
+msgstr "%s este instalat. Activează-l ca să-l folosești."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is installed. Activate it to use it."
+msgstr "%s este instalat. Activează-l ca să-l folosești."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be installed."
+msgstr "Nu am putut instala %s."
+
+#: build/dashboard.js:1
+msgid "The license request failed."
+msgstr "Cererea de licență a eșuat."
+
+#: build/dashboard.js:1
+msgid "License deactivated."
+msgstr "Licență dezactivată."
+
+#: build/dashboard.js:1
+msgid "License activated."
+msgstr "Licență activată."
+
+#: build/dashboard.js:1
+msgid "This license has expired. Renew it to activate the extension."
+msgstr "Această licență a expirat. Reînnoiește-o ca să activezi extensia."
+
+#: build/dashboard.js:1
+msgid "That key could not be activated. Check it and try again."
+msgstr "Cheia nu a putut fi activată. Verific-o și încearcă din nou."
+
+#: build/dashboard.js:1
+msgid "The license is not active yet. Reload if it does not appear."
+msgstr "Licența nu este încă activă. Reîncarcă pagina dacă nu apare."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Module"
+msgid_plural "%d Modules"
+msgstr[0] "%d componentă"
+msgstr[1] "%d componente"
+msgstr[2] "%d de componente"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%d Extension"
+msgid_plural "%d Extensions"
+msgstr[0] "%d extensie"
+msgstr[1] "%d extensii"
+msgstr[2] "%d de extensii"
+
+#: build/dashboard.js:1
+msgid "Modules"
+msgstr "Componente"
+
+#: build/dashboard.js:1
+msgid "Supercharge Your 3D Viewer"
+msgstr "Dă un impuls vizualizatorului tău 3D Viewer"
+
+#: build/dashboard.js:1
+msgid "Add features to 3D Viewer without installing another plugin. Modules use your 3D Viewer license."
+msgstr "Adaugă funcționalități la 3D Viewer fără să instalezi alt modul. Componentele folosesc licența ta 3D Viewer."
+
+#: build/dashboard.js:1
+msgid "Extend 3D Viewer with powerful add-ons. Each extension manages its own license independently."
+msgstr "Extinde 3D Viewer cu suplimente puternice. Fiecare extensie își administrează licența independent."
+
+#: build/dashboard.js:1
+msgid "Included in Max"
+msgstr "Incluse în Max"
+
+#: build/dashboard.js:1
+msgid "Plugin License"
+msgstr "Licența modulului"
+
+#: build/dashboard.js:1
+msgid "Own License Each"
+msgstr "Licență proprie pentru fiecare"
+
+#: build/dashboard.js:1
+msgid "Extensions and modules"
+msgstr "Extensii și componente"
+
+#: build/dashboard.js:1
+msgid "Refresh"
+msgstr "Reîmprospătează"
+
+#: build/dashboard.js:1
+msgid "Search modules..."
+msgstr "Caută componente..."
+
+#: build/dashboard.js:1
+msgid "Search extensions..."
+msgstr "Caută extensii..."
+
+#: build/dashboard.js:1
+msgid "Search modules"
+msgstr "Caută componente"
+
+#: build/dashboard.js:1
+msgid "Search extensions"
+msgstr "Caută extensii"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is uploaded."
+msgstr "Am încărcat %s."
+
+#: build/dashboard.js:1
+msgid "Module uploaded."
+msgstr "Am încărcat componenta."
+
+#: build/dashboard.js:1
+msgid "The module could not be uploaded."
+msgstr "Componenta nu a putut fi încărcată."
+
+#: build/dashboard.js:1
+msgid "Filter modules"
+msgstr "Filtrează componentele"
+
+#: build/dashboard.js:1
+msgid "Filter extensions"
+msgstr "Filtrează extensiile"
+
+#: build/dashboard.js:1
+msgid "No modules match. Try a different filter or keyword."
+msgstr "Nicio componentă nu se potrivește. Încearcă alt filtru sau alt cuvânt-cheie."
+
+#: build/dashboard.js:1
+msgid "No modules are available yet."
+msgstr "Încă nu este disponibilă nicio componentă."
+
+#: build/dashboard.js:1
+msgid "No extensions match. Try a different filter or keyword."
+msgstr "Nicio extensie nu se potrivește. Încearcă alt filtru sau alt cuvânt-cheie."
+
+#: build/dashboard.js:1
+msgid "No extensions are available yet."
+msgstr "Încă nu este disponibilă nicio extensie."
+
+#: build/dashboard.js:1
+msgid "The change could not be saved."
+msgstr "Modificarea nu a putut fi salvată."
+
+#: build/dashboard.js:1
+msgid "Checkout is unavailable."
+msgstr "Finalizarea comenzii nu este disponibilă."
+
+#: build/dashboard.js:1
+msgid "Checkout failed to open."
+msgstr "Pagina de finalizare a comenzii nu s-a putut deschide."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s is deleted."
+msgstr "Am șters %s."
+
+#: build/dashboard.js:1
+#, js-format
+msgid "%s could not be deleted."
+msgstr "Nu am putut șterge %s."
+
+#: build/dashboard.js:1
+msgid "Need help with extensions?"
+msgstr "Ai nevoie de ajutor cu extensiile?"
+
+#: build/dashboard.js:1
+msgid "Check out our <a>documentation</a> or contact our support team for assistance."
+msgstr "Consultă <a>documentația</a> noastră sau contactează echipa noastră de suport pentru asistență."
+
+#: build/dashboard.js:1
+msgid "Add a 3D Model Viewer to WordPress with One Block"
+msgstr "Adaugă un vizualizator de modele 3D în WordPress cu un singur bloc"
+
+#: build/dashboard.js:1
+msgid "Add one block, pick one model file, and visitors can spin it right away."
+msgstr "Adaugă un bloc, alege un fișier model, iar vizitatorii îl pot roti imediat."
+
+#: build/dashboard.js:1
+msgid "Getting started"
+msgstr "Primii pași"
+
+#: build/dashboard.js:1
+msgid "Camera Controls: Starting View, Reset and Lock"
+msgstr "Controalele camerei: vizualizarea de pornire, resetarea și blocarea"
+
+#: build/dashboard.js:1
+msgid "Choose the angle a model opens on and stop visitors flipping it upside down."
+msgstr "Alege unghiul din care se deschide un model și împiedică vizitatorii să-l întoarcă cu susul în jos."
+
+#: build/dashboard.js:1
+msgid "Camera & controls"
+msgstr "Cameră și controale"
+
+#: build/dashboard.js:1
+msgid "Customise Your 3D Viewer Control Layout"
+msgstr "Personalizează aranjamentul controalelor din vizualizatorul 3D"
+
+#: build/dashboard.js:1
+msgid "Rename, resize, reorder and move all seven viewer buttons."
+msgstr "Redenumește, redimensionează, reordonează și mută toate cele șapte butoane ale vizualizatorului."
+
+#: build/dashboard.js:1
+msgid "HDR Lighting for 3D Models: Compare Four Setups"
+msgstr "Iluminare HDR pentru modele 3D: compară patru configurații"
+
+#: build/dashboard.js:1
+msgid "See one toy car under four lighting setups, from default light to studio HDR."
+msgstr "Vezi o mașinuță de jucărie în patru configurații de iluminare, de la lumina implicită la HDR de studio."
+
+#: build/dashboard.js:1
+msgid "Choose a Style for Your 3D Model Hotspots"
+msgstr "Alege un stil pentru hotspoturile modelului 3D"
+
+#: build/dashboard.js:1
+msgid "Compare four hotspot styles on the same chair, from plain text tags to hover cards."
+msgstr "Compară patru stiluri de hotspoturi pe același scaun, de la etichete text simple la carduri afișate la trecerea cursorului."
+
+#: build/dashboard.js:1
+msgid "Show Image and Video Hotspots on a 3D Model"
+msgstr "Arată hotspoturi cu imagini și video pe un model 3D"
+
+#: build/dashboard.js:1
+msgid "Click pins on a watch to open a close-up photo, play a video or follow a link."
+msgstr "Dă clic pe marcajele unui ceas ca să deschizi o fotografie de aproape, să redai un video sau să urmezi o legătură."
+
+#: build/dashboard.js:1
+msgid "Create an Interactive 3D Product Tour in WordPress"
+msgstr "Creează un tur 3D interactiv al produsului în WordPress"
+
+#: build/dashboard.js:1
+msgid "Click numbered stops and the camera glides to each close-up in the order you set."
+msgstr "Dă clic pe opririle numerotate și camera alunecă spre fiecare prim-plan, în ordinea stabilită de tine."
+
+#: build/dashboard.js:1
+msgid "AR Product Viewer for WordPress: See It in Your Room"
+msgstr "Vizualizator de produse în AR pentru WordPress: vezi-l în camera ta"
+
+#: build/dashboard.js:1
+msgid "Check the sofa’s size with a ruler, then place it true to size on your floor."
+msgstr "Verifică dimensiunea canapelei cu o riglă, apoi plaseaz-o la mărime reală pe podeaua ta."
+
+#: build/dashboard.js:1
+msgid "3D Product Configurator for WordPress With 5 Colourways"
+msgstr "Configurator de produse 3D pentru WordPress cu 5 combinații de culori"
+
+#: build/dashboard.js:1
+msgid "Switch a sofa between five colourways with no page reloads, all from one 3.1 MB file."
+msgstr "Schimbă o canapea între cinci combinații de culori fără reîncărcarea paginii, totul dintr-un singur fișier de 3,1 MB."
+
+#: build/dashboard.js:1
+msgid "Variants & textures"
+msgstr "Variante și texturi"
+
+#: build/dashboard.js:1
+msgid "Play Animated 3D Models With Clickable Pins"
+msgstr "Redă modele 3D animate cu marcaje pe care se poate da clic"
+
+#: build/dashboard.js:1
+msgid "Watch a bee animate, switch its animations from a dropdown, or click a pin to play one."
+msgstr "Urmărește cum se animă o albină, schimbă-i animațiile dintr-un meniu derulant sau dă clic pe un marcaj ca să redai una."
+
+#: build/dashboard.js:1
+msgid "Change 3D Model Colours Without Re-exporting the File"
+msgstr "Schimbă culorile unui model 3D fără să reexporți fișierul"
+
+#: build/dashboard.js:1
+msgid "Give one model three different colours from inside WordPress, with no Blender needed."
+msgstr "Dă unui model trei culori diferite direct din WordPress, fără să ai nevoie de Blender."
+
+#: build/dashboard.js:1
+msgid "3D Model Gallery for WordPress: Many Models, One Viewer"
+msgstr "Galerie de modele 3D pentru WordPress: multe modele, un singur vizualizator"
+
+#: build/dashboard.js:1
+msgid "Browse a lamp, a chair and a sofa in one viewer using thumbnails or arrows."
+msgstr "Răsfoiește o lampă, un scaun și o canapea într-un singur vizualizator, folosind miniaturi sau săgeți."
+
+#: build/dashboard.js:1
+msgid "Galleries"
+msgstr "Galerii"
+
+#: build/dashboard.js:1
+msgid "Fast-Loading 3D Models on Mobile With a Poster Image"
+msgstr "Modele 3D care se încarcă rapid pe mobil, cu o imagine poster"
+
+#: build/dashboard.js:1
+msgid "Phones get a light 322 KB poster image instead of a 9.6 MB 3D model."
+msgstr "Telefoanele primesc o imagine poster ușoară, de 322 KB, în loc de un model 3D de 9,6 MB."
+
+#: build/dashboard.js:1
+msgid "Performance & mobile"
+msgstr "Performanță și mobil"
+
+#: build/dashboard.js:1
+msgid "Show Real-World 3D Model Dimensions in WordPress"
+msgstr "Arată dimensiunile reale ale modelelor 3D în WordPress"
+
+#: build/dashboard.js:1
+msgid "See width, height and depth measured live, and how to fix a file made off-scale."
+msgstr "Vezi lățimea, înălțimea și adâncimea măsurate în timp real și cum să repari un fișier creat la o scară greșită."
+
+#: build/dashboard.js:1
+msgid "A WordPress STL Viewer for CAD and 3D Printing Files"
+msgstr "Un vizualizator STL pentru WordPress, pentru fișiere CAD și de imprimare 3D"
+
+#: build/dashboard.js:1
+msgid "Show STL, STEP, OBJ and FBX files for free, with no conversion, in the Advanced viewer."
+msgstr "Afișează gratuit fișiere STL, STEP, OBJ și FBX, fără conversie, în vizualizatorul avansat."
+
+#: build/dashboard.js:1
+msgid "Formats"
+msgstr "Formate"
+
+#: build/dashboard.js:1
+msgid "Build a Full-Width 3D Hero Section for WordPress"
+msgstr "Construiește o secțiune hero 3D pe toată lățimea pentru WordPress"
+
+#: build/dashboard.js:1
+#, js-format
+msgid "Fill the top of a page at %1$s of the screen height, or sit at %2$s beside text."
+msgstr "Vizualizatorul ocupă partea de sus a paginii la %1$s din înălțimea ecranului sau stă lângă text la %2$s."
+
+#: build/dashboard.js:1
+msgid "Styling & embedding"
+msgstr "Stilizare și înglobare"
+
+#: build/dashboard.js:1
+msgid "Environment & Skybox Images for 3D Models in WordPress"
+msgstr "Imagini de mediu și skybox pentru modele 3D în WordPress"
+
+#: build/dashboard.js:1
+msgid "Light a model with an HDR photo, then show it as the background. Both settings are in the free plugin."
+msgstr "Iluminează un model cu o fotografie HDR, apoi arat-o ca fundal. Ambele setări sunt în modulul gratuit."
+
+#: build/dashboard.js:1
+msgid "Add the Block"
+msgstr "Adaugă blocul"
+
+#: build/dashboard.js:1
+msgid "In the block editor, click <strong>+</strong> or type <strong>/3D Model Viewer</strong> to insert the block."
+msgstr "În editorul de blocuri, dă clic pe <strong>+</strong> sau tastează <strong>/Vizualizator de modele 3D</strong> ca să inserezi blocul."
+
+#: build/dashboard.js:1
+msgid "Open Editor"
+msgstr "Deschide editorul"
+
+#: build/dashboard.js:1
+msgid "Upload & Configure"
+msgstr "Încarcă și configurează"
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, auto-rotate, and lighting right in the block sidebar."
+msgstr "Adaugă fișierul 3D (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> și altele) și ajustează dimensiunea, controalele camerei, rotirea automată și iluminarea direct în bara laterală a blocului."
+
+#: build/dashboard.js:1 build/onboarding.js:1
+msgid "Publish"
+msgstr "Publică"
+
+#: build/dashboard.js:1
+msgid "Preview the interactive model, then publish your post or page."
+msgstr "Previzualizează modelul interactiv, apoi publică articolul sau pagina."
+
+#: build/dashboard.js:1
+msgid "Add the Widget"
+msgstr "Adaugă piesa"
+
+#: build/dashboard.js:1
+msgid "Edit any page with Elementor, search the widget panel for <strong>Model Viewer</strong>, and drag it onto your layout."
+msgstr "Editează orice pagină cu Elementor, caută <strong>Vizualizator de modele</strong> în panoul cu piese și trage-o în aranjament."
+
+#: build/dashboard.js:1
+msgid "Add your 3D file (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code>, and more) and adjust size, camera controls, and auto-rotate in the widget settings."
+msgstr "Adaugă fișierul 3D (<code>.glb</code>, <code>.gltf</code>, <code>.obj</code> și altele) și ajustează dimensiunea, controalele camerei și rotirea automată în setările piesei."
+
+#: build/dashboard.js:1
+msgid "Fine-tune the layout, then click <strong>Publish</strong>."
+msgstr "Ajustează aranjamentul, apoi dă clic pe <strong>Publică</strong>."
+
+#: build/dashboard.js:1
+msgid "Create a 3D Model"
+msgstr "Creează un model 3D"
+
+#: build/dashboard.js:1
+msgid "Go to <strong>3D Viewer &rsaquo; Add New</strong>, upload your file, and publish the model."
+msgstr "Mergi la <strong>3D Viewer &rsaquo; Adaugă nou</strong>, încarcă fișierul și publică modelul."
+
+#: build/dashboard.js:1
+msgid "Add New Model"
+msgstr "Adaugă un model nou"
+
+#: build/dashboard.js:1
+msgid "Copy the Shortcode"
+msgstr "Copiază scurtcodul"
+
+#: build/dashboard.js:1
+msgid "Use the <strong>Copy Shortcode</strong> button on the model edit screen (or the <strong>ShortCode</strong> column in the models list) to grab its <code>[3d_viewer id=\"…\"]</code> code."
+msgstr "Folosește butonul <strong>Copiază scurtcodul</strong> de pe ecranul de editare a modelului (sau coloana <strong>Scurtcod</strong> din lista de modele) ca să obții codul <code>[3d_viewer id=\"…\"]</code>."
+
+#: build/dashboard.js:1
+msgid "Paste & Publish"
+msgstr "Plasează și publică"
+
+#: build/dashboard.js:1
+msgid "Paste the shortcode into any post, page, or widget, then update to view your interactive 3D model."
+msgstr "Plasează scurtcodul în orice articol, pagină sau piesă, apoi actualizează ca să vezi modelul 3D interactiv."
+
+#: build/dashboard.js:1
+msgid "Round viewer buttons with outline icons and a larger touch area"
+msgstr "Butoane rotunde pentru vizualizator, cu iconuri contur și o zonă de atingere mai mare"
+
+#: build/dashboard.js:1
+msgid "Larger AR QR code card, titled View in AR"
+msgstr "Card mai mare cu cod QR pentru AR, cu titlul Vezi în AR"
+
+#: build/dashboard.js:1
+msgid "FluentCart integration: show 3D models on FluentCart product pages"
+msgstr "Integrare FluentCart: arată modele 3D pe paginile de produs FluentCart"
+
+#: build/dashboard.js:1
+msgid "Dokan integration: vendors can add 3D models to their own products"
+msgstr "Integrare Dokan: vânzătorii pot adăuga modele 3D la propriile produse"
+
+#: build/dashboard.js:1
+msgid "New admin interface, with a switch back to Classic in Settings"
+msgstr "Interfață de administrare nouă, cu posibilitatea de a reveni la Clasică din Setări"
+
+#: build/dashboard.js:1
+msgid "Redesigned Help & Demos dashboard"
+msgstr "Panoul Ajutor și demonstrații reproiectat"
+
+#: build/dashboard.js:1
+msgid "Interactive hotspots and annotations"
+msgstr "Hotspoturi interactive și adnotări"
+
+#: build/dashboard.js:1
+msgid "Multiple models in one viewer gallery"
+msgstr "Mai multe modele într-o singură galerie a vizualizatorului"
+
+#: build/dashboard.js:1
+msgid "A 3D model for each WooCommerce variation"
+msgstr "Un model 3D pentru fiecare variație WooCommerce"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "%1$s is larger than %2$s MB, the maximum size for 3D files."
+msgstr "%1$s depășește %2$s MB, dimensiunea maximă pentru fișierele 3D."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Maximum upload file size: %s MB."
+msgstr "Dimensiunea maximă a fișierului încărcat: %s MB."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Only %s files can be used here."
+msgstr "Aici pot fi folosite numai fișiere %s."
+
+#: build/dokan-vendor.js:1
+msgid "Select a 3D model (GLB)"
+msgstr "Selectează un model 3D (GLB)"
+
+#: build/dokan-vendor.js:1
+msgid "Select a poster image"
+msgstr "Selectează o imagine poster"
+
+#: build/dokan-vendor.js:1
+msgid "Select a USDZ model for iOS AR"
+msgstr "Selectează un model USDZ pentru AR pe iOS"
+
+#: build/dokan-vendor.js:1 build/fluentcart-admin.js:1
+msgid "Use this file"
+msgstr "Folosește acest fișier"
+
+#: build/dokan-vendor.js:1
+msgid "The media library is not available on this page. Please reload and try again."
+msgstr "Biblioteca Media nu este disponibilă pe această pagină. Te rog reîncarcă pagina și încearcă din nou."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Please choose a %s file."
+msgstr "Te rog să alegi un fișier %s."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "This file is %1$s MB. The maximum size is %2$s MB."
+msgstr "Acest fișier are %1$s MB. Dimensiunea maximă este de %2$s MB."
+
+#: build/dokan-vendor.js:1
+msgid "The 3D settings of this product are managed by the marketplace admin."
+msgstr "Setările 3D ale acestui produs sunt administrate de administratorul pieței de desfacere."
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "Upload %s"
+msgstr "Încarcă %s"
+
+#: build/dokan-vendor.js:1
+#, js-format
+msgid "GLB file, up to %s MB."
+msgstr "Fișier GLB, de maximum %s MB."
+
+#: build/dokan-vendor.js:1
+msgid "GLB file."
+msgstr "Fișier GLB."
+
+#: build/dokan-vendor.js:1
+msgid "Add a 3D model first."
+msgstr "Adaugă mai întâi un model 3D."
+
+#: build/dokan-vendor.js:1
+msgid "Shown while the model loads."
+msgstr "Afișată cât timp se încarcă modelul."
+
+#: build/dokan-vendor.js:1
+msgid "Let shoppers view the model in their space."
+msgstr "Permite cumpărătorilor să vadă modelul în spațiul lor."
+
+#: build/fluentcart-admin.js:1
+msgid "Loading the 3D settings…"
+msgstr "Încarc setările 3D..."
+
+#: build/fluentcart-admin.js:1
+msgid "Unsaved Changes"
+msgstr "Modificări nesalvate"
+
+#: build/fluentcart-admin.js:1
+msgid "Discard"
+msgstr "Renunță"
+
+#: build/fluentcart-admin.js:1
+msgid "Updating…"
+msgstr "Actualizez..."
+
+#: build/fluentcart-admin.js:1
+msgid "Update"
+msgstr "Actualizează"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a 3D model"
+msgstr "Alege un model 3D"
+
+#: build/fluentcart-admin.js:1
+msgid "Choose a poster image"
+msgstr "Alege o imagine poster"
+
+#: build/fluentcart-admin.js:1
+msgid "The Advanced viewer has no preview here. Save, then open the product page."
+msgstr "Vizualizatorul avansat nu are previzualizare aici. Salvează, apoi deschide pagina produsului."
+
+#: build/fluentcart-admin.js:1
+msgid "Pick a model file to see it here."
+msgstr "Alege un fișier model ca să-l vezi aici."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "Request failed (HTTP %d)."
+msgstr "Cererea a eșuat (HTTP %d)."
+
+#: build/fluentcart-admin.js:1
+#, js-format
+msgid "This does not look like a 3D model file. Accepted: %s."
+msgstr "Acesta nu pare un fișier de model 3D. Acceptate: %s."
+
+#: build/fluentcart-admin.js:1
+msgid "Saved."
+msgstr "Am salvat."
+
+#: build/fluentcart-admin.js:1
+msgid "Lite viewer (GLB, glTF)"
+msgstr "Vizualizator Lite (GLB, glTF)"
+
+#: build/fluentcart-admin.js:1
+msgid "Advanced viewer (OBJ, STL, FBX and more)"
+msgstr "Vizualizator avansat (OBJ, STL, FBX și altele)"
+
+#: build/fluentcart-admin.js:1
+msgid "Model file"
+msgstr "Fișier model"
+
+#: build/fluentcart-admin.js:1
+msgid "A link to the file, or pick one from the Media Library."
+msgstr "O legătură la fișier sau alege unul din Biblioteca Media."
+
+#: build/fluentcart-admin.js:1
+msgid "Media Library"
+msgstr "Bibliotecă Media"
+
+#: build/fluentcart-admin.js:1
+msgid "Shown while the model loads, and as the gallery thumbnail."
+msgstr "Afișată cât timp se încarcă modelul și ca miniatură în galerie."
+
+#: build/fluentcart-admin.js:1
+msgid "Shown as the gallery thumbnail."
+msgstr "Afișată ca miniatură în galerie."
+
+#: build/fluentcart-admin.js:1
+msgid "Position"
+msgstr "Poziție"
+
+#: build/fluentcart-admin.js:1
+msgid "Where the viewer sits on the product page."
+msgstr "Unde stă vizualizatorul pe pagina produsului."
+
+#: build/fluentcart-admin.js:1
+msgid "Open on the 3D model"
+msgstr "Deschide pe modelul 3D"
+
+#: build/fluentcart-admin.js:1
+msgid "The model shows first; the product photos stay one thumbnail away."
+msgstr "Modelul apare primul; fotografiile produsului sunt la o miniatură distanță."
+
+#: build/fluentcart-admin.js:1
+msgid "transparent, a hex colour such as #f4f4f4, or rgb()."
+msgstr "transparent, o culoare hexazecimală precum #f4f4f4 sau rgb()."
+
+#: build/fluentcart-admin.js:1
+msgid "Height (px)"
+msgstr "Înălțime (px)"
+
+#: build/fluentcart-admin.js:1
+msgid "Above, below or instead of the gallery. The thumbnail slot fills the gallery box."
+msgstr "Deasupra, dedesubtul sau în locul galeriei. În poziția de miniatură, vizualizatorul ocupă toată caseta galeriei."
+
+#: build/fluentcart-admin.js:1
+msgid "Changes save with the Update bar that appears after an edit (or Ctrl+S / ⌘S)."
+msgstr "Modificările se salvează cu bara Actualizează care apare după o editare (sau cu Ctrl+S / ⌘S)."
+
+#: build/fluentcart-admin.js:1
+msgid "You have unsaved changes. Leave anyway?"
+msgstr "Ai modificări nesalvate. Pleci oricum?"
+
+#: build/onboarding.js:1
+msgid "What's included"
+msgstr "Ce este inclus"
+
+#: build/onboarding.js:1
+msgid "How you'll add models"
+msgstr "Cum vei adăuga modele"
+
+#: build/onboarding.js:1
+msgid "Setup progress"
+msgstr "Progresul configurării"
+
+#: build/onboarding.js:1
+msgid "Exit Setup"
+msgstr "Ieși din configurare"
+
+#: build/onboarding.js:1
+msgid "Easy Setup"
+msgstr "Configurare ușoară"
+
+#: build/onboarding.js:1
+msgid "Upload your 3D model and configure in minutes."
+msgstr "Încarcă modelul 3D și configurează-l în câteva minute."
+
+#: build/onboarding.js:1
+msgid "Interactive Experience"
+msgstr "Experiență interactivă"
+
+#: build/onboarding.js:1
+msgid "Let your visitors rotate, zoom and explore."
+msgstr "Permite vizitatorilor să rotească, să mărească și să exploreze."
+
+#: build/onboarding.js:1
+msgid "Works Everywhere"
+msgstr "Funcționează oriunde"
+
+#: build/onboarding.js:1
+msgid "Built for WordPress, works on all devices."
+msgstr "Creat pentru WordPress, funcționează pe toate dispozitivele."
+
+#: build/onboarding.js:1
+msgid "3D Viewer tutorial video"
+msgstr "Video tutorial 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Close video"
+msgstr "Închide videoul"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Hello %s 👋"
+msgstr "Salut, %s 👋"
+
+#: build/onboarding.js:1
+msgid "Welcome to 3D Viewer"
+msgstr "Bine ai venit la 3D Viewer"
+
+#: build/onboarding.js:1
+msgid "Bring your products to life with interactive 3D models. Let's set up your first model and get started in just a few steps."
+msgstr "Adu-ți produsele la viață cu modele 3D interactive. Hai să configurăm primul tău model și să începem în doar câțiva pași."
+
+#: build/onboarding.js:1
+msgid "A 3D model of a lounge chair with rotate, zoom, pan and AR view controls"
+msgstr "Un model 3D al unui fotoliu, cu controale pentru rotire, mărire, panoramare și vizualizare în AR"
+
+#: build/onboarding.js:1
+msgid "Need help?"
+msgstr "Ai nevoie de ajutor?"
+
+#: build/onboarding.js:1
+msgid "Watch the 2-minute tutorial"
+msgstr "Urmărește tutorialul de 2 minute"
+
+#: build/onboarding.js:1
+msgid "Let's Get Started"
+msgstr "Hai să începem"
+
+#: build/onboarding.js:1
+msgid "2nd step"
+msgstr "Pasul 2"
+
+#: build/onboarding.js:1
+msgid "What's included with 3D Viewer?"
+msgstr "Ce este inclus în 3D Viewer?"
+
+#: build/onboarding.js:1
+msgid "Everything you need to create interactive 3D experiences on your WordPress site. Your licence is active, so every feature below is unlocked."
+msgstr "Tot ce ai nevoie pentru a crea experiențe 3D interactive pe site-ul tău WordPress. Licența ta este activă, așa că toate funcționalitățile de mai jos sunt deblocate."
+
+#: build/onboarding.js:1
+msgid "Everything marked Included works right now on the free version. Pro unlocks the rest whenever you need it."
+msgstr "Tot ce este marcat Inclus funcționează chiar acum în versiunea gratuită. Pro deblochează restul oricând ai nevoie."
+
+#: build/onboarding.js:1
+msgid "Wide Format Support"
+msgstr "Suport pentru o gamă largă de formate"
+
+#: build/onboarding.js:1
+msgid "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS, and more — upload the file you already have."
+msgstr "GLB, GLTF, OBJ, STL, FBX, DAE, 3DS și altele — încarcă fișierul pe care îl ai deja."
+
+#: build/onboarding.js:1
+msgid "Gutenberg & Elementor"
+msgstr "Gutenberg și Elementor"
+
+#: build/onboarding.js:1
+msgid "Place a model with a block, the Elementor widget, or a shortcode anywhere."
+msgstr "Plasează un model oriunde, cu un bloc, piesa Elementor sau un scurtcod."
+
+#: build/onboarding.js:1
+msgid "WooCommerce Viewers"
+msgstr "Vizualizatoare WooCommerce"
+
+#: build/onboarding.js:1
+msgid "Show a rotatable 3D model above, below, or instead of the product gallery."
+msgstr "Arată un model 3D care poate fi rotit deasupra, dedesubtul sau în locul galeriei produsului."
+
+#: build/onboarding.js:1
+msgid "Responsive & Mobile Ready"
+msgstr "Responsiv și pregătit pentru mobil"
+
+#: build/onboarding.js:1
+msgid "Adapts to any screen, with touch controls and a poster image while loading."
+msgstr "Se adaptează oricărui ecran, cu controale tactile și o imagine poster în timpul încărcării."
+
+#: build/onboarding.js:1
+msgid "Augmented Reality"
+msgstr "Realitate augmentată"
+
+#: build/onboarding.js:1
+msgid "View models in the room with WebXR, Scene Viewer, and iOS Quick Look."
+msgstr "Vezi modelele în cameră cu WebXR, Scene Viewer și iOS Quick Look."
+
+#: build/onboarding.js:1
+msgid "Hotspots & Initial View"
+msgstr "Hotspoturi și vizualizare inițială"
+
+#: build/onboarding.js:1
+msgid "Annotate parts of the model and choose the exact camera angle it opens on."
+msgstr "Adnotează părți ale modelului și alege unghiul exact al camerei din care se deschide."
+
+#: build/onboarding.js:1
+msgid "And much more"
+msgstr "Și multe altele"
+
+#: build/onboarding.js:1
+msgid "Lighting, shadow and exposure control, axis locking, auto-rotate and fullscreen options."
+msgstr "Control pentru iluminare, umbră și expunere, blocarea axelor, rotire automată și opțiuni pentru ecran întreg."
+
+#: build/onboarding.js:1
+msgid "Axis locking, auto-rotate, custom camera angle and hotspot annotations."
+msgstr "Blocarea axelor, rotire automată, unghi de cameră personalizat și adnotări cu hotspoturi."
+
+#: build/onboarding.js:1
+msgid "Back"
+msgstr "Înapoi"
+
+#: build/onboarding.js:1
+msgid "Upgrade to Pro"
+msgstr "Actualizează la Pro"
+
+#: build/onboarding.js:1
+msgid "Next"
+msgstr "Următor"
+
+#: build/onboarding.js:1
+msgid "Paste [3d_viewer id=\"…\"] into any post or widget"
+msgstr "Plasează [3d_viewer id=\"…\"] în orice articol sau piesă"
+
+#: build/onboarding.js:1
+msgid "Gutenberg"
+msgstr "Gutenberg"
+
+#: build/onboarding.js:1
+msgid "Insert the 3D Model Viewer block in the editor"
+msgstr "Inserează blocul Vizualizator de modele 3D în editor"
+
+#: build/onboarding.js:1
+msgid "Elementor"
+msgstr "Elementor"
+
+#: build/onboarding.js:1
+msgid "Drag the Model Viewer widget into a section"
+msgstr "Trage piesa Vizualizator de modele într-o secțiune"
+
+#: build/onboarding.js:1
+msgid "Last step"
+msgstr "Ultimul pas"
+
+#: build/onboarding.js:1
+msgid "How will you add models?"
+msgstr "Cum vei adăuga modele?"
+
+#: build/onboarding.js:1
+msgid "Pick how you usually build pages and the steps below will match. You can still use any of the other methods later."
+msgstr "Alege cum construiești de obicei paginile, iar pașii de mai jos se vor potrivi. Poți folosi în continuare oricare dintre celelalte metode mai târziu."
+
+#: build/onboarding.js:1
+msgid "Preferred method"
+msgstr "Metoda preferată"
+
+#: build/onboarding.js:1
+msgid "Three ways to add a model — pick one above for step-by-step instructions:"
+msgstr "Trei moduri de a adăuga un model — alege unul de mai sus pentru instrucțiuni pas cu pas:"
+
+#: build/onboarding.js:1
+msgid "Edit with Elementor"
+msgstr "Editează cu Elementor"
+
+#: build/onboarding.js:1
+msgid "Open any page in the editor."
+msgstr "Deschide orice pagină în editor."
+
+#: build/onboarding.js:1
+msgid "Drag the widget"
+msgstr "Trage piesa"
+
+#: build/onboarding.js:1
+msgid "Find Model Viewer in the widget panel."
+msgstr "Găsește Vizualizator de modele în panoul cu piese."
+
+#: build/onboarding.js:1
+msgid "Set the model file"
+msgstr "Setează fișierul model"
+
+#: build/onboarding.js:1
+msgid "Pick a model and publish."
+msgstr "Alege un model și publică."
+
+#: build/onboarding.js:1
+msgid "Add a 3D model"
+msgstr "Adaugă un model 3D"
+
+#: build/onboarding.js:1
+msgid "3D Viewer → Add New, then save."
+msgstr "3D Viewer → Adaugă nou, apoi salvează."
+
+#: build/onboarding.js:1
+msgid "Copy the shortcode"
+msgstr "Copiază scurtcodul"
+
+#: build/onboarding.js:1
+msgid "Shown after saving the model."
+msgstr "Afișat după salvarea modelului."
+
+#: build/onboarding.js:1
+msgid "Paste it anywhere"
+msgstr "Plasează-l oriunde"
+
+#: build/onboarding.js:1
+msgid "Any post, page, widget or builder."
+msgstr "Orice articol, pagină, piesă sau constructor."
+
+#: build/onboarding.js:1
+msgid "Add the block"
+msgstr "Adaugă blocul"
+
+#: build/onboarding.js:1
+msgid "Search for \"3D Model Viewer\" in the editor."
+msgstr "Caută „Vizualizator de modele 3D” în editor."
+
+#: build/onboarding.js:1
+msgid "Paste the model URL"
+msgstr "Plasează URL-ul modelului"
+
+#: build/onboarding.js:1
+msgid "Or upload a file from the Media Library."
+msgstr "Sau încarcă un fișier din Biblioteca Media."
+
+#: build/onboarding.js:1
+msgid "The viewer renders on the page."
+msgstr "Vizualizatorul este randat pe pagină."
+
+#: build/onboarding.js:1
+msgid "Go to Dashboard"
+msgstr "Mergi la panou"
+
+#: build/onboarding.js:1
+msgid "Add Your First 3D Model"
+msgstr "Adaugă primul tău model 3D"
+
+#: build/onboarding.js:1
+#, js-format
+msgid "Step %1$d of %2$d: %3$s"
+msgstr "Pasul %1$d din %2$d: %3$s"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block title"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block description"
+msgid "Display interactive 3D models on the web."
+msgstr "Afișează modele 3D interactive pe web."
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr "3d"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d model"
+msgstr "model 3d"
+
+#: 3d-viewer-block/build/block.json
+msgctxt "block keyword"
+msgid "3d viewer"
+msgstr "vizualizator 3d"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block title"
+msgid "3D Model Viewer"
+msgstr "Vizualizator de modele 3D"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block description"
+msgid "Easily embed 3D models in your WordPress site with this intuitive block."
+msgstr "Înglobează ușor modele 3D în site-ul tău WordPress cu acest bloc intuitiv."
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Viewer"
+msgstr "3D Viewer"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Embedder"
+msgstr "înglobare 3d"
+
+#: build/blocks/3d-viewer/block.json
+msgctxt "block keyword"
+msgid "3D Model Viewer"
+msgstr "vizualizator de modele 3d"
